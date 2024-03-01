@@ -5,7 +5,7 @@ Welcome to the Gribbans wiki!
 
 > GistPad to access and edit from VS Code.
 
-[[new page]]
+Initial loading-bay for new content
 
 ## Themes
 
