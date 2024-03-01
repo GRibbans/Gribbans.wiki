@@ -5,7 +5,7 @@ Welcome to the Gribbans wiki!
 
 > GistPad to access and edit from VS Code.
 
-Initial loading-bay for new content
+Initial [loading-bay](https://github.com/GRibbans/Gribbans/wiki/Data-for-Loading) for new content
 
 ## Themes
 
