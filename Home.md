@@ -5,6 +5,8 @@ Welcome to the Gribbans wiki!
 
 > GistPad to access and edit from VS Code.
 
+[[new page]]
+
 ## Themes
 
 Pitch Black
