@@ -1,4 +1,4 @@
-## Extension: SQLite 
+
 
 ### SQLite: Show output   
 - Show the extension's output channel.
