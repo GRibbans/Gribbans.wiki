@@ -1,4 +1,4 @@
-My Gists
-My External Snippets
-Others Gists
-Others External Snippets
+[Home](https://github.com/GRibbans/Gribbans/wiki)
+-------------
+- [Code collector](https://github.com/GRibbans/Gribbans/wiki/code-collector)
+- [My gists overview (ext)](https://github.com/GRibbans/Gribbans/wiki/my-gists-overview)
