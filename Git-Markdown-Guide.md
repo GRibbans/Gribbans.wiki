@@ -1,12 +1,14 @@
-## Git-flavour Markdown 'How-to'
+## Git Markdown 'How-to'
+
+Unfortunately there is are slight differences between Obsidian and Git.
 
 [Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-## Quotes
+## Quote
 
 > General quote text.
 
-## Call Outs (Git uses the term Alerts)
+## Alert (Obsidian 'Call-out')
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
