@@ -1,5 +1,3 @@
-# A Book List
-
 A table of books I have come across and like, that others have recommended.
 
 | **Book Title**                              | **Book Author(s)**                           | **Extra**                  |
