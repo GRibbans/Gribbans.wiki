@@ -1,6 +1,6 @@
-## Guide to Git-flavour Markdown
+## Git-flavour Markdown 'How-to'
 
-https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+[Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ## Quotes
 
@@ -23,5 +23,5 @@ https://docs.github.com/en/get-started/writing-on-github/getting-started-with-wr
 > [!CAUTION]
 > Negative potential consequences of an action.
 
-> [!QUOTE]
-> Negative potential consequences of an action.
+---
+
