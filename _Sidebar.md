@@ -1,4 +1,6 @@
-[Home](https://github.com/GRibbans/Gribbans/wiki)
--------------
-- [Code collector](https://github.com/GRibbans/Gribbans/wiki/code-collector)
-- [My gists overview (ext)](https://github.com/GRibbans/Gribbans/wiki/my-gists-overview)
+------------- @ -------------
+- [My Codepen.io](https://codepen.io/GRibbans)
+- [My Gists](https://gist.github.com/GRibbans)
+------------- = -------------
+
+
