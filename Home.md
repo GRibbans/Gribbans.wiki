@@ -6,7 +6,7 @@ Welcome to my Git Profile wiki.
 
 Write up a 1-line summary for public repositories.
 
-#### Wiki Tasks
+### Wiki Tasks
 
 - [ ] - Trial GistPad in VSCodium for wiki editing.
 - [ ] - GistPad to store code snippets here or Git Gist.
