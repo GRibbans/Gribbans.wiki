@@ -2,7 +2,7 @@ A table of books I have come across and like, that others have recommended.
 
 | **Book Title**                               | **Book Author(s)**                           | **Extra**                  |
 |----------------------------------------------|----------------------------------------------|----------------------------|
-| Pro Git                                      | Scott Chacon, Ben Straub                     | Available as free download |
+| Pro Git                                      | Scott Chacon, Ben Straub                     | Available as [free download](https://git-scm.com/book/en/v2) |
 | The software developer's guide to Linux      | David Cohen, Christian Sturm                 |                            |
 | An Introduction to General Systems Thinking  | Gerald M. Weinberg                           |                            |
 | World Systems Analysis                       | Immanuel Wallerstein                         |                            |
