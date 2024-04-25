@@ -1,4 +1,9 @@
 
+## Quotes
+
+> General quote text.
+
+## Block Quotes / Call Outs
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
