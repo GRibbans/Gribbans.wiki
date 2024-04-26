@@ -5,4 +5,4 @@ My Tech-stack
 - Photo | Designer (by Affinity)
 - JustinMind | Figma
 - Sublime | PyScripter | _VSCodium_
-- Git Bash / Desktop | Grasshopper (SSH)
+- Git Bash | Merge | Grasshopper (SSH)
