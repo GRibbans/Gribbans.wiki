@@ -15,7 +15,7 @@ Write up a 1-line summary for public repositories.
     <td>- ✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td></td>
   </tr>
   <tr>
-    <td>- ☐ - List of my tech-stack, in wiki or profile README file.</td>
+    <td>- ✅ - <s>List of my tech-stack, in wiki or profile README file.</s></td>
   </tr>
   <tr>
     <td>- ☐ - Create list of useful practices for codepen.io; focus on CSS.</td></td>
