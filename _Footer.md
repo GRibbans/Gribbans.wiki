@@ -1,3 +1,8 @@
 FIN
 
-Obsidian | High-Logic MainType | IA Writer | Typora | Affinity Photo / Designer | JustinMind | Figma | Sublime | PyScripter | VSCodium | Git Bash / Desktop | Grasshopper (SSH) 
+- Obsidian | IA Writer | Typora
+- MainType (by High-Logic)
+- Photo | Designer (by Affinity)
+- JustinMind | Figma
+- Sublime | PyScripter | _VSCodium_
+- Git Bash / Desktop | Grasshopper (SSH)
