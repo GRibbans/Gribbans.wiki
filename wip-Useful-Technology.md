@@ -2,7 +2,7 @@
 
 Page recording software worth investigating for use in future projects.
 
-| LO NO CODE                        | Description      |+| FRAMEWORKS & LIBRARIES            | Description      |
+| LO NO CODE                        |                  |+| FRAMEWORKS & LIBRARIES            |                  |
 | :-------------------------------- | :----------------|-| :-------------------------------- | :----------------|
 | https://v0.dev                    | tbc              |+| https://marmelab.com/react-admin/ | tbc              |
 | https://www.plasmic.app/          | tbc              |+| tbc                               | tbc              |
