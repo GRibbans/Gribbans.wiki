@@ -1,4 +1,4 @@
-FIN
+My Tech-stack
 
 - Obsidian | IA Writer | Typora
 - MainType (by High-Logic)
