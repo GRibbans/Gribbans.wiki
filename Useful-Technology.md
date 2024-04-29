@@ -24,7 +24,12 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 | URL                                     | My Notes          | | URLs cont.                                     | My Notes         |
 | :-------------------------------------- | :---------------- |-| :--------------------------------------------- | :----------------|
 | https://marmelab.com/react-admin/       |                   | | https://github.com/projectstorm/react-diagrams |                  |         
+| https://ui.shadcn.com/                  |                   | | https://www.radix-ui.com/                      |                  |   
+| https://www.shadcn-vue.com/             |                   | |                                                |                  |   
 
 
+## Design Tools and Libraries
 
-
+| URL                                                      | My Notes                      | | URLs cont.                  | My Notes         |
+| :------------------------------------------------------- | :-----------------------------|-| :-------------------------- | :----------------|
+| https://www.figma.com/community/file/1203061493325953101 | ShadcnUI Figma Design system  | | -                           |                  |
