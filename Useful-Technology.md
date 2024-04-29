@@ -13,11 +13,11 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## Developer and Tester Tools
 
-| URL                         | My Notes                      | | URLs cont.                  | My Notes         |
-| :-------------------------- | :-----------------------------|-| :-------------------------- | :----------------|
-| https://v0.dev              | _UI component generator_      | | TestContainers              |                  |
-| ==DevContainers==               |                               | | ==DevContainer Features addon== |                  |
-| ==Nano==                        |                               | | ==TerminalX==                   |                  |
+| URL                         | My Notes                      | | URLs cont.                              | My Notes         |
+| :-------------------------- | :-----------------------------|-| :-------------------------------------- | :----------------|
+| https://v0.dev              | _UI component generator_      | | TestContainers                          |                  |
+| DevContainers               |                               | | DevContainer Features addon             |                  |
+| Nano                        |                               | | https://github.com/davidfant/terminal-x |                  |
 
 ## Frameworks & Libraries 
 
@@ -31,11 +31,16 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 | URL                                                      | My Notes                      | | URLs cont.                  | My Notes         |
 | :------------------------------------------------------- | :-----------------------------|-| :-------------------------- | :----------------|
-| [@shadcn/ui - Design System](https://www.figma.com/community/file/1203061493325953101) | Shadcn UI Figma Design system  | | -                           |                  |
+| [@shadcn/ui - Design System](https://www.figma.com/community/file/1203061493325953101) | Shad cn UI Figma Design system  | | -                           |                  |
 
 ## Dev and Test Infrastructure Tools
 
-| URL                                     | My Notes          | | URLs cont.                                     | My Notes         |
-| :-------------------------------------- | :---------------- |-| :--------------------------------------------- | :----------------|
-| Portainer                              |                   | | VirtualBox                                     |                  |  
-| Gitness                                  |                   | |                                                |                  |  
+| URL                                     | My Notes          | | URLs cont.                             | My Notes                    |
+| :-------------------------------------- | :---------------- |-| :------------------------------------- | :---------------------------|
+| Portainer                               |                   | | https://podman.io/                     | OSS Docker and Kube manager |  
+| VirtualBox                              |                   | | https://github.com/kubernetes/minikube | Local Kubernetes cluster    |
+| Gitness                                 |                   | | https://kind.sigs.k8s.io/              | Local Kubernetes on Docker  |
+
+---
+Kestra
+https://www.youtube.com/watch?v=6t5BQRQJIVY
