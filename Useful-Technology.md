@@ -43,4 +43,5 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ---
 Kestra
+Guacamole / Kasm for RDP
 https://www.youtube.com/watch?v=6t5BQRQJIVY
