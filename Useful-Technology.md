@@ -11,13 +11,13 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 | https://www.bildr.com/      |                               | | https://bubble.io           |                  |
 | https://www.framer.com/     | _Animation lib in particular_ | | -                           |                  | 
 
-
-## Dev and Test Tools
+## Developer and Tester Tools
 
 | URL                         | My Notes                      | | URLs cont.                  | My Notes         |
 | :-------------------------- | :-----------------------------|-| :-------------------------- | :----------------|
-| https://v0.dev              | _UI component generator_      | | -                           |                  |
-
+| https://v0.dev              | _UI component generator_      | | TestContainers              |                  |
+| ==DevContainers==               |                               | | ==DevContainer Features addon== |                  |
+| ==Nano==                        |                               | | ==TerminalX==                   |                  |
 
 ## Frameworks & Libraries 
 
@@ -27,9 +27,15 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 | https://ui.shadcn.com/                  |                   | | https://www.radix-ui.com/                      |                  |   
 | https://www.shadcn-vue.com/             |                   | |                                                |                  |   
 
-
 ## Design Tools and Libraries
 
 | URL                                                      | My Notes                      | | URLs cont.                  | My Notes         |
 | :------------------------------------------------------- | :-----------------------------|-| :-------------------------- | :----------------|
-| https://www.figma.com/community/file/1203061493325953101 | ShadcnUI Figma Design system  | | -                           |                  |
+| [@shadcn/ui - Design System](https://www.figma.com/community/file/1203061493325953101) | Shadcn UI Figma Design system  | | -                           |                  |
+
+## Dev and Test Infrastructure Tools
+
+| URL                                     | My Notes          | | URLs cont.                                     | My Notes         |
+| :-------------------------------------- | :---------------- |-| :--------------------------------------------- | :----------------|
+| Portainer                              |                   | | VirtualBox                                     |                  |  
+| Gitness                                  |                   | |                                                |                  |  
