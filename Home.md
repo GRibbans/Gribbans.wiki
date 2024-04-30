@@ -7,17 +7,17 @@ Welcome to my Git Profile wiki.
 <table>
 <thead>
   <tr>
-    <td>Communication  >>></td>
+    <td>Communication >></td>
     <td>Obsidian | IA Writer | Typora </td>
     <td>Affinity Photo/Designer | JustinMind | Figma</td>
   </tr>
   <tr>
-    <td>Development >>>  </td>
+    <td>Development >> </td>
     <td>Sublime | PyScripter | VSCodium</td>
     <td>Git Bash | Merge | Grasshopper (SSH)</td>
   </tr>
   <tr>
-    <td>O/S >>>  </td>
+    <td>O/S >> </td>
     <td>Bare metal -  Win10 Pro, Fedora Sway (👍✨ for devs)</td>
     <td>Virtualised - Lubuntu, Fedora CoreOS</td>
   </tr>
