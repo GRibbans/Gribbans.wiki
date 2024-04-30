@@ -4,8 +4,7 @@ Welcome to my Git Profile wiki.
 
 ### My Project Repositories 
 
-Write up a 1-line summary for public repositories.
-
+==Write up a 1-line summary for public repositories.==
 
 ### My Tech-stack
 
@@ -23,9 +22,9 @@ Write up a 1-line summary for public repositories.
 
 - O/S
 
-- - Win10 Pro and the immutable Fedora Kinoite for development
+- - Bare metal: Win10 Pro, Fedora Sway (immutable, container hosting)
 
-- - Lubuntu, or Fedora Cloud/CoreOS for VMs.
+- - Virtualised: Lubuntu, or Fedora CoreOS
 
 
 ### Wiki Tasks
