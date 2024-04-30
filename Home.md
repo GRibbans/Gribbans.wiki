@@ -6,6 +6,28 @@ Welcome to my Git Profile wiki.
 
 Write up a 1-line summary for public repositories.
 
+
+### My Tech-stack
+
+- Digial Communication
+
+- - Obsidian | IA Writer | Typora
+
+- - Affinity Photo/Designer | JustinMind | Figma
+
+- Digital Technology
+
+- - Sublime | PyScripter | _VSCodium_
+
+- - Git Bash | Merge | Grasshopper (SSH)
+
+- O/S
+
+- - Win10 Pro and the immutable Fedora Kinoite for development
+
+- - Lubuntu, or Fedora Cloud/CoreOS for VMs.
+
+
 ### Wiki Tasks
 
 <table>
