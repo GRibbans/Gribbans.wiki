@@ -18,7 +18,7 @@ Welcome to my Git Profile wiki.
   </tr>
   <tr>
     <td>O/S >> </td>
-    <td>Bare metal -  Win10 Pro, Fedora Sway (👍✨ for devs)</td>
+    <td>Bare metal -  Win10 Pro, Fedora Sway (👍✨)</td>
     <td>Virtualised - Lubuntu, Fedora CoreOS</td>
   </tr>
   
