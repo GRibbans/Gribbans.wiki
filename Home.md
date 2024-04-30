@@ -4,11 +4,27 @@ Welcome to my Git Profile wiki.
 
 ## My Tech-stack
 
-**Communication** ____| Obsidian | IA Writer | Typora |________| Affinity Photo/Designer | JustinMind | Figma |
+<table>
+<thead>
+  <tr>
+    <td>Communication  >>></td>
+    <td>Obsidian | IA Writer | Typora </td>
+    <td>Affinity Photo/Designer | JustinMind | Figma</td>
+  </tr>
+  <tr>
+    <td>Development >>>  </td>
+    <td>Sublime | PyScripter | VSCodium</td>
+    <td>Git Bash | Merge | Grasshopper (SSH)</td>
+  </tr>
+  <tr>
+    <td>O/S >>>  </td>
+    <td>Bare metal -  Win10 Pro, Fedora Sway (👍✨ for devs)</td>
+    <td>Virtualised - Lubuntu, Fedora CoreOS</td>
+  </tr>
+  
 
-**Development** ____| Sublime | PyScripter | VSCodium |________| Git Bash | Merge | Grasshopper (SSH) |
-
-**O/S** _____| Bare metal -  Win10 Pro, Fedora Sway (_ideal for devs_) |_______| Virtualised - Lubuntu, Fedora CoreOS
+</thead>
+</table>
 
 
 ## Wiki Tasks
