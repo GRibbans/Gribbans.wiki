@@ -2,32 +2,16 @@ Welcome to my Git Profile wiki.
 
 > Reminder (for me) Use Case: GitHub profile wiki will be used to store ~~code snippets~~, guides, references, bookmarks and other ephemera.
 
-### My Project Repositories 
+## My Tech-stack
 
-==Write up a 1-line summary for public repositories.==
+**Communication** ____| Obsidian | IA Writer | Typora |________| Affinity Photo/Designer | JustinMind | Figma |
 
-### My Tech-stack
+**Development** ____| Sublime | PyScripter | VSCodium |________| Git Bash | Merge | Grasshopper (SSH) |
 
-- Digial Communication
-
-- - Obsidian | IA Writer | Typora
-
-- - Affinity Photo/Designer | JustinMind | Figma
-
-- Digital Technology
-
-- - Sublime | PyScripter | _VSCodium_
-
-- - Git Bash | Merge | Grasshopper (SSH)
-
-- O/S
-
-- - Bare metal: Win10 Pro, Fedora Sway (immutable, container hosting)
-
-- - Virtualised: Lubuntu, or Fedora CoreOS
+**O/S** ____| Bare metal -#  Win10 Pro, Fedora Sway (_immutable, good for developing_) |________| Virtualised - Lubuntu, or Fedora CoreOS
 
 
-### Wiki Tasks
+## Wiki Tasks
 
 <table>
 <thead>
