@@ -8,7 +8,7 @@ Welcome to my Git Profile wiki.
 
 **Development** ____| Sublime | PyScripter | VSCodium |________| Git Bash | Merge | Grasshopper (SSH) |
 
-**O/S** _____| Bare metal -  Win10 Pro, Fedora Sway (_immutable, good for developing_) |_______| Virtualised - Lubuntu, Fedora CoreOS
+**O/S** _____| Bare metal -  Win10 Pro, Fedora Sway (_ideal for devs_) |_______| Virtualised - Lubuntu, Fedora CoreOS
 
 
 ## Wiki Tasks
