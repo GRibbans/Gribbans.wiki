@@ -38,7 +38,7 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 | URL                                             | My Notes            | | URLs cont.                             | My Notes                     |
 | :-----------------------------------------------| :------------------ |-| :------------------------------------- | :----------------------------|
-| {Fedora Sway OS](https://fedoraproject.org/atomic-desktops/sway/) | Immutable atomic OS | | https://podman.io/                     | OSS Docker and Kube manager  |  
+| [Fedora Sway OS](https://fedoraproject.org/atomic-desktops/sway/) | Immutable atomic OS | | https://podman.io/                     | OSS Docker and Kube manager  |  
 | https://www.virtualbox.org/                     | Run VMs             | | [Minikube @Github](https://github.com/kubernetes/minikube) | Localhost Kubernetes cluster |
 | https://gitness.com                             | Self host Git SVC   | | https://kind.sigs.k8s.io/              | Local Kubernetes on Docker   |
 
