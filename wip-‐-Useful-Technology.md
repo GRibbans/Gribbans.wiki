@@ -1,3 +1,5 @@
+**wip work in progress**
+
 Lists of software worth investigating for use in future projects.
 
 _Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_
