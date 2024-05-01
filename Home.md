@@ -5,7 +5,8 @@ Welcome to my Git Profile wiki.
 ## My Tech-stack
 
 <table>
-<thead>
+<thead></thead>
+<tbody>
   <tr>
     <td>Communication >></td>
     <td>Obsidian | IA Writer | Typora </td>
@@ -13,24 +14,23 @@ Welcome to my Git Profile wiki.
   </tr>
   <tr>
     <td>Development >> </td>
-    <td>Sublime | PyScripter | VSCodium</td>
-    <td>Git Bash | Merge | Grasshopper (SSH)</td>
+    <td>Sublime Text | PyScripter | VSCodium</td>
+    <td>Nushell | Git Bash | Sublime Merge | Grasshopper</td>
   </tr>
   <tr>
     <td>O/S >> </td>
-    <td>Bare metal -  Win10 Pro, Fedora Sway (👍✨)</td>
+    <td>Bare metal -  Win10 Pro, Fedora Sway Atomic (👍✨)</td>
     <td>Virtualised - Lubuntu, Fedora CoreOS</td>
   </tr>
-  
-
-</thead>
+</tbody>
 </table>
 
 
 ## Wiki Tasks
 
 <table>
-<thead>
+<thead></thead>
+<tbody>
   <tr>
     <td rowspan="6">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
     <td>- ✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td></td>
@@ -50,5 +50,5 @@ Welcome to my Git Profile wiki.
   <tr>
     <td>- ☐ - tbc</td>
   </tr>
-</thead>
+</tbody>
 </table>
