@@ -8,17 +8,17 @@ Welcome to my Git Profile wiki.
 <thead></thead>
 <tbody>
   <tr>
-    <td>Communication >></td>
+    <td>Communication ></td>
     <td>Obsidian | IA Writer | Typora </td>
     <td>Affinity Photo/Designer | JustinMind | Figma</td>
   </tr>
   <tr>
-    <td>Development >> </td>
+    <td>Development > </td>
     <td>Sublime Text | PyScripter | VSCodium</td>
     <td>Nushell | Git Bash | Sublime Merge | Grasshopper</td>
   </tr>
   <tr>
-    <td>O/S >> </td>
+    <td>O/S > </td>
     <td>On daily drivers -  Win10 Pro, Fedora Sway Atomic (👍✨)</td>
     <td>In VM's - Lubuntu, Fedora CoreOS</td>
   </tr>
