@@ -15,11 +15,12 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## Development Tools
 
-| URL                         | My Notes                    | | URLs cont.                              | My Notes         |
-| :-------------------------- | :---------------------------|-| :-------------------------------------- | :----------------|
-| Nano Terminal (Linux)       | _Text manipulation focused_ | | https://github.com/davidfant/terminal-x |                  |
-| PyTest                      |                             | | Nose2                                   |                  |
-| Locust                      |                             | | Nose2                                   |                  |
+| URL                         | My Notes                    | | URLs cont.                              | My Notes                      |
+| :-------------------------- | :---------------------------|-| :-------------------------------------- | :-----------------------------|
+| Nano Terminal (Linux)       | _Text manipulation focused_ | | https://github.com/davidfant/terminal-x |                               |
+| PyTest                      |                             | | https://nose2.io/                       | An upgrade on Python unittest |
+| https://locust.io/          | Python load testing         | |                                         |                               |
+| https://www.nushell.sh/     | Easier terminal data piping | | https://aider.chat/                     | Terminal AI pair programming  |
 
 ## OSS Assets
 
