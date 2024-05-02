@@ -15,7 +15,7 @@ Welcome to my Git Profile wiki.
   <tr>
     <td>Development > </td>
     <td>Sublime Text | PyScripter | VSCodium</td>
-    <td>Nushell | Git Bash | Sublime Merge | Grasshopper</td>
+    <td>Nushell & Aider in the Terminal | Git Bash | Sublime Merge | Grasshopper</td>
   </tr>
   <tr>
     <td>O/S > </td>
