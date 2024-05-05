@@ -9,6 +9,7 @@ Useful links for artificial intelligence services, text, code and research / ana
 | LibreChatAI             | UI & backend | https://librechat.ai/                              |
 | Better ChatGPT          | UI & backend | https://github.com/ztjhz/BetterChatGPT             |
 | Typing Mind             | Web UI       | https://www.typingmind.com/                        |
+| Open WebUI              | Web UI       | https://github.com/open-webui/open-webui           |
 
 ## A.I. Platforms (Local Host)
 
