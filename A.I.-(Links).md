@@ -1,5 +1,36 @@
 Useful links for artificial intelligence services, text, code and research / analysis.
 
+## A.I. Backend and Interaction Tools
+
+| AI                      | USECASE      | URL                                                |
+| ----------------------- | ------------ | -------------------------------------------------- |
+| Msty                    | UI           | https://msty.app/                                  |
+| TurboGPT                | UI           | https://turbogpt.ai/                               |
+| LibreChatAI             | UI & backend | https://librechat.ai/                              |
+| Better ChatGPT          | UI & backend | https://github.com/ztjhz/BetterChatGPT             |
+| Typing Mind             | Web UI       | https://www.typingmind.com/                        |
+
+## A.I. Platforms (Local Host)
+
+| AI                      | USECASE      | URL                                                |
+| ----------------------- | ------------ | -------------------------------------------------- |
+| Oobabooga               | OSS backend | https://github.com/oobabooga/text-generation-webui  |
+| LocalAI                 | OSS backend | https://localai.io                                  |
+| Ollama                  | OSS backend | https://ollama.com/                                 |
+| AnythingLLM             | OSS backend | https://github.com/Mintplex-Labs/anything-llm       |
+| LM Studio               | OSS backend | https://lmstudio.ai/                                |
+
+## A.I. Models (for Local Hosting)
+
+| AI                      | USECASE     | URL                                               |
+| ----------------------- | ----------- | ------------------------------------------------- |
+| Phi 3                   | Model       | Microsoft: small, 3.8B parameter (equiv. GPT 3.5) |
+| Mistral                 | Model       |                                                   |
+| Llama3                  | Model       |                                                   |
+| Gemma                   | Model       |                                                   |
+
+## A.I. Platforms (Remote Access)
+
 | AI                      | USECASE  | URL                                   |
 | ----------------------- | -------- | ------------------------------------- |
 | ChatGPT (OpenAI)        | Text     | https://chat.openai.com/              |
@@ -14,3 +45,9 @@ Useful links for artificial intelligence services, text, code and research / ana
 | Pi (Inflection AI)      | Research | https://pi.ai/                        |
 | Mistral AI (Mistral)    | Various  | https://chat.mistral.ai/chat          |
 | Humata (Tilda)          | Data     | https://www.humata.ai/                |
+
+## Todo List
+
+- [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
+- [ ] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
+- [ ] Add link to HuggingFace site list
