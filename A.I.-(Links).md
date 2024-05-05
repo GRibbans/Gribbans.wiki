@@ -23,12 +23,13 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 ## A.I. Models (for Local Hosting)
 
-| AI                      | USECASE     | URL                                               |
-| ----------------------- | ----------- | ------------------------------------------------- |
-| Phi 3                   | Model       | Microsoft: small, 3.8B parameter (equiv. GPT 3.5) |
-| Mistral                 | Model       |                                                   |
-| Llama3                  | Model       |                                                   |
-| Gemma                   | Model       |                                                   |
+| AI         | USECASE     | URL                                               |
+| ---------- | ----------- | ------------------------------------------------- |
+| Phi 3      | Model       | By Microsoft, small, 3.8B param (equiv. GPT 3.5)  |
+| Mistral    | Model       |                                                   |
+| Llama3     | Model       |                                                   |
+| Gemma      | Model       |                                                   |
+| Dolly      | Model       | Compact model by Databricks                       |
 
 ## A.I. Platforms (Remote Access)
 
@@ -50,5 +51,5 @@ Useful links for artificial intelligence services, text, code and research / ana
 ## Todo List
 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
-- [ ] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
+- [x] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
 - [ ] Add link to HuggingFace site list
