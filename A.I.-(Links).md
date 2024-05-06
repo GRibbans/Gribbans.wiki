@@ -60,5 +60,6 @@ Useful links for artificial intelligence services, text, code and research / ana
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [x] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
 - [ ] Add link to HuggingFace site list
-- [ ] Add Langchain, Langsmith, Promptetheus, Promptchain developement and delivery platforms
-- [ ] Add embedded db Nomic / the MX one, vector db - Chroma DB, Lancer details
+- [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios 
+- [ ] Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large
+- [ ] Add another vector db: Lancer 
