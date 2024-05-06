@@ -47,7 +47,7 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ---
 
-- [ ] Add DevContainers / TestContainers for repeatable environments and systems
-- [ ] Add Kestra for workflow automation
+- [ ] Add DevContainers / TestContainer + Desktop for repeatable environments and systems
+- [ ] Add Kestra, n8n, Wimdmill, ToolJet, Retool for workflow automation and internal application development.
 - [ ] Add Guacamole / Kasm for Remote access
 - [ ] TBC https://www.youtube.com/watch?v=6t5BQRQJIVY
