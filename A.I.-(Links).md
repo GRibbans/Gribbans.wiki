@@ -4,7 +4,7 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 | AI                      | USECASE      | URL                                                |
 | ----------------------- | ------------ | -------------------------------------------------- |
-| Msty                    | UI           | https://msty.app/                                  |
+| Msty *my current        | UI           | https://msty.app/                                  |
 | TurboGPT                | UI           | https://turbogpt.ai/                               |
 | LibreChatAI             | UI & backend | https://librechat.ai/                              |
 | Better ChatGPT          | UI & backend | https://github.com/ztjhz/BetterChatGPT             |
@@ -13,13 +13,13 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 ## A.I. Platforms (Local Host)
 
-| AI                      | USECASE      | URL                                                |
-| ----------------------- | ------------ | -------------------------------------------------- |
-| Oobabooga               | OSS backend | https://github.com/oobabooga/text-generation-webui  |
-| LocalAI                 | OSS backend | https://localai.io                                  |
-| Ollama                  | OSS backend | https://ollama.com/                                 |
-| AnythingLLM             | OSS backend | https://github.com/Mintplex-Labs/anything-llm       |
-| LM Studio               | OSS backend | https://lmstudio.ai/                                |
+| AI                      | USECASE           | URL                                                |
+| ----------------------- | ----------------- | -------------------------------------------------- |
+| Oobabooga               | OSS backend       | https://github.com/oobabooga/text-generation-webui  |
+| LocalAI                 | OSS backend       | https://localai.io                                  |
+| Ollama *my current      | OSS backend       | https://ollama.com/                                 |
+| AnythingLLM             | OSS backend + RAG | https://github.com/Mintplex-Labs/anything-llm       |
+| LM Studio ** previous   | OSS backend       | https://lmstudio.ai/                                |
 
 ## A.I. Models (for Local Hosting)
 
@@ -29,7 +29,14 @@ Useful links for artificial intelligence services, text, code and research / ana
 | Mistral    | Model       |                                                   |
 | Llama3     | Model       |                                                   |
 | Gemma      | Model       |                                                   |
-| Dolly      | Model       | Compact model by Databricks                       |
+
+## Vector Databases (for RAG)
+
+| System           | DESCRIPTION                        | URL                                           |
+| ---------------- | ---------------------------------- | ----------------------------------------------|
+| ChromaDb *       | OSS local bare-metal or container  | https://www.trychroma.com/                    |
+| Pinecone         | OSS                                |                                               |
+| AnythingLLM *    | Inbuilt RAG - can use local model  | https://github.com/Mintplex-Labs/anything-llm |
 
 ## A.I. Platforms (Remote Access)
 
