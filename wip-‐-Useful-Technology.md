@@ -14,22 +14,22 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## Development Tools
 
-| URL                   | My Notes                | | URLs cont.                 | My Notes                         |
-| :---------------------| :-----------------------|-| :--------------------------| :--------------------------------|
-| ##################### | ####################### | | ###########################| ################################ |
-| PyTest                | ####################### | | https://nose2.io/          | Improvement on Python _unittest_ |
-| https://locust.io/    | Python load testing     | | ###########################| ################################ |
-| ##################### | ####################### | | ###########################| ################################ |
-| https://gatling.io/   | OSS performance testing | | https://k6.io/open-source/ | OSS load testing                 |
+| URL                | My Notes                | | URLs cont.                | My Notes                         |
+| :------------------| :-----------------------|-| :-------------------------| :--------------------------------|
+| ###################| ####################### | | ##########################| ################################ |
+| PyTest             | ####################### | | https://nose2.io/         | Improvement on Python _unittest_ |
+| https://locust.io  | Python load testing     | | ##########################| ################################ |
+| ###################| ####################### | | ##########################| ################################ |
+| https://gatling.io | OSS performance testing | | https://k6.io/open-source | OSS load testing                 |
 
 ## OSS Assets
 
-| URL                               | My Notes       | | URLs cont.                                     | My Notes              |
-| :-------------------------------- | :--------------|-| :--------------------------------------------- | :---------------------|
-| https://marmelab.com/react-admin/ | ###############| | https://github.com/projectstorm/react-diagrams | ##################### |         
-| https://ui.shadcn.com/            | ###############| | https://www.radix-ui.com/                      | ##################### |   
-| https://www.shadcn-vue.com/       | ###############| | https://github.com/httpie/cli                  | CLI for http requests |
-| https://v0.dev                    | _UI generator_ | | https://www.framer.com/                        | _Animation library_   |   
+| URL                              | My Notes       | | URLs cont.                                     | My Notes              |
+| :------------------------------- | :--------------|-| :--------------------------------------------- | :---------------------|
+| https://marmelab.com/react-admin | ###############| | https://github.com/projectstorm/react-diagrams | ##################### |         
+| https://ui.shadcn.com/           | ###############| | https://www.radix-ui.com/                      | ##################### |   
+| https://www.shadcn-vue.com/      | ###############| | https://github.com/httpie/cli                  | CLI for http requests |
+| https://v0.dev                   | _UI generator_ | | https://www.framer.com/                        | _Animation library_   |   
 
 ## Design Assets
 
