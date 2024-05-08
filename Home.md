@@ -15,7 +15,7 @@ Welcome to my Git Profile wiki.
 
   <tr>
     <td rowspan="3"><b>Development</b></td>
-    <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a>, <a href="">VSCodium</a> (AI extensions). <i>Trailing</i>: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
+    <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a>, <a href="">VSCodium</a>, also trailing <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
   </tr>
   <tr>
     <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a></td>
