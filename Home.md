@@ -9,13 +9,13 @@ Welcome to my Git Profile wiki.
 <tbody>
   <tr>
     <td><b>Communication</b></td>
-    <td><i>Text</i>: Obsidian, IA Writer, Typora</td>
-    <td><i>Image</i>: Affinity Photo/Designer, JustinMind, Figma</td>
+    <td><i>Text</i>: <a href="https://obsidian.md">Obsidian</a>, <a href="https://ia.net/writer">IA Writer</a>, <a href="https://typora.io">Typora</a></td>
+    <td><i>Image</i>: <a href="https://affinity.serif.com/en-gb/">Affinity</a>, <a href="https://www.justinmind.com">Justinmind</a>, <a href="https://www.figma.com">Figma</a></td>
   </tr>
 
   <tr>
     <td rowspan="3"><b>Development</b></td>
-    <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a> and <a href="">VSCodium</a> (AI extensions). <i>Trailing</i>: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI) and <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
+    <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a>, <a href="">VSCodium</a> (AI extensions). <i>Trailing</i>: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
   </tr>
   <tr>
     <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a></td>
@@ -23,13 +23,12 @@ Welcome to my Git Profile wiki.
   </tr>
   <tr>
     <td><i>AI Infra</i>: <a href="#">tbc</a>, <a href="#">tbc</a></td>
-    <td><i>AI</i>: <a href="#">tbc</a></td>
+    <td><i>AI</i>: <a href="#">tbc</a>, <a href="#">tbc</a></td>
   </tr>
-
 
   <tr>
     <td><b>O/S</b></td>
-    <td><i>Daily</i>: Win10 Pro, Fedora Sway Atomic (👍✨)</td>
+    <td><i>Daily</i>: Win10 Pro, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> (👍✨)</td>
     <td><i>VM</i>: Lubuntu, Fedora CoreOS</td>
   </tr>
 </tbody>
