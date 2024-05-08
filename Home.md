@@ -12,7 +12,6 @@ Welcome to my Git Profile wiki.
     <td><i>Text</i>: <a href="https://obsidian.md">Obsidian</a>, <a href="https://ia.net/writer">IA Writer</a>, <a href="https://typora.io">Typora</a></td>
     <td><i>Image</i>: <a href="https://affinity.serif.com/en-gb/">Affinity</a>, <a href="https://www.justinmind.com">Justinmind</a>, <a href="https://www.figma.com">Figma</a></td>
   </tr>
-
   <tr>
     <td rowspan="3"><b>Development</b></td>
     <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a>, <a href="">VSCodium</a>, also trailing <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
@@ -22,10 +21,10 @@ Welcome to my Git Profile wiki.
     <td><i>Git</i>: Git Bash, Sublime Merge | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/">Grasshopper</a></td>
   </tr>
   <tr>
-    <td><i>AI Infra</i>: <a href="#">tbc</a>, <a href="#">tbc</a></td>
-    <td><i>AI</i>: <a href="#">tbc</a>, <a href="#">tbc</a></td>
-  </tr>
+    <td><i>AI Infra</i>: <a href="https://ollama.com">Ollma</a>, <a href="https://useanything.com">AnythingLLM</a>, <a href="https://litellm.ai">LiteLLM</a>, <a href="https://msty.app">Msty</a>, <a href="https://promptmixer.dev">Promptmixer</a></td>
+    <td><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a></td>
 
+  </tr>
   <tr>
     <td><b>O/S</b></td>
     <td><i>Daily</i>: Win10 Pro, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> (👍✨)</td>
@@ -33,12 +32,6 @@ Welcome to my Git Profile wiki.
   </tr>
 </tbody>
 </table>
-
-- [ ] add https://www.promptmixer.dev/
-- [ ] add https://msty.app/
-- [ ] add https://ollama.com/
-- [ ] add https://www.litellm.ai/
-
 
 ## Wiki Tasks
 
