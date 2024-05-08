@@ -14,8 +14,8 @@ Welcome to my Git Profile wiki.
   </tr>
   <tr>
     <td>Development > </td>
-    <td>VSCodium | Sublime Text | I have been trialling: PyScripter and Cursor.sh</td>
-    <td>Terminal: [Micro](https://github.com/zyedidia/micro), [Nushell](https://www.nushell.sh/) | Git Bash | Sublime Merge | [Grasshopper](https://grasshopper.coding.kiwi/)</td>
+    <td>VSCodium | Sublime Text | I have been trialling: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> and <a href="https://cursor.sh/">Cursor.sh</a></td>
+    <td>Terminal: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a> | Git Bash | Sublime Merge | <a href="https://grasshopper.coding.kiwi/">Grasshopper SSH</a></td>
   </tr>
   <tr>
     <td>O/S > </td>
@@ -25,18 +25,23 @@ Welcome to my Git Profile wiki.
 </tbody>
 </table>
 
-
 ## Wiki Tasks
 
 <table>
 <thead></thead>
 <tbody>
   <tr>
-    <td rowspan="6">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
+    <td rowspan="8">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
     <td>- ✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td></td>
   </tr>
   <tr>
     <td>- ✅ - <s>List of my tech-stack, in wiki or profile README file.</s></td>
+  </tr>
+  <tr>
+    <td>- ☐ - Create Projects Dashboard page</td></td>
+  </tr>
+  <tr>
+    <td>- ☐ - Create AI pages covering tech, architecture and prompt design/engineering.</td></td>
   </tr>
   <tr>
     <td>- ☐ - Create list of useful practices for codepen.io; focus on CSS.</td></td>
