@@ -24,7 +24,7 @@ Welcome to my Git Profile wiki.
             <td colspan="2"><i>AI Infra</i>: <a href="https://ollama.com">Ollama</a>, <a href="https://useanything.com">AnythingLLM</a> (for RAG), <a href="https://litellm.ai">LiteLLM</a>, <a href="https://msty.app">Msty</a>, <a href="https://promptmixer.dev">Promptmixer</a>, <a href="https://github.com/continuedev/continue">Continue</a> (VSCode with local AI)</td>
         </tr>
         <tr>
-            <td colspan="2"><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a></td>
+            <td colspan="2"><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://wizardlm.github.io/WizardLM2/">WizardLM-2</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a></td>
         </tr>
         <tr>
             <td><b>O/S</b></td>
