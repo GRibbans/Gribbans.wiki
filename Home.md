@@ -14,8 +14,8 @@ Welcome to my Git Profile wiki.
   </tr>
   <tr>
     <td>Development > </td>
-    <td>Sublime Text | PyScripter | VSCodium</td>
-    <td>Nushell & Aider in the Terminal | Git Bash | Sublime Merge | Grasshopper</td>
+    <td>VSCodium | Sublime Text | I have been trialling: PyScripter and Cursor.sh</td>
+    <td>Terminal: [Micro](https://github.com/zyedidia/micro), [Nushell](https://www.nushell.sh/) | Git Bash | Sublime Merge | [Grasshopper](https://grasshopper.coding.kiwi/)</td>
   </tr>
   <tr>
     <td>O/S > </td>
