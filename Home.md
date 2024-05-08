@@ -38,7 +38,7 @@ Welcome to my Git Profile wiki.
     <td>- ✅ - <s>List of my tech-stack, in wiki or profile README file.</s></td>
   </tr>
   <tr>
-    <td>- ✅ - Create Projects Dashboard page</td></td>
+    <td>- ✅ - <s>Create Projects Dashboard page</s></td></td>
   </tr>
   <tr>
     <td>- ☐ - Create AI pages covering architecture and prompt design/engineering.</td></td>
@@ -47,7 +47,7 @@ Welcome to my Git Profile wiki.
     <td>- ☐ - Create list of useful practices for codepen.io; focus on CSS.</td></td>
   </tr>
   <tr>
-    <td>- ✅ - Streamline wiki, consolidate / remove unnecessary wiki pages.</td>
+    <td>- ✅ - <s>Streamline wiki, consolidate / remove unnecessary wiki pages.</s></td>
   </tr>
   <tr>
     <td>- ☐ - Remove Anki repo; instead keep using Obsidian flashcards.</td>
