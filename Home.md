@@ -9,14 +9,24 @@ Welcome to my Git Profile wiki.
 <tbody>
   <tr>
     <td><b>Communication</b></td>
-    <td>Obsidian, IA Writer, Typora</td>
-    <td>Affinity Photo/Designer, JustinMind, Figma</td>
+    <td><i>Text</i>: Obsidian, IA Writer, Typora</td>
+    <td><i>Image</i>: Affinity Photo/Designer, JustinMind, Figma</td>
+  </tr>
+
+  <tr>
+    <td rowspan="3"><b>Development</b></td>
+    <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a> and <a href="">VSCodium</a> (AI extensions). <i>Trailing</i>: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI) and <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
   </tr>
   <tr>
-    <td><b>Development</b></td>
-    <td>VSCodium, Sublime Text | Testing: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> and <a href="https://cursor.sh/">Cursor.sh</a></td>
-    <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a> | Git Bash, Sublime Merge | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/">Grasshopper</a></td>
+    <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a></td>
+    <td><i>Git</i>: Git Bash, Sublime Merge | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/">Grasshopper</a></td>
   </tr>
+  <tr>
+    <td><i>AI Infra</i>: <a href="#">tbc</a>, <a href="#">tbc</a></td>
+    <td><i>AI</i>: <a href="#">tbc</a></td>
+  </tr>
+
+
   <tr>
     <td><b>O/S</b></td>
     <td><i>Daily</i>: Win10 Pro, Fedora Sway Atomic (👍✨)</td>
