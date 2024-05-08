@@ -1,6 +1,6 @@
 Welcome to my Git Profile wiki.
 
-> Reminder (for me) Use Case: GitHub profile wiki will be used to store ~~code snippets~~, guides, references, bookmarks and other ephemera.
+> Reminder | Use Case: GitHub profile wiki to store ~~code snippets~~, guides, references, bookmarks and other ephemera.
 
 ## My Tech-stack
 
@@ -14,16 +14,22 @@ Welcome to my Git Profile wiki.
   </tr>
   <tr>
     <td><b>Development</b></td>
-    <td>VSCodium, Sublime Text | Trialling: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> and <a href="https://cursor.sh/">Cursor.sh</a></td>
-    <td>Terminal: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a> | Git: Git Bash, Sublime Merge | <a href="https://grasshopper.coding.kiwi/">Grasshopper SSH</a></td>
+    <td>VSCodium, Sublime Text | Testing: <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> and <a href="https://cursor.sh/">Cursor.sh</a></td>
+    <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a> | Git Bash, Sublime Merge | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/">Grasshopper</a></td>
   </tr>
   <tr>
     <td><b>O/S</b></td>
-    <td>On daily drivers -  Win10 Pro, Fedora Sway Atomic (👍✨)</td>
-    <td>In VM's - Lubuntu, Fedora CoreOS</td>
+    <td><i>Daily</i>: Win10 Pro, Fedora Sway Atomic (👍✨)</td>
+    <td><i>VM</i>: Lubuntu, Fedora CoreOS</td>
   </tr>
 </tbody>
 </table>
+
+- [ ] add https://www.promptmixer.dev/
+- [ ] add https://msty.app/
+- [ ] add https://ollama.com/
+- [ ] add https://www.litellm.ai/
+
 
 ## Wiki Tasks
 
