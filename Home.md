@@ -18,7 +18,7 @@ Welcome to my Git Profile wiki.
     <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a>, <a href="">VSCodium</a>, also trailing <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
   </tr>
   <tr>
-    <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/">Nushell</a></td>
+    <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a> (👍✨), <a href="https://www.nushell.sh/">Nushell</a></td>
     <td><i>Git</i>: Git Bash, Sublime Merge | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/">Grasshopper</a></td>
   </tr>
   <tr>
