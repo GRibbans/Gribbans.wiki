@@ -34,9 +34,11 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 | System           | DESCRIPTION                        | URL                                           |
 | ---------------- | ---------------------------------- | ----------------------------------------------|
-| ChromaDb *       | OSS local bare-metal or container  | https://www.trychroma.com/                    |
-| Pinecone         | OSS                                |                                               |
+| ChromaDb         | OSS local bare-metal or container  | https://www.trychroma.com/                    |
+| Pinecone         | OSS                                | https://www.pinecone.io/                      |
+| LanceDb          | OSS embeddable vector db           | https://lancedb.com/                          |      
 | AnythingLLM *    | Inbuilt RAG - can use local model  | https://github.com/Mintplex-Labs/anything-llm |
+| PgVector         | Vector model addon to PostgreSQL   | https://github.com/pgvector/pgvector          |
 
 ## A.I. Platforms (Remote Access)
 
