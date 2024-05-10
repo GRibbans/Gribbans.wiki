@@ -1,20 +1,21 @@
 Useful links for artificial intelligence services, text, code and research / analysis.
 
-## A.I. Backend and Interaction Tools
+## U.I. Interaction
 
-| AI                      | USECASE      | URL                                                |
-| ----------------------- | ------------ | -------------------------------------------------- |
-| Msty *my current        | UI           | https://msty.app/                                  |
-| TurboGPT                | UI           | https://turbogpt.ai/                               |
-| LibreChatAI             | UI & backend | https://librechat.ai/                              |
-| Better ChatGPT          | UI & backend | https://github.com/ztjhz/BetterChatGPT             |
-| Typing Mind             | Web UI       | https://www.typingmind.com/                        |
-| Open WebUI              | Web UI       | https://github.com/open-webui/open-webui           |
+| AI               | USECASE      | URL                                      |
+| -----------------| ------------ | -----------------------------------------|
+| Msty *my current | Desktop UI   | https://msty.app/                        |
+| TurboGPT         | UI           | https://turbogpt.ai/                     |
+| LibreChatAI      | UI & backend | https://librechat.ai/                    |
+| Better ChatGPT   | UI & backend | https://github.com/ztjhz/BetterChatGPT   |
+| Typing Mind      | Web UI       | https://www.typingmind.com/              |
+| Open WebUI       | Web UI       | https://github.com/open-webui/open-webui |
+| PromptMixer      | Desktop UI   | https://www.promptmixer.dev/             |
 
 ## A.I. Platforms (Local Host)
 
-| AI                      | USECASE           | URL                                                |
-| ----------------------- | ----------------- | -------------------------------------------------- |
+| AI                      | USECASE           | URL                                                 |
+| ----------------------- | ----------------- | --------------------------------------------------- |
 | Oobabooga               | OSS backend       | https://github.com/oobabooga/text-generation-webui  |
 | LocalAI                 | OSS backend       | https://localai.io                                  |
 | Ollama *my current      | OSS backend       | https://ollama.com/                                 |
@@ -23,12 +24,12 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 ## A.I. Models (for Local Hosting)
 
-| AI         | USECASE     | URL                                               |
-| ---------- | ----------- | ------------------------------------------------- |
-| Phi 3      | Model       | By Microsoft, small, 3.8B param (equiv. GPT 3.5)  |
-| Mistral    | Model       |                                                   |
-| Llama3     | Model       |                                                   |
-| Gemma      | Model       |                                                   |
+| AI         | USECASE     | URL                                              |
+| ---------- | ----------- | ------------------------------------------------ |
+| Phi 3      | Model       | By Microsoft, small, 3.8B param (equiv. GPT 3.5) |
+| Mistral    | Model       |                                                  |
+| Llama3     | Model       |                                                  |
+| Gemma      | Model       |                                                  |
 
 ## Specialist Embedding AI Models (for use with Vector db's and RAG)
 
@@ -73,5 +74,5 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 - [x] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
 - [ ] Add link to HuggingFace site list
 - [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios 
-- [ ] Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large
-- [ ] Add another vector db: Lancer 
+- [x] Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large
+- [x] Add another vector db: Lancer 
