@@ -4,21 +4,21 @@ Lists of software worth investigating for use in future projects.
 
 _Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_
 
-## Remotely hosted Low-No Code SAAS 
+## Low-No Code SAAS (Remotely Hosted)
 
-| URLs                     | My Notes                  | | URLs cont.              | My Notes         |
-| :------------------------| :-------------------------|-| :-----------------------| :----------------|
-| https://www.plasmic.app/ | _More React focused_      | | https://flutterflow.io/ |                  |
-| https://appwrite.io/     |                           | | https://supabase.com/   |                  |
-| https://www.bildr.com/   |                           | | https://bubble.io       |                  |
+| URLs                     | My Notes                  | | URLs cont.              | My Notes                 |
+| :------------------------| :-------------------------|-| :-----------------------| :------------------------|
+| https://www.plasmic.app/ | _More React focused_      | | https://flutterflow.io/ | Platform agnostic appdev |
+| https://appwrite.io/     | Appdev platform           | | https://supabase.com/   | Database, local hostable |
+| https://www.bildr.com/   | Appdev platform           | | https://bubble.io       | Create B2C apps          |
 | https://replit.com/ *    | AI-driven coding platform | |                         |                  |
 
-## Locally hosted Low-No Code SAAS
+## Low-No Code SAAS (Locally Hosted )
 
 | URLs                     | My Notes                              | | URLs cont.              | My Notes                     |
 | :------------------------| :-------------------------------------|-| :-----------------------| :----------------------------|
 | https://kestra.io/       | Free OSS data, workflow automation    | | https://n8n.io/         | Free OSS workflow automation |
-| https://www.windmill.dev | OSS dev platform, workflow automation | |                         |                              |
+| https://www.windmill.dev | OSS developer and workflow automation | |                         |                              |
 |                          |                                       | |                         |                              |
 |                          |                                       | |                         |                              |
 
