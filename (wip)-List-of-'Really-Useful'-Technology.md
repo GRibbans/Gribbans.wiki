@@ -4,23 +4,30 @@ Lists of software worth investigating for use in future projects.
 
 _Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_
 
-## Low Code & No Code SAAS 
+## Remotely hosted Low-No Code SAAS 
 
-| URLs                     | My Notes             | | URLs cont.              | My Notes         |
-| :------------------------| :--------------------|-| :-----------------------| :----------------|
-| https://www.plasmic.app/ | _More React focused_ | | https://flutterflow.io/ | ################ |
-| https://appwrite.io/     | #####################| | https://supabase.com/   | ################ |
-| https://www.bildr.com/   | #####################| | https://bubble.io       | ################ |
+| URLs                     | My Notes                  | | URLs cont.              | My Notes         |
+| :------------------------| :-------------------------|-| :-----------------------| :----------------|
+| https://www.plasmic.app/ | _More React focused_      | | https://flutterflow.io/ |                  |
+| https://appwrite.io/     |                           | | https://supabase.com/   |                  |
+| https://www.bildr.com/   |                           | | https://bubble.io       |                  |
+| https://replit.com/ *    | AI-driven coding platform | |                         |                  |
+
+## Locally hosted Low-No Code SAAS
+
+| URLs                     | My Notes                              | | URLs cont.              | My Notes                     |
+| :------------------------| :-------------------------------------|-| :-----------------------| :----------------------------|
+| https://kestra.io/       | Free OSS data, workflow automation    | | https://n8n.io/         | Free OSS workflow automation |
+| https://www.windmill.dev | OSS dev platform, workflow automation | |                         |                              |
+|                          |                                       | |                         |                              |
+|                          |                                       | |                         |                              |
 
 ## Development Tools
 
-| URL                | My Notes                | | URLs cont.          | My Notes                   |
-| :------------------| :-----------------------|-| :-------------------| :--------------------------|
-| ###################| ####################### | | ####################| ###########################|
-| PyTest             | ####################### | | https://nose2.io/   | Improvement on Python _unittest_ |
-| https://locust.io  | Python load testing     | | ####################| ###########################|
-| ###################| ####################### | | ####################| ###########################|
-| https://gatling.io | OSS performance testing | | https://k6.io/open-source | OSS load testing           |
+| URL                | My Notes                | | URLs cont.                | My Notes                         |
+| :------------------| :-----------------------|-| :-------------------------| :--------------------------------|
+| https://locust.io  | Python load testing     | | https://nose2.io/         | Improvement on Python _unittest_ |
+| https://gatling.io | OSS performance testing | | https://k6.io/open-source | OSS load testing                 |
 
 ## OSS Assets
 
@@ -29,7 +36,7 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 | https://marmelab.com/react-admin | ###############| | https://github.com/projectstorm/react-diagrams | ############|         
 | https://ui.shadcn.com/           | ###############| | https://www.radix-ui.com/                      | ############|   
 | https://www.shadcn-vue.com/      | ###############| | https://github.com/httpie/cli                  | CLI for http requests |
-| https://v0.dev                   | _UI generator_ | | https://www.framer.com/                        | _Animation library_   |   
+| https://v0.dev *                 | _UI generator_ | | https://www.framer.com/                        | _Animation library_   |   
 
 ## Design Assets
 
@@ -41,17 +48,18 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 | URL                                            | My Notes            | | URLs cont.                             | My Notes                     |
 | :----------------------------------------------| :------------------ |-| :------------------------------------- | :----------------------------|
-| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS | | https://podman.io/                     | OSS Docker and Kube manager  |  
+| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS | | https://podman.io/ *                   | OSS Docker and Kube manager  |  
 | https://www.virtualbox.org/                    | Run VMs             | | https://github.com/kubernetes/minikube | Localhost Kubernetes cluster |
 | https://gitness.com                            | Self host Git SVC   | | https://kind.sigs.k8s.io/              | Local Kubernetes on Docker   |
-
+| https://devpod.sh/                             | Free OSS
 ---
 - [ ] Add https://cursor.sh/
 - [ ] Add Nano Terminal (Linux) _Text manipulation focused_ 
 - [ ] Add https://github.com/davidfant/terminal-x
 - [ ] Add https://aider.chat/ and Terminal AI pair programming  
 - [ ] Add https://www.nushell.sh/ and Easier terminal data piping
-- [ ] Add DevContainers / TestContainer + Desktop for repeatable environments and systems
-- [ ] Add Kestra, n8n, Wimdmill, ToolJet, Retool for workflow automation and internal application development.
+- [x] Add DevContainers / TestContainer desktop
+- [x] Add Kestra, n8n, Wimdmill, 
+- [ ] Add ToolJet, Retool
 - [ ] Add Guacamole / Kasm for Remote access
 - [ ] TBC https://www.youtube.com/watch?v=6t5BQRQJIVY
