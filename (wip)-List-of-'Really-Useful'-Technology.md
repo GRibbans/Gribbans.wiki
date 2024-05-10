@@ -49,14 +49,14 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 | URL                                            | My Notes                       | | URLs cont.                    | My Notes                 |
 | :----------------------------------------------| :------------------------------|-| :-----------------------------| :------------------------|
 | https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS            | | https://podman.io/ *          | OSS container manager    |  
-| https://www.virtualbox.org/                    | Run VMs                        | | ############################# | ######################## |
+| https://www.virtualbox.org/                    | Run VMs                        | | ######################### | #################### |
 | https://gitness.com *                          | Self host Git SVC              | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
 | https://devpod.sh/ *                           | Free OSS local host dev env's. | | https://containers.dev/       | Open DevContainer std    |
 | https://testcontainers.com/ *                  | OSS containerised test env's   | | https://guacamole.apache.org/ | Remote access home PC    |
 
 ---
 
-https://github.com/kubernetes/minikube
+- [ ] https://github.com/kubernetes/minikube
 - [ ] Add cursor.sh/, github.com/davidfant/terminal-xm, aider.chat/ AI pair-coding, www.nushell.sh/ 
 - [x] Add DevContainers / TestContainer desktop
 - [x] Add Kestra, n8n, Wimdmill, 
