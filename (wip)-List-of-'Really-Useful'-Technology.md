@@ -15,10 +15,10 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## Low-No Code SAAS (Locally Hosted )
 
-| URLs                     | My Notes                              | | URLs cont.              | My Notes                     |
-| :------------------------| :-------------------------------------|-| :-----------------------| :----------------------------|
-| https://kestra.io/       | Free OSS data, workflow automation    | | https://n8n.io/         | Free OSS workflow automation |
-| https://www.windmill.dev | OSS developer and workflow automation | |                         |                              |
+| URLs                     | My Notes                              | | URLs cont.              | My Notes                         |
+| :------------------------| :-------------------------------------|-| :-----------------------| :--------------------------------|
+| https://kestra.io/ *     | Free OSS data, workflow automation    | | https://n8n.io/         | Free OSS workflow automation     |
+| https://www.windmill.dev | OSS developer and workflow automation | | https://kasmweb.com/    | Browser remote access to home PC |
 |                          |                                       | |                         |                              |
 |                          |                                       | |                         |                              |
 
@@ -46,20 +46,20 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## I.S. and I.T. Infrastructure
 
-| URL                                            | My Notes            | | URLs cont.                             | My Notes                     |
-| :----------------------------------------------| :------------------ |-| :------------------------------------- | :----------------------------|
-| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS | | https://podman.io/ *                   | OSS Docker and Kube manager  |  
-| https://www.virtualbox.org/                    | Run VMs             | | https://github.com/kubernetes/minikube | Localhost Kubernetes cluster |
-| https://gitness.com                            | Self host Git SVC   | | https://kind.sigs.k8s.io/              | Local Kubernetes on Docker   |
-| https://devpod.sh/                             | Free OSS
+| URL                                            | My Notes                       | | URLs cont.                    | My Notes                 |
+| :----------------------------------------------| :------------------------------|-| :-----------------------------| :------------------------|
+| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS            | | https://podman.io/ *          | OSS container manager    |  
+| https://www.virtualbox.org/                    | Run VMs                        | | ############################# | ######################## |
+| https://gitness.com *                          | Self host Git SVC              | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
+| https://devpod.sh/ *                           | Free OSS local host dev env's. | | https://containers.dev/       | Open DevContainer std    |
+| https://testcontainers.com/ *                  | OSS containerised test env's   | | https://guacamole.apache.org/ | Remote access home PC    |
+
 ---
-- [ ] Add https://cursor.sh/
-- [ ] Add Nano Terminal (Linux) _Text manipulation focused_ 
-- [ ] Add https://github.com/davidfant/terminal-x
-- [ ] Add https://aider.chat/ and Terminal AI pair programming  
-- [ ] Add https://www.nushell.sh/ and Easier terminal data piping
+
+https://github.com/kubernetes/minikube
+- [ ] Add cursor.sh/, github.com/davidfant/terminal-xm, aider.chat/ AI pair-coding, www.nushell.sh/ 
 - [x] Add DevContainers / TestContainer desktop
 - [x] Add Kestra, n8n, Wimdmill, 
 - [ ] Add ToolJet, Retool
-- [ ] Add Guacamole / Kasm for Remote access
+- [x] Add Guacamole / Kasm for Remote access
 - [ ] TBC https://www.youtube.com/watch?v=6t5BQRQJIVY
