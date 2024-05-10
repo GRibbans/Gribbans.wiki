@@ -30,6 +30,16 @@ Useful links for artificial intelligence services, text, code and research / ana
 | Llama3     | Model       |                                                   |
 | Gemma      | Model       |                                                   |
 
+## Specialist Embedding AI Models (for use with Vector db's and RAG)
+
+| System                 | DESCRIPTION                                | URL                                                            |
+| ---------------------- | -------------------------------------------| ---------------------------------------------------------------|
+| mxbai-embed-large-v1   | Out Mar24, SOTA, needs a custom sys.prompt | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
+| text-embedding-ada-002 | By OpenAI, 90% cheaper to run              | https://openai.com/index/new-and-improved-embedding-model/     |                                   
+| nomic-embed-text       | 64-768 embedding size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
+
+N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'
+
 ## Vector Databases (for RAG)
 
 | System           | DESCRIPTION                        | URL                                           |
