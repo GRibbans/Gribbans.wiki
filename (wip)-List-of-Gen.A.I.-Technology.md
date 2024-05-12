@@ -1,14 +1,16 @@
 Useful links for artificial intelligence services, text, code and research / analysis.
 
+* = current favourites
+
 ## U.I. Interaction
 
 | AI               | USECASE                    | URL                                           |
 | -----------------| -------------------------  | ----------------------------------------------|
-| Msty *my current | Desktop UI                 | https://msty.app/                             |
-| PromptMixer      | Desktop UI                 | https://www.promptmixer.dev/                  |
+| Msty *           | Desktop UI                 | https://msty.app/                             |
+| PromptMixer *    | Desktop UI                 | https://www.promptmixer.dev/                  |
 | Open WebUI       | Web UI                     | https://github.com/open-webui/open-webui      | 
 | LibreChatAI      | Desktop, Web UI            | https://librechat.ai/                         |
-| AnythingLLM      | Add RAG db to AI platforms | https://github.com/Mintplex-Labs/anything-llm |
+| AnythingLLM *    | Add RAG capability to AI   | https://github.com/Mintplex-Labs/anything-llm |
 
 ## A.I. Platforms (Local Host)
 
@@ -22,20 +24,23 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 ## A.I. Models (for Local Hosting)
 
-| AI         | USECASE     | URL                                              |
-| ---------- | ----------- | ------------------------------------------------ |
-| Phi 3      | Model       | By Microsoft, small, 3.8B param (equiv. GPT 3.5) |
-| Mistral    | Model       |                                                  |
-| Llama3     | Model       |                                                  |
-| Gemma      | Model       |                                                  |
+| AI MODEL              | DESCRIPTION | URL                                           |
+| --------------------- | ----------- | ----------------------------------------------|
+| Phi 3 *               | Model       | Microsoft, small, 3.8B param (equiv. GPT 3.5) |
+| mistral:7B instruct   | Model       |                                               |
+| llama3:instruct *     | Model       |                                               |
+| openhermes:v2.5       | Model       |                                               |
+| Wizard LM2            | Model       |                                               |
+| deepseek-coder:6.7b * | Model       |                                               |
+| codegemma:7b-instruct | Model       |                                               |
 
 ## Specialist Embedding AI Models (for use with Vector db's and RAG)
 
 | System                 | DESCRIPTION                                | URL                                                            |
 | ---------------------- | -------------------------------------------| ---------------------------------------------------------------|
-| mxbai-embed-large-v1   | Out Mar24, SOTA, needs a custom sys.prompt | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
+| mxbai-embed-large-v1 * | Out Mar24, SOTA, needs a custom sys.prompt | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
 | text-embedding-ada-002 | By OpenAI, 90% cheaper to run              | https://openai.com/index/new-and-improved-embedding-model/     |                                   
-| nomic-embed-text       | 64-768 embedding size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
+| nomic-embed-text *     | 64-768 embedding size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
 
 N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'
 
@@ -70,6 +75,6 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [x] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
 - [ ] Add link to HuggingFace site list
-- [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios 
+- [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [x] Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large
 - [x] Add another vector db: Lancer 
