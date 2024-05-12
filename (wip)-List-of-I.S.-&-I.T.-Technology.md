@@ -74,6 +74,7 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 
 ## To-do Task List
 
+- [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [ ] Add entry for MiniKube, K3D, K0
 - [ ] Add cursor.sh/, github.com/davidfant/terminal-xm, aider.chat/ AI pair-coding, www.nushell.sh/ 
 - [x] ~~Add DevContainers / TestContainer desktop~~
