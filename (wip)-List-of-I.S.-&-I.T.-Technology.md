@@ -75,8 +75,9 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 ## To-do Task List
 
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
-- [ ] Add entry for MiniKube, K3D, K0
-- [ ] Add cursor.sh/, github.com/davidfant/terminal-xm, aider.chat/ AI pair-coding, www.nushell.sh/ 
+- [ ] Add entry for MiniKube, K3D, K3S, and Rancher
+- [ ] Add IDE cursor.sh (built in AI assistantr)
+- [ ] Add terminal/CLI shells: terminal-xm, aider.chat, nushell.sh, and micro.
 - [x] ~~Add DevContainers / TestContainer desktop~~
 - [x] ~~Add Kestra, n8n, Windmill~~
 - [x] ~~Add ToolJet, Retool~~
