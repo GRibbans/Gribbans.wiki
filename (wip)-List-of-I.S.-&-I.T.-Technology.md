@@ -75,7 +75,7 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 ## To-do Task List
 
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
-- [ ] Add entry for MiniKube, K3D, K3S, and Rancher
+- [ ] Add entry for Rancher, MiniKube, K3D, K3S, K0S, and Garden.io
 - [ ] Add IDE cursor.sh (built in AI assistantr)
 - [ ] Add terminal/CLI shells: terminal-xm, aider.chat, nushell.sh, and micro.
 - [x] ~~Add DevContainers / TestContainer desktop~~
