@@ -4,6 +4,15 @@ Lists of software worth investigating for use in future projects.
 
 _Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_
 
+## PAAS
+
+List of self hosted, OSS platform-as-a-source (PAAS).
+
+| URLs                     | My Notes                      | | URLs cont.            | My Notes                                |
+| :------------------------| :-----------------------------|-| :---------------------| :---------------------------------------|
+| https://coolify.io/ | Your own cloud like Heroku, Vercel | | https://caprover.com/ | Web GUI, NGINX load bal., free SSL cert |
+
+
 ## Low-No Code SAAS (Remotely Hosted)
 
 | URLs                     | My Notes                  | | URLs cont.              | My Notes                 |
