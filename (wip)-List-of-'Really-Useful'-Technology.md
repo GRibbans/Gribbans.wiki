@@ -15,12 +15,14 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## Low-No Code SAAS (Locally Hosted)
 
-| URLs                     | My Notes                       | | URLs cont.            | My Notes                            |
-| :------------------------| :------------------------------|-| :---------------------| :-----------------------------------|
-| https://kestra.io/ *     | OSS automation (data/workflow) | | https://n8n.io/       | OSS workflow automation             |
-| https://www.windmill.dev | OSS dev and task automation    | | https://kasmweb.com/  | Access pc's via browser             |
-| https://www.noodl.net/   | OSS local AI assisted app dev  | | https://appsmith.com/ | OSS local appdev for internal tools |
-| https://www.rundeck.com/ | OSS task & workflow automation | | TBC                   | TBC                                 |
+List of platforms that are open source, free, locally hosted, unless indicated.
+
+| URLs                     | My Notes                       | | URLs cont.               | My Notes                            |
+| :------------------------| :------------------------------|-| :------------------------| :-----------------------------------|
+| https://kestra.io/ *     | Automation (data/workflow)     | | https://n8n.io/          | Workflow automation                 |
+| https://www.windmill.dev | Dev and task automation        | | https://kasmweb.com/     | Access pc's via browser             |
+| https://www.noodl.net/   | Local AI assisted app dev      | | https://appsmith.com/    | App-dev for internal tools          |
+| https://www.rundeck.com/ | Task & workflow automation     | | TBC                      | TBC                                 |
 
 ## Testing Tools
 
