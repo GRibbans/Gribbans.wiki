@@ -8,9 +8,9 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 List of self hosted, OSS platform-as-a-source (PAAS).
 
-| URLs                     | My Notes                      | | URLs cont.            | My Notes                                |
-| :------------------------| :-----------------------------|-| :---------------------| :---------------------------------------|
-| https://coolify.io/ | Your own cloud like Heroku, Vercel | | https://caprover.com/ | Web GUI, NGINX load bal., free SSL cert |
+| URLs                     | My Notes                      | URLs cont.            | My Notes                                |
+| :------------------------| :-----------------------------| :---------------------| :---------------------------------------|
+| https://coolify.io/ | Your own cloud like Heroku, Vercel | https://caprover.com/ | Web GUI, NGINX load bal., free SSL cert |
 
 
 ## Low-No Code SAAS (Remotely Hosted)
