@@ -5,12 +5,12 @@ Useful links for artificial intelligence services, text, code and research / ana
 | AI               | USECASE      | URL                                      |
 | -----------------| ------------ | -----------------------------------------|
 | Msty *my current | Desktop UI   | https://msty.app/                        |
+| PromptMixer      | Desktop UI   | https://www.promptmixer.dev/             |
+| Open WebUI       | Web UI       | https://github.com/open-webui/open-webui |
 | TurboGPT         | UI           | https://turbogpt.ai/                     |
 | LibreChatAI      | UI & backend | https://librechat.ai/                    |
 | Better ChatGPT   | UI & backend | https://github.com/ztjhz/BetterChatGPT   |
 | Typing Mind      | Web UI       | https://www.typingmind.com/              |
-| Open WebUI       | Web UI       | https://github.com/open-webui/open-webui |
-| PromptMixer      | Desktop UI   | https://www.promptmixer.dev/             |
 
 ## A.I. Platforms (Local Host)
 
@@ -18,9 +18,10 @@ Useful links for artificial intelligence services, text, code and research / ana
 | ----------------------- | ----------------- | --------------------------------------------------- |
 | Oobabooga               | OSS backend       | https://github.com/oobabooga/text-generation-webui  |
 | LocalAI                 | OSS backend       | https://localai.io                                  |
-| Ollama *my current      | OSS backend       | https://ollama.com/                                 |
+| Ollama *                | OSS backend       | https://ollama.com/                                 |
 | AnythingLLM             | OSS backend + RAG | https://github.com/Mintplex-Labs/anything-llm       |
-| LM Studio ** previous   | OSS backend       | https://lmstudio.ai/                                |
+| LM Studio *             | OSS backend       | https://lmstudio.ai/                                |
+| NVIDIA ChatRTX          | LLM on a GFX card | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/     |
 
 ## A.I. Models (for Local Hosting)
 
