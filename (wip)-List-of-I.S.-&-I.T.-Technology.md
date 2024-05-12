@@ -26,12 +26,12 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 
 ## Testing Tools
 
-| URL                             | My Notes                 | | URLs cont.                | My Notes                         |
-| :-------------------------------| :------------------------|-| :-------------------------| :--------------------------------|
-| https://locust.io               | Python load testing      | | https://nose2.io/         | Improvement on Python _unittest_ |
-| https://gatling.io              | OSS performance testing  | | https://k6.io/open-source | OSS load testing                 |
-| https://playwright.dev/python/  | E2E / functional testing | | https://browserless.io/   | Cloud test automation service    |
-| https://puppetry.app/           | No code automation E2e   | | TBC                       | TBC                              |
+| URL                            | My Notes                 | | URLs cont.                | My Notes                  |
+| :------------------------------| :------------------------|-| :-------------------------| :-------------------------|
+| https://locust.io              | Python load testing      | | https://nose2.io/         | Improved Python: unittest |
+| https://gatling.io             | OSS performance testing  | | https://k6.io/open-source | OSS load testing          |
+| https://playwright.dev/python/ | E2E / functional testing | | https://browserless.io/   | Cloud test automation     |
+| https://puppetry.app/          | No code automation E2e   | | TBC                       | TBC                       |
 
 ## OSS Assets
 
@@ -40,7 +40,7 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | https://marmelab.com/react-admin | UI for dashboard | | https://github.com/projectstorm/react-diagrams | Diagramming tool      |         
 | https://ui.shadcn.com/           | UI components    | | https://radix-ui.com/                          | UI components         |   
 | https://shadcn-vue.com/          | UI components    | | https://github.com/httpie/cli                  | CLI for http requests |
-| https://v0.dev *                 | _UI generator_   | | https://makereal.tldraw.com/                   | _Image to web UI_     |   
+| https://v0.dev *                 | UI generator     | | https://makereal.tldraw.com/                   | Image to web UI       |   
 
 ## Design Assets
 
