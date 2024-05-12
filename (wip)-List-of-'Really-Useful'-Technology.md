@@ -15,20 +15,21 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## Low-No Code SAAS (Locally Hosted)
 
-| URLs                     | My Notes                       | | URLs cont.            | My Notes                     |
-| :------------------------| :------------------------------|-| :---------------------| :----------------------------|
-| https://kestra.io/ *     | OSS automation (data/workflow) | | https://n8n.io/       | OSS workflow automation      |
-| https://www.windmill.dev | OSS dev and task automation    | | https://kasmweb.com/  | Access pc's via browser      |
-| Add NOODL                | TBC                            | | Add APP.SMITH         | TBC                          |
-| Add HONEY BEE            | TBC                            | | TBC                   | TBC                          |
+| URLs                     | My Notes                       | | URLs cont.            | My Notes                            |
+| :------------------------| :------------------------------|-| :---------------------| :-----------------------------------|
+| https://kestra.io/ *     | OSS automation (data/workflow) | | https://n8n.io/       | OSS workflow automation             |
+| https://www.windmill.dev | OSS dev and task automation    | | https://kasmweb.com/  | Access pc's via browser             |
+| https://www.noodl.net/   | OSS local AI assisted app dev  | | https://appsmith.com/ | OSS local appdev for internal tools |
+| https://www.rundeck.com/ | OSS task & workflow automation | | TBC                   | TBC                                 |
 
-## Development Tools
+## Testing Tools
 
 | URL                             | My Notes                 | | URLs cont.                | My Notes                         |
 | :-------------------------------| :------------------------|-| :-------------------------| :--------------------------------|
 | https://locust.io               | Python load testing      | | https://nose2.io/         | Improvement on Python _unittest_ |
 | https://gatling.io              | OSS performance testing  | | https://k6.io/open-source | OSS load testing                 |
-| https://playwright.dev/python/  | E2E / Functional testing | | https://browserless.io/   |                                  |
+| https://playwright.dev/python/  | E2E / functional testing | | https://browserless.io/   |                                  |
+| https://puppetry.app/           | No code automation E2e   | |                           |                                  |
 
 ## OSS Assets
 
