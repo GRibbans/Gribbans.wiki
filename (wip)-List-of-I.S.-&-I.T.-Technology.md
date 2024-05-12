@@ -8,7 +8,7 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 | URLs                     | My Notes                  | | URLs cont.              | My Notes                 |
 | :------------------------| :-------------------------|-| :-----------------------| :------------------------|
-| https://www.plasmic.app/ | _React focused_app dev    | | https://flutterflow.io/ | Dev, cross platform      |
+| https://www.plasmic.app/ | React focused app dev     | | https://flutterflow.io/ | Dev, cross platform      |
 | https://appwrite.io/     | Dev platform              | | https://supabase.com/   | Database, local host     |
 | https://www.bildr.com/   | Dev platform              | | https://bubble.io       | Create B2C apps          |
 | https://replit.com/ *    | Dev platform with AI      | | https://tooljet.com/    | Internal dev platform    |
@@ -30,17 +30,17 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | :-------------------------------| :------------------------|-| :-------------------------| :--------------------------------|
 | https://locust.io               | Python load testing      | | https://nose2.io/         | Improvement on Python _unittest_ |
 | https://gatling.io              | OSS performance testing  | | https://k6.io/open-source | OSS load testing                 |
-| https://playwright.dev/python/  | E2E / functional testing | | https://browserless.io/   |                                  |
-| https://puppetry.app/           | No code automation E2e   | |                           |                                  |
+| https://playwright.dev/python/  | E2E / functional testing | | https://browserless.io/   | Cloud test automation service    |
+| https://puppetry.app/           | No code automation E2e   | | TBC                       | TBC                              |
 
 ## OSS Assets
 
-| URL                              | My Notes       | | URLs cont.                                     | My Notes              |
-| :------------------------------- | :--------------|-| :--------------------------------------------- | :---------------------|
-| https://marmelab.com/react-admin | ###############| | https://github.com/projectstorm/react-diagrams | ######################|         
-| https://ui.shadcn.com/           | ###############| | https://radix-ui.com/                          | ######################|   
-| https://shadcn-vue.com/          | ###############| | https://github.com/httpie/cli                  | CLI for http requests |
-| https://v0.dev *                 | _UI generator_ | | https://makereal.tldraw.com/                   | _Image to web UI_     |   
+| URL                              | My Notes         | | URLs cont.                                     | My Notes              |
+| :------------------------------- | :----------------|-| :--------------------------------------------- | :---------------------|
+| https://marmelab.com/react-admin | UI for dashboard | | https://github.com/projectstorm/react-diagrams | Diagramming tool      |         
+| https://ui.shadcn.com/           | UI components    | | https://radix-ui.com/                          | UI components         |   
+| https://shadcn-vue.com/          | UI components    | | https://github.com/httpie/cli                  | CLI for http requests |
+| https://v0.dev *                 | _UI generator_   | | https://makereal.tldraw.com/                   | _Image to web UI_     |   
 
 ## Design Assets
 
@@ -55,7 +55,7 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 | URL                                            | My Notes                    | | URLs cont.                    | My Notes                 |
 | :----------------------------------------------| :---------------------------|-| :-----------------------------| :------------------------|
 | https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS         | | https://podman.io/ *          | Container manager        |  
-| https://virtualbox.org/                        | Run VMs                     | | ############################# | ######################## |
+| https://virtualbox.org/                        | Run VMs                     | | tbc                           | tbc                      |
 | https://gitness.com *                          | Git SVC                     | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
 | https://devpod.sh/ *                           | Ephemeral dev environments  | | https://containers.dev/       | Repo for dev containers  |
 | https://testcontainers.com/ *                  | Ephemeral test environments | | https://guacamole.apache.org/ | Browser access home PC   |
