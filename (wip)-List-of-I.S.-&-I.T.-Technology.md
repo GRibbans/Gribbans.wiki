@@ -17,12 +17,12 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 List of platforms that are open source, free, locally hosted, unless indicated.
 
-| URLs                     | My Notes                       | | URLs cont.               | My Notes                            |
-| :------------------------| :------------------------------|-| :------------------------| :-----------------------------------|
-| https://kestra.io/ *     | Automation (data/workflow)     | | https://n8n.io/          | Workflow automation                 |
-| https://www.windmill.dev | Dev and task automation        | | https://kasmweb.com/     | Access pc's via browser             |
-| https://www.noodl.net/   | Local AI assisted app dev      | | https://appsmith.com/    | App-dev for internal tools          |
-| https://www.rundeck.com/ | Task & workflow automation     | | TBC                      | TBC                                 |
+| URLs                 | My Notes                    | | URLs cont.            | My Notes                            |
+| :--------------------| :---------------------------|-| :---------------------| :-----------------------------------|
+| https://kestra.io/ * | Automation (data/workflow)  | | https://n8n.io/       | Workflow automation                 |
+| https://windmill.dev | Dev and task automation     | | https://kasmweb.com/  | Access pc's via browser             |
+| https://noodl.net/   | Local AI assisted app dev   | | https://appsmith.com/ | App-dev for internal tools          |
+| https://rundeck.com/ | Task & workflow automation  | | TBC                   | TBC                                 |
 
 ## Testing Tools
 
@@ -38,8 +38,8 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | URL                              | My Notes       | | URLs cont.                                     | My Notes              |
 | :------------------------------- | :--------------|-| :--------------------------------------------- | :---------------------|
 | https://marmelab.com/react-admin | ###############| | https://github.com/projectstorm/react-diagrams | ######################|         
-| https://ui.shadcn.com/           | ###############| | https://www.radix-ui.com/                      | ######################|   
-| https://www.shadcn-vue.com/      | ###############| | https://github.com/httpie/cli                  | CLI for http requests |
+| https://ui.shadcn.com/           | ###############| | https://radix-ui.com/                          | ######################|   
+| https://shadcn-vue.com/          | ###############| | https://github.com/httpie/cli                  | CLI for http requests |
 | https://v0.dev *                 | _UI generator_ | | https://makereal.tldraw.com/                   | _Image to web UI_     |   
 
 ## Design Assets
@@ -50,13 +50,15 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 
 ## I.S. and I.T. Infrastructure
 
-| URL                                            | My Notes                       | | URLs cont.                    | My Notes                 |
-| :----------------------------------------------| :------------------------------|-| :-----------------------------| :------------------------|
-| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS            | | https://podman.io/ *          | OSS container manager    |  
-| https://www.virtualbox.org/                    | Run VMs                        | | ############################# | ######################## |
-| https://gitness.com *                          | Self host Git SVC              | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
-| https://devpod.sh/ *                           | Free OSS local host dev env's. | | https://containers.dev/       | OSS developer containers |
-| https://testcontainers.com/ *                  | OSS ephemeral test environments| | https://guacamole.apache.org/ | Remote access home PC    |
+Table entries unless indicated, are free, OSS, and self-hosted.
+
+| URL                                            | My Notes                    | | URLs cont.                    | My Notes                 |
+| :----------------------------------------------| :---------------------------|-| :-----------------------------| :------------------------|
+| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS         | | https://podman.io/ *          | Container manager        |  
+| https://virtualbox.org/                        | Run VMs                     | | ############################# | ######################## |
+| https://gitness.com *                          | Git SVC                     | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
+| https://devpod.sh/ *                           | Ephemeral dev environments  | | https://containers.dev/       | Repo for dev containers  |
+| https://testcontainers.com/ *                  | Ephemeral test environments | | https://guacamole.apache.org/ | Browser access home PC   |
 
 ---
 
