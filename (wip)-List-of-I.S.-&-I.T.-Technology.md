@@ -72,10 +72,11 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 
 ---
 
-- [ ] https://github.com/kubernetes/minikube
+## To-do Task List
+
+- [ ] Add entry for MiniKube, K3D, K0
 - [ ] Add cursor.sh/, github.com/davidfant/terminal-xm, aider.chat/ AI pair-coding, www.nushell.sh/ 
-- [x] Add DevContainers / TestContainer desktop
-- [x] Add Kestra, n8n, Wimdmill, 
-- [x] Add ToolJet, Retool
-- [x] Add Guacamole / Kasm for Remote access
-- [ ] TBC https://www.youtube.com/watch?v=6t5BQRQJIVY
+- [x] ~~Add DevContainers / TestContainer desktop~~
+- [x] ~~Add Kestra, n8n, Windmill~~
+- [x] ~~Add ToolJet, Retool~~
+- [x] ~~Add Guacamole / Kasm for Remote access~~
