@@ -2,15 +2,12 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 ## U.I. Interaction
 
-| AI               | USECASE      | URL                                      |
-| -----------------| ------------ | -----------------------------------------|
-| Msty *my current | Desktop UI   | https://msty.app/                        |
-| PromptMixer      | Desktop UI   | https://www.promptmixer.dev/             |
-| Open WebUI       | Web UI       | https://github.com/open-webui/open-webui |
-| TurboGPT         | UI           | https://turbogpt.ai/                     |
-| LibreChatAI      | UI & backend | https://librechat.ai/                    |
-| Better ChatGPT   | UI & backend | https://github.com/ztjhz/BetterChatGPT   |
-| Typing Mind      | Web UI       | https://www.typingmind.com/              |
+| AI               | USECASE         | URL                                      |
+| -----------------| --------------- | -----------------------------------------|
+| Msty *my current | Desktop UI      | https://msty.app/                        |
+| PromptMixer      | Desktop UI      | https://www.promptmixer.dev/             |
+| Open WebUI       | Web UI          | https://github.com/open-webui/open-webui |
+| LibreChatAI      | Desktop, Web UI | https://librechat.ai/                    |
 
 ## A.I. Platforms (Local Host)
 
@@ -46,10 +43,9 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 
 | System           | DESCRIPTION                        | URL                                           |
 | ---------------- | ---------------------------------- | ----------------------------------------------|
-| ChromaDb         | OSS local bare-metal or container  | https://www.trychroma.com/                    |
+| Chroma Db        | OSS local bare-metal or container  | https://www.trychroma.com/                    |
 | Pinecone         | OSS                                | https://www.pinecone.io/                      |
 | LanceDb          | OSS embeddable vector db           | https://lancedb.com/                          |      
-| AnythingLLM *    | Inbuilt RAG - can use local model  | https://github.com/Mintplex-Labs/anything-llm |
 | PgVector         | Vector model addon to PostgreSQL   | https://github.com/pgvector/pgvector          |
 
 ## A.I. Platforms (Remote Access)
