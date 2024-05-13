@@ -13,7 +13,6 @@ List of self hosted, OSS platform-as-a-source (PAAS).
 | https://coolify.io/      | Personal hosting platform   | https://caprover.com/ | Web GUI, NGINX, LetsEncrypt SSL cert |
 | https://dokploy.com/     | Uses Docker and Traefik     |                       |                                      |
 
-
 ## Low-No Code SAAS (Remotely Hosted)
 
 | URLs                     | My Notes                  | | URLs cont.              | My Notes                 |
@@ -43,20 +42,26 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | https://playwright.dev/python/ | E2E / functional testing | | https://browserless.io/   | Cloud test automation     |
 | https://puppetry.app/          | No code automation E2e   | | TBC                       | TBC                       |
 
-## OSS Assets
+## Web Dev Assets: Frameworks, Libraries, and Components
 
-| URL                              | My Notes         | | URLs cont.                                     | My Notes              |
-| :------------------------------- | :----------------|-| :--------------------------------------------- | :---------------------|
-| https://ui.shadcn.com/           | UI components    | | https://radix-ui.com/                          | UI components         |   
-| https://shadcn-vue.com/          | UI components    | | https://github.com/httpie/cli                  | CLI for http requests |
-| https://v0.dev *                 | UI generator     | | https://makereal.tldraw.com/                   | Image to web UI       |   
-| https://marmelab.com/react-admin | UI for dashboard | | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool |   
+| URL                              | My Notes         | | URLs cont.                                                       | My Notes              |
+| :------------------------------- | :----------------|-| :--------------------------------------------------------------- | :---------------------|
+| https://ui.shadcn.com/           | UI components    | | https://radix-ui.com/                                            | UI components         |   
+| https://shadcn-vue.com/          | UI components    | | https://github.com/httpie/cli                                    | CLI for http requests |
+| https://marmelab.com/react-admin | UI for dashboard | | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool      |   
 
 ## Design Assets
 
 | URL                                                      | My Notes                       |
 | :--------------------------------------------------------| :------------------------------|
 | https://www.figma.com/community/file/1203061493325953101 | Shad/CN UI Figma Design system |
+
+## AI Assisted Design and Development
+
+| URL                               | My Notes         | | URLs cont.                   | My Notes                       |
+| :-------------------------------- | :----------------|-| :--------------------------- | :----------------------------- |
+| https://v0.dev *                  | UI generator     | | https://makereal.tldraw.com  | Image to web UI                |   
+| https://github.com/wandb/openui * | OSS UI generator | | https://www.continue.dev *   | OSS AI code assistant for IDEs |   
 
 ## CI/CD and SVC
 
