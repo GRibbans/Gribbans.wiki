@@ -6,32 +6,41 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 ## PAAS
 
-List of self hosted, OSS platform-as-a-source (PAAS).
+_List of self hosted, OSS platform-as-a-source (PAAS)._
 
 | URLs                     | My Notes                    | URLs cont.            | My Notes                             |
 | :------------------------| :---------------------------| :---------------------| :------------------------------------|
 | https://coolify.io/      | Personal hosting platform   | https://caprover.com/ | Web GUI, NGINX, LetsEncrypt SSL cert |
 | https://dokploy.com/     | Uses Docker and Traefik     |                       |                                      |
 
-## Low-No Code SAAS (Remotely Hosted)
+## SAAS
 
-| URLs                     | My Notes                  | URLs cont.              | My Notes                 |
-| :------------------------| :-------------------------| :-----------------------| :------------------------|
-| https://www.plasmic.app/ | React focused app dev     | https://flutterflow.io/ | Dev, cross platform      |
-| https://appwrite.io/     | Dev platform              | https://supabase.com/   | Database, local host     |
-| https://www.bildr.com/   | Dev platform              | https://bubble.io       | Create B2C apps          |
-| https://replit.com/ *    | Dev platform with AI      | https://tooljet.com/    | Internal dev platform    |
+### Remote Hosted Platforms
 
-## Low-No Code SAAS (Locally Hosted)
+| URLs                     | My Notes              | URLs cont.                  | My Notes              |
+| :------------------------| :---------------------| :---------------------------| :---------------------|
+| https://www.plasmic.app/ | React focused app dev | https://flutterflow.io/     | Dev, cross platform   |
+| https://appwrite.io/     | Dev platform          | https://supabase.com/       | Database, local host  |
+| https://www.bildr.com/   | Dev platform          | https://bubble.io           | Create B2C apps       |
+| https://replit.com/ *    | Dev platform with AI  | https://tooljet.com/        | Internal dev platform |
+| https://v0.dev *         | Non-OSS UI generator  | https://makereal.tldraw.com | Image to web UI       |   
 
-List of platforms that are open source, free, locally hosted, unless indicated.
+### Local Host Platforms
 
-| URLs                 | My Notes                    | URLs cont.            | My Notes                   |
-| :--------------------| :---------------------------| :---------------------| :------------------------- |
-| https://kestra.io/ * | Automation (data/workflow)  | https://n8n.io/       | Workflow automation        |
-| https://windmill.dev | Dev and task automation     | https://kasmweb.com/  | Access pc's via browser    |
-| https://noodl.net/   | Local AI assisted app dev   | https://appsmith.com/ | App-dev for internal tools |
-| https://rundeck.com/ | Task & workflow automation  | TBC                   | TBC                        |
+_Table entries are open source and free, unless indicated._
+
+| URLs                 | My Notes                    | URLs cont.                        | My Notes                   |
+| :--------------------| :---------------------------| :---------------------------------| :------------------------- |
+| https://kestra.io/ * | Automation (data/workflow)  | https://n8n.io/                   | Workflow automation        |
+| https://windmill.dev | Dev and task automation     | https://kasmweb.com/              | Access pc's via browser    |
+| https://noodl.net/   | Local AI assisted app dev   | https://appsmith.com/             | App-dev for internal tools |
+| https://rundeck.com/ | Task & workflow automation  | https://github.com/wandb/openui * | UI generator               |
+
+## AI Coding Assistants
+
+| URL                         | My Notes                   | URLs cont.                  | My Notes                   |
+| :-------------------------- | :------------------------- | :-------------------------- | :--------------------------|
+| https://www.continue.dev *  | AI code assistant for IDEs |                             |                            |
 
 ## Testing Tools
 
@@ -40,9 +49,9 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | https://locust.io              | Python load testing      | https://nose2.io/         | Improved Python: unittest |
 | https://gatling.io             | OSS performance testing  | https://k6.io/open-source | OSS load testing          |
 | https://playwright.dev/python/ | E2E / functional testing | https://browserless.io/   | Cloud test automation     |
-| https://puppetry.app/          | No code automation E2e   | TBC                       | TBC                       |
+| https://puppetry.app/          | No code automation E2e   |                           |                           |
 
-## Web Dev Assets: Frameworks, Libraries, and Components
+## Web Dev: Frameworks, Libraries, and Components
 
 | URL                              | My Notes         | URLs cont.                                                       | My Notes              |
 | :------------------------------- | :----------------| :--------------------------------------------------------------- | :---------------------|
@@ -56,15 +65,6 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | :--------------------------------------------------------| :------------------------------|
 | https://www.figma.com/community/file/1203061493325953101 | Shad/CN UI Figma Design system |
 
-## AI Assisted Design and Development
-
-Table entries unless indicated, are free, OSS, and self-hosted.
-
-| URL                               | My Notes             | URLs cont.                  | My Notes                   |
-| :-------------------------------- | :--------------------| :-------------------------- | :--------------------------|
-| https://v0.dev *                  | Non-OSS UI generator | https://makereal.tldraw.com | Image to web UI            |   
-| https://github.com/wandb/openui * | UI generator         | https://www.continue.dev *  | AI code assistant for IDEs |   
-
 ## CI/CD and SVC
 
 | URL                                 | Name My   | Notes                           |
@@ -76,7 +76,7 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 
 ## I.S. and I.T. Infrastructure
 
-Table entries unless indicated, are free, OSS, and self-hosted.
+_Table entries unless indicated, are free, OSS, and self-hosted._
 
 | URL                                            | My Notes                  | URLs cont.                    | My Notes                 |
 | :----------------------------------------------| :-------------------------| :-----------------------------| :------------------------|
