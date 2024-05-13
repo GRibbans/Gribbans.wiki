@@ -2,7 +2,7 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 '*' = current favourites
 
-## U.I. Interaction
+## UI for LLM Interaction
 
 | AI               | USECASE                    | URL                                           |
 | -----------------| -------------------------  | ----------------------------------------------|
@@ -10,7 +10,15 @@ Useful links for artificial intelligence services, text, code and research / ana
 | PromptMixer *    | Desktop UI                 | https://www.promptmixer.dev/                  |
 | Open WebUI       | Web UI                     | https://github.com/open-webui/open-webui      | 
 | LibreChatAI      | Desktop, Web UI            | https://librechat.ai/                         |
-| AnythingLLM *    | Add RAG capability to AI   | https://github.com/Mintplex-Labs/anything-llm |
+
+## LLM Application Development
+
+_Unless indicated, entries are open source, free and locally hosted._
+
+| AI               | USECASE                                      | URL                                           |
+| -----------------| -------------------------------------------  | ----------------------------------------------|
+| AnythingLLM *    | Adds RAG capability to AI                    | https://github.com/Mintplex-Labs/anything-llm |
+| Dify             | Agent workflow, prompt design, RAG pipelines | https://dify.ai/                              |
 
 ## A.I. Platforms (Local Host)
 
@@ -36,11 +44,11 @@ Useful links for artificial intelligence services, text, code and research / ana
 
 ## Specialist Embedding AI Models (for use with Vector db's and RAG)
 
-| System                 | DESCRIPTION                                | URL                                                            |
-| ---------------------- | -------------------------------------------| ---------------------------------------------------------------|
-| mxbai-embed-large-v1 * | Out Mar24, SOTA, needs a custom sys.prompt | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
-| text-embedding-ada-002 | By OpenAI, 90% cheaper to run              | https://openai.com/index/new-and-improved-embedding-model/     |                                   
-| nomic-embed-text *     | 64-768 embedding size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
+| System                 | DESCRIPTION                           | URL                                                            |
+| ---------------------- | --------------------------------------| ---------------------------------------------------------------|
+| mxbai-embed-large-v1 * | SOTA, uses a custom sys.prompt        | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
+| text-embedding-ada-002 | By OpenAI, 90% cheaper to run         | https://openai.com/index/new-and-improved-embedding-model/     |                                   
+| nomic-embed-text *     | Small embed size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
 
 N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'
 
