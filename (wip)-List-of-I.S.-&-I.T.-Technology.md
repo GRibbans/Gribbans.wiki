@@ -58,6 +58,15 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 | :--------------------------------------------------------| :------------------------------|
 | https://www.figma.com/community/file/1203061493325953101 | Shad/CN UI Figma Design system |
 
+## CI/CD and SVC
+
+| URL                                 | Name My   | Notes                           |
+| :-----------------------------------| :---------|:--------------------------------|
+| https://circleci.com/               | Circle CI |                                 |
+| https://github.com/argoproj/argo-cd | Argo CD   |                                 |
+| https://gitness.com/                | Gitness   | OSS self-hostable SVC and CI/CD |
+| https://gogs.io/                    | Gogs      |                                 |
+
 ## I.S. and I.T. Infrastructure
 
 Table entries unless indicated, are free, OSS, and self-hosted.
@@ -66,7 +75,7 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 | :----------------------------------------------| :---------------------------|-| :-----------------------------| :------------------------|
 | https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS         | | https://podman.io/ *          | Container manager        |  
 | https://virtualbox.org/ *                      | Run VMs                     | | https://www.portainer.io/     | Container manager        |
-| https://gitness.com *                          | Git SVC                     | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
+| https://rancherdesktop.io/                     | Container runner, manager   | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
 | https://devpod.sh/ *                           | Ephemeral dev environments  | | https://containers.dev/       | Repo for dev containers  |
 | https://testcontainers.com/ *                  | Ephemeral test environments | | https://guacamole.apache.org/ | Browser access home PC   |
 
@@ -75,9 +84,9 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 ## To-do Task List
 
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
-- [ ] Add entry for Rancher, MiniKube, K3D, K3S, K0S, and Garden.io
-- [ ] Add IDE cursor.sh (built in AI assistantr)
-- [ ] Add terminal/CLI shells: terminal-xm, aider.chat, nushell.sh, and micro.
+- [ ] Add entry for MiniKube, K3D, K3S, K0S, and Garden.io
+- [ ] Add IDE cursor.sh (built in AI assistant)
+- [ ] Add terminal/CLI shells: terminal-xm, aider, nushell.sh, and micro.
 - [x] ~~Add DevContainers / TestContainer desktop~~
 - [x] ~~Add Kestra, n8n, Windmill~~
 - [x] ~~Add ToolJet, Retool~~
