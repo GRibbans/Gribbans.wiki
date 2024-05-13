@@ -47,10 +47,10 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 
 | URL                              | My Notes         | | URLs cont.                                     | My Notes              |
 | :------------------------------- | :----------------|-| :--------------------------------------------- | :---------------------|
-| https://marmelab.com/react-admin | UI for dashboard | | https://github.com/projectstorm/react-diagrams | Diagramming tool      |         
 | https://ui.shadcn.com/           | UI components    | | https://radix-ui.com/                          | UI components         |   
 | https://shadcn-vue.com/          | UI components    | | https://github.com/httpie/cli                  | CLI for http requests |
 | https://v0.dev *                 | UI generator     | | https://makereal.tldraw.com/                   | Image to web UI       |   
+| https://marmelab.com/react-admin | UI for dashboard | | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool |   
 
 ## Design Assets
 
@@ -71,13 +71,14 @@ List of platforms that are open source, free, locally hosted, unless indicated.
 
 Table entries unless indicated, are free, OSS, and self-hosted.
 
-| URL                                            | My Notes                    | | URLs cont.                    | My Notes                 |
-| :----------------------------------------------| :---------------------------|-| :-----------------------------| :------------------------|
-| https://virtualbox.org/ *                      | Run VMs                     | | https://www.portainer.io/     | Container manager        |
-| https://rancherdesktop.io/                     | Container runner, manager   | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
-| https://devpod.sh/ *                           | Ephemeral dev environments  | | https://containers.dev/       | Repo for dev containers  |
-| https://testcontainers.com/ *                  | Ephemeral test environments | | https://guacamole.apache.org/ | Browser access home PC   |
-| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS         | | https://podman.io/ *          | Container manager        |  
+| URL                                            | My Notes                    | URLs cont.                    | My Notes                 |
+| :----------------------------------------------| :---------------------------| :-----------------------------| :------------------------|
+| https://virtualbox.org/ *                      | Run VMs                     | https://www.portainer.io/     | Container manager        |
+| https://rancherdesktop.io/                     | Container runner, manager   | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
+| https://devpod.sh/ *                           | Ephemeral dev environments  | https://containers.dev/       | Repo for dev containers  |
+| https://testcontainers.com/ *                  | Ephemeral test environments | https://guacamole.apache.org/ | Browser access home PC   |
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS | https://podman.io/ * | Container manager |  
+
 ---
 
 ## To-do Task List
