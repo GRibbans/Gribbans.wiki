@@ -73,12 +73,11 @@ Table entries unless indicated, are free, OSS, and self-hosted.
 
 | URL                                            | My Notes                    | | URLs cont.                    | My Notes                 |
 | :----------------------------------------------| :---------------------------|-| :-----------------------------| :------------------------|
-| https://fedoraproject.org/atomic-desktops/sway | Immutable atomic OS         | | https://podman.io/ *          | Container manager        |  
 | https://virtualbox.org/ *                      | Run VMs                     | | https://www.portainer.io/     | Container manager        |
 | https://rancherdesktop.io/                     | Container runner, manager   | | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
 | https://devpod.sh/ *                           | Ephemeral dev environments  | | https://containers.dev/       | Repo for dev containers  |
 | https://testcontainers.com/ *                  | Ephemeral test environments | | https://guacamole.apache.org/ | Browser access home PC   |
-
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS         | | https://podman.io/ *          | Container manager        |  
 ---
 
 ## To-do Task List
