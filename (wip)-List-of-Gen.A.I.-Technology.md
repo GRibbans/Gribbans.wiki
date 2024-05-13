@@ -35,6 +35,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | AI MODEL              | DESCRIPTION | URL                                           |
 | --------------------- | ----------- | ----------------------------------------------|
 | Phi 3 *               | Model       | Microsoft, small, 3.8B param (equiv. GPT 3.5) |
+| Yi v1.5               | Model       | 6B parameters                                 |
 | mistral:7B instruct   | Model       |                                               |
 | llama3:instruct *     | Model       |                                               |
 | openhermes:v2.5       | Model       |                                               |
