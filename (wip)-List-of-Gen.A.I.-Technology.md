@@ -1,6 +1,6 @@
 Useful links for artificial intelligence services, text, code and research / analysis.
 
-* = current favourites
+'*' = current favourites
 
 ## U.I. Interaction
 
