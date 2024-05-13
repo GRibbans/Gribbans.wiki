@@ -75,8 +75,8 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 ## Todo List
 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
-- [x] Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3
-- [ ] Add link to HuggingFace site list
+- [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
+- [x] ~~Add link to HuggingFace site list~~
 - [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
-- [x] Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large
-- [x] Add another vector db: Lancer 
+- [x] ~~Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large~~
+- [x] ~~Add another vector db: Lance~~
