@@ -86,7 +86,6 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | Add Docker         *                           | Ephemeral environments    | https://containers.dev/       | Repo for dev containers  |
 | Add Podman *                                   | Ephemeral environments    | https://guacamole.apache.org/ | Browser access home PC   |
 | [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS | https://podman.io/ * | Container manager | 
-| https://garden.io/ | Ephemeral Kubernetes environments | - | - | 
 
 ## Cloud Development (and Test) Environments
 
