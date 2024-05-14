@@ -68,12 +68,12 @@ _Table entries are open source and free, unless indicated._
 
 ## CI/CD and SVC
 
-| URL                                 | Name My   | Notes                           |
-| :-----------------------------------| :---------|:--------------------------------|
-| https://circleci.com/               | Circle CI |                                 |
-| https://github.com/argoproj/argo-cd | Argo CD   |                                 |
-| https://gitness.com/                | Gitness   | OSS self-hostable SVC and CI/CD |
-| https://gogs.io/                    | Gogs      |                                 |
+| URL                                 | Description | Notes                        |
+| :-----------------------------------| :-----------|:-----------------------------|
+| https://circleci.com/               | Circle CI   |                              |
+| https://github.com/argoproj/argo-cd | Argo CD     |                              |
+| https://gitness.com/                | Gitness     | OSS self-hostable SVC, CI/CD |
+| https://gogs.io/                    | Gogs        |                              |
 
 ## I.S. and I.T. Infrastructure
 
@@ -90,11 +90,13 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 ## Cloud Development Environments
 
-https://codesandbox.io/
-https://devpod.sh/
-https://testcontainers.com/
-JetBrains Spaces
-GitHub Codespaces
+| URL                         | Description | Notes                        |
+| :---------------------------| :-----------|:-----------------------------|
+| https://codesandbox.io/     | -           | -                            |
+| https://devpod.sh/          | -           | -                            |
+| https://testcontainers.com/ | -           | -                            |
+| JetBrains Spaces            | -           | -                            |
+| GitHub Codespaces           | -           | -                            |
 
 ---
 
@@ -104,9 +106,9 @@ GitHub Codespaces
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: TailScale, LetsEncrypt etc.
 - [ ] Tigerbeetle - what should the section title be?
-- [ ] Create table for CDE's
+- [x] ~~Create table for CDE's~~
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
-- [ ] Add entry for MiniKube, K3D, K3S, K0S, and Garden.io
+- [ ] Add entry for MiniKube, K3D, K3S, K0S, ~~and Garden.io~~
 - [ ] Add IDE cursor.sh (built in AI assistant)
 - [ ] Add terminal/CLI shells: terminal-xm, aider, nushell.sh, and micro.
 - [x] ~~Add DevContainers / TestContainer desktop~~
