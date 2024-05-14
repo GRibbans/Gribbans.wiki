@@ -38,8 +38,10 @@ _Table entries are open source and free, unless indicated._
 ## UI Generators and other Tools
 
 | URLs                     | My Notes              | URLs cont.                          | My Notes                   |
+| :----------------------- | :-------------------- | :---------------------------------- | :------------------------- |
 | https://v0.dev *         | Non-OSS UI generator  | https://makereal.tldraw.com         | Hand-drawn image to web UI |  
-|  -                       |  -                    | https://github.com/lewish/asciiflow | Draw ASCII diagrams        |   
+| [Figma to Code](https://www.figma.com/community/plugin/747985167520967365/builder-io-ai-powered-figma-to-code-react-vue-tailwind-more) | Builder.io's Figma to code plugin | https://github.com/lewish/asciiflow | Draw ASCII diagrams        |
+| -                        | -                     | -                                   | -                          |  
 
 ## AI Coding Assistants
 
