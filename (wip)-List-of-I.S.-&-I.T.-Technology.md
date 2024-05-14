@@ -23,7 +23,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | https://appwrite.io/     | Dev platform          | https://supabase.com/       | Database, local host  |
 | https://www.bildr.com/   | Dev platform          | https://bubble.io           | Create B2C apps       |
 | https://replit.com/ *    | Dev platform with AI  | https://tooljet.com/        | Internal dev platform |
-| https://v0.dev *         | Non-OSS UI generator  | https://makereal.tldraw.com | Image to web UI       |   
 
 ### Local Host Platforms
 
@@ -35,6 +34,12 @@ _Table entries are open source and free, unless indicated._
 | https://windmill.dev | Dev and task automation     | https://kasmweb.com/              | Access pc's via browser    |
 | https://noodl.net/   | Local AI assisted app dev   | https://appsmith.com/             | App-dev for internal tools |
 | https://rundeck.com/ | Task & workflow automation  | https://github.com/wandb/openui * | UI generator               |
+
+## UI Generators and other Tools
+
+| URLs                     | My Notes              | URLs cont.                          | My Notes                   |
+| https://v0.dev *         | Non-OSS UI generator  | https://makereal.tldraw.com         | Hand-drawn image to web UI |  
+|  -                       |  -                    | https://github.com/lewish/asciiflow | Draw ASCII diagrams        |   
 
 ## AI Coding Assistants
 
@@ -49,7 +54,7 @@ _Table entries are open source and free, unless indicated._
 | https://locust.io              | Python load testing      | https://nose2.io/         | Improved Python: unittest |
 | https://gatling.io             | OSS performance testing  | https://k6.io/open-source | OSS load testing          |
 | https://playwright.dev/python/ | E2E / functional testing | https://browserless.io/   | Cloud test automation     |
-| https://puppetry.app/          | No code automation E2e   |                           |                           |
+| https://puppetry.app/          | No code automation E2e   | Katalon                   | E2E testing, CI runnable  |
 
 ## Web Dev: Frameworks, Libraries, and Components
 
@@ -57,7 +62,7 @@ _Table entries are open source and free, unless indicated._
 | :------------------------------- | :----------------| :--------------------------------------------------------------- | :---------------------|
 | https://ui.shadcn.com/           | UI components    | https://radix-ui.com/                                            | UI components         |   
 | https://shadcn-vue.com/          | UI components    | https://github.com/httpie/cli                                    | CLI for http requests |
-| https://www.shadcn-svelte.com/   | UI components    |                                                                  |                       |
+| https://www.shadcn-svelte.com/   | UI components    | -                                                                | -                     |
 | https://marmelab.com/react-admin | UI for dashboard | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool      |   
 
 ## Design Assets
@@ -83,8 +88,8 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | :----------------------------------------------| :-------------------------| :-----------------------------| :------------------------|
 | https://virtualbox.org/ *                      | Run VMs                   | https://www.portainer.io/     | Container manager        |
 | https://rancherdesktop.io/                     | Container runner, manager | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
-| Add Docker         *                           | Ephemeral environments    | https://containers.dev/       | Repo for dev containers  |
-| Add Podman *                                   | Ephemeral environments    | https://guacamole.apache.org/ | Browser access home PC   |
+| Add Docker         *                           | -                         | https://containers.dev/       | Repo for dev containers  |
+| Add Podman *                                   | -                         | https://guacamole.apache.org/ | Browser access home PC   |
 | [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS | https://podman.io/ * | Container manager | 
 
 ## Cloud Development (and Test) Environments
