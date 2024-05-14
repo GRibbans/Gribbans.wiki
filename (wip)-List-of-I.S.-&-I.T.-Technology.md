@@ -100,6 +100,10 @@ GitHub Codespaces
 
 ## To-do Task List
 
+- [ ] HomeLab OS: Proxmox, UnRaid, OpenMediaServer, True NAS Scale
+- [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
+- [ ] HomeLab security: TailScale, LetsEncrypt etc.
+- [ ] Tigerbeetle - what should the section title be?
 - [ ] Create table for CDE's
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [ ] Add entry for MiniKube, K3D, K3S, K0S, and Garden.io
