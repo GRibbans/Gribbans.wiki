@@ -39,15 +39,43 @@ Welcome to my Git Profile wiki.
     </tbody>
 </table> 
 
-## Wiki Tasks 
+## Wiki Tasks To-do
 
 <table>
     <thead></thead>
     <tbody>
         <tr>
-            <td rowspan="8">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
-            <td>- ✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td>
+            <td rowspan="6">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
+            <td>- ☐ - Create AI pages covering architecture and prompt design/engineering.</td>
+        </tr>
+        <tr>
+            <td>- ☐ - Create list of useful practices for codepen.io; focus on CSS.</td>
             </td>
+        </tr>
+        <tr>
+            <td>- ☐ - Remove Anki repo; instead keep using Obsidian flashcards.</td>
+        </tr>
+        <tr>
+            <td>- ☐ - Looking into creating a dedicated page for list of AI technology.</td>
+        </tr>
+        <tr>
+            <td>- ☐ - TBC</td>
+        </tr>
+        <tr>
+            <td>- ☐ - TBC</td>
+        </tr>
+    </tbody>
+</table>
+
+---
+
+## Wiki Tasks Completed
+
+<table>
+    <thead></thead>
+    <tbody>
+        <tr>
+            <td>- ✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td>
         </tr>
         <tr>
             <td>- ✅ - <s>List of my tech-stack, in wiki or profile README file.</s></td>
@@ -57,21 +85,8 @@ Welcome to my Git Profile wiki.
             </td>
         </tr>
         <tr>
-            <td>- ☐ - Create AI pages covering architecture and prompt design/engineering.</td>
-            </td>
-        </tr>
-        <tr>
-            <td>- ☐ - Create list of useful practices for codepen.io; focus on CSS.</td>
-            </td>
-        </tr>
-        <tr>
             <td>- ✅ - <s>Streamline wiki, consolidate / remove unnecessary wiki pages.</s></td>
-        </tr>
-        <tr>
-            <td>- ☐ - Remove Anki repo; instead keep using Obsidian flashcards.</td>
-        </tr>
-        <tr>
-            <td>- ☐ - Looking into creating a dedicated page for list of AI technology.</td>
         </tr>
     </tbody>
 </table>
+
