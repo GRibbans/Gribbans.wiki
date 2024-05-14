@@ -110,6 +110,7 @@ _All entries are open-source unless indicated._
 
 ## Todo List
 
+- [ ] Add table for AI related libraries e.g. https://pypi.org/project/semantic-text-splitter/
 - [ ] Regroup by: Information System, and Information Technology
 - [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
