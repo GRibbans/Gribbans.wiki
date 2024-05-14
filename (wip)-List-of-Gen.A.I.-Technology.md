@@ -110,9 +110,10 @@ _All entries are open-source unless indicated._
 
 ## Todo List
 
+- [ ] Regroup by: Information System, and Information Technology
 - [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
-- [ ] Add coding / IDE assistant table, reallocate other table entries
+- [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
 - [x] ~~Add link to HuggingFace site list~~
 - [x] ~~Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large~~
