@@ -28,15 +28,16 @@ Welcome to my Git Profile wiki.
         <tr>
             <td colspan="2"><i>AI Infra</i>: <a href="https://ollama.com">Ollama</a>, <a href="https://useanything.com">AnythingLLM</a> (for RAG), <a href="https://litellm.ai">LiteLLM</a>, <a href="https://msty.app">Msty</a>, <a href="https://promptmixer.dev">Promptmixer</a>, <a href="https://github.com/continuedev/continue">Continue</a> (VSCode with local AI)</td>
         </tr>
-        <tr>
-            <td colspan="2"><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://wizardlm.github.io/WizardLM2/">WizardLM-2</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a></td>
-        </tr>
-        <tr>
-            <td><b>O/S</b></td>
-            <td><i>Daily</i>: Win10 Pro, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> 👍</td>
-            <td><i>VM</i>: Lubuntu, Fedora CoreOS</td>
-        </tr>
-    </tbody>
+     <tr>
+     <td colspan="2"><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://wizardlm.github.io/WizardLM2/">WizardLM-2</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a>, 
+<a href="https://ollama.com/library/codegemma:instruct">codegemma:instruct</a>, <a href="https://ollama.com/library/openhermes:v2.5"> openhermes:v2.5</a>, <a href="https://ollama.com/library/yi:v1.5">Yi v1.5</a></td>
+    </tr>
+    <tr>
+      <td><b>O/S</b></td>
+      <td><i>Daily</i>: Win10 Pro, <a href="https://lubuntu.me/">Lubuntu</a>, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> 👍</td>
+      <td><i>VM</i>: <a href="https://fedoraproject.org/coreos/">Fedora CoreOS</a>, <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise">Win10 Pro LTSC</a></td>
+    </tr>
+  </tbody>
 </table> 
 
 ## Wiki Tasks To-do
