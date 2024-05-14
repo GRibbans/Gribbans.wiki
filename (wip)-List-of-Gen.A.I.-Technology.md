@@ -75,13 +75,23 @@ _Used in the RAG methodology._
 
 _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 
-| System         | DESCRIPTION                        | URL                                           |
-| -------------- | ---------------------------------- | ----------------------------------------------|
-| Tabnine        | Coding                             | https://www.tabnine.com/                      |
-| Code Whisperer | by Amazon                          | https://aws.amazon.com/codewhisperer/         |
-| Co-Pilot       | by Git / Microsoft                 | https://github.com/github-copilot             |
-| Cody           | by Sourcegraph                     | https://sourcegraph.com/cody                  |
-| Continue | tbc | tbc |
+| System         | DESCRIPTION                           | URL                                     |
+| -------------- | ------------------------------------- | ----------------------------------------|
+| Tabnine        | Coding                                | https://www.tabnine.com/                |
+| Code Whisperer | by Amazon                             | https://aws.amazon.com/codewhisperer/   |
+| Co-Pilot       | by Git / Microsoft                    | https://github.com/github-copilot       |
+| Cody           | by Sourcegraph                        | https://sourcegraph.com/cody            |
+| Continue       | Open-source IDE extension             | https://www.continue.dev/               |
+
+## AI / LLM Agents
+
+_All entries are open-source unless indicated._
+
+| System         | DESCRIPTION                  | URL                                     |
+| -------------- | ---------------------------- | ----------------------------------------|
+| OpenDevin      | Autonomous app.dev agent     | https://opendevin.github.io/OpenDevin/  |
+| CodeAct Agent  | Coding agent, uses Mistral   | https://github.com/xingyaoww/code-act   |
+| CrewAI         | Multi-agent automation       | https://www.crewai.com/                 |
 
 ## A.I. Platforms (Remote Access)
 
