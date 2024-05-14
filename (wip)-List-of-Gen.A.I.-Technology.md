@@ -22,13 +22,14 @@ _Unless indicated, entries are open source, free and locally hosted._
 
 ## A.I. Platforms (Local Host)
 
-| AI                      | USECASE           | URL                                                 |
-| ----------------------- | ----------------- | --------------------------------------------------- |
-| Oobabooga               | OSS backend       | https://github.com/oobabooga/text-generation-webui  |
-| LocalAI                 | OSS backend       | https://localai.io                                  |
-| Ollama *                | OSS backend       | https://ollama.com/                                 |
-| LM Studio *             | OSS backend       | https://lmstudio.ai/                                |
-| NVIDIA ChatRTX          | LLM on a GFX card | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/     |
+| AI             | USECASE                                      | URL                                                |
+| ---------------| -------------------------------------------- | -------------------------------------------------- |
+| Oobabooga      | OSS backend                                  | https://github.com/oobabooga/text-generation-webui |
+| LocalAI        | OSS backend                                  | https://localai.io                                 |
+| Ollama *       | OSS backend                                  | https://ollama.com/                                |
+| LM Studio *    | OSS backend                                  | https://lmstudio.ai/                               |
+| NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
+| OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
 
 ## A.I. Models (for Local Hosting)
 
