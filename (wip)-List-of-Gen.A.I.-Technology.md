@@ -33,7 +33,9 @@ _Unless indicated, entries are open source, free and locally hosted._
 | NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
 | OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
 
-## A.I. Models (for Local Hosting)
+## A.I. Models
+
+_Used when locally hosting AI LLMs._
 
 | AI MODEL              | DESCRIPTION | URL                                           |
 | --------------------- | ----------- | ----------------------------------------------|
@@ -50,15 +52,17 @@ _Unless indicated, entries are open source, free and locally hosted._
 
 _These are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
 
+_N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
+
 | System                 | DESCRIPTION                           | URL                                                            |
 | ---------------------- | --------------------------------------| ---------------------------------------------------------------|
 | mxbai-embed-large-v1 * | SOTA, uses a custom sys.prompt        | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
 | text-embedding-ada-002 | By OpenAI, 90% cheaper to run         | https://openai.com/index/new-and-improved-embedding-model/     |                                   
 | nomic-embed-text *     | Small embed size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
 
-N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'
+## Vector Databases
 
-## Vector Databases (for RAG)
+_Used in the RAG methodology._
 
 | System           | DESCRIPTION                        | URL                                           |
 | ---------------- | ---------------------------------- | ----------------------------------------------|
@@ -67,7 +71,9 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 | LanceDb          | OSS embeddable vector db           | https://lancedb.com/                          |      
 | PgVector         | Vector model addon to PostgreSQL   | https://github.com/pgvector/pgvector          |
 
-## AI Coding Assistants (IDE/Standalone)
+## AI Coding Assistants
+
+_Standalone or as extensions within IDE (e.g. for code autocompletion)._
 
 | System         | DESCRIPTION                        | URL                                           |
 | -------------- | ---------------------------------- | ----------------------------------------------|
