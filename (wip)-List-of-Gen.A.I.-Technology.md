@@ -20,7 +20,8 @@ _Unless indicated, entries are open source, free and locally hosted._
 | AnythingLLM *    | Adds RAG capability to AI                    | https://github.com/Mintplex-Labs/anything-llm |
 | Dify             | Agent workflow, prompt design, RAG pipelines | https://dify.ai/                              |
 | Flowise          | Low code LLM app. builder                    | https://github.com/FlowiseAI/Flowise          |
-| LangChain        | -                                            | -                                             |
+| LangChain        | Build LLM powered applications               | https://www.langchain.com                     |
+| Tasking AI       | LLM application development                  | https://www.tasking.ai/                       |
 
 ## A.I. Platforms (Local Host)
 
