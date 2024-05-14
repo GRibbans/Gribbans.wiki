@@ -111,6 +111,7 @@ _All entries are open-source unless indicated._
 
 ## Todo List
 
+- [ ] Add [CodeAct](https://github.com/xingyaoww/code-act)
 - [ ] Add table for AI related libraries e.g. https://pypi.org/project/semantic-text-splitter/
 - [ ] Regroup by: Information System, and Information Technology
 - [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
