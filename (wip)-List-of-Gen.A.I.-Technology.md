@@ -109,13 +109,16 @@ _All entries are open-source unless indicated._
 | HuggingFace Chat        | Playground | https://huggingface.co/chat/          |
 | GroqAI                  | Playground | https://console.groq.com/playground   |
 
-## Todo List
+## To-do List
 
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act)
 - [ ] Add table for AI related libraries e.g. https://pypi.org/project/semantic-text-splitter/
 - [ ] Regroup by: Information System, and Information Technology
 - [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
+
+### Completed To-do
+
 - [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
 - [x] ~~Add link to HuggingFace site list~~
