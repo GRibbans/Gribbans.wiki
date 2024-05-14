@@ -8,6 +8,11 @@ Welcome to my Git Profile wiki.
     <thead></thead>
     <tbody>
         <tr>
+            <td><b>Home Office</b></td>
+            <td><i>Organise</i>: <a href="https://linear.app/">Linear</a> ✨</td>
+            <td><i>Record</i>: <a href="https://obsidian.md">Obsidian</a> ✨</td>
+        </tr>
+        <tr>
             <td><b>Communication</b></td>
             <td><i>Text</i>: <a href="https://ia.net/writer">IA Writer</a>, <a href="https://typora.io">Typora</a></td>
             <td><i>Image</i>: <a href="https://affinity.serif.com/en-gb/">Affinity</a>, <a href="https://www.justinmind.com">Justinmind</a>, <a href="https://www.figma.com">Figma</a></td>
@@ -31,16 +36,8 @@ Welcome to my Git Profile wiki.
             <td><i>Daily</i>: Win10 Pro, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> 👍</td>
             <td><i>VM</i>: Lubuntu, Fedora CoreOS</td>
         </tr>
-        <tr>
-            <td><b>Support</b></td>
-            <td><i>Organise</i>: <a href="https://linear.app/">Linear</a> ✨</td>
-            <td><i>Record</i>: <a href="https://obsidian.md">Obsidian</a> ✨</td>
-        </tr>
     </tbody>
 </table> 
-
-
-
 
 ## Wiki Tasks 
 
