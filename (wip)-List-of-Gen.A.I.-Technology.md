@@ -64,19 +64,25 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 | LanceDb          | OSS embeddable vector db           | https://lancedb.com/                          |      
 | PgVector         | Vector model addon to PostgreSQL   | https://github.com/pgvector/pgvector          |
 
+## AI Coding Assistants (IDE/Standalone)
+
+| System         | DESCRIPTION                        | URL                                           |
+| -------------- | ---------------------------------- | ----------------------------------------------|
+| Tabnine        | Coding                             | https://www.tabnine.com/                      |
+| Code Whisperer | by Amazon                          | https://aws.amazon.com/codewhisperer/         |
+| Co-Pilot       | by Git / Microsoft                 | https://github.com/github-copilot             |
+| Cody           | by Sourcegraph                     | https://sourcegraph.com/cody                  |
+| Continue | tbc | tbc |
+
 ## A.I. Platforms (Remote Access)
 
 | AI                      | USECASE    | URL                                   |
 | ----------------------- | ---------- | ------------------------------------- |
 | ChatGPT (OpenAI)        | Text       | https://chat.openai.com/              |
-| Tabnine                 | Coding     | https://www.tabnine.com/              |
-| Code Whisperer (Amazon) | Coding     | https://aws.amazon.com/codewhisperer/ |
 | Gemma (Google)          | Various    | https://gemini.google.com/app         |
 | Claude (Anthropic)      | Research   | https://claude.ai/chats               |
 | Co-Pilot (Bing)         | Various    | https://copilot.microsoft.com/        |
-| Co-Pilot (Git)          | Coding     | https://github.com/github-copilot     |
 | Perplexity (Perplexity) | Text       | https://www.perplexity.ai/            |
-| Cody (Sourcegraph)      | Coding     | https://sourcegraph.com/cody          |
 | Pi (Inflection AI)      | Research   | https://pi.ai/                        |
 | Mistral AI (Mistral)    | Various    | https://chat.mistral.ai/chat          |
 | Humata (Tilda)          | Data       | https://www.humata.ai/                |
@@ -85,9 +91,10 @@ N.B. mxbai needs a custom system prompt 'Represent this sentence for searching r
 
 ## Todo List
 
+- [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
+- [ ] Add coding / IDE assistant table, reallocate other table entries
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
 - [x] ~~Add link to HuggingFace site list~~
-- [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [x] ~~Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large~~
 - [x] ~~Add another vector db: Lance~~
