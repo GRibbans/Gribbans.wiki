@@ -46,7 +46,9 @@ _Unless indicated, entries are open source, free and locally hosted._
 | deepseek-coder:6.7b * | Model       |                                               |
 | codegemma:7b-instruct | Model       |                                               |
 
-## Specialist Embedding AI Models (for use with Vector db's and RAG)
+## Embedding AI Models
+
+_These are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
 
 | System                 | DESCRIPTION                           | URL                                                            |
 | ---------------------- | --------------------------------------| ---------------------------------------------------------------|
