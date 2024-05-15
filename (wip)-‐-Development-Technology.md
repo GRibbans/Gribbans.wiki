@@ -9,10 +9,10 @@
 
 ### Libraries
 
-| URL                                | Description                                   |
-|:---------------------------------- |:----------------------------------------------|
-| https://pypi.org/project/requests/ | -                                             |
-| -                                  | -                                             |
+| URL                                              | Description                                   |
+|:------------------------------------------------ |:----------------------------------------------|
+| https://pypi.org/project/requests/               | -                                             |
+| https://pypi.org/project/semantic-text-splitter/ | -                                             |
 
 ## JavaScript 
 
