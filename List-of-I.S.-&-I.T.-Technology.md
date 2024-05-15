@@ -1,5 +1,3 @@
-**wip work in progress**
-
 Lists of software worth investigating for use in future projects.
 
 _Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_
@@ -113,11 +111,15 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: TailScale, LetsEncrypt etc.
 - [ ] Tigerbeetle - what should the section title be?
-- [x] ~~Create table for CDE's~~
+
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [ ] Add entry for MiniKube, K3D, K3S, K0S, ~~and Garden.io~~
 - [ ] Add IDE cursor.sh (built in AI assistant)
 - [ ] Add terminal/CLI shells: terminal-xm, aider, nushell.sh, and micro.
+
+### Completed To-do
+
+- [x] ~~Create table for CDE's~~
 - [x] ~~Add DevContainers / TestContainer desktop~~
 - [x] ~~Add Kestra, n8n, Windmill~~
 - [x] ~~Add ToolJet, Retool~~
