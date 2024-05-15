@@ -45,7 +45,7 @@ _Table entries are open source and free, unless indicated._
 
 | URL                         | My Notes                   | URLs cont.                  | My Notes                   |
 | :-------------------------- | :------------------------- | :-------------------------- | :--------------------------|
-| https://www.continue.dev *  | AI code assistant for IDEs |                             |                            |
+| https://www.continue.dev *  | AI code assistant for IDEs | Tabby                       |                            |
 
 ## Testing Tools
 
@@ -63,7 +63,8 @@ _Table entries are open source and free, unless indicated._
 | https://ui.shadcn.com/           | UI components    | https://radix-ui.com/                                            | UI components         |   
 | https://shadcn-vue.com/          | UI components    | https://github.com/httpie/cli                                    | CLI for http requests |
 | https://www.shadcn-svelte.com/   | UI components    | https://turso.tech/libsql                                        | SQLite-like           |
-| https://marmelab.com/react-admin | UI for dashboard | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool      |   
+| https://marmelab.com/react-admin | UI for dashboard | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool      | 
+| https://reflex.dev/              | Python UI to JS  | http://hyperdiv.io                                               |                       |  
 
 ## Design Assets
 
