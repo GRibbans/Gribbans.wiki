@@ -1,22 +1,34 @@
 ## The 'Double Diamond' Model
 
+The [Double Diamond Model](https://www.designcouncil.org.uk/our-resources/framework-for-innovation/) is from the Design Council, 2004, _the UK's national strategic advisor for design_.
+
+<table>
+    <thead></thead>
+    <tbody>
+        <tr>
+            <td rowspan="4"><img src="https://i.imgur.com/NreVeSe.png" alt="The 4 Diamond framework for Innovation diagram, by the Design Council, UK" width="450"/></td>
+            <td><b>Discover</b><br><i>Market and User research, Managing information, Design research groups</i></td>
+        </tr>
+        <tr>
+            <td><b>Define</b><br><i>Project development, Project management, Project sign-off</i></td>
+        </tr>
+        <tr>
+            <td><b>Develop</b><br><i>Multi-disciplinary working, Visual management, Development methods, Testing</i></td>
+        </tr>
+        <tr>
+            <td><b>Deliver</b><br><i>Final testing, Approval and launch, Targets, Evaluation and Feedback Loops</i></td>
+        </tr>
+    </tbody>
+</table>
+
+## Four Stage Design Process
+
 The two diamonds represent a process of exploring an issue more widely or deeply (_divergent thinking_) and then taking focused action (_convergent thinking_).  
 
-1. **Discover**
-- `Market research` `User research` `Managing information` `Design research groups`
-- The first diamond helps people understand, rather than simply assume, what the problem is. It involves speaking to and spending time with people who are affected by the issues.
-
-2. **Define** 
-- `Project development` `Project management` `Project sign-off`
-- The insight gathered from the discovery phase can help you to define the challenge in a different way.
-
-3. **Develop** 
-- `Multi-disciplinary working` `Visual management` `Development methods` `Testing`
-- The second diamond encourages people to give different answers to the clearly defined problem, seeking inspiration from elsewhere and co-designing with a range of different people.  
-
-4. **Deliver** 
-- `Final testing` `approval and launch` `Targets, evaluation and feedback loops`
-- Delivery involves testing out different solutions at small-scale, rejecting those that will not work and improving the ones that will.
+- **Discover** - _The first diamond helps people understand, rather than simply assume, what the problem is. It involves speaking to and spending time with people who are affected by the issues._
+- **Define** - _The insight gathered from the discovery phase can help you to define the challenge in a different way._
+- **Develop** - _The second diamond encourages people to give different answers to the clearly defined problem, seeking inspiration from elsewhere and co-designing with a range of different people._
+- **Deliver** - _Delivery involves testing out different solutions at small-scale, rejecting those that will not work and improving the ones that will._
 
 ## The Design Principles
 
@@ -37,8 +49,7 @@ We have authored, adapted or adopted a portfolio of design methods which help ou
 
 ## References
 
-- https://www.designcouncil.org.uk/our-resources/framework-for-innovation/ 
-- This model is from the Design Council, 2004. 
-- Currently, they are the UK's national strategic advisor for design.
 
-![The 4 Diamond diagram. A framework for Innovation by the Design Council, UK](https://i.imgur.com/NreVeSe.png)
+
+
+
