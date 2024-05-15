@@ -2,7 +2,9 @@ Welcome to my Git Profile wiki.
 
 > Reminder | Use Case: GitHub profile wiki to store ~~code snippets~~, guides, references, bookmarks and other ephemera. 
 
-## My Tech-stack 
+## My Tech-stack
+
+_[Scoop](https://scoop.sh/) as my Windows package manager._
 
 <table>
     <thead></thead>
