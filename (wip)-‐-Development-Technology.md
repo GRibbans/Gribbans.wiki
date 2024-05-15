@@ -16,7 +16,9 @@
 
 ## JavaScript 
 
-_SvelteKit_
+- _SvelteKit_
+- https://github.com/sveltejs/svelte (framework/library)
+- https://github.com/sveltejs/kit (framework)
 
 ### Libraries
 
@@ -24,3 +26,7 @@ _SvelteKit_
 |:------------------------------------------ |:----------------------------------------------|
 | https://github.com/huntabyte/shadcn-svelte | -                                             |
 | -                                          | -                                             |
+
+## Desktop Application
+
+https://github.com/agmmnn/tauri-ui
