@@ -13,4 +13,4 @@ A table of books I have come across and like, that others have recommended.
 | Fluent Python                                | Luciano Ramalho                           |                                                             |
 | Team Topology                                | Matthew Skelton, Manuel Pais              |                                                             |
 | Soft Systems Methodology in Action           | Peter Checkland, Jim Scholes              |                                                             |
-| Certain to Win                               | Chet Richards                             | The ideas of Col. Jon Boyd on strategy, applied to business |
+| Certain to Win                               | Chet Richards                             | Col. Jon Boyd, Strategist                                   |
