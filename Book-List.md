@@ -1,4 +1,4 @@
-A mixed platter of non/fiction books I like, that others recommended.
+A mixed platter of only non-fiction books I like, that others recommended to me or the wider world.
 
 | **Book Title**                               | **Book Author(s)**           | **Extra**                                                        |
 |----------------------------------------------|----------------------------- |----------------------------------------------------------------- |
