@@ -1,6 +1,6 @@
-Welcome to my Git Profile wiki. 
+Wiki-wiki-wiki🦜_____
 
-> Reminder | Use Case: GitHub profile wiki to store ~~code snippets~~, guides, references, bookmarks and other ephemera. 
+> N.B to me - this site is for ~~code snippets~~, guides, references, bookmarks and other ephemera. 
 
 ## My Tech-stack
 
@@ -10,9 +10,9 @@ _[Scoop](https://scoop.sh/) as my Windows package manager._
     <thead></thead>
     <tbody>
         <tr>
-            <td><b>Home Office</b></td>
-            <td><i>Organise</i>: <a href="https://linear.app/">Linear</a> ✨</td>
-            <td><i>Record</i>: <a href="https://obsidian.md">Obsidian</a> ✨</td>
+            <td><b>Workflow</b></td>
+            <td><i>Organise</i>: <a href="https://linear.app/">Linear</a>✨, <i>Notemaking</i>: <a href="https://obsidian.md">Obsidian</a>✨</td>
+            <td><i>Mastodon</i>: Sengi</td>
         </tr>
         <tr>
             <td><b>Communication</b></td>
@@ -21,11 +21,11 @@ _[Scoop](https://scoop.sh/) as my Windows package manager._
         </tr>
         <tr>
             <td rowspan="4"><b>Development</b></td>
-            <td colspan="2"><i>IDEs</i>: <a href="">Sublime Text</a>, <a href="">VSCodium</a>, also trialling <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
+            <td colspan="2"><i>IDEs</i>: <a href="">VSCodium</a>, <a href="">SublimeText</a>, also trialling <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
         </tr>
         <tr>
-            <td><i>Terminal</i>: <a href="https://github.com/zyedidia/micro">Micro</a> 👍, <a href="https://www.nushell.sh/">Nushell</a></td>
-            <td><i>Git</i>: Git Bash, Sublime Merge | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/">Grasshopper</a></td>
+            <td><i>Terminal</i>: Windows Terminal, <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/"><s>Nushell</s></a></td>
+            <td><i>Git</i>: Git Bash, <a href="https://github.com/extrawurst/gitui">GitUI</a>, <s>SublimeMerge</s> | <i>SSH</i>: <a href="https://grasshopper.coding.kiwi/"><s>Grasshopper</s></a></td>
         </tr>
         <tr>
             <td colspan="2"><i>AI Infra</i>: <a href="https://ollama.com">Ollama</a>, <a href="https://useanything.com">AnythingLLM</a> (for RAG), <a href="https://litellm.ai">LiteLLM</a>, <a href="https://msty.app">Msty</a>, <a href="https://promptmixer.dev">Promptmixer</a>, <a href="https://github.com/continuedev/continue">Continue</a> (VSCode with local AI)</td>
@@ -37,7 +37,7 @@ _[Scoop](https://scoop.sh/) as my Windows package manager._
     <tr>
       <td><b>O/S</b></td>
       <td><i>Daily</i>: Win10 Pro, <a href="https://lubuntu.me/">Lubuntu</a>, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> 👍</td>
-      <td><i>VM</i>: <a href="https://fedoraproject.org/coreos/">Fedora CoreOS</a>, <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise">Win10 Pro LTSC</a></td>
+      <td><i>VM</i>: Alpine, Photon, <a href="https://fedoraproject.org/coreos/">Fedora CoreOS</a>, <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise">Win10 Pro LTSC</a></td>
     </tr>
   </tbody>
 </table> 
