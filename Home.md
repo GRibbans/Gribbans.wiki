@@ -36,7 +36,7 @@ _[Scoop](https://scoop.sh/) as my Windows package manager._
     </tr>
     <tr>
       <td><b>O/S</b></td>
-      <td><i>Daily</i>: Win10 Pro, <a href="https://lubuntu.me/">Lubuntu</a>, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a> 👍</td>
+      <td><i>Daily</i>: Win10Pro, <a href="https://fedoraproject.org/atomic-desktops/sway/">Fedora Sway Atomic</a>👍, <a href="https://lubuntu.me/">Lubuntu</a></td>
       <td><i>VM</i>: Alpine, Photon, <a href="https://fedoraproject.org/coreos/">Fedora CoreOS</a>, <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise">Win10 Pro LTSC</a></td>
     </tr>
   </tbody>
