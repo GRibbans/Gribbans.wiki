@@ -62,7 +62,7 @@ _[Scoop](https://scoop.sh/) as my Windows package manager._
             <td>- ☐ - Looking into creating a dedicated page for list of AI technology.</td>
         </tr>
         <tr>
-            <td>- ☐ - TBC</td>
+            <td>- ☐ - Reorganise the 'Starred' list @ https://github.com/GRibbans?tab=stars.</td>
         </tr>
         <tr>
             <td>- ☐ - TBC</td>
