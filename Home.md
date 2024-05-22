@@ -1,10 +1,12 @@
+
 Wiki-wiki-wiki🦜_____
 
-> N.B to me - this site is for ~~code snippets~~, guides, references, bookmarks and other ephemera. 
+Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera. 
 
 ## My Tech-stack
 ---
-_[Scoop](https://scoop.sh/) as my Windows package manager._
+💬
+_I use [Scoop](https://scoop.sh/) as my Windows package manager._
 
 <table>
     <thead></thead>
