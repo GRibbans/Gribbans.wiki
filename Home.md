@@ -1,7 +1,9 @@
+> _'To change something, build a new model that makes the existing model obsolete.'_
+> _'Mistakes are great, the more I make the smarter I get.'_
 
-🌴Wiki-wiki-wiki🦜_____
+ `R. Buckminster Fuller (1895-1983)`
 
-> '_Mistakes are great, the more I make the smarter I get._' R. Buckminster Fuller (1895-1983)
+🌴_Wiki-wiki-wiki_🦜_____
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera. 
 
