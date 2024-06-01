@@ -17,7 +17,7 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
         <tr>
             <td><b>Workflow</b></td>
             <td><i>Organise</i>: <a href="https://linear.app/">Linear</a>✨, <i>Notemaking</i>: <a href="https://obsidian.md">Obsidian</a>✨</td>
-            <td><i>Mastodon</i>: Sengi</td>
+            <td><i>Micro-blogging</i>: <a href="https://github.com/NicolasConstant/sengi-electron">Sengi for Mastodon</a></td>
         </tr>
         <tr>
             <td><b>Communication</b></td>
