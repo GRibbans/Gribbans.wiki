@@ -18,19 +18,21 @@ _Unless indicated, entries are open source, free and locally hosted._
 | AI               | USECASE                                      | URL                                           |
 | -----------------| -------------------------------------------  | ----------------------------------------------|
 | AnythingLLM *    | Adds RAG capability to AI                    | https://github.com/Mintplex-Labs/anything-llm |
-| Dify             | Agent workflow, prompt design, RAG pipelines | https://dify.ai/                              |
+| ChainForge *     | LLM prompt engineering                       | https://chainforge.ai/                        |
+| Verba *          | The Golden RAGtriever. Local LLM RAG chat    | https://github.com/weaviate/Verba             |
+| Vector Admin *   | Manage datasets within LLM RAG db instances  | https://github.com/Mintplex-Labs/vector-admin |
 | Flowise          | Low code LLM app. builder                    | https://github.com/FlowiseAI/Flowise          |
-| LangChain        | Build LLM powered applications               | https://www.langchain.com                     |
+| Smith.LangChain  | Build LLM powered applications               | https://smith.langchain.com/                  |
 | Tasking AI       | LLM application development                  | https://www.tasking.ai/                       |
 
 ## A.I. Platforms (Local Host)
 
 | AI             | USECASE                                      | URL                                                |
 | ---------------| -------------------------------------------- | -------------------------------------------------- |
-| Oobabooga      | OSS backend                                  | https://github.com/oobabooga/text-generation-webui |
-| LocalAI        | OSS backend                                  | https://localai.io                                 |
 | Ollama *       | OSS backend                                  | https://ollama.com/                                |
 | LM Studio *    | OSS backend                                  | https://lmstudio.ai/                               |
+| Oobabooga      | OSS backend                                  | https://github.com/oobabooga/text-generation-webui |
+| LocalAI        | OSS backend                                  | https://localai.io                                 |
 | NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
 | OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
 
@@ -40,14 +42,17 @@ _Used when locally hosting AI LLMs._
 
 | AI MODEL              | DESCRIPTION | URL                                           |
 | --------------------- | ----------- | ----------------------------------------------|
+| llama3:instruct *     | Model       |                                               |
+| CodeQwen 1.5          | Code (JS)   | https://ollama.com/library/codeqwen           |
 | Phi 3 *               | Model       | Microsoft, small, 3.8B param (equiv. GPT 3.5) |
+| Autocoder small 6.7B  | Code (Py)   | https://ollama.com/rouge/autocoder-s-6.7b     |
 | Yi v1.5               | Model       | 6B parameters                                 |
 | mistral:7B instruct   | Model       |                                               |
-| llama3:instruct *     | Model       |                                               |
-| openhermes:v2.5       | Model       |                                               |
-| Wizard LM2            | Model       |                                               |
 | deepseek-coder:6.7b * | Model       |                                               |
 | codegemma:7b-instruct | Model       |                                               |
+| openhermes:v2.5       | Model       | I have now deleted                            |
+| Wizard LM2            | Model       | I have now deleted                            |
+
 
 ## Embedding AI Models
 
@@ -96,18 +101,18 @@ _All entries are open-source unless indicated._
 
 ## A.I. Platforms (Remote Access)
 
-| AI                      | USECASE    | URL                                   |
-| ----------------------- | ---------- | ------------------------------------- |
-| ChatGPT (OpenAI)        | Text       | https://chat.openai.com/              |
-| Gemma (Google)          | Various    | https://gemini.google.com/app         |
-| Claude (Anthropic)      | Research   | https://claude.ai/chats               |
-| Co-Pilot (Bing)         | Various    | https://copilot.microsoft.com/        |
-| Perplexity (Perplexity) | Text       | https://www.perplexity.ai/            |
-| Pi (Inflection AI)      | Research   | https://pi.ai/                        |
-| Mistral AI (Mistral)    | Various    | https://chat.mistral.ai/chat          |
-| Humata (Tilda)          | Data       | https://www.humata.ai/                |
-| HuggingFace Chat        | Playground | https://huggingface.co/chat/          |
-| GroqAI                  | Playground | https://console.groq.com/playground   |
+| AI                      | USECASE    | URL                                       |
+| ----------------------- | ---------- | ----------------------------------------- |
+| ChatGPT (OpenAI)        | Text       | https://chat.openai.com/                  |
+| Gemma (Google)          | Various    | https://gemini.google.com/app             |
+| Claude (Anthropic)      | Research   | https://claude.ai/chats                   |
+| Co-Pilot (Bing)         | Various    | https://copilot.microsoft.com/            |
+| Perplexity (Perplexity) | Text       | https://www.perplexity.ai/                |
+| Pi (Inflection AI)      | Research   | https://pi.ai/                            |
+| Mistral AI (Mistral)    | Various    | https://chat.mistral.ai/chat              |
+| Humata (Tilda)          | Data       | https://www.humata.ai/                    |
+| HuggingFace Chat        | Playground | https://huggingface.co/chat/              |
+| GroqAI                  | Playground | https://console.groq.com/playground       |
 
 ## To-do List
 
