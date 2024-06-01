@@ -37,15 +37,15 @@ _Table entries are open source and free, unless indicated._
 
 | URLs                     | My Notes              | URLs cont.                          | My Notes                   |
 | :----------------------- | :-------------------- | :---------------------------------- | :------------------------- |
-| https://v0.dev *         | Non-OSS UI generator  | https://makereal.tldraw.com         | Hand-drawn image to web UI |  
-| [Figma to Code](https://www.figma.com/community/plugin/747985167520967365/builder-io-ai-powered-figma-to-code-react-vue-tailwind-more) | Builder.io's Figma to code plugin | https://github.com/lewish/asciiflow | Draw ASCII diagrams        |
+| https://v0.dev *         | Non-OSS UI generator  | -                                   | -                          |  
+| [Figma to Code](https://www.figma.com/community/plugin/747985167520967365/builder-io-ai-powered-figma-to-code-react-vue-tailwind-more) | Builder.io's Figma to code plugin | - | - |
 | -                        | -                     | -                                   | -                          |  
 
 ## AI Coding Assistants
 
 | URL                         | My Notes                   | URLs cont.                  | My Notes                   |
 | :-------------------------- | :------------------------- | :-------------------------- | :--------------------------|
-| https://www.continue.dev *  | AI code assistant for IDEs | Tabby                       |                            |
+| https://www.continue.dev *  | AI code assistant for IDEs | Tabby                       | -                          |
 
 ## Testing Tools
 
@@ -58,28 +58,33 @@ _Table entries are open source and free, unless indicated._
 
 ## Web Dev: Frameworks, Libraries, and Components
 
-| URL                              | My Notes         | URLs cont.                                                       | My Notes              |
-| :------------------------------- | :----------------| :--------------------------------------------------------------- | :---------------------|
-| https://ui.shadcn.com/           | UI components    | https://radix-ui.com/                                            | UI components         |   
-| https://shadcn-vue.com/          | UI components    | https://github.com/httpie/cli                                    | CLI for http requests |
-| https://www.shadcn-svelte.com/   | UI components    | https://turso.tech/libsql                                        | SQLite-like           |
-| https://marmelab.com/react-admin | UI for dashboard | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool      | 
-| https://reflex.dev/              | Python UI to JS  | http://hyperdiv.io                                               |                       |  
+| URL                              | My Notes         | URLs cont.                     | My Notes              |
+| :------------------------------- | :----------------| :----------------------------- | :---------------------|
+| https://ui.shadcn.com/           | UI components    | https://radix-ui.com/          | UI components         |   
+| https://shadcn-vue.com/          | UI components    | https://github.com/httpie/cli  | CLI for http requests |
+| https://www.shadcn-svelte.com/   | UI components    | https://turso.tech/libsql      | SQLite-like           |
+| https://marmelab.com/react-admin | UI for dashboard | http://hyperdiv.io             | -                     |  
+| https://reflex.dev/              | Python UI to JS  | -                              | -                     |  
 
 ## Design Assets
 
-| URL                                                      | My Notes                       |
-| :--------------------------------------------------------| :------------------------------|
-| https://www.figma.com/community/file/1203061493325953101 | Shad/CN UI Figma Design system |
+| URL                                                              | My Notes                            |
+| :----------------------------------------------------------------| :-----------------------------------|
+| https://www.figma.com/community/file/1203061493325953101         | Shad/CN UI Figma Design system      |
+| https://www.nerdfonts.com/font-downloads                         | Free fonts, good for Terminals, IDE |
+| [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                    |
+| https://github.com/lewish/asciiflow                              | Draw ASCII diagrams                 |
+| https://makereal.tldraw.com                                      | Hand-drawn image to web UI          | 
 
 ## CI/CD and SVC
 
-| URL                                 | Description | Notes                        |
-| :-----------------------------------| :-----------|:-----------------------------|
-| https://circleci.com/               | Circle CI   |                              |
-| https://github.com/argoproj/argo-cd | Argo CD     |                              |
-| https://gitness.com/                | Gitness     | OSS self-hostable SVC, CI/CD |
-| https://gogs.io/                    | Gogs        |                              |
+| URL                                          | Description | Notes                        |
+| :--------------------------------------------| :-----------|:-----------------------------|
+| https://circleci.com/                        | Circle CI   |                              |
+| https://github.com/argoproj/argo-cd          | Argo CD     |                              |
+| https://gitness.com/                         | Gitness     | OSS self-hostable SVC, CI/CD |
+| https://gogs.io/                             | Gogs        |                              |
+| https://github.com/charmbracelet/soft-serve  | Soft Server | Local Git with SSH server    |
 
 ## I.S. and I.T. Infrastructure
 
