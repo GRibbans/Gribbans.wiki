@@ -70,7 +70,7 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
             <td>- ☐ - Reorganise the 'Starred' list @ https://github.com/GRibbans?tab=stars.</td>
         </tr>
         <tr>
-            <td>- ☐ - TBC</td>
+            <td>- ☐ - Combine the three technology lists into one page. Rework to be longer but simpler</td>
         </tr>
     </tbody>
 </table>
