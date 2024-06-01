@@ -1,11 +1,21 @@
-A central hub connecting to various project work versioned in GitHub.
+This page is a central hub summarising the various Git repos/folders are being used.
 
-## SemiPrompt
+## 1. SEMIPROmpt
 
-- **Use case**: Manage prompts, allowing focused design and engineering to drive LLM generations. Covers editing, versioning, branching for prompt types: System, Modelling and User. Content is stored using .CSV for easy integration into other tooling.
-- **Technology stack**:
-Python, TKinter, VSCodium IDE, [TKinter-Designer](https://github.com/ParthJadhav/Tkinter-Designer) (coverts Figma designs to TKinter), Ollama LLM runner.
+> **Description**: Desktop app to manage text prompting.
+
+#### Key Driver
+- This will be a good project to practice manipulating larger blocks of text, versioning between them etc. The plan is to push my design/dev skills with the level of UI interactions.
+
+#### High-level Requirements 
+- **Scope**: Cover text processing needs when using prompt types: System, Modelling and User. 
+- **Core functionality**: saving/loading, display, editing. Content is to be stored using .CSV for easy integration into other tooling.
+- **Enhanced functionality**: branching aka text versioning, allowing options to be tested. Keeping the previous versions accessible.
+- **'Reacher' functionality**: tbc
+
+
+
 
 ## To Do Tasks
 
-- [ ] Create page for _SemiPrompt_, a Prompt Design and Engineering app, built using Python and TKinter.
+- [ ] Create repo or folder in repo for _SemiPrompt_.
