@@ -8,6 +8,7 @@
 ### SvelteKit
 
 #### Code Architecture 101
+
 1. Any file that ends with _.svelte is a Svelte component_. If this file lives in the _/src/routes_ directory, it will be a _page_, meaning it has a corresponding route that we can navigate to in our browser. If the file lives in our _/src/lib_ directory, it is just a _basic svelte component_ that can be imported and used by other components. 
 
 ## CSS
