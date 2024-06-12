@@ -1,8 +1,8 @@
-# Browser Shortcut Commands
+## Web Browsers
 
 <details>
 
-<summary><strong>Chrome</strong></summary>
+<summary><strong>Chrome Commands</strong></summary>
 
 ```
 +----------------------------------------------------------------+-------------+
@@ -18,7 +18,7 @@
 
 <details>
 
-<summary><strong>Firefox</strong></summary>
+<summary><strong>Firefox Commands</strong></summary>
 
 ```
 +----------------------------------------------------------------+-------------+
@@ -32,13 +32,13 @@
 
 </details>
 
-# Git Markdown 
+## Git Markdown 
 
-## External resource links
+### External resource links
 
 [Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-## Alert (obsidian 'call-outs')
+### Alert (obsidian 'call-outs')
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
@@ -75,7 +75,7 @@
 > [!CAUTION]
 ```
 
-## Content block (collapsed)
+### Content block (collapsed)
 
 <details>
 
