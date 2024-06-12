@@ -1,42 +1,22 @@
 ## Web Browsers
 
-<details>
+### Chrome Commands
 
-<summary><strong>Chrome Commands</strong></summary>
+| COMMAND | DESCRIPTION |
+| --- | --- |
+| `Ctrl + L` | Move cursor to URL input area |
 
-```
-+----------------------------------------------------------------+-------------+
-| DESCRIPTION OF COMMAND                                         |  COMMAND    |
-+----------------------------------------------------------------+-------------+
-|                                                                |             |
-|                                                                |             |
-|                                                                |             |
-+----------------------------------------------------------------+-------------+
-```
+### Firefox Commands
 
-</details>
-
-<details>
-
-<summary><strong>Firefox Commands</strong></summary>
-
-```
-+----------------------------------------------------------------+-------------+
-| DESCRIPTION OF COMMAND                                         |  COMMAND    |
-+----------------------------------------------------------------+-------------+
-|                                                                |             |
-|                                                                |             |
-|                                                                |             |
-+----------------------------------------------------------------+-------------+
-```
-
-</details>
+| COMMAND | DESCRIPTION |
+| --- | --- |
+| `Ctrl + L` | Move cursor to URL input area |
 
 ## Git Markdown 
 
 ### External resource links
 
-[Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ### Alert (obsidian 'call-outs')
 
