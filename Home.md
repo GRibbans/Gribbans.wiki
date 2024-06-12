@@ -1,5 +1,5 @@
 🌴_Wiki-wiki-wiki_🦜__
----
+
 > _'To change something, build a new model that makes the existing model obsolete.'_
 
  `Buckminster Fuller (1895-1983)`
@@ -7,7 +7,7 @@
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera. 
 
 ## My Tech-stack
----
+
 💬
 _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 
@@ -75,8 +75,6 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
     </tbody>
 </table>
 
----
-
 ## Wiki Tasks Completed
 
 <table>
@@ -98,3 +96,4 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
     </tbody>
 </table>
 
+---
