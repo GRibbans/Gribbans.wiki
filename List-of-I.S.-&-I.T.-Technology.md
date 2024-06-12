@@ -117,7 +117,7 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: TailScale, LetsEncrypt etc.
 - [ ] Tigerbeetle - what should the section title be?
-
+- [ ] Add Ansible Semephore https://semui.co/
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [ ] Add entry for MiniKube, K3D, K3S, K0S, ~~and Garden.io~~
 - [ ] Add IDE cursor.sh (built in AI assistant)
