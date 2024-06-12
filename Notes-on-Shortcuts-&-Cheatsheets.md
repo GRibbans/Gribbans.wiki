@@ -2,13 +2,13 @@
 
 ### Chrome Commands
 
-| COMMAND | DESCRIPTION |
+| Command | Description |
 | --- | --- |
 | `Ctrl + L` | Move cursor to URL input area |
 
 ### Firefox Commands
 
-| COMMAND | DESCRIPTION |
+| Command | Description |
 | --- | --- |
 | `Ctrl + L` | Move cursor to URL input area |
 
