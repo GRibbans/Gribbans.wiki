@@ -49,3 +49,7 @@ Unfortunately there is are slight differences between Obsidian and Git.
 
 ---
 
+## Variation of Alerts
+
+> [!NOTE]- Title of Alert (pre-collapsed)  
+> Highlights information that users should take into account, even when skimming.
