@@ -119,16 +119,17 @@ _All entries are open-source unless indicated._
 
 ## To-do List
 
-- [ ] Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
-- [ ] Regroup by: Information System, and Information Technology
-- [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
+- [ ] Rearchitect the page - new structure and groupings
+- [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
+- [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act)
 - [ ] Add [Google Code Transformer](https://labs.google.com/code/transformer)
 - [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code)
-- [ ] Add [smith.langchain.com](https://smith.langchain.com)
-- [ ] Add [promptmetheus.com](https://promptmetheus.com])
-- [ ] Add [promptchainer.io](https://promptchainer.io)
-- [ ] Add [lightening ai studios](https://lightning.ai/)
+- [ ] Add [Smith.Langchain.com](https://smith.langchain.com)
+- [ ] Add [Promptmetheus.com](https://promptmetheus.com])
+- [ ] Add [Promptchainer.io](https://promptchainer.io)
+- [ ] Add [Lightening AI Studio](https://lightning.ai/)
+- [ ] Add [RAG App](https://github.com/ragapp/ragapp) - Self-hosted AI Agents over RAG embedded vector database
 
 ### Completed To-do
 
