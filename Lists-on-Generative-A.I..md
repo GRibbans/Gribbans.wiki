@@ -36,42 +36,38 @@ _Unless indicated, entries are open source, free and locally hosted._
 | NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
 | OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
 
-## A.I. Models
+## A.I. and Embedding Models
+
+_Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
 
 _Used when locally hosting AI LLMs._
 
-| AI MODEL NAME        | PARAMETER | SIZE    | STAND-OUT USECASE  | WEB URL                                       |
-| -------------------- | --------- | ------- | ------------------ | ----------------------------------------------|
-| All-minilm           | 22M       | 45MB    | Embedding (RAG)    |  |
-| Autocoder            | 6.7B      | 7.2GB   | Python coding      | https://ollama.com/rouge/autocoder-s-6.7b |
-| Codegemma instruct   | 7B        | 5.0GB   |                    |  |
-| CodeQwen 2.0         | 7B        | 4.4GB   | Code (best at JS)  | https://ollama.com/library/codeqwen |
-| Deepseek-coder       | 6.7B      | 3.8 GB  |                    |  |
-| Llama3 instruct      | 8B        | 4.7GB   |                    |  |
-| Mistral              | 7B        | 4.1GB   |                    |  |
-| Mxbai-embed-large ?? | 335M      | 669 MB  |                    | https://ollama.com/library/mxbai-embed-large |
-| Nomic-embed-text ??  | 137M      | 274 MB  |                    |  |
-| Phi 3 small          | 3.8B      | 2.3GB * | Model              | Microsoft, small, 3.8B param (equiv. GPT 3.5) |
-| -------------------- | --------- | ------- | ------------------ | ----------------------------------------------|
-| ~~Openhermes v2.5~~  | ?         |         |                    |  |
-| ~~Wizard LM2~~       | ?         |         |                    |  |
-| ~~Yi v1.5~~          | 6B        |         |                    |  |
-
-## Embedding AI Models
-
-_These are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
+| AI MODEL NAME | PARAMETER | SIZE | DESCRIPTION |
+| ------------- | --------- | ---- | ----------- |
+| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
+| [Codegemma instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
+| [CodeQwen 2.0](https://ollama.com/library/codeqwen) | 7B | 4.4GB | Code (best at JS) |
+| [Deepseek-coder](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8 GB | - |
+| [Llama3 instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
+| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
+| [Phi 3 small](https://ollama.com/library/phi3) | 3.8B | 2.3GB * | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| ------------- | --------- | ---- | ----------- |
+| [~~Openhermes v2.5~~](https://ollama.com/library/openhermes) | - | - | - |
+| [~~Wizard LM2~~](https://ollama.com/library/wizardlm2) | - | - | - |
+| [~~Yi v1.5~~ ](https://ollama.com/library/yi) | - | - | - |
+| ------------- | --------- | ---- | ----------- |
+| [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
+| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669 MB | Embedding (RAG) model |
+| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274 MB | Embedding (RAG) model |
+| [~~text-embedding-ada-002~~]() | - | - | OpenAIs now dethroned 2,046 token state-of-the-art (SotA) embedding model |
+| [text-embedding-3-small](https://openai.com/index/new-embedding-models-and-api-updates/) | - | - | OpenAIs new 8,191 token embedding model |
+| [text-embedding-3-large](https://openai.com/index/new-embedding-models-and-api-updates/) | - | - | OpenAIs 8,191 token embedding model |
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
-| SYSTEM NAME            | DESCRIPTION                           | URL                                                            |
-| ---------------------- | --------------------------------------| ---------------------------------------------------------------|
-| mxbai-embed-large-v1 * | SOTA, uses a custom sys.prompt        | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
-| text-embedding-ada-002 | By OpenAI, 90% cheaper to run         | https://openai.com/index/new-and-improved-embedding-model/     |
-| nomic-embed-text-v1 *  | Small embed size, better than ada-002 | https://blog.nomic.ai/posts |
-
 ## Vector Databases
 
-_Used in the RAG methodology._
+_Used in the RAG methodology, stores data created by embedding models processing documents / files._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -96,40 +92,42 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 
 _All entries are open-source unless indicated._
 
-| SYSTEM NAME    | DESCRIPTION                  | URL                                     |
-| -------------- | ---------------------------- | ----------------------------------------|
-| OpenDevin      | Autonomous app.dev agent     | https://opendevin.github.io/OpenDevin/  |
-| CodeAct Agent  | Coding agent, uses Mistral   | https://github.com/xingyaoww/code-act   |
-| CrewAI         | Multi-agent automation       | https://www.crewai.com/                 |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
+| [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
+| [CrewAI](https://www.crewai.com) | Multi-agent automation |
 
 ## A.I. Platforms (Remote Access)
 
-| AI                      | USECASE    | URL                                       |
-| ----------------------- | ---------- | ----------------------------------------- |
-| [ChatGPT (OpenAI)](https://chat.openai.com) | Text  | addurl |
-| [Gemma (Google)](https://gemini.google.com/app) | Various | addurl |
-| [Claude (Anthropic)](https://claude.ai/chats) | Research | addurl |
-| [Co-Pilot (Bing)](https://copilot.microsoft.com) | Various | addurl |
-| [Perplexity (Perplexity)](https://www.perplexity.ai) | Text | addurl |
-| [Pi (Inflection AI)](https://pi.ai) | Text research | addurl |
-| [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Various | addurl |
-| [Humata (Tilda)](https://www.humata.ai) | Data | addurl |
-| [HuggingFace Chat](https://huggingface.co/chat) | Playground | addurl |
-| [GroqAI](https://console.groq.com/playground) | Playground | addurl |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [ChatGPT (OpenAI)](https://chat.openai.com) | THe famous one |
+| [Gemma (Google)](https://gemini.google.com/app) | Latest model offers image understanding and creation. |
+| [Claude (Anthropic)](https://claude.ai/chats) | One of the best models for natural and original text. |
+| [Co-Pilot (Bing)](https://copilot.microsoft.com) | Integration with MS tooling |
+| [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
+| [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
+| [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |
+| [Humata (Tilda)](https://www.humata.ai) | Model focused on the person, natural and realistic text. |
+| [HuggingFace Chat](https://huggingface.co/chat) | Playground allowing access to a wide range of hosted models. |
+| [GroqAI](https://console.groq.com/playground) | Playground allowing access to a wide range of hosted models. |
 
 ## To-do List
 
 - [ ] Rearchitect the page - new structure and groupings
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
-- [ ] Add [CodeAct](https://github.com/xingyaoww/code-act)
-- [ ] Add [Google Code Transformer](https://labs.google.com/code/transformer)
-- [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code)
-- [ ] Add [Smith.Langchain.com](https://smith.langchain.com)
-- [ ] Add [Promptmetheus.com](https://promptmetheus.com])
-- [ ] Add [Promptchainer.io](https://promptchainer.io)
-- [ ] Add [Lightening AI Studio](https://lightning.ai/)
-- [ ] Add [RAG App](https://github.com/ragapp/ragapp) - Self-hosted AI Agents over RAG embedded vector database
+- [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
+- [ ] Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?
+- [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code) - ?
+- [ ] Add [Smith.Langchain.com](https://smith.langchain.com) - ?
+- [ ] Add [Promptmetheus.com](https://promptmetheus.com) - ?
+- [ ] Add [Promptchainer.io](https://promptchainer.io) - ?
+- [ ] Add [Lightning AI Studio](https://lightning.ai/) - ?
+- [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
+- [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
+- [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
 
 ### Completed To-do
 
