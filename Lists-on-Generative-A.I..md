@@ -40,19 +40,22 @@ _Unless indicated, entries are open source, free and locally hosted._
 
 _Used when locally hosting AI LLMs._
 
-| AI MODEL              | DESCRIPTION | URL                                           |
-| --------------------- | ----------- | ----------------------------------------------|
-| llama3:instruct *     | Model       |                                               |
-| CodeQwen 1.5          | Code (JS)   | https://ollama.com/library/codeqwen           |
-| Phi 3 *               | Model       | Microsoft, small, 3.8B param (equiv. GPT 3.5) |
-| Autocoder small 6.7B  | Code (Py)   | https://ollama.com/rouge/autocoder-s-6.7b     |
-| Yi v1.5               | Model       | 6B parameters                                 |
-| mistral:7B instruct   | Model       |                                               |
-| deepseek-coder:6.7b * | Model       |                                               |
-| codegemma:7b-instruct | Model       |                                               |
-| openhermes:v2.5       | Model       | I have now deleted                            |
-| Wizard LM2            | Model       | I have now deleted                            |
-
+| AI MODEL NAME        | PARAMETER | SIZE    | STAND-OUT USECASE  | WEB URL                                       |
+| -------------------- | --------- | ------- | ------------------ | ----------------------------------------------|
+| All-minilm           | 22M       | 45MB    | Embedding (RAG)    |  |
+| Autocoder            | 6.7B      | 7.2GB   | Python coding      | https://ollama.com/rouge/autocoder-s-6.7b |
+| Codegemma instruct   | 7B        | 5.0GB   |                    |  |
+| CodeQwen 2.0         | 7B        | 4.4GB   | Code (best at JS)  | https://ollama.com/library/codeqwen |
+| Deepseek-coder       | 6.7B      | 3.8 GB  |                    |  |
+| Llama3 instruct      | 8B        | 4.7GB   |                    |  |
+| Mistral              | 7B        | 4.1GB   |                    |  |
+| Mxbai-embed-large ?? | 335M      | 669 MB  |                    | https://ollama.com/library/mxbai-embed-large |
+| Nomic-embed-text ??  | 137M      | 274 MB  |                    |  |
+| Phi 3 small          | 3.8B      | 2.3GB * | Model              | Microsoft, small, 3.8B param (equiv. GPT 3.5) |
+| -------------------- | --------- | ------- | ------------------ | ----------------------------------------------|
+| ~~Openhermes v2.5~~  | ?         |         |                    |  |
+| ~~Wizard LM2~~       | ?         |         |                    |  |
+| ~~Yi v1.5~~          | 6B        |         |                    |  |
 
 ## Embedding AI Models
 
@@ -60,40 +63,40 @@ _These are specialist AI models dedicated to creating embeddings. Used with Vect
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
-| System                 | DESCRIPTION                           | URL                                                            |
+| SYSTEM NAME            | DESCRIPTION                           | URL                                                            |
 | ---------------------- | --------------------------------------| ---------------------------------------------------------------|
 | mxbai-embed-large-v1 * | SOTA, uses a custom sys.prompt        | https://www.mixedbread.ai/docs/embeddings/mxbai-embed-large-v1 |
-| text-embedding-ada-002 | By OpenAI, 90% cheaper to run         | https://openai.com/index/new-and-improved-embedding-model/     |                                   
-| nomic-embed-text *     | Small embed size, better than ada-002 | https://blog.nomic.ai/posts/nomic-embed-text-v1                |                                   
+| text-embedding-ada-002 | By OpenAI, 90% cheaper to run         | https://openai.com/index/new-and-improved-embedding-model/     |
+| nomic-embed-text-v1 *  | Small embed size, better than ada-002 | https://blog.nomic.ai/posts |
 
 ## Vector Databases
 
 _Used in the RAG methodology._
 
-| System           | DESCRIPTION                        | URL                                           |
-| ---------------- | ---------------------------------- | ----------------------------------------------|
-| Chroma Db        | OSS local bare-metal or container  | https://www.trychroma.com/                    |
-| Pinecone         | OSS                                | https://www.pinecone.io/                      |
-| LanceDb          | OSS embeddable vector db           | https://lancedb.com/                          |      
-| PgVector         | Vector model addon to PostgreSQL   | https://github.com/pgvector/pgvector          |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [Chroma Db](https://www.trychroma.com) | OSS local bare-metal or container  |
+| [Pinecone](https://www.pinecone.io) | OSS |
+| [LanceDb](https://lancedb.com) | OSS embeddable vector db |
+| [PgVector](https://github.com/pgvector/pgvector) | Vector model addon to PostgreSQL |
 
 ## AI Coding Assistants
 
 _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 
-| System         | DESCRIPTION                           | URL                                     |
-| -------------- | ------------------------------------- | ----------------------------------------|
-| Tabnine        | Coding                                | https://www.tabnine.com/                |
-| Code Whisperer | by Amazon                             | https://aws.amazon.com/codewhisperer/   |
-| Co-Pilot       | by Git / Microsoft                    | https://github.com/github-copilot       |
-| Cody           | by Sourcegraph                        | https://sourcegraph.com/cody            |
-| Continue       | Open-source IDE extension             | https://www.continue.dev/               |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [Tabnine](https://www.tabnine.com) | Coding |
+| [CodeWhisperer](https://aws.amazon.com/codewhisperer) | by Amazon |
+| [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
+| [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
+| [Continue](https://www.continue.dev) | Open-source IDE extension |
 
 ## AI / LLM Agents
 
 _All entries are open-source unless indicated._
 
-| System         | DESCRIPTION                  | URL                                     |
+| SYSTEM NAME    | DESCRIPTION                  | URL                                     |
 | -------------- | ---------------------------- | ----------------------------------------|
 | OpenDevin      | Autonomous app.dev agent     | https://opendevin.github.io/OpenDevin/  |
 | CodeAct Agent  | Coding agent, uses Mistral   | https://github.com/xingyaoww/code-act   |
@@ -103,24 +106,29 @@ _All entries are open-source unless indicated._
 
 | AI                      | USECASE    | URL                                       |
 | ----------------------- | ---------- | ----------------------------------------- |
-| ChatGPT (OpenAI)        | Text       | https://chat.openai.com/                  |
-| Gemma (Google)          | Various    | https://gemini.google.com/app             |
-| Claude (Anthropic)      | Research   | https://claude.ai/chats                   |
-| Co-Pilot (Bing)         | Various    | https://copilot.microsoft.com/            |
-| Perplexity (Perplexity) | Text       | https://www.perplexity.ai/                |
-| Pi (Inflection AI)      | Research   | https://pi.ai/                            |
-| Mistral AI (Mistral)    | Various    | https://chat.mistral.ai/chat              |
-| Humata (Tilda)          | Data       | https://www.humata.ai/                    |
-| HuggingFace Chat        | Playground | https://huggingface.co/chat/              |
-| GroqAI                  | Playground | https://console.groq.com/playground       |
+| [ChatGPT (OpenAI)](https://chat.openai.com) | Text  | addurl |
+| [Gemma (Google)](https://gemini.google.com/app) | Various | addurl |
+| [Claude (Anthropic)](https://claude.ai/chats) | Research | addurl |
+| [Co-Pilot (Bing)](https://copilot.microsoft.com) | Various | addurl |
+| [Perplexity (Perplexity)](https://www.perplexity.ai) | Text | addurl |
+| [Pi (Inflection AI)](https://pi.ai) | Text research | addurl |
+| [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Various | addurl |
+| [Humata (Tilda)](https://www.humata.ai) | Data | addurl |
+| [HuggingFace Chat](https://huggingface.co/chat) | Playground | addurl |
+| [GroqAI](https://console.groq.com/playground) | Playground | addurl |
 
 ## To-do List
 
-- [ ] Add [CodeAct](https://github.com/xingyaoww/code-act)
-- [ ] Add table for AI related libraries e.g. https://pypi.org/project/semantic-text-splitter/
+- [ ] Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
 - [ ] Regroup by: Information System, and Information Technology
-- [ ] Add smith.langchain.com, promptmetheus.com, promptchainer.io, lightening ai studios, Groq 
 - [ ] Add table on local hosting backend: llama.cpp, gpt4all.cpp
+- [ ] Add [CodeAct](https://github.com/xingyaoww/code-act)
+- [ ] Add [Google Code Transformer](https://labs.google.com/code/transformer)
+- [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code)
+- [ ] Add [smith.langchain.com](https://smith.langchain.com)
+- [ ] Add [promptmetheus.com](https://promptmetheus.com])
+- [ ] Add [promptchainer.io](https://promptchainer.io)
+- [ ] Add [lightening ai studios](https://lightning.ai/)
 
 ### Completed To-do
 

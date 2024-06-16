@@ -10,24 +10,27 @@ Decide if to split page using below semantic
 
 ## Python
 
-### Server
+### Infrastructure tools
 
-| URL                     | Description                                   |
-|:----------------------- |:----------------------------------------------|
-| https://uvicorn.org     | -                                             |
-| https://gunicorn.org/   | -                                             |
+| URL                     | Description |
+|:----------------------- |:------------|
+| [Uvicorn](https://www.uvicorn.org) | ASGI server. Asynchronous, more suited for web sockets etc. |
+| [Gunicorn](https://gunicorn.org) | WSGI HTTP Server (for UNIX) |
 
 ### Libraries
 
 | URL                                              | Description                                   |
 |:------------------------------------------------ |:----------------------------------------------|
-| https://pypi.org/project/requests/               |                                               |
-| https://pypi.org/project/semantic-text-splitter/ |                                               |
+| [Requests](https://pypi.org/project/requests/) | HTTP requests |
+| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) |                                               |
 | HTTPIE      | HTTPIE                                        |
-| Ice cream   | HTTPIE                                        |
+| Ice cream   |                                         |
+| Texturise / Rich | tbc |
+| Pydantic | tbc |
 
+### Package dependency managers
 
-## JavaScript 
+## JavaScript
 
 - _SvelteKit_
 - https://github.com/sveltejs/svelte (framework/library)

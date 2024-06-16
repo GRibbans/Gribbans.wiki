@@ -1,6 +1,6 @@
 A mixed platter of only non-fiction books I like, that others recommended to me or the wider world.
 
-| **Book Title**                               | **Book Author(s)**           | **Extra**                                                        |
+| **BOOK TITLE**                               | **BOOK AUTHOR(s)**           | **COMMENT**                                                      |
 |----------------------------------------------|----------------------------- |----------------------------------------------------------------- |
 | Pro Git                                      | Scott Chacon, Ben Straub     | Available as a [free download](https://git-scm.com/book/en/v2)   |
 | The software developer's guide to Linux      | David Cohen, Christian Sturm |                                                                  |
@@ -19,6 +19,3 @@ A mixed platter of only non-fiction books I like, that others recommended to me 
 | The Shareholder Value Myth                   | Lynn Stout                   |                                                                  |
 | Code is for Humans                           | Zohar Jackson                |                                                                  |
 
-
-
-   
