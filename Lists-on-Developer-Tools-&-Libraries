@@ -12,21 +12,23 @@ Decide if to split page using below semantic
 
 ### Infrastructure tools
 
-| URL                     | Description |
-|:----------------------- |:------------|
+| URL | DESCRIPTION |
+|:--- |:------------|
 | [Uvicorn](https://www.uvicorn.org) | ASGI server. Asynchronous, more suited for web sockets etc. |
 | [Gunicorn](https://gunicorn.org) | WSGI HTTP Server (for UNIX) |
 
 ### Libraries
 
-| URL                                              | Description                                   |
-|:------------------------------------------------ |:----------------------------------------------|
+| URL | DESCRIPTION |
+|:--- |:----------- |
 | [Requests](https://pypi.org/project/requests/) | HTTP requests |
-| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) |                                               |
-| HTTPIE      | HTTPIE                                        |
-| Ice cream   |                                         |
-| Texturise / Rich | tbc |
-| Pydantic | tbc |
+| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | tbc |
+| [HTTPIE](https://httpie.io) | An open-source API testing client |
+| [Ice cream](https://github.com/gruns/icecream) | A Python library that makes debugging simpler |
+| [Textualise/Textual] | Lean application (terminal and web) framework to build UI from a simple Python API |
+| [Textualise/Rich](https://github.com/Textualize/rich) | Python library for rich text and beautiful formatting in the terminal |
+| [Pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints |
+| [Trio](https://github.com/python-trio/trio) | Python library for async concurrency and I/O |
 
 ### Package dependency managers
 
@@ -42,7 +44,7 @@ Decide if to split page using below semantic
 Taipy - Web Application Development
 https://github.com/agmmnn/tauri-ui - Desktop Application Development 
 
-| URL                                        | Description                                   |
-|:------------------------------------------ |:----------------------------------------------|
-| https://github.com/huntabyte/shadcn-svelte | -                                             |
-| -                                          | -                                             |
+| URL                                        | DESCRIPTION |
+|:------------------------------------------ |:----------- |
+| https://github.com/huntabyte/shadcn-svelte | - |
+| -                                          | - |
