@@ -14,6 +14,8 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI |
 | [Open WebUI](https://github.com/open-webui/open-webui) | Web UI |
 | [LibreChatAI](https://librechat.ai) | Desktop, Web UI |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
+| [Verba](https://github.com/weaviate/Verba) * | The Golden RAGtriever, enables RAG capabilities to local LLM chat |
 
 ### 3rd Party LLM Hosting
 
@@ -39,28 +41,37 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Tabnine](https://www.tabnine.com) | Coding |
-| [CodeWhisperer](https://aws.amazon.com/codewhisperer) | by Amazon |
+| [~~CodeWhisperer~~](https://aws.amazon.com/codewhisperer) | by Amazon |
+| [Amazon Q Developer](https://aws.amazon.com/q/developer) | - |
 | [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
 | [Continue](https://www.continue.dev) | Open-source IDE extension |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 
-### LLM System Development Tools
+### A.I. and LLM System Development Tools
+
+#### Locally Hosted
 
 _Unless indicated, entries are open source, free and locally hosted._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
-| [ChainForge](https://chainforge.ai/ ) * | LLM prompt engineering |
-| [Verba](https://github.com/weaviate/Verba) * | The Golden RAGtriever. Local LLM RAG chat |
+| [ChainForge](https://chainforge.ai) * | LLM prompt engineering |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM app. builder |
-| [Smith.LangChain](https://smith.langchain.com) | Build LLM powered applications |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
+
+#### 3rd Party Hosted
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [Smith.LangChain](https://smith.langchain.com) | Build LLM powered applications |
+| [Amazon Q](https://aws.amazon.com/q) | Generative AI-powered assistant for work |
+| [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
+| [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
 
 ## A.I. Infrastructure
 
@@ -73,23 +84,24 @@ _Used when locally hosting AI LLMs._
 | AI MODEL NAME | PARAMETER | SIZE | DESCRIPTION |
 | ------------- | --------- | ---- | ----------- |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
-| [Codegemma instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
+| [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
 | [CodeQwen 2.0](https://ollama.com/library/codeqwen) | 7B | 4.4GB | Code (best at JS) |
-| [Deepseek-coder](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8 GB | - |
-| [Llama3 instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
+| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) | 16B | 8.9GB | - |
+| [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
+| [Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
 | [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
-| [Phi 3 small](https://ollama.com/library/phi3) | 3.8B | 2.3GB * | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB * | Microsofts small, 3.8B param (equiv. GPT 3.5) |
 | ------------- | --------- | ---- | ----------- |
 | [~~Openhermes v2.5~~](https://ollama.com/library/openhermes) | - | - | - |
 | [~~Wizard LM2~~](https://ollama.com/library/wizardlm2) | - | - | - |
-| [~~Yi v1.5~~ ](https://ollama.com/library/yi) | - | - | - |
+| [~~Yi v1.5~~](https://ollama.com/library/yi) | - | - | - |
 | ------------- | --------- | ---- | ----------- |
 | [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
 | [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669 MB | Embedding (RAG) model |
 | [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274 MB | Embedding (RAG) model |
-| [~~text-embedding-ada-002~~]() | - | - | OpenAIs now dethroned 2,046 token state-of-the-art (SotA) embedding model |
-| [text-embedding-3-small](https://openai.com/index/new-embedding-models-and-api-updates/) | - | - | OpenAIs new 8,191 token embedding model |
-| [text-embedding-3-large](https://openai.com/index/new-embedding-models-and-api-updates/) | - | - | OpenAIs 8,191 token embedding model |
+| [~~text-embedding-ada-002~~](http://) | - | - | OpenAIs dethroned 2,046 token state-of-the-art (SotA) embedding model |
+| [text-embedding-3-small](https://openai.com/index/new-embedding-models-and-api-updates) | - | - | OpenAIs new 8,191 token embedding model |
+| [text-embedding-3-large](https://openai.com/index/new-embedding-models-and-api-updates) | - | - | OpenAIs 8,191 token embedding model |
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
@@ -118,7 +130,7 @@ _Vector databases are required for Retrieval-AuGmentation (RAG), this methodolog
 ## To-do List
 
 - [ ] Rearchitect the page - new structure and groupings
-- [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
+- [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
 - [ ] Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?
@@ -126,7 +138,7 @@ _Vector databases are required for Retrieval-AuGmentation (RAG), this methodolog
 - [ ] Add [Smith.Langchain.com](https://smith.langchain.com) - ?
 - [ ] Add [Promptmetheus.com](https://promptmetheus.com) - ?
 - [ ] Add [Promptchainer.io](https://promptchainer.io) - ?
-- [ ] Add [Lightning AI Studio](https://lightning.ai/) - ?
+- [ ] Add [Lightning AI Studio](https://lightning.ai) - ?
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
