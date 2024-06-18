@@ -1,16 +1,8 @@
-![image](images\gith-wiki-header-img4.jpg)
+[[/images/gith-wiki-header-img4.jpg|Generative AI Page header of glitched geometric lines]]
 
 Wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
 
 '*' = current favourites
-
-
-
-
-
-
-
-
 
 ## A.I. End-User Systems
 
