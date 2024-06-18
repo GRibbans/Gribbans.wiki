@@ -1,4 +1,6 @@
-Useful links for artificial intelligence services, text, code and research / analysis.
+![image](images\gith-wiki-header-img4.jpg)
+
+Wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
 
 '*' = current favourites
 
@@ -36,7 +38,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
 | OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
 
-## A.I. and Embedding Models
+## Self-hosted A.I. and Embedding Models
 
 _Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
 
@@ -87,6 +89,7 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
 | [Continue](https://www.continue.dev) | Open-source IDE extension |
+| [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 
 ## AI / LLM Agents
 
