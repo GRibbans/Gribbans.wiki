@@ -1,4 +1,4 @@
-[[/images/gith-wiki-header-img4.jpg|Generative AI Page header of glitched geometric lines]]
+[[/images/ghwiki-header-img4.jpg|Generative AI Page header of glitched geometric lines]]
 
 Wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
 
@@ -8,12 +8,12 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 
 ### LLM Interaction
 
-| AI               | USECASE                    | URL                                           |
-| -----------------| -------------------------  | ----------------------------------------------|
-| Msty *           | Desktop UI                 | https://msty.app/                             |
-| PromptMixer *    | Desktop UI                 | https://www.promptmixer.dev/                  |
-| Open WebUI       | Web UI                     | https://github.com/open-webui/open-webui      | 
-| LibreChatAI      | Desktop, Web UI            | https://librechat.ai/                         |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [Msty](https://msty.app) * | Desktop UI |
+| [PromptMixer](https://www.promptmixer.dev) * | Desktop UI |
+| [Open WebUI](https://github.com/open-webui/open-webui) | Web UI |
+| [LibreChatAI](https://librechat.ai) | Desktop, Web UI |
 
 ### 3rd Party LLM Hosting
 
@@ -49,8 +49,8 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 
 _Unless indicated, entries are open source, free and locally hosted._
 
-| AI               | USECASE                                      |
-| -----------------| -------------------------------------------  |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
 | [ChainForge](https://chainforge.ai/ ) * | LLM prompt engineering |
 | [Verba](https://github.com/weaviate/Verba) * | The Golden RAGtriever. Local LLM RAG chat |
@@ -95,8 +95,8 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 ### Local LLM Hosting
 
-| AI | USECASE |
-| ---| ------- |
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
 | [Ollama](https://ollama.com) * | OSS backend |
 | [LM Studio](https://lmstudio.ai) * | OSS backend |
 | [Oobabooga](https://github.com/oobabooga/text-generation-webui) | OSS backend |
@@ -115,7 +115,7 @@ _Vector databases are required for Retrieval-AuGmentation (RAG), this methodolog
 | [LanceDb](https://lancedb.com) | OSS embeddable vector db |
 | [PgVector](https://github.com/pgvector/pgvector) | Vector model addon to PostgreSQL |
 
-### To-do List
+## To-do List
 
 - [ ] Rearchitect the page - new structure and groupings
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
@@ -131,7 +131,7 @@ _Vector databases are required for Retrieval-AuGmentation (RAG), this methodolog
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
 
-#### Completed To-do
+### Completed To-do
 
 - [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
