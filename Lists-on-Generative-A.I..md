@@ -4,7 +4,17 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 
 '*' = current favourites
 
-## UI for LLM Interaction
+
+
+
+
+
+
+
+
+## A.I. End-User Systems
+
+### AI Interaction
 
 | AI               | USECASE                    | URL                                           |
 | -----------------| -------------------------  | ----------------------------------------------|
@@ -13,32 +23,56 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 | Open WebUI       | Web UI                     | https://github.com/open-webui/open-webui      | 
 | LibreChatAI      | Desktop, Web UI            | https://librechat.ai/                         |
 
-## LLM Application Development
+### 3rd Party/Remote LLM Tools and Applications
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [ChatGPT (OpenAI)](https://chat.openai.com) | THe famous one |
+| [Gemma (Google)](https://gemini.google.com/app) | v1.5 models now analyse/create images. |
+| [Claude (Anthropic)](https://claude.ai/chats) | One of the best models for natural and original text. |
+| [Co-Pilot (Bing)](https://copilot.microsoft.com) | Integration with MS tooling |
+| [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
+| [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
+| [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |
+| [Humata (Tilda)](https://www.humata.ai) | Model focused on the person, natural and realistic text. |
+| [HuggingFace Chat](https://huggingface.co/chat) | Playground allowing access to a wide range of hosted models. |
+| [GroqAI](https://console.groq.com/playground) | Playground allowing access to a wide range of hosted models. |
+
+## A.I. Application Development
+
+### Coding Assistants
+
+_Standalone or as extensions within IDE (e.g. for code autocompletion)._
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [Tabnine](https://www.tabnine.com) | Coding |
+| [CodeWhisperer](https://aws.amazon.com/codewhisperer) | by Amazon |
+| [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
+| [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
+| [Continue](https://www.continue.dev) | Open-source IDE extension |
+| [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
+
+### System Development Tools
 
 _Unless indicated, entries are open source, free and locally hosted._
 
-| AI               | USECASE                                      | URL                                           |
-| -----------------| -------------------------------------------  | ----------------------------------------------|
-| AnythingLLM *    | Adds RAG capability to AI                    | https://github.com/Mintplex-Labs/anything-llm |
-| ChainForge *     | LLM prompt engineering                       | https://chainforge.ai/                        |
-| Verba *          | The Golden RAGtriever. Local LLM RAG chat    | https://github.com/weaviate/Verba             |
-| Vector Admin *   | Manage datasets within LLM RAG db instances  | https://github.com/Mintplex-Labs/vector-admin |
-| Flowise          | Low code LLM app. builder                    | https://github.com/FlowiseAI/Flowise          |
-| Smith.LangChain  | Build LLM powered applications               | https://smith.langchain.com/                  |
-| Tasking AI       | LLM application development                  | https://www.tasking.ai/                       |
+| AI               | USECASE                                      |
+| -----------------| -------------------------------------------  |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
+| [ChainForge](https://chainforge.ai/ ) * | LLM prompt engineering |
+| [Verba](https://github.com/weaviate/Verba) * | The Golden RAGtriever. Local LLM RAG chat |
+| [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
+| [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM app. builder |
+| [Smith.LangChain](https://smith.langchain.com) | Build LLM powered applications |
+| [Tasking AI](https://www.tasking.ai) | LLM application development |
+| [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
+| [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
+| [CrewAI](https://www.crewai.com) | Multi-agent automation |
 
-## A.I. Platforms (Local Host)
+## A.I. Infrastructure
 
-| AI             | USECASE                                      | URL                                                |
-| ---------------| -------------------------------------------- | -------------------------------------------------- |
-| Ollama *       | OSS backend                                  | https://ollama.com/                                |
-| LM Studio *    | OSS backend                                  | https://lmstudio.ai/                               |
-| Oobabooga      | OSS backend                                  | https://github.com/oobabooga/text-generation-webui |
-| LocalAI        | OSS backend                                  | https://localai.io                                 |
-| NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
-| OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
-
-## Self-hosted A.I. and Embedding Models
+### LLM Models (A.I. & Embedding)
 
 _Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
 
@@ -67,9 +101,20 @@ _Used when locally hosting AI LLMs._
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
-## Vector Databases
+### Local LLM Hosting Tools
 
-_Used in the RAG methodology, stores data created by embedding models processing documents / files._
+| AI             | USECASE                                      | URL                                                |
+| ---------------| -------------------------------------------- | -------------------------------------------------- |
+| Ollama *       | OSS backend                                  | https://ollama.com/                                |
+| LM Studio *    | OSS backend                                  | https://lmstudio.ai/                               |
+| Oobabooga      | OSS backend                                  | https://github.com/oobabooga/text-generation-webui |
+| LocalAI        | OSS backend                                  | https://localai.io                                 |
+| NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
+| OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
+
+### Vector Databases (for RAG)
+
+_Vector databases are required for Retrieval-AuGmentation (RAG), this methodology uses embedding models to processing documents/files, with the resulting file stored in Vector databases._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -78,45 +123,7 @@ _Used in the RAG methodology, stores data created by embedding models processing
 | [LanceDb](https://lancedb.com) | OSS embeddable vector db |
 | [PgVector](https://github.com/pgvector/pgvector) | Vector model addon to PostgreSQL |
 
-## AI Coding Assistants
-
-_Standalone or as extensions within IDE (e.g. for code autocompletion)._
-
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-| [Tabnine](https://www.tabnine.com) | Coding |
-| [CodeWhisperer](https://aws.amazon.com/codewhisperer) | by Amazon |
-| [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
-| [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
-| [Continue](https://www.continue.dev) | Open-source IDE extension |
-| [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
-
-## AI / LLM Agents
-
-_All entries are open-source unless indicated._
-
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-| [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
-| [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
-| [CrewAI](https://www.crewai.com) | Multi-agent automation |
-
-## A.I. Platforms (Remote Access)
-
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-| [ChatGPT (OpenAI)](https://chat.openai.com) | THe famous one |
-| [Gemma (Google)](https://gemini.google.com/app) | Latest model offers image understanding and creation. |
-| [Claude (Anthropic)](https://claude.ai/chats) | One of the best models for natural and original text. |
-| [Co-Pilot (Bing)](https://copilot.microsoft.com) | Integration with MS tooling |
-| [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
-| [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
-| [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |
-| [Humata (Tilda)](https://www.humata.ai) | Model focused on the person, natural and realistic text. |
-| [HuggingFace Chat](https://huggingface.co/chat) | Playground allowing access to a wide range of hosted models. |
-| [GroqAI](https://console.groq.com/playground) | Playground allowing access to a wide range of hosted models. |
-
-## To-do List
+### To-do List
 
 - [ ] Rearchitect the page - new structure and groupings
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter/)
@@ -132,7 +139,7 @@ _All entries are open-source unless indicated._
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
 
-### Completed To-do
+#### Completed To-do
 
 - [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
