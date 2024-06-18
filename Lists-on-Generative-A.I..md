@@ -6,7 +6,7 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 
 ## A.I. End-User Systems
 
-### AI Interaction
+### LLM Interaction
 
 | AI               | USECASE                    | URL                                           |
 | -----------------| -------------------------  | ----------------------------------------------|
@@ -15,7 +15,7 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 | Open WebUI       | Web UI                     | https://github.com/open-webui/open-webui      | 
 | LibreChatAI      | Desktop, Web UI            | https://librechat.ai/                         |
 
-### 3rd Party/Remote LLM Tools and Applications
+### 3rd Party LLM Hosting
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -45,7 +45,7 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | [Continue](https://www.continue.dev) | Open-source IDE extension |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 
-### System Development Tools
+### LLM System Development Tools
 
 _Unless indicated, entries are open source, free and locally hosted._
 
@@ -64,7 +64,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 
 ## A.I. Infrastructure
 
-### LLM Models (A.I. & Embedding)
+### Models for LLM Systems & RAG Databases
 
 _Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
 
@@ -93,7 +93,7 @@ _Used when locally hosting AI LLMs._
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
-### Local LLM Hosting Tools
+### Local LLM Hosting
 
 | AI | USECASE |
 | ---| ------- |
