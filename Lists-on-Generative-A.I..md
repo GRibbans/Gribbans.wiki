@@ -95,14 +95,14 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 ### Local LLM Hosting Tools
 
-| AI             | USECASE                                      | URL                                                |
-| ---------------| -------------------------------------------- | -------------------------------------------------- |
-| Ollama *       | OSS backend                                  | https://ollama.com/                                |
-| LM Studio *    | OSS backend                                  | https://lmstudio.ai/                               |
-| Oobabooga      | OSS backend                                  | https://github.com/oobabooga/text-generation-webui |
-| LocalAI        | OSS backend                                  | https://localai.io                                 |
-| NVIDIA ChatRTX | LLM on a GFX card                            | https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx/    |
-| OpenLLM        | Run OSS LLM, OpenAI-compatible API endpoints | https://github.com/bentoml/OpenLLM                 |
+| AI | USECASE |
+| ---| ------- |
+| [Ollama](https://ollama.com) * | OSS backend |
+| [LM Studio](https://lmstudio.ai) * | OSS backend |
+| [Oobabooga](https://github.com/oobabooga/text-generation-webui) | OSS backend |
+| [LocalAI](https://localai.io) | OSS backend |
+| [NVIDIA ChatRTX](https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx) | LLM on a GFX card |
+| [OpenLLM](https://github.com/bentoml/OpenLLM) | Run OSS LLM, OpenAI-compatible API endpoints |
 
 ### Vector Databases (for RAG)
 
