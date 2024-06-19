@@ -4,7 +4,7 @@
 
  `Buckminster Fuller (1895-1983)`
 
-Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera. 
+Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
 ## My Tech-stack
 
@@ -36,8 +36,8 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
             <td colspan="2"><i>AI Infra</i>: <a href="https://ollama.com">Ollama</a>, <a href="https://useanything.com">AnythingLLM</a> (for RAG), <a href="https://litellm.ai">LiteLLM</a>, <a href="https://msty.app">Msty</a>, <a href="https://promptmixer.dev">Promptmixer</a>, <a href="https://github.com/continuedev/continue">Continue</a> (VSCode with local AI)</td>
         </tr>
      <tr>
-     <td colspan="2"><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://wizardlm.github.io/WizardLM2/">WizardLM-2</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a>, 
-<a href="https://ollama.com/library/codegemma:instruct">codegemma:instruct</a>, <a href="https://ollama.com/library/openhermes:v2.5"> openhermes:v2.5</a>, <a href="https://ollama.com/library/yi:v1.5">Yi v1.5</a></td>
+     <td colspan="2"><i>AI Models</i>: <a href="https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/">Phi-3 small</a>, <a href="https://llama.meta.com/llama3/">llama3 7B</a>, <a href="https://wizardlm.github.io/WizardLM2/">WizardLM-2</a>, <a href="https://mistral.ai/news/announcing-mistral-7b/">Mistral 7B</a>, <a href="https://deepseekcoder.github.io/">Deepseek-Coder 6.7B</a>,
+    <a href="https://ollama.com/library/codegemma:instruct">codegemma:instruct</a>, <a href="https://ollama.com/library/openhermes:v2.5"> openhermes:v2.5</a>, <a href="https://ollama.com/library/yi:v1.5">Yi v1.5</a></td>
     </tr>
     <tr>
       <td><b>O/S</b></td>
@@ -45,7 +45,7 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
       <td><i>VM</i>: Alpine, Photon, <a href="https://fedoraproject.org/coreos/">Fedora CoreOS</a>, <a href="https://www.microsoft.com/en-us/evalcenter/download-windows-10-enterprise">Win10 Pro LTSC</a></td>
     </tr>
   </tbody>
-</table> 
+</table>
 
 ## Wiki Tasks To-do
 
@@ -53,18 +53,14 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
     <thead></thead>
     <tbody>
         <tr>
-            <td rowspan="6">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
+            <td rowspan="5">[[https://i.imgur.com/rx7M9Qo.jpg|Alt Text]]</td>
             <td>- ☐ - Create AI pages covering architecture and prompt design/engineering.</td>
         </tr>
         <tr>
             <td>- ☐ - Create list of useful practices for codepen.io; focus on CSS.</td>
-            </td>
         </tr>
         <tr>
-            <td>- ☐ - Remove Anki repo; instead keep using Obsidian flashcards.</td>
-        </tr>
-        <tr>
-            <td>- ☐ - Looking into creating a dedicated page for list of AI technology.</td>
+            <td>- ☐ - Page dedicated to Testing, perhaps another for Security testing?</td>
         </tr>
         <tr>
             <td>- ☐ - Reorganise the 'Starred' list @ https://github.com/GRibbans?tab=stars.</td>
@@ -92,6 +88,12 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
         </tr>
         <tr>
             <td>- ✅ - <s>Streamline wiki, consolidate / remove unnecessary wiki pages.</s></td>
+        </tr>
+        <tr>
+            <td>- ✅ - <s>Remove Anki repo; instead keep using Obsidian flashcards.</s></td>
+        </tr>
+        <tr>
+            <td>- ✅ - <s>Looking into creating a dedicated page for list of AI technology.</s></td>
         </tr>
     </tbody>
 </table>

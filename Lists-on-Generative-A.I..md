@@ -83,25 +83,21 @@ _Used when locally hosting AI LLMs._
 
 | AI MODEL NAME | PARAMETER | SIZE | DESCRIPTION |
 | ------------- | --------- | ---- | ----------- |
+| [Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
+| [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
+| [Openhermes v2.5](https://ollama.com/library/openhermes) | - | - | - |
+| [Wizard LM2](https://ollama.com/library/wizardlm2) | - | - | - |
+| [Yi v1.5](https://ollama.com/library/yi) | - | - | - |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
 | [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
 | [CodeQwen 2.0](https://ollama.com/library/codeqwen) | 7B | 4.4GB | Code (best at JS) |
 | [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) | 16B | 8.9GB | - |
 | [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
-| [Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
-| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
-| [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB * | Microsofts small, 3.8B param (equiv. GPT 3.5) |
-| ------------- | --------- | ---- | ----------- |
-| [~~Openhermes v2.5~~](https://ollama.com/library/openhermes) | - | - | - |
-| [~~Wizard LM2~~](https://ollama.com/library/wizardlm2) | - | - | - |
-| [~~Yi v1.5~~](https://ollama.com/library/yi) | - | - | - |
 | ------------- | --------- | ---- | ----------- |
 | [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
 | [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669 MB | Embedding (RAG) model |
 | [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274 MB | Embedding (RAG) model |
-| [~~text-embedding-ada-002~~](http://) | - | - | OpenAIs dethroned 2,046 token state-of-the-art (SotA) embedding model |
-| [text-embedding-3-small](https://openai.com/index/new-embedding-models-and-api-updates) | - | - | OpenAIs new 8,191 token embedding model |
-| [text-embedding-3-large](https://openai.com/index/new-embedding-models-and-api-updates) | - | - | OpenAIs 8,191 token embedding model |
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
@@ -115,6 +111,8 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [LocalAI](https://localai.io) | OSS backend |
 | [NVIDIA ChatRTX](https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx) | LLM on a GFX card |
 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run OSS LLM, OpenAI-compatible API endpoints |
+| [llama.cpp](https://github.com/ggerganov/llama.cpp) | For models coming from Meta, and its fine-tuned derivatives.  |
+| [gpt4all.cpp](https://github.com/zanussbaum/gpt4all.cpp) | Run "Assistant-Tuned Chat-Style LLM". I have not used. |
 
 ### Vector Databases (for RAG)
 
@@ -129,7 +127,7 @@ _Vector databases are required for Retrieval-AuGmentation (RAG), this methodolog
 
 ## To-do List
 
-- [ ] Rearchitect the page - new structure and groupings
+- [x] Rearchitect the page - new structure and groupings
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
