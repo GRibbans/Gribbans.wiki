@@ -1,8 +1,11 @@
 [[/images/ghwiki-header-img4.jpg|Generative AI Page header of glitched geometric lines]]
 
-Wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
+This wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
 
-'*' = current favourites
+```
+'*' = marks those I use and would recommend taking a look at.
+(OSS) = Open-source software (and free)
+```
 
 ## A.I. End-User Systems
 
@@ -10,19 +13,17 @@ Wiki page for useful links on Generative A.I. technology, systems, tools, and re
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
 | [Msty](https://msty.app) * | Desktop UI |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI |
-| [Open WebUI](https://github.com/open-webui/open-webui) | Web UI |
-| [LibreChatAI](https://librechat.ai) | Desktop, Web UI |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
-| [Verba](https://github.com/weaviate/Verba) * | The Golden RAGtriever, enables RAG capabilities to local LLM chat |
+| [Verba](https://github.com/weaviate/Verba) | The Golden RAGtriever, enables RAG capabilities to local LLM chat |
 
 ### 3rd Party LLM Hosting
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [ChatGPT (OpenAI)](https://chat.openai.com) | THe famous one |
-| [Gemma (Google)](https://gemini.google.com/app) | v1.5 models now analyse/create images. |
+| [ChatGPT (OpenAI)](https://chat.openai.com) | The famous one |
+| [Gemma (Google)](https://gemini.google.com/app) | NEW v1.5 models, ability to analyse / create images. |
 | [Claude (Anthropic)](https://claude.ai/chats) | One of the best models for natural and original text. |
 | [Co-Pilot (Bing)](https://copilot.microsoft.com) | Integration with MS tooling |
 | [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
@@ -40,13 +41,16 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Tabnine](https://www.tabnine.com) | Coding |
-| [~~CodeWhisperer~~](https://aws.amazon.com/codewhisperer) | by Amazon |
-| [Amazon Q Developer](https://aws.amazon.com/q/developer) | - |
+| [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a repo map to improve AI results |
+| [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
+| [CodiumAI](https://www.codium.ai) | ? |
 | [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
 | [Continue](https://www.continue.dev) | Open-source IDE extension |
+| [Cursor IDE](https://www.cursor.com) | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
+| [Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
+| [Tabnine](https://www.tabnine.com) | Independent company, one of the first |
 
 ### A.I. and LLM System Development Tools
 
@@ -56,13 +60,19 @@ _Unless indicated, entries are open source, free and locally hosted._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [ChainForge](https://chainforge.ai) * | LLM prompt engineering |
-| [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
-| [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM app. builder |
-| [Tasking AI](https://www.tasking.ai) | LLM application development |
-| [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
+| [Agenta](https://agenta.ai) | LLM development platform, docker hostable |
+| [ChainForge](https://chainforge.ai) * | OSS LLM prompt engineering tool |
 | [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
+| [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS)|
+| [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
+| [Tasking AI](https://www.tasking.ai) | LLM application development |
+| [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
+
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 #### 3rd Party Hosted
 
@@ -72,8 +82,24 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [Amazon Q](https://aws.amazon.com/q) | Generative AI-powered assistant for work |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
 | [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
+| [Klu](https://klu.ai) | Collaborative prompt engineering |
+| [LLMOPS](https://www.comet.com/site/products/llmops) | Evaluate LLM output |
+| [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
+| [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 
 ## A.I. Infrastructure
+
+### Programming Tools, Frameworks, and Libraries
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+| [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
+| [LLMX](https://github.com/victordibia/llmx) | Python package giving a unified interface to LLM providers |
+| [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
 
 ### Models for LLM Systems & RAG Databases
 
@@ -87,6 +113,7 @@ _Used when locally hosting AI LLMs._
 | [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
 | [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
 | [Openhermes v2.5](https://ollama.com/library/openhermes) | - | - | - |
+| [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) | - | - | - |
 | [Wizard LM2](https://ollama.com/library/wizardlm2) | - | - | - |
 | [Yi v1.5](https://ollama.com/library/yi) | - | - | - |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
