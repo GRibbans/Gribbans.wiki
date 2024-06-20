@@ -5,6 +5,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 ```
 '*' = marks those I use and would recommend taking a look at.
 (OSS) = Open-source software (and free)
+~~(F) = Free~~
 ```
 
 ## A.I. End-User Systems
@@ -69,16 +70,12 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
 
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-
 #### 3rd Party Hosted
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Smith.LangChain](https://smith.langchain.com) | Build LLM powered applications |
+| [LangChain](https://www.langchain.com)| A framework to easily construct LLM‑powered apps. |
+| [LangSmith](https://smith.langchain.com) | Build LLM powered applications |
 | [Amazon Q](https://aws.amazon.com/q) | Generative AI-powered assistant for work |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
 | [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
@@ -86,10 +83,6 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [LLMOPS](https://www.comet.com/site/products/llmops) | Evaluate LLM output |
 | [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
 | [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
 
 ## A.I. Infrastructure
 
@@ -167,6 +160,9 @@ _Vector databases are required for Retrieval-AuGmentation (RAG), this methodolog
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
+- [ ] Investigate [Julius AI](https://julius.ai) and [Dosu AI](https://dosu.dev)
+- [ ] Add TLBrowse TLDRaw
+- [ ] Add n8n as it now added AI Agent capability
 
 ### Completed To-do
 

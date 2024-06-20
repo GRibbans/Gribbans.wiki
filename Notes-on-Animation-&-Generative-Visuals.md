@@ -4,19 +4,25 @@ ddd
 
 ## 2D and 3D Engines
 
-[Processing.org]() - 
-[P5.js]() - 
-[Three.js]() - 
-
-### Online Tools
+### Web Hosted Platforms
 
 [Improviz](https://improviz.rumblesan.com/)
 [Hydra at ojack](https://hydra.ojack.xyz/)
 
-## Web Animations
+### Offline Tools
+
+[Processing.org](https://processing.org) Library and IDE for electronic arts and visual design
+[WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) A music visualization plugin for Winamp
+
+### Web Self-hosted Tools
+
+[P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
+[Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
+
+## Web Animation Libraries
 
 [Bounce](http://bouncejs.com) - CSS3 web animations
-[Theatre](https://www.theatrejs.com) - Javascript animation library, interacts with THREE.js.
+[Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
 [Create.JS]() - A suite of modular Javascript libraries and tools
     [Easel.JS](https://createjs.com/easeljs) - JavaScript library simplifying use of HTML5 Canvas elements.
     [Tween.JS](http://createjs.com/tweenjs) -JavaScript library for tweening and animating HTML5 and JavaScript properties
@@ -40,6 +46,11 @@ ddd
 
 <!-- | Texturise | tbc | -->
 
-## Datamoshing
+## To Be Categorised
+
+### Datamoshing Tutorials
 
 [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
+
+### Shaders
+
