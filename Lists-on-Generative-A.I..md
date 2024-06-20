@@ -14,7 +14,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to AI |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to LLM making Retrieval-augmented language models (RALMs) |
 | [Msty](https://msty.app) * | Desktop UI |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI |
 | [Verba](https://github.com/weaviate/Verba) | The Golden RAGtriever, enables RAG capabilities to local LLM chat |
@@ -75,7 +75,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [LangChain](https://www.langchain.com)| A framework to easily construct LLM‑powered apps. |
-| [LangSmith](https://smith.langchain.com) | Build LLM powered applications |
+| [LangSmith](https://www.langchain.com/langsmith) | Build LLM powered applications |
 | [Amazon Q](https://aws.amazon.com/q) | Generative AI-powered assistant for work |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
 | [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
@@ -136,7 +136,9 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 ### Vector Databases (for RAG)
 
-_Vector databases are required for Retrieval-AuGmentation (RAG), this methodology uses embedding models to processing documents/files, with the resulting file stored in Vector databases._
+_Vector databases are required for Retrieval-Augmentation-Generation (RAG), this methodology uses embedding models to processing documents/files, with the resulting file stored in Vector databases._
+
+_LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
