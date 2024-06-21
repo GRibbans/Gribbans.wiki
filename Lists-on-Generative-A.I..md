@@ -46,7 +46,8 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | ----------- | ----------- |
 | [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a repo map to improve AI results |
 | [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
-| [CodiumAI](https://www.codium.ai) | ? |
+| [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme |
+| [Codeium](https://codeium.com) | Spidermen 👆 pointing meme |
 | [Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
 | [Continue](https://www.continue.dev) | Open-source IDE extension |
@@ -158,7 +159,7 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
-- [x] Rearchitect the page - new structure and groupings
+
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
@@ -172,21 +173,21 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
 - [ ] Investigate [Julius AI](https://julius.ai) and [Dosu AI](https://dosu.dev)
-- [ ] Add TLBrowse TLDRaw
+- [ ] Add [TLDRaw](https://makereal.tldraw.com) - Converts drawings / images to HTML
 - [ ] Add [LangFlow](https://www.langflow.org) - LangChain GUI, designed with react-flow for prototyping AI flows
 - [ ] Add [LangFuse](https://github.com/langfuse) - LLM engineering platform, Docker-ready (OSS)
 - [ ] Add [LangGraph](https://langchain-ai.github.io/langgraph) - Build language agents as graphs
 - [ ] Add [Plandex](https://github.com/plandex-ai/plandex) - Terminal-based AI programming engine (OSS)
-- [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder) 
-- [ ] [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
+- [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder) -
+- [ ] Add [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 - [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
 - [ ] Add [Firecrawl](https://github.com/mendableai/firecrawl) - Convert any website into LLM-ready markdown or structured data
 - [ ] Add [Draw-a-UI](https://www.draw-a-ui.com) - convert image to code
-- Agentic, Autogen, 
-
+- [ ] Add [Agentic] - [Autogen] -
 
 ### Completed To-do
 
+- [x] Rearchitect the page - new structure and groupings
 - [X] Add n8n as it now added AI Agent capability
 - [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
