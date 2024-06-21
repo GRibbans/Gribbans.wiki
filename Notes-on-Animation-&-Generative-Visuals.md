@@ -1,4 +1,4 @@
-# Electronic Art and Digital Visualisation
+_Electronic Art and Digital Visualisation_
 
 Resources for 2D/3D Animation, Computer Visuals, and Generative Art.
 
@@ -41,7 +41,7 @@ Covering JavaScript and CSS3 tools.
 - [Easing.JS](http://robertpenner.com/easing) - Easing function to affect motion
 - [Raphael.JS](http://raphaeljs.com) - JavaScript library to simplify using vector graphics on the web
 
-### Audio Visualisation
+## Audio Visualisation
 
 - [Gibber.JS](https://gibber.cc) - An audiovisual live coding environment for the browser
 - [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) 
