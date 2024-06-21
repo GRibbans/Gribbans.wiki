@@ -1,0 +1,1 @@
+Notes on how to prepare knowledgebase for use with AI
