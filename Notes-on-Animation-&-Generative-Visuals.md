@@ -67,8 +67,3 @@ A collection of useful or interesting learning resources.
 ### Glitching, Datamoshing and other Distressing Techniques
 
 [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
-
-## To Be Categorised
-
-
-

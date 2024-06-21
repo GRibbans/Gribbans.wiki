@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img2.jpg|Generative AI Page header of glitched geometric lines]]
+
 Lists of software worth investigating for use in future projects.
 
 _Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_

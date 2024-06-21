@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img5.jpg|Generative AI Page header of glitched geometric lines]]
+
 ## Python
 
 - FastAPI tbc

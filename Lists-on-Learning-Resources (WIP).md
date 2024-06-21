@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img1.jpg|Generative AI Page header of glitched geometric lines]]
+
 ## List of Providers
 
 - [Scrimba](https://scrimba.com) - 
