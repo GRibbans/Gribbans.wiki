@@ -69,6 +69,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
+| [n8n](https://n8n.io) | OSS AI-enabled workflow automation platform (F) |
 
 #### 3rd Party Hosted
 
@@ -83,6 +84,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [LLMOPS](https://www.comet.com/site/products/llmops) | Evaluate LLM output |
 | [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
 | [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
+| [VectorShift](https://vectorshift.ai) | No-Low Code to build AI focused apps and workflows |
 
 ## A.I. Infrastructure
 
