@@ -174,6 +174,7 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [Plandex](https://github.com/plandex-ai/plandex) - Terminal-based AI programming engine (OSS)
 - [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder), [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 - [ ] Add Reflex, Taipy, Dragonflydb.io, Skyvern
+- [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
 - [ ] Python library [OpenPrompt](https://github.com/thunlp/OpenPrompt)
 
 ### Completed To-do
