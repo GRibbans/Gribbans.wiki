@@ -14,10 +14,10 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG capability to LLM making Retrieval-augmented language models (RALMs) |
-| [Msty](https://msty.app) * | Desktop UI |
-| [PromptMixer](https://www.promptmixer.dev) * | Desktop UI |
-| [Verba](https://github.com/weaviate/Verba) | The Golden RAGtriever, enables RAG capabilities to local LLM chat |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG making LLMs into Retrieval-augmented language models (RALMs) |
+| [Msty](https://msty.app) * | Focused and high quality LLM chat |
+| [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
+| [Verba](https://github.com/weaviate/Verba) | Enables RAG capabilities to local LLM chat |
 
 ### 3rd Party LLM Hosting
 
