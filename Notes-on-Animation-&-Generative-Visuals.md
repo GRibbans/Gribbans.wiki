@@ -1,4 +1,4 @@
-# Electronic Art 
+# Electronic Art and Digital Visualisation
 
 Resources for 2D/3D Animation, Computer Visuals, and Generative Art.
 
