@@ -33,21 +33,25 @@ Decide if to split page using below semantic
 | [Pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints |
 | [Trio](https://github.com/python-trio/trio) | Python library for async concurrency and I/O |
 
+### Frameworks
+
+| [Mesop](https://github.com/google/mesop) | Create a Python web app including UI. Powered by Flask |
+
 ### Package dependency managers
 
 ## JavaScript
 
-- _SvelteKit_
-- https://github.com/sveltejs/svelte (framework/library)
-- https://github.com/sveltejs/kit (framework)
-- Animation library, the G3 one
+- [Svelte](https://github.com/sveltejs/svelte) (framework/library)
+- [SvelteKit](https://github.com/sveltejs/kit) (framework)
 
 ### Libraries
-
-Taipy - Web Application Development
-https://github.com/agmmnn/tauri-ui - Desktop Application Development 
 
 | URL                                        | DESCRIPTION |
 |:------------------------------------------ |:----------- |
 | https://github.com/huntabyte/shadcn-svelte | - |
 | -                                          | - |
+
+## Future Page Updates
+
+Taipy - Web Application Development
+[Tauri](https://github.com/agmmnn/tauri-ui) - Desktop Application generation, written in Rust

@@ -13,6 +13,8 @@ ddd
 
 [Processing.org](https://processing.org) Library and IDE for electronic arts and visual design
 [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) A music visualization plugin for Winamp
+[Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+
 
 ### Web Self-hosted Tools
 
