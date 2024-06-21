@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img7.jpg|Image of glitched tv-static noise]]
+
 _Electronic Art and Digital Visualisation_
 
 Resources for 2D/3D Animation, Computer Visuals, and Generative Art.
