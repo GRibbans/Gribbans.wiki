@@ -27,7 +27,7 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 [[/svg-logos/tauri.svg|fancy button for my tech stack]]
 [[/svg-logos/powershell.svg|fancy button for my tech stack]]
 
-/* [[/svg-logos/vscodium_cnl.svg|vscodium IDE logo]] */
+[//]: # ([[/svg-logos/vscodium_cnl.svg|vscodium IDE logo]] TEMP COMMENT-OUT )
 
 <table>
     <thead></thead>
