@@ -51,6 +51,7 @@ Resources for OpenGL and WebGL fragment and vertex shaders.
 - [Tone.JS](https://tonejs.github.io) - Web Audio framework for creating interactive music in the browser
 - [Toxiclib.JS](https://github.com/hapticdata/toxiclibsjs) - Open-source library for computational design in javascript
 - [Video.js](https://videojs.com/) - HTML5 video player, handles adapative formats e.g. HLS as well as standard.
+- [SuperModulation](https://akascape.gumroad.com/l/supermodulation) - Interference pattern FX plugin for DaVinci Resolve.
 
 ## Audio Visualisation
 
