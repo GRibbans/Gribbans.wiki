@@ -27,6 +27,8 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 [[/svg-logos/tauri.svg|fancy button for my tech stack]]
 [[/svg-logos/powershell.svg|fancy button for my tech stack]]
 
+[[/svg-logos/vscodium_cnl.svg|vscodium IDE logo]]
+
 <table>
     <thead></thead>
     <tbody>
@@ -37,12 +39,14 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
         </tr>
         <tr>
             <td><b>Communication</b></td>
-            <td><i>Text</i>: <a href="https://ia.net/writer">IA Writer</a>, <a href="https://typora.io">Typora</a></td>
-            <td><i>Image</i>: <a href="https://affinity.serif.com/en-gb/">Affinity</a>, <a href="https://www.justinmind.com">Justinmind</a>, <a href="https://www.figma.com">Figma</a></td>
+            <td><i>Text</i>: <a href="https://ia.net/writer">IA Writer</a>, <a href="https://typora.io">Typora</a>, 
+            <a href="https://www.jetbrains.com/writerside/">WriterSide</a></td>
+            <td><i>Image</i>: <a href="https://affinity.serif.com/en-gb/">Affinity</a>, <a href="https://www.justinmind.com">Justinmind</a>, <a href="https://www.figma.com">Figma</a>, <a href="https://app.diagrams.net">DrawIO</a></td>
         </tr>
         <tr>
             <td rowspan="4"><b>Development</b></td>
-            <td colspan="2"><i>IDEs</i>: <a href="">VSCodium</a>, <a href="">SublimeText</a>, also trialling <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
+            <td colspan="2"><i>IDEs</i>: <a href="">VSCodium</a>, <a href="">SublimeText</a>, also trialling 
+            <a href="https://github.com/pyscripter/pyscripter">PyScripter</a> (responsive UI), <a href="https://cursor.sh/">Cursor.sh</a> (integrated AI support)</td>
         </tr>
         <tr>
             <td><i>Terminal</i>: Windows Terminal, <a href="https://github.com/zyedidia/micro">Micro</a>, <a href="https://www.nushell.sh/"><s>Nushell</s></a></td>
