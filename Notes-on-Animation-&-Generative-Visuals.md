@@ -28,20 +28,29 @@ Covering JavaScript and CSS3 tools.
 - [Create.JS]() - A suite of modular Javascript libraries and tools
 - [Easel.JS](https://createjs.com/easeljs) - JavaScript library simplifying use of HTML5 Canvas elements.
 - [Easing.JS](http://robertpenner.com/easing) - Easing function to affect motion
-- [GSAP.JS](https://gsap.com) - Web animation library
+- [GSAP.JS](https://gsap.com) - Premier web animation library
 - [Kute.JS](https://thednp.github.io/kute.js) - Javascript animation engine
 - [Locomotive.JS](https://locomotivemtl.github.io/locomotive-scroll) - Browser scroll library with smooth and parallax effects
 - [Popmotion.JS](https://popmotion.io) - Javascript animation toolbox
 - [Preload.JS](https://createjs.com/preloadjs) - A JavaScript library to manage and co-ordinate loading of assets and data.
 - [Raphael.JS](http://raphaeljs.com) - JavaScript library to simplify using vector graphics on the web
 - [Sal.JS](https://mciastek.github.io/sal) - Lightweight JavaScript scroll animation library
-- [Shaderpark.JS](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
-- [Spector.JS](https://spector.babylonjs.com) - Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes
 - [Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
-- [Tone.JS](https://tonejs.github.io) - Web Audio framework for creating interactive music in the browser
 - [Tween.JS](http://createjs.com/tweenjs) -JavaScript library for tweening and animating HTML5 and JavaScript properties
-- [Toxiclib.JS](https://github.com/hapticdata/toxiclibsjs) - Open-source library for computational design in javascript
 - [Velocity.JS](http://velocityjs.org) - Animation engine with the same API as jQuery's $.animate()
+
+### Shaders (GLSL)
+
+Resources for OpenGL and WebGL fragment and vertex shaders.
+
+- [Shaderpark.JS](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
+
+### Other Digital Art Tools
+
+- [Spector.JS](https://spector.babylonjs.com) - Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes
+- [Tone.JS](https://tonejs.github.io) - Web Audio framework for creating interactive music in the browser
+- [Toxiclib.JS](https://github.com/hapticdata/toxiclibsjs) - Open-source library for computational design in javascript
+- [Video.js](https://videojs.com/) - HTML5 video player, handles adapative formats e.g. HLS as well as standard.
 
 ## Audio Visualisation
 
@@ -55,16 +64,11 @@ Covering JavaScript and CSS3 tools.
 
 A collection of useful or interesting learning resources.
 
-### Datamoshing Tutorials
+### Glitching, Datamoshing and other Distressing Techniques
 
 [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
 
 ## To Be Categorised
 
-### Shaders (GLSL)
 
-Add content for fragment and vertex shaders
 
-### Other Tools
-
-Video.js
