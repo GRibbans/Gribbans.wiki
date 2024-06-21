@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img3.jpg|Generative AI Page header of glitched geometric lines]]
+[[/images/ghwiki-header-img6.jpg|Generative AI Page header of glitched geometric lines]]
 
 ## Best practices
 

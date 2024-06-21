@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img3.jpg|Generative AI Page header of glitched geometric lines]]
+
 ## 🌴_Wiki-wiki-wiki_[🦜](https://www.youtube.com/watch?v=Q2XyJcRZndc)__
 
 > _'To change something, build a new model that makes the existing model obsolete.'_
