@@ -13,6 +13,8 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 💬
 _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 
+[[/svg-logos/affinityphoto.svg|fancy button for my tech stack]]
+
 <table>
     <thead></thead>
     <tbody>
