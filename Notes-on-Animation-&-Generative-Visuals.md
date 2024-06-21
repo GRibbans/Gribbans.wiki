@@ -1,26 +1,24 @@
-# Electronic Art - 2D/3D Animation, Computer Visuals, and Generative Art
+# Electronic Art 
+
+Resources for 2D/3D Animation, Computer Visuals, and Generative Art.
 
 ## 2D and 3D Engines
 
-### Web Hosted Platforms
+### 3rd Party Platforms
 
 - [Improviz](https://improviz.rumblesan.com/)
 - [Hydra at ojack](https://hydra.ojack.xyz/)
 
-### Offline Engines
+### Web-based and Desktop
 
-- [Processing.org](https://processing.org) Library and IDE for electronic arts and visual design
-- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) A music 
-- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
-- https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer
-- https://github.com/projectM-visualizer/projectm
-
-### Web Self-hosted Engines
-
+- [Processing.org](https://processing.org) Desktop engine with IDE and plauer for electronic art and computed visuals
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
+- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
 
 ## Web Animation Libraries
+
+Covering JavaScript and CSS3 tools.
 
 - [Bounce](http://bouncejs.com) - CSS3 web animations
 - [Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
@@ -33,9 +31,7 @@
 - [Toxiclib.JS](https://github.com/hapticdata/toxiclibsjs) - Open-source library for computational design in javascript
 - [Locomotive.JS](https://locomotivemtl.github.io/locomotive-scroll) - Browser scroll library with smooth and parallax effects
 - [Tone.JS](https://tonejs.github.io) - Web Audio framework for creating interactive music in the browser
-- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
 - [Spector.JS](https://spector.babylonjs.com) - Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes
-- [Gibber.JS](https://gibber.cc) - An audiovisual live coding environment for the browser
 - [Shaderpark.JS](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
 - [GSAP.JS](https://gsap.com) - Web animation library
 - [Animate.CSS](https://animate.style) - Cross-browser CSS3 animatipns
@@ -45,23 +41,28 @@
 - [Easing.JS](http://robertpenner.com/easing) - Easing function to affect motion
 - [Raphael.JS](http://raphaeljs.com) - JavaScript library to simplify using vector graphics on the web
 
-## To Be Categorised
+### Audio Visualisation
+
+- [Gibber.JS](https://gibber.cc) - An audiovisual live coding environment for the browser
+- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) 
+- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
+- [ProjectM](https://github.com/projectM-visualizer/projectm)
+
+## Tutorials
+
+A collection of useful or interesting learning resources.
 
 ### Datamoshing Tutorials
 
 [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
 
-### Other Tools
-
-Video.js
-
-### Audio Visualisation
-
-- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) A music 
-- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
-- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
-- [ProjectM](https://github.com/projectM-visualizer/projectm)
+## To Be Categorised
 
 ### Shaders (GLSL)
 
 Add content for fragment and vertex shaders
+
+### Other Tools
+
+Video.js
