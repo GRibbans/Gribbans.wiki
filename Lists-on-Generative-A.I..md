@@ -62,14 +62,16 @@ _Unless indicated, entries are open source, free and locally hosted._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Agenta](https://agenta.ai) | LLM development platform, docker hostable |
+| [AgentScope](https://github.com/modelscope/agentscope) | Build multi-agent applications (OSS) |
 | [ChainForge](https://chainforge.ai) * | OSS LLM prompt engineering tool |
 | [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
+| [Cognita](https://github.com/truefoundry/cognita) | RAG framework for building modular applications (OSS)(F) |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
-| [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS)|
+| [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
-| [n8n](https://n8n.io) | OSS AI-enabled workflow automation platform (F) |
+| [n8n](https://n8n.io) | AI-enabled workflow automation platform (OSS)(F) |
 
 #### 3rd Party Hosted
 
@@ -166,10 +168,17 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
 - [ ] Investigate [Julius AI](https://julius.ai) and [Dosu AI](https://dosu.dev)
 - [ ] Add TLBrowse TLDRaw
-- [ ] Add n8n as it now added AI Agent capability
+- [ ] Add [LangFlow](https://www.langflow.org) - LangChain GUI, designed with react-flow for prototyping AI flows
+- [ ] Add [LangFuse](https://github.com/langfuse) - LLM engineering platform, Docker-ready (OSS)
+- [ ] Add [LangGraph](https://langchain-ai.github.io/langgraph) - Build language agents as graphs
+- [ ] Add [Plandex](https://github.com/plandex-ai/plandex) - Terminal-based AI programming engine (OSS)
+- [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder), [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
+- [ ] Add Reflex, Taipy, Dragonflydb.io, Skyvern
+- [ ] Python library [OpenPrompt](https://github.com/thunlp/OpenPrompt)
 
 ### Completed To-do
 
+- [X] Add n8n as it now added AI Agent capability
 - [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
 - [x] ~~Add link to HuggingFace site list~~
