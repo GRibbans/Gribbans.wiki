@@ -15,6 +15,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG making LLMs into Retrieval-augmented language models (RALMs) |
+| [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
 | [Msty](https://msty.app) * | Focused and high quality LLM chat |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
 | [Verba](https://github.com/weaviate/Verba) | Enables RAG capabilities to local LLM chat |
@@ -23,6 +24,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [Google AI Studio](https://aistudio.google.com) | Prototype text-based prompts |
 | [ChatGPT (OpenAI)](https://chat.openai.com) | The famous one |
 | [Gemma (Google)](https://gemini.google.com/app) | NEW v1.5 models, ability to analyse / create images. |
 | [Claude (Anthropic)](https://claude.ai/chats) | One of the best models for natural and original text. |
@@ -45,7 +47,7 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a repo map to improve AI results |
 | [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
 | [CodiumAI](https://www.codium.ai) | ? |
-| [Co-Pilot](https://github.com/github-copilot) | by Git / Microsoft |
+| [Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
 | [Continue](https://www.continue.dev) | Open-source IDE extension |
 | [Cursor IDE](https://www.cursor.com) | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
@@ -63,7 +65,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | ----------- | ----------- |
 | [Agenta](https://agenta.ai) | LLM development platform, docker hostable |
 | [AgentScope](https://github.com/modelscope/agentscope) | Build multi-agent applications (OSS) |
-| [ChainForge](https://chainforge.ai) * | OSS LLM prompt engineering tool |
+| [ChainForge](https://chainforge.ai) * | LLM prompt engineering tool (OSS) |
 | [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
 | [Cognita](https://github.com/truefoundry/cognita) | RAG framework for building modular applications (OSS)(F) |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
@@ -72,6 +74,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
 | [n8n](https://n8n.io) | AI-enabled workflow automation platform (OSS)(F) |
+| [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
 
 #### 3rd Party Hosted
 
@@ -97,6 +100,8 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
 | [LLMX](https://github.com/victordibia/llmx) | Python package giving a unified interface to LLM providers |
 | [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
+| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
+| [Phidata](https://pypi.org/project/phidata) | framework for building AI Agents with memory storage, contextual knowledge |
 
 ### Models for LLM Systems & RAG Databases
 
@@ -172,10 +177,13 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [LangFuse](https://github.com/langfuse) - LLM engineering platform, Docker-ready (OSS)
 - [ ] Add [LangGraph](https://langchain-ai.github.io/langgraph) - Build language agents as graphs
 - [ ] Add [Plandex](https://github.com/plandex-ai/plandex) - Terminal-based AI programming engine (OSS)
-- [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder), [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
-- [ ] Add Reflex, Taipy, Dragonflydb.io, Skyvern
+- [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder) 
+- [ ] [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 - [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
-- [ ] Python library [OpenPrompt](https://github.com/thunlp/OpenPrompt)
+- [ ] Add [Firecrawl](https://github.com/mendableai/firecrawl) - Convert any website into LLM-ready markdown or structured data
+- [ ] Add [Draw-a-UI](https://www.draw-a-ui.com) - convert image to code
+- Agentic, Autogen, 
+
 
 ### Completed To-do
 

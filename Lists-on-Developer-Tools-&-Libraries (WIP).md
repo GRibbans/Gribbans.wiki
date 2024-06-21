@@ -51,7 +51,10 @@ Decide if to split page using below semantic
 | https://github.com/huntabyte/shadcn-svelte | - |
 | -                                          | - |
 
-## Future Page Updates
+## To-Do Page Updates
 
-Taipy - Web Application Development
-[Tauri](https://github.com/agmmnn/tauri-ui) - Desktop Application generation, written in Rust
+- [ ] Taipy - Web Application Development
+- [ ] [Tauri](https://github.com/agmmnn/tauri-ui) - Desktop Application generation, written in Rust
+- [ ] Python library [OpenPrompt](https://github.com/thunlp/OpenPrompt)
+- [ ] Add Reflex, Dragonflydb.io, Skyvern
+- Python Word2Vec / Glove / BERT
