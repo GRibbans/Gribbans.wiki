@@ -12,6 +12,8 @@
 - [Processing.org](https://processing.org) Library and IDE for electronic arts and visual design
 - [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) A music 
 - [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+- https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer
+- https://github.com/projectM-visualizer/projectm
 
 ### Web Self-hosted Engines
 
@@ -53,6 +55,13 @@
 
 Video.js
 
-### Shaders
+### Audio Visualisation
 
-Add content on what they are, resources for fragment / vertex shaders.
+- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) A music 
+- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
+- [ProjectM](https://github.com/projectM-visualizer/projectm)
+
+### Shaders (GLSL)
+
+Add content for fragment and vertex shaders
