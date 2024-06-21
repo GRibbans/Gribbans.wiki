@@ -22,10 +22,10 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 [[/svg-logos/javascript.svg|fancy button for my tech stack]]
 [[/svg-logos/kubernetes.svg|fancy button for my tech stack]]
 [[/svg-logos/postgres.svg|fancy button for my tech stack]]
-[[/svg-logos/powershell.svg|fancy button for my tech stack]]
 [[/svg-logos/python.svg|fancy button for my tech stack]]
 [[/svg-logos/svelte.svg|fancy button for my tech stack]]
 [[/svg-logos/tauri.svg|fancy button for my tech stack]]
+[[/svg-logos/powershell.svg|fancy button for my tech stack]]
 
 <table>
     <thead></thead>
