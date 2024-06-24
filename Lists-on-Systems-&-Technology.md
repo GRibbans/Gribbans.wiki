@@ -20,7 +20,7 @@ _Table entries are open source and free, unless indicated._
 
 | SYSTEM NAME                           | HOST         | DESCRIPTION                 |
 | ------------------------------------- | ------------ | --------------------------- |
-| [Kestra](https://kestra.io)           | Local/Cloud  | Automation (data/workflow)  |
+| [Kestra](https://kestra.io) *         | Local/Cloud  | Automation (data/workflow)  |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Dev and task automation (OSS) |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev   |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation  |
@@ -35,7 +35,7 @@ _Table entries are open source and free, unless indicated._
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform |
 
-## CI/CD, SVC and DevOps Tooling
+## GitOps & DevOps Tooling
 
 | SYSTEM NAME                                               | DESCRIPTION                                         |
 | :---------------------------------------------------------| :-------------------------------------------------- |
@@ -43,7 +43,7 @@ _Table entries are open source and free, unless indicated._
 | [Argo CD](https://github.com/argoproj/argo-cd)            | Argo CD                                             |
 | [Gitness](https://gitness.com)                            | OSS self-hostable SVC, CI/CD                        |
 | [Gogs](https://gogs.io)                                   | Gogs                                                |
-| * [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local Git with SSH server                           |
+| [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local Git with SSH server                           |
 | [TeamCity](https://www.jetbrains.com/teamcity)            | JetBrains mini GitHub, can be Docker hosted locally |
 
 ## I.T. Infrastructure & Environments as a Service (EAAS)
@@ -52,20 +52,20 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| * [VirtualBox](https://virtualbox.org) | Run Virtual Machines |
+| [VirtualBox](https://virtualbox.org) * | Run Virtual Machines |
 | [Rancher](https://rancherdesktop.io) | Container runner, manager |
-| * [Docker](https://docker.io) | - |
-| * [Podman](https://podman.io) | Run Kubernetes pods, Docker/Kuber containers |
+| [Docker](https://docker.io) * | - |
+| [Podman](https://podman.io) * | Run Kubernetes pods, Docker/Kuber containers |
 | [Portainer](https://www.portainer.io) | Container manager |
 | [Kind](https://kind.sigs.k8s.io) | Host Kubernetes Docker |
 | [Guacamole](https://guacamole.apache.org) | Browser remote access your desktop PC |
 | [Codes and Box](https://codesandbox.io)| - |
-| * [DevPod](https://devpod.sh) | - |
-| * [TestContainers](https://testcontainers.com) | Spin up and test specific apps/envs |
+| [DevPod](https://devpod.sh) * | - |
+| [TestContainers](https://testcontainers.com) * | Spin up and test specific apps/envs |
 | [JetBrains Spaces](https://www.jetbrains.com/space/) | Manage remote development VMs |
 | [GitHub Codespaces](https://github.com/codespaces) | Cloud development platform with AI |
 | [Garden](https://garden.io) | Ephemeral Kubernetes environments for dev and |
-| * [Replit](https://replit.com) | Cloud development platform with AI |
+| [Replit](https://replit.com) * | Cloud development platform with AI |
 | [Kasm](https://kasmweb.com) | Access remote desktops via browser |
 | [Containers.dev](https://containers.dev) | Repo for develoer containers |
 
@@ -76,11 +76,11 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
-| * [Alpine Linux](https://alpinelinux.org) | Tiny container OS |
-| * [Alpine at Docker Hub](https://hub.docker.com/_/alpine) | Sub 5MB container image |
+| [Alpine Linux](https://alpinelinux.org) * | Tiny container OS |
+| [Alpine at Docker Hub](https://hub.docker.com/_/alpine) * | Sub 5MB container image |
 | [Proxmox](https://www.proxmox.com/en) | Support for running VM and Containers  |
 | [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
-| * [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
+| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 | [Micro OS](https://microos.opensuse.org) | By openSUSE, atomic, 1GB RAM, designed for containers |
 
 ---
