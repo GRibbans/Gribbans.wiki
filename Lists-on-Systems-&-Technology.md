@@ -33,50 +33,11 @@ _Table entries are open source and free, unless indicated._
 | https://kestra.io/ * | Automation (data/workflow)  | https://n8n.io/                   | Workflow automation        |
 | https://windmill.dev | Dev and task automation     | https://kasmweb.com/              | Access pc's via browser    |
 | https://noodl.net/   | Local AI assisted app dev   | https://appsmith.com/             | App-dev for internal tools |
-| https://rundeck.com/ | Task & workflow automation  | https://github.com/wandb/openui * | UI generator               |
+| https://rundeck.com/ | Task & workflow automation  | - | - |
 
-## UI Generators and other Tools
+## AI-enabled Platforms
 
-| URLs                     | My Notes              | URLs cont.                          | My Notes                   |
-| :----------------------- | :-------------------- | :---------------------------------- | :------------------------- |
-| https://v0.dev *         | Non-OSS UI generator  | -                                   | -                          |  
-| [Figma to Code](https://www.figma.com/community/plugin/747985167520967365/builder-io-ai-powered-figma-to-code-react-vue-tailwind-more) | Builder.io's Figma to code plugin | - | - |
-| -                        | -                     | -                                   | -                          |  
-
-## AI Coding Assistants
-
-| URL                         | My Notes                   | URLs cont.                  | My Notes                   |
-| :-------------------------- | :------------------------- | :-------------------------- | :--------------------------|
-| https://www.continue.dev *  | AI code assistant for IDEs | Tabby                       | -                          |
-
-## Testing Tools
-
-| URL                            | My Notes                 | URLs cont.                | My Notes                  |
-| :------------------------------| :------------------------| :-------------------------| :-------------------------|
-| https://locust.io              | Python load testing      | https://nose2.io/         | Improved Python: unittest |
-| https://gatling.io             | OSS performance testing  | https://k6.io/open-source | OSS load testing          |
-| https://playwright.dev/python/ | E2E / functional testing | https://browserless.io/   | Cloud test automation     |
-| https://puppetry.app/          | No code automation E2e   | Katalon                   | E2E testing, CI runnable  |
-
-## Web Dev: Frameworks, Libraries, and Components
-
-| URL                              | My Notes         | URLs cont.                     | My Notes              |
-| :------------------------------- | :----------------| :----------------------------- | :---------------------|
-| https://ui.shadcn.com/           | UI components    | https://radix-ui.com/          | UI components         |   
-| https://shadcn-vue.com/          | UI components    | https://github.com/httpie/cli  | CLI for http requests |
-| https://www.shadcn-svelte.com/   | UI components    | https://turso.tech/libsql      | SQLite-like           |
-| https://marmelab.com/react-admin | UI for dashboard | http://hyperdiv.io             | -                     |  
-| https://reflex.dev/              | Python UI to JS  | -                              | -                     |  
-
-## Design Assets
-
-| URL                                                              | My Notes                            |
-| :----------------------------------------------------------------| :-----------------------------------|
-| https://www.figma.com/community/file/1203061493325953101         | Shad/CN UI Figma Design system      |
-| https://www.nerdfonts.com/font-downloads                         | Free fonts, good for Terminals, IDE |
-| [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                    |
-| https://github.com/lewish/asciiflow                              | Draw ASCII diagrams                 |
-| https://makereal.tldraw.com                                      | Hand-drawn image to web UI          | 
+| [n8n](https://n8n.io) | AI-enabled workflow automation platform (OSS)(F) |
 
 ## CI/CD and SVC
 
@@ -88,7 +49,7 @@ _Table entries are open source and free, unless indicated._
 | https://gogs.io/                             | Gogs        |                              |
 | https://github.com/charmbracelet/soft-serve  | Soft Server | Local Git with SSH server    |
 
-## I.S. and I.T. Infrastructure
+## I.S. and I.T. Infrastructure (WIP)
 
 _Table entries unless indicated, are free, OSS, and self-hosted._
 
@@ -100,16 +61,16 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | Add Podman *                                   | -                         | https://guacamole.apache.org/ | Browser access home PC   |
 | [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS | https://podman.io/ * | Container manager | 
 
-## Cloud Development (and Test) Environments
+## Environments as a Service (EAAS) (WIP)
 
-| URL                         | Notes                             |
-| :---------------------------|:--------------------------------- |
-| https://codesandbox.io/     | -                                 |
-| https://devpod.sh/          | -                                 |
-| https://testcontainers.com/ | -                                 |
-| JetBrains Spaces            | -                                 |
-| GitHub Codespaces           | -                                 |
-| https://garden.io/          | Ephemeral Kubernetes environments |
+| URL                          | Notes                             |
+| :--------------------------- |:--------------------------------- |
+| https://codesandbox.io/      | -                                 |
+| https://devpod.sh/           | -                                 |
+| https://testcontainers.com/  | -                                 |
+| JetBrains Spaces             | -                                 |
+| GitHub Codespaces            | -                                 |
+| [Garden](https://garden.io/) | Ephemeral Kubernetes environments |
 
 ---
 

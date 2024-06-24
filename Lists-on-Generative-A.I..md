@@ -14,10 +14,11 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG making LLMs into Retrieval-augmented language models (RALMs) |
+| *[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG making LLMs into Retrieval-augmented language models (RALMs) |
 | [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
-| [Msty](https://msty.app) * | Focused and high quality LLM chat |
-| [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
+| [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
+| *[Msty](https://msty.app) | Focused and high quality LLM chat |
+| *[PromptMixer](https://www.promptmixer.dev) | Desktop UI with decent prompt text management |
 | [Verba](https://github.com/weaviate/Verba) | Enables RAG capabilities to local LLM chat |
 
 ### 3rd Party LLM Hosting
@@ -50,8 +51,8 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | [Codeium](https://codeium.com) | Spidermen 👆 pointing meme |
 | [Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
-| [Continue](https://www.continue.dev) | Open-source IDE extension |
-| [Cursor IDE](https://www.cursor.com) | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
+| *[Continue](https://www.continue.dev) | Open-source IDE code assistant |
+| *[Cursor IDE](https://www.cursor.com) | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 | [Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
 | [Tabnine](https://www.tabnine.com) | Independent company, one of the first |
@@ -66,16 +67,14 @@ _Unless indicated, entries are open source, free and locally hosted._
 | ----------- | ----------- |
 | [Agenta](https://agenta.ai) | LLM development platform, docker hostable |
 | [AgentScope](https://github.com/modelscope/agentscope) | Build multi-agent applications (OSS) |
-| [ChainForge](https://chainforge.ai) * | LLM prompt engineering tool (OSS) |
+| *[ChainForge](https://chainforge.ai) | LLM prompt engineering tool (OSS) |
 | [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
-| [Cognita](https://github.com/truefoundry/cognita) | RAG framework for building modular applications (OSS)(F) |
+| [Cognita](https://github.com/truefoundry/cognita) | RAG framework for building modular applications (OSS) |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
-| [n8n](https://n8n.io) | AI-enabled workflow automation platform (OSS)(F) |
-| [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
 
 #### 3rd Party Hosted
 
@@ -112,11 +111,11 @@ _Used when locally hosting AI LLMs._
 
 | AI MODEL NAME | PARAMETER | SIZE | DESCRIPTION |
 | ------------- | --------- | ---- | ----------- |
-| [Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
-| [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| *[Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
+| *[Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| [Qwen v2](https://github.com/QwenLM/Qwen2) | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
 | [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
 | [Openhermes v2.5](https://ollama.com/library/openhermes) | - | - | - |
-| [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories) | - | - | - |
 | [Wizard LM2](https://ollama.com/library/wizardlm2) | - | - | - |
 | [Yi v1.5](https://ollama.com/library/yi) | - | - | - |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
@@ -159,15 +158,14 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
-
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
-- [ ] Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?
+- [x] Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?
 - [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code) - ?
-- [ ] Add [Smith.Langchain.com](https://smith.langchain.com) - ?
+- [x] Add [Smith.Langchain.com](https://smith.langchain.com) - ?
 - [ ] Add [Promptmetheus.com](https://promptmetheus.com) - ?
-- [ ] Add [Promptchainer.io](https://promptchainer.io) - ?
+- [x] Add [Promptchainer.io](https://promptchainer.io) - ?
 - [ ] Add [Lightning AI Studio](https://lightning.ai) - ?
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
@@ -179,11 +177,14 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [LangGraph](https://langchain-ai.github.io/langgraph) - Build language agents as graphs
 - [ ] Add [Plandex](https://github.com/plandex-ai/plandex) - Terminal-based AI programming engine (OSS)
 - [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder) -
-- [ ] Add [OpenUI](https://github.com/wandb/openui), [OpenAgents](https://github.com/xlang-ai/OpenAgents)
+- [ ] Add [OpenUI](https://github.com/wandb/openui)
+- [ ] Add [OpenAgents](https://github.com/xlang-ai/OpenAgents)
 - [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
 - [ ] Add [Firecrawl](https://github.com/mendableai/firecrawl) - Convert any website into LLM-ready markdown or structured data
 - [ ] Add [Draw-a-UI](https://www.draw-a-ui.com) - convert image to code
-- [ ] Add [Agentic] - [Autogen] -
+- [ ] Add [Agentic] - ?
+- [ ] Add [Autogen] - ?
+- [ ] Add [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories)
 
 ### Completed To-do
 
@@ -194,3 +195,5 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [x] ~~Add link to HuggingFace site list~~
 - [x] ~~Add RAG supporting tools, such as embedded databases: Nomic-embed-text / mxbai-embed-large~~
 - [x] ~~Add another vector db: Lance~~
+
+
