@@ -1,39 +1,48 @@
 [[/images/ghwiki-header-img13.jpg|Generative AI Page header of glitched geometric lines]]
 
-PAGE IS WIP
+> [!IMPORTANT]  
+> Page is WIP
 
-A few lists covering interesting developer-oriented technology. Many were found in Reddit posts/comments or Youtube videos/comments. Some I have used, some I have not.
+A few lists collating interesting developer-oriented technology. 
+
+Many found in Reddit posts/comments or Youtube videos/comments. Some I have used, some I have not as yet.
 
 ***
 
 ## Heading TBC 1
 
-| SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION                                         |
-|:------------------------------------------------ |:-------- |:------------|:--------------------------------------------------- |
-| [Windstatic](https://windstatic.com)             | JS CSS   | UI kit      | Elements & layouts using Tailwind CSS and Alpine.JS |
-| [Shoelace](https://shoelace.style)               | JS CSS   | UI kit      | Forward-thinking library of web components |
-| [Shadcn](https://ui.shadcn.com)                  | JS CSS   | UI Kit      | Minimal styled component library |
-| [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | UI Kit      | Collected reusable components. Unofficial port to Vue |
-| [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | UI Kit      | Collected reusable components. Unofficial port to Svelte |
-| [React-Admin](https://marmelab.com/react-admin)  | JS       | -           | - |  
-| [Radix](https://radix-ui.com)                    | JS CSS   | -           | Component library optimized for fast development |  
+| SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION |
+|:------------------------------------------------ |:-------- |:------------|:----------- |
+| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Component   | A React-ready editable data grid |
+| [Preline](https://preline.co)                    | JS CSS   | UI ???      | React, Vue, and HTML5 ready |
+| [Radix](https://radix-ui.com)                    | JS CSS   | UI library  | Component library optimized for fast development |  
+| [React-Admin](https://marmelab.com/react-admin)  | JS       | UI kit      | - |
+| [Sailboat](https://sailboatui.com)               | JS CSS   | UI ???      | - |
+| [Shadcn](https://ui.shadcn.com)                  | JS CSS   | UI library  | Minimal styled component library |
+| [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | UI library  | Unofficial port to Vue |
+| [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | UI library  | Unofficial port to Svelte |
+| [Shoelace](https://shoelace.style)               | JS CSS   | UI ???      | Forward-thinking library of web components |
+| [Tailgrids](https://tailgrids.com)               | JS CSS   | UI ???      | - |
+| [Tailwind UI](https://tailwindui.com)            | JS CSS   | UI library  | React and Vue ready, plus vanilla HTML/CSS |
+| [Windstatic](https://windstatic.com)             | JS CSS   | UI ???      | Elements & layouts using Tailwind CSS and Alpine.JS |
+| [WindUI](https://wind-ui.com)                    | JS CSS   | UI ???      | - |
 
 ### Libraries
 
-| URL | DESCRIPTION | LANGUAGE |
-|:--- |:------------|:-------- |
-| [Requests](https://pypi.org/project/requests/) | HTTP requests |
+| URL                      | LANGUAGE | DESCRIPTION |
+|:------------------------ |:-------- |:------------|
+| [Requests](https://pypi.org/project/requests/) | Python   | HTTP requests |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Library for chunking text by meaning (used in LLM RAG method) |
-| [HTTPIE](https://httpie.io) | An open-source API testing client |
-| [Ice cream](https://github.com/gruns/icecream) | A Python library that makes debugging simpler |
-| [Textualise/Textual] | Lean application (terminal and web) framework to build UI from a simple Python API |
-| [Textualise/Rich](https://github.com/Textualize/rich) | Python library for rich text and beautiful formatting in the terminal |
-| [Pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints |
-| [Trio](https://github.com/python-trio/trio) | Python library for async concurrency and I/O |
-| [Mistune](https://github.com/lepture/mistune) | Python markdown parser |
-| [Uvicorn](https://www.uvicorn.org) | ASGI server. Asynchronous, more suited for web sockets etc. |  |
-| [Gunicorn](https://gunicorn.org) | WSGI HTTP Server (for UNIX) |  |
-| [Tornado](https://www.tornadoweb.org/en/stable ) | Web framework, async library, HTTP server |  |
+| [HTTPIE](https://httpie.io) | Python   | An open-source API testing client |
+| [Ice cream](https://github.com/gruns/icecream)  | Python   | Enhanced clarity while debugging |
+| [Textualise/Textual]  | Python   | Lean application (terminal and web) framework to build UI from a simple Python API |
+| [Textualise/Rich](https://github.com/Textualize/rich)  | Python   | A library for rich text and beautiful formatting in the terminal |
+| [Pydantic](https://github.com/pydantic/pydantic)  | Python   | Data validation using Python type hints |
+| [Trio](https://github.com/python-trio/trio)  | Python   | Library cover for async concurrency and I/O |
+| [Mistune](https://github.com/lepture/mistune)  | Python   | Python markdown parser |
+| [Uvicorn](https://www.uvicorn.org)  | Python   | ASGI server. Asynchronous, more suited for web sockets etc. |
+| [Gunicorn](https://gunicorn.org)  | Python   | WSGI HTTP Server (for UNIX) |
+| [Tornado](https://www.tornadoweb.org/en/stable) | Python   | Web framework, async library, HTTP server |
 
 ### Frameworks
 
@@ -45,6 +54,7 @@ A few lists covering interesting developer-oriented technology. Many were found 
 | [HyperDiv](https://hyperdiv.io)              | Python   | Framework  | Components for reactive browser UI apps |
 | [Taipy](https://taipy.io)                    | Python   | Framework  | Data & AI web application builder |
 | [NiceGUI](https://nicegui.io)                | Python   | UI library | Web-based user interface |
+| Pyramid
 | [Svelte](https://github.com/sveltejs/svelte) | JS       | Framework  | - |
 | [SvelteKit](https://github.com/sveltejs/kit) | JS       | Framework  | - |
 
@@ -52,15 +62,19 @@ A few lists covering interesting developer-oriented technology. Many were found 
 
 ## To-Do Page Updates
 
-- [ ] Add https://runme.dev/ to Systems Page
+- [ ]Add [RunMe](https://runme.dev) 
 - [x] Add Taipy - Web Application Development
-- [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Desktop Application generation, written in Rust
+- [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
 - [ ] Add Python library [OpenPrompt](https://github.com/thunlp/OpenPrompt)
 - [x] Add [Reflex](https://reflex.dev/)
 - [ ] Add Dragonflydb.io, Skyvern
 - [ ] Add Python libraries for AI / NLP Word2Vec / Glove / BERT
+- [ ] Add [GlideApps](https://grid.glideapps.com) | | | A react data grid  |
+- [x] Add [WindUI](https://wind-ui.com),
 - [x] Add https://github.com/google/mesop
 - [x] Add [Mistune] Markdown parser with renderers and plugins
+
+
 
 ### Package dependency managers
 
