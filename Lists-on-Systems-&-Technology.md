@@ -8,11 +8,11 @@ _Tables used to simulate multiple columns. Read columns as pairs (link + desc no
 
 _List of self hosted, OSS platform-as-a-source (PAAS)._
 
-| SYSTEM NAME              | DESCRIPTION                          |
-| :------------------------| :----------------------------------- | 
-| https://coolify.io/      | Personal hosting platform            |
-| https://dokploy.com/     | Uses Docker and Traefik              |
-| https://caprover.com/    | Web GUI, NGINX, LetsEncrypt SSL cert |
+| SYSTEM NAME                      | DESCRIPTION                          |
+| :------------------------------- | :----------------------------------- |
+| [Coolify](https://coolify.io)    | Personal hosting platform            |
+| [Dokploy](https://dokploy.com)   | Uses Docker and Traefik              |
+| [Caprover](https://caprover.com) | Web GUI, NGINX, LetsEncrypt SSL cert |
 
 ## SAAS Cloud and Locally Hosted Platforms
 
@@ -44,7 +44,7 @@ _Table entries are open source and free, unless indicated._
 | [Argo CD](https://github.com/argoproj/argo-cd)            | Argo CD                                             |
 | [Gitness](https://gitness.com)                            | OSS self-hostable SVC, CI/CD                        |
 | [Gogs](https://gogs.io)                                   | Gogs                                                |
-| [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local Git with SSH server                           |
+| * [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local Git with SSH server                           |
 | [TeamCity](https://www.jetbrains.com/teamcity)            | JetBrains mini GitHub, can be Docker hosted locally |
 
 ## I.T. Infrastructure & Environments as a Service (EAAS)
@@ -69,6 +69,13 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | * [Replit](https://replit.com) | Cloud development platform with AI |
 | [Kasm](https://kasmweb.com) | Access remote desktops via browser |
 | [Containers.dev](https://containers.dev) | Repo for develoer containers |
+
+## Operating Systems
+
+_Table entries unless indicated, are free, OSS, and self-hosted._
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
 | [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
 | * [Alpine Linux](https://alpinelinux.org) | Tiny container OS |
 | * [Alpine at Docker Hub](https://hub.docker.com/_/alpine) | Sub 5MB container image |
