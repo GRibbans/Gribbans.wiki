@@ -19,7 +19,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 _Table entries are open source and free, unless indicated._
 
 | SYSTEM NAME                           | HOST         | DESCRIPTION                 |
-| ------------------------------------- | LOCAL/CLOUD  | --------------------------- |
 | ------------------------------------- | ------------ | --------------------------- |
 | [Kestra](https://kestra.io)           | Local/Cloud  | Automation (data/workflow)  |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Dev and task automation (OSS) |
