@@ -2,21 +2,7 @@
 
 _Electronic Art and Digital Visualisation_
 
-Resources for 2D/3D Animation, Computer Visuals, and Generative Art.
-
-## 2D and 3D Engines
-
-### 3rd Party Platforms
-
-- [Improviz](https://improviz.rumblesan.com/)
-- [Hydra at ojack](https://hydra.ojack.xyz/)
-
-### Web-based and Desktop
-
-- [Processing.org](https://processing.org) Desktop engine with IDE and plauer for electronic art and computed visuals
-- [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
-- [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
-- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
+Resources for 2D/3D web animation, generative art and video development.
 
 ## Web Animation Libraries
 
@@ -41,6 +27,22 @@ Covering JavaScript and CSS3 tools.
 - [Velocity.js](http://velocityjs.org) - Animation engine with the same API as jQuery's $.animate().
 - [Vivus.js](https://github.com/maxwellito/vivus) - Lightweight JavaScript class to animate SVGs.
 
+## 2D and 3D Engines 
+
+GLSL and WebGL2 are the standards affecting browser graphics.
+
+### 3rd Party Platforms
+
+- [Improviz](https://improviz.rumblesan.com/)
+- [Hydra at ojack](https://hydra.ojack.xyz/)
+
+### Web-based and Desktop
+
+- [Processing.org](https://processing.org) Desktop engine with IDE and plauer for electronic art and computed visuals
+- [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
+- [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
+- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
+
 ### Shaders (GLSL)
 
 Resources for OpenGL and WebGL fragment and vertex shaders.
@@ -62,6 +64,22 @@ Resources for OpenGL and WebGL fragment and vertex shaders.
 - [Milkdrop](https://github.com/milkdrop2077/MilkDrop3) - 
 - [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer) - 
 - [ProjectM](https://github.com/projectM-visualizer/projectm) - 
+
+## Visual Development and Performance
+
+[Touch Designer]()
+[VDMX]()
+[Fugio]()
+[Madmapper]()
+[DaVinci Resolve]()
+[Cathodemer]()
+[FFMPEG]()
+[Avidemux]()
+[VirtualDub2]()
+[AviSynth]()
+[AvsPmod]()
+UpScaylr
+Topaz
 
 ## Tutorials
 
