@@ -28,43 +28,53 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 _Table entries are open source and free, unless indicated._
 
-| URLs                 | My Notes                    | URLs cont.                        | My Notes                   |
-| :--------------------| :---------------------------| :---------------------------------| :------------------------- |
-| https://kestra.io/ * | Automation (data/workflow)  | https://n8n.io/                   | Workflow automation        |
-| https://windmill.dev | Dev and task automation     | https://kasmweb.com/              | Access pc's via browser    |
-| https://noodl.net/   | Local AI assisted app dev   | https://appsmith.com/             | App-dev for internal tools |
-| https://rundeck.com/ | Task & workflow automation  | - | - |
+| SYSTEM NAME                      | DESCRIPTION                 |
+| -------------------------------- | --------------------------- |
+| [Kestra](https://kestra.io)      | Automation (data/workflow)  |
+| [Windmill](https://windmill.dev) | Dev and task automation     |
+| [Noodl](https://noodl.net)       | Local AI assisted app dev   |
+| [Rundeck](https://rundeck.com)   | Task & workflow automation  |
+| [n8n](https://n8n.io)            | Workflow automation         |
+| [Kasm](https://kasmweb.com)      | Access pc's via browser     |
+| [AppSmith](https://appsmith.com) | App-dev for internal tools  |
 
 ## AI-enabled Platforms
 
+| SYSTEM NAME                      | DESCRIPTION                 |
+| -------------------------------- | --------------------------- |
 | [n8n](https://n8n.io) | AI-enabled workflow automation platform (OSS)(F) |
 
 ## CI/CD and SVC
 
-| URL                                          | Description | Notes                        |
-| :--------------------------------------------| :-----------|:-----------------------------|
-| https://circleci.com/                        | Circle CI   |                              |
-| https://github.com/argoproj/argo-cd          | Argo CD     |                              |
-| https://gitness.com/                         | Gitness     | OSS self-hostable SVC, CI/CD |
-| https://gogs.io/                             | Gogs        |                              |
-| https://github.com/charmbracelet/soft-serve  | Soft Server | Local Git with SSH server    |
+| SYSTEM NAME                                               | DESCRIPTION                                         |
+| :---------------------------------------------------------| :-------------------------------------------------- |
+| [CircleCI](https://circleci.com)                          | Circle CI                                           |
+| [Argo CD](https://github.com/argoproj/argo-cd)            | Argo CD                                             |
+| [Gitness](https://gitness.com)                            | OSS self-hostable SVC, CI/CD                        |
+| [Gogs](https://gogs.io)                                   | Gogs                                                |
+| [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local Git with SSH server                           |
+| [TeamCity](https://www.jetbrains.com/teamcity)            | JetBrains mini GitHub, can be Docker hosted locally |
 
 ## I.S. and I.T. Infrastructure (WIP)
 
 _Table entries unless indicated, are free, OSS, and self-hosted._
 
-| URL                                            | My Notes                  | URLs cont.                    | My Notes                 |
-| :----------------------------------------------| :-------------------------| :-----------------------------| :------------------------|
-| https://virtualbox.org/ *                      | Run VMs                   | https://www.portainer.io/     | Container manager        |
-| https://rancherdesktop.io/                     | Container runner, manager | https://kind.sigs.k8s.io/     | Host Kubernetes Docker   |
-| Add Docker         *                           | -                         | https://containers.dev/       | Repo for dev containers  |
-| Add Podman *                                   | -                         | https://guacamole.apache.org/ | Browser access home PC   |
-| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS | https://podman.io/ * | Container manager | 
+| SYSTEM NAME                                 | DESCRIPTION                                   |
+| ------------------------------------------- | --------------------------------------------- |
+| * [VirtualBox](https://virtualbox.org) *    | Run VMs                                       |
+| [Rancher](https://rancherdesktop.io)        | Container runner, manager                     |
+| * [Docker](https://docker.io)               | -                                             |
+| * [Podman](https://podman.io)               | Run Kubernetes pods, Docker/Kuber containers  |
+| [Portainer](https://www.portainer.io)       | Container manager                             |
+| [Kind](https://kind.sigs.k8s.io)            | Host Kubernetes Docker                        |
+| [Containers.dev](https://containers.dev)    | Repo for dev containers                       |
+| [Guacamole](https://guacamole.apache.org)   | Browser access home PC                        |
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
 
 ## Environments as a Service (EAAS) (WIP)
 
-| URL                          | Notes                             |
-| :--------------------------- |:--------------------------------- |
+| SYSTEM NAME                  | DESCRIPTION                       |
+| ---------------------------- | --------------------------------- |
 | https://codesandbox.io/      | -                                 |
 | https://devpod.sh/           | -                                 |
 | https://testcontainers.com/  | -                                 |
@@ -80,11 +90,10 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: TailScale, LetsEncrypt etc.
 - [ ] Tigerbeetle - what should the section title be?
-
 - [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [ ] Add entry for MiniKube, K3D, K3S, K0S, ~~and Garden.io~~
 - [ ] Add IDE cursor.sh (built in AI assistant)
-- [ ] Add terminal/CLI shells: terminal-xm, aider, nushell.sh, and micro.
+- [ ] Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT
 
 ### Completed To-do
 
