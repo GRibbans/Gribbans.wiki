@@ -22,7 +22,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | https://www.plasmic.app/ | React focused app dev | https://flutterflow.io/     | Dev, cross platform   |
 | https://appwrite.io/     | Dev platform          | https://supabase.com/       | Database, local host  |
 | https://www.bildr.com/   | Dev platform          | https://bubble.io           | Create B2C apps       |
-| https://replit.com/ *    | Dev platform with AI  | https://tooljet.com/        | Internal dev platform |
+| https://tooljet.com/        | Internal dev platform | - | - |
 
 ### Local Host Platforms
 
@@ -61,7 +61,7 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 | SYSTEM NAME                                 | DESCRIPTION                                   |
 | ------------------------------------------- | --------------------------------------------- |
-| * [VirtualBox](https://virtualbox.org) *    | Run VMs                                       |
+| * [VirtualBox](https://virtualbox.org)      | Run VMs                                       |
 | [Rancher](https://rancherdesktop.io)        | Container runner, manager                     |
 | * [Docker](https://docker.io)               | -                                             |
 | * [Podman](https://podman.io)               | Run Kubernetes pods, Docker/Kuber containers  |
@@ -73,14 +73,15 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 ## Environments as a Service (EAAS) (WIP)
 
-| SYSTEM NAME                  | DESCRIPTION                       |
-| ---------------------------- | --------------------------------- |
-| https://codesandbox.io/      | -                                 |
-| https://devpod.sh/           | -                                 |
-| https://testcontainers.com/  | -                                 |
-| JetBrains Spaces             | -                                 |
-| GitHub Codespaces            | -                                 |
-| [Garden](https://garden.io/) | Ephemeral Kubernetes environments |
+| SYSTEM NAME                                   | DESCRIPTION                       |
+| --------------------------------------------- | --------------------------------- |
+| [Codes and Box](https://codesandbox.io)       | -                                 |
+| [DevPod](https://devpod.sh)                   | -                                 |
+| [TestContainers](https://testcontainers.com)  | -                                 |
+| [JetBrains Spaces](https://www.jetbrains.com/space/) | Manage remote development VMs |
+| [GitHub Codespaces](https://github.com/codespaces) | -                               |
+| [Garden](https://garden.io)                   | Ephemeral Kubernetes environments |
+| * [Replit](https://replit.com) | Cloud development platform with AI |
 
 ---
 
