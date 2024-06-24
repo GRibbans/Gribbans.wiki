@@ -29,7 +29,7 @@ _Table entries are open source and free, unless indicated._
 | [Plasmic](https://www.plasmic.app/)   | Local/Cloud  | React focused B2C app dev   |
 | [Flutterflow](https://flutterflow.io) | Cloud        | Developer platform for cross platform B2C apps |
 | [Appwrite](https://appwrite.io)       | Cloud        | Dev platform                |
-| [Supabase](https://supabase.com)      | Cloud        | Database, local host        |
+| [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host        |
 | [Bildr](https://www.bildr.com)        | Cloud        | Dev platform                |
 | [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform |

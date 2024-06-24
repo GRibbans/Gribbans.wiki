@@ -41,7 +41,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 
 ### Coding Assistants
 
-_Standalone or as extensions within IDE (e.g. for code autocompletion)._
+_Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -51,11 +51,13 @@ _Standalone or as extensions within IDE (e.g. for code autocompletion)._
 | [Codeium](https://codeium.com) | Spidermen 👆 pointing meme |
 | [Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
-| *[Continue](https://www.continue.dev) | Open-source IDE code assistant |
-| *[Cursor IDE](https://www.cursor.com) | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
+| [Continue](https://www.continue.dev) * | Open-source IDE code assistant |
+| [Cursor IDE](https://www.cursor.com) * | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
+| [Google Code Transformer](https://labs.google.com/code/transformer) | Very competant model, free access level is generous |
 | [Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
 | [Tabnine](https://www.tabnine.com) | Independent company, one of the first |
+| [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
 
 ### A.I. and LLM System Development Tools
 
