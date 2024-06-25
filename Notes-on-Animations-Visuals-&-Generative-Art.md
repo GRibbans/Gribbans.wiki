@@ -82,8 +82,10 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 [AviSynth]()
 [AvsPmod]()
 [UpScaylr](https://github.com/upscayl/upscayl)
-[Topaz AI](https://www.topazlabs.com)
-[Media Encoder](https://www.adobe.com/uk/products/media-encoder.html)
+[Topaz AI](https://www.topazlabs.com) - AI image and video 
+[Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - create proxy LQ files for editing, use HQ once for export.
+[ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
+[Handbrake](https://handbrake.fr)
 
 ## Audio Visualisation
 
