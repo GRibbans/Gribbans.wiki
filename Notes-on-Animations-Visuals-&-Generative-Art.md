@@ -59,33 +59,31 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 - https://www.shadertoy.com/view/ddcGW8
 - https://www.shadertoy.com/view/XsBXWt
 
-<iframe width="640" height="360" frameborder="0" src="https://www.shadertoy.com/embed/XtS3DD?gui=true&t=10&paused=true&muted=false" allowfullscreen></iframe>
-
 ## IDE Extensions (variations of VS Code/Codium)
 
-[3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer)
-[WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
-[WebGL Shader Viewer](https://marketplace.visualstudio.com/items?itemName=mateuszmigas.webgl-shader-viewer)
-[glsl-canvas](https://marketplace.visualstudio.com/items?itemName=circledev.glsl-canvas)
+- [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer)
+- [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
+- [WebGL Shader Viewer](https://marketplace.visualstudio.com/items?itemName=mateuszmigas.webgl-shader-viewer)
+- [glsl-canvas](https://marketplace.visualstudio.com/items?itemName=circledev.glsl-canvas)
 
 ## Visual Development and Performance
 
-[Touch Designer]()
-[VDMX]()
-[Fugio]()
-[Madmapper]()
-[DaVinci Resolve]()
-[Cathodemer]()
-[FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
-[Avidemux]()
-[VirtualDub2]()
-[AviSynth]()
-[AvsPmod]()
-[UpScaylr](https://github.com/upscayl/upscayl)
-[Topaz AI](https://www.topazlabs.com) - AI image and video 
-[Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - create proxy LQ files for editing, use HQ once for export.
-[ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
-[Handbrake](https://handbrake.fr)
+- [Touch Designer]()
+- [VDMX]()
+- [Fugio]()
+- [Madmapper]()
+- [DaVinci Resolve]()
+- [Cathodemer]()
+- [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
+- [Avidemux]()
+- [VirtualDub2]()
+- [AviSynth]()
+- [AvsPmod]()
+- [UpScaylr](https://github.com/upscayl/upscayl)
+- [Topaz AI](https://www.topazlabs.com) - AI image and video 
+- [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - create proxy LQ files for editing, use HQ once for export.
+- [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
+- [Handbrake](https://handbrake.fr)
 
 ## Audio Visualisation
 
