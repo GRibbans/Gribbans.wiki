@@ -49,13 +49,14 @@ Resources for OpenGL and WebGL fragment and vertex shaders.
 
 - [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
 
-### Other Digital Art Tools
+## IDE Extensions
 
-- [Spector.js](https://spector.babylonjs.com) - Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes.
-- [Tone.js](https://tonejs.github.io) - Web Audio framework for creating interactive music in the browser.
-- [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) - Open-source library for computational design in javascript.
-- [Video.js](https://videojs.com/) - HTML5 video player, handles adapative formats e.g. HLS as well as standard.
-- [SuperModulation](https://akascape.gumroad.com/l/supermodulation) - Interference pattern FX plugin for DaVinci Resolve.
+| EXTENSION NAME           | DESCRIPTION         |
+|:------------------------ |:------------------- |
+| [3D Viewer for VSCode]() | VS Code             |
+| [WebGL GLSL Editor]()    | VS Code             |
+| [WebGL Shader Viewer]()  | VS Code             |
+| [glsl-canvas]()          | VS Code             |
 
 ## Audio Visualisation
 
@@ -78,13 +79,23 @@ Resources for OpenGL and WebGL fragment and vertex shaders.
 [VirtualDub2]()
 [AviSynth]()
 [AvsPmod]()
-UpScaylr
-Topaz
+[UpScaylr](https://github.com/upscayl/upscayl)
+[Topaz AI](https://www.topazlabs.com/)
+
+## Miscellaneous Tools
+
+| EXTENSION NAME                              | DESCRIPTION         |
+|:------------------------------------------- |:------------------- |
+| [Spector.js](https://spector.babylonjs.com) | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
+| [Tone.js](https://tonejs.github.io)         | Web Audio framework for creating interactive music in the browser. |
+| [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
+| [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
+| [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
+
+***
 
 ## Tutorials
 
 A collection of useful or interesting learning resources.
 
-### Glitching, Datamoshing and other Distressing Techniques
-
-[How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8) - 
+- [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)

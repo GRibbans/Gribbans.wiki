@@ -5,7 +5,7 @@ Joplin
 Obsidian
 LogSeq
 Zettlr
-
+Roam Research
 
 Markflowy
 Typst
@@ -18,7 +18,7 @@ Typst
 [VNote](https://app.vnote.fun/en_us/#!index.md)
 [Workflowy](https://workflowy.com/)
 
-DEVON
+[DEVON](https://www.devontechnologies.com/apps/devonthink)
 [ERA](https://era.sh/)
 [MarkText](https://github.com/marktext/marktext)
 [MacDown](https://macdown.uranusjr.com/)
