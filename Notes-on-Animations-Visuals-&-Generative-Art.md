@@ -45,26 +45,28 @@ GLSL and WebGL2 are the standards affecting browser graphics.
 
 ### Shaders (GLSL)
 
-Resources for OpenGL and WebGL fragment and vertex shaders.
+Small programs running on the GPU to decide how the pixels will behave on the computer monitor.
 
+#### Resources for OpenGL and WebGL fragment and vertex shaders.
+
+- [ShaderToy](https://www.shadertoy.com/) - Shaders created and shared by users / visitors
 - [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
+- [ShaderFrog](https://shaderfrog.com/app) - Shaders created and shared by users / visitors
 
-## IDE Extensions
+#### Examples of shaders
 
-| EXTENSION NAME           | DESCRIPTION         |
-|:------------------------ |:------------------- |
-| [3D Viewer for VSCode]() | VS Code             |
-| [WebGL GLSL Editor]()    | VS Code             |
-| [WebGL Shader Viewer]()  | VS Code             |
-| [glsl-canvas]()          | VS Code             |
+- https://www.shadertoy.com/view/XtS3DD
+- https://www.shadertoy.com/view/ddcGW8
+- https://www.shadertoy.com/view/XsBXWt
 
-## Audio Visualisation
+<iframe width="640" height="360" frameborder="0" src="https://www.shadertoy.com/embed/XtS3DD?gui=true&t=10&paused=true&muted=false" allowfullscreen></iframe>
 
-- [Gibber.js](https://gibber.cc) - An audiovisual live coding environment for the browser.
-- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio) - 
-- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3) - 
-- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer) - 
-- [ProjectM](https://github.com/projectM-visualizer/projectm) - 
+## IDE Extensions (variations of VS Code/Codium)
+
+[3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer)
+[WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
+[WebGL Shader Viewer](https://marketplace.visualstudio.com/items?itemName=mateuszmigas.webgl-shader-viewer)
+[glsl-canvas](https://marketplace.visualstudio.com/items?itemName=circledev.glsl-canvas)
 
 ## Visual Development and Performance
 
@@ -74,13 +76,22 @@ Resources for OpenGL and WebGL fragment and vertex shaders.
 [Madmapper]()
 [DaVinci Resolve]()
 [Cathodemer]()
-[FFMPEG]()
+[FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
 [Avidemux]()
 [VirtualDub2]()
 [AviSynth]()
 [AvsPmod]()
 [UpScaylr](https://github.com/upscayl/upscayl)
-[Topaz AI](https://www.topazlabs.com/)
+[Topaz AI](https://www.topazlabs.com)
+[Media Encoder](https://www.adobe.com/uk/products/media-encoder.html)
+
+## Audio Visualisation
+
+- [Gibber.js](https://gibber.cc) - An audiovisual live coding environment for the browser.
+- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio)
+- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
+- [ProjectM](https://github.com/projectM-visualizer/projectm)
 
 ## Miscellaneous Tools
 
@@ -98,4 +109,5 @@ Resources for OpenGL and WebGL fragment and vertex shaders.
 
 A collection of useful or interesting learning resources.
 
+- [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY)
 - [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
