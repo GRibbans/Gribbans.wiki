@@ -43,6 +43,7 @@ Many found in Reddit posts/comments or Youtube videos/comments. Some I have used
 | [Uvicorn](https://www.uvicorn.org)  | Python   | ASGI server. Asynchronous, more suited for web sockets etc. |
 | [Gunicorn](https://gunicorn.org)  | Python   | WSGI HTTP Server (for UNIX) |
 | [Tornado](https://www.tornadoweb.org/en/stable) | Python   | Web framework, async library, HTTP server |
+| [Manim](https://www.manim.community)| Python | Library for creating mathematical animations. |
 
 ### Frameworks
 
