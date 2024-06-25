@@ -113,17 +113,18 @@ _Used when locally hosting AI LLMs._
 
 | AI MODEL NAME | PARAMETER | SIZE | DESCRIPTION |
 | ------------- | --------- | ---- | ----------- |
-| *[Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | - |
-| *[Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
-| [Qwen v2](https://github.com/QwenLM/Qwen2) | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
-| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | - |
-| [Openhermes v2.5](https://ollama.com/library/openhermes) | - | - | - |
-| [Wizard LM2](https://ollama.com/library/wizardlm2) | - | - | - |
-| [Yi v1.5](https://ollama.com/library/yi) | - | - | - |
+| [Llama3 Instruct](https://ollama.com/library/llama3) * | 8B | 4.7GB | By Meta, 8B is the budget mode from its latest release |
+| [Phi 3 Small](https://ollama.com/library/phi3) * | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| [Codestral](https://mistral.ai/news/codestral/) | 22B | 13GB | Mistrals first model focused on code generation |
+| [Qwen v2](https://github.com/QwenLM/Qwen2) * | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
+| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | General purpose AI |
+| [Openhermes v2.5](https://ollama.com/library/openhermes) | 7.24B | 4.1GB | fine-tuned by Teknium on Mistral with fully open datasets |
+| [Wizard LM2](https://ollama.com/library/wizardlm2) | 7B | 4.1GB | Microsoft SOTA LLM, May 2024. Fastest model (worst reasoning in WLM2 range) |
+| [Yi v1.5](https://ollama.com/library/yi) | 6B | 3.5GB | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
 | [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
-| [CodeQwen 2.0](https://ollama.com/library/codeqwen) | 7B | 4.4GB | Code (best at JS) |
-| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) | 16B | 8.9GB | - |
+| [CodeQwen 2.0](https://ollama.com/library/codeqwen) * | 7B | 4.4GB | Code (best at JS) |
+| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) * | 16B | 8.9GB | - |
 | [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
 | ------------- | --------- | ---- | ----------- |
 | [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
