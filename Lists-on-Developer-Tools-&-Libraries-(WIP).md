@@ -36,7 +36,7 @@ Many found in Reddit posts/comments or Youtube videos/comments. Some I have used
 | [HTTPIE](https://httpie.io) | Python   | An open-source API testing client |
 | [Ice cream](https://github.com/gruns/icecream)  | Python   | Enhanced clarity while debugging |
 | [Textualise/Textual]  | Python   | Lean application (terminal and web) framework to build UI from a simple Python API |
-| [Textualise/Rich](https://github.com/Textualize/rich)  | Python   | A library for rich text and beautiful formatting in the terminal |
+| [Textualise/Rich](https://github.com/Textualize/rich) | Python | Library for rich text,  beautiful formatting in the terminal |
 | [Pydantic](https://github.com/pydantic/pydantic)  | Python   | Data validation using Python type hints |
 | [Trio](https://github.com/python-trio/trio)  | Python   | Library cover for async concurrency and I/O |
 | [Mistune](https://github.com/lepture/mistune)  | Python   | Python markdown parser |
