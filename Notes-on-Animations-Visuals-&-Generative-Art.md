@@ -97,13 +97,14 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 
 ## Miscellaneous Tools
 
-| EXTENSION NAME                              | DESCRIPTION         |
+| SYSTEM NAME                                 | DESCRIPTION         |
 |:------------------------------------------- |:------------------- |
 | [Spector.js](https://spector.babylonjs.com) | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
 | [Tone.js](https://tonejs.github.io)         | Web Audio framework for creating interactive music in the browser. |
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
+| shadertoy-unofficial-plug | - |
 
 ***
 
