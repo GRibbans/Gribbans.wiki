@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img19.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+
 This page is a central hub summarising the various Git repos/folders are being used.
 
 ## 1. SEMIPROmpt
