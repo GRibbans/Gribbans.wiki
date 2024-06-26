@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img4.jpg|Generative AI Page header of glitched geometric lines]]
+[[/images/ghwiki-header-img4.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
 This wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
 
