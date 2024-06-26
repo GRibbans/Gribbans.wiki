@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img14.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+
 A mixed platter of only non-fiction books I like, that others recommended to me or the wider world.
 
 | **BOOK TITLE**                               | **BOOK AUTHOR(s)**           | **COMMENT**                                                          |
