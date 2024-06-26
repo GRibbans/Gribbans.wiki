@@ -6,8 +6,11 @@
 - [Code Academy](https://codecademy.com) - 
 - [Freecodecamp](https://freecodecamp.org) - 
 - [HyperSkill](https://hyperskill.org) - 
-- [Codecrafters](https://codecrafters.io) - Intermediate to advanced programming language tutorials e.g. build GIT, an HTTP server.
-- [KillerCoda](https://killercoda.com) - In-browser interactive learning environments for IT infrastructure e.g. Kubernetes, Ansible, HashiCorp, NGINX, Linux, Helm.
+- [The Odin Project](https://www.theodinproject.com) - 
+- [Codecrafters](https://codecrafters.io) 
+-- Intermediate to advanced programming tutorials e.g. build GIT, an HTTP server.
+- [KillerCoda](https://killercoda.com) 
+-- In-browser interactive learning environments for IT infrastructure e.g. Kubernetes, Ansible, HashiCorp, NGINX, Linux, Helm.
 
 ## Table of Interesting Courses
 

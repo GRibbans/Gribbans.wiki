@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img20.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+
 ## Web Browsers
 
 ### Chrome Commands
