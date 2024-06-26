@@ -2,6 +2,8 @@
 
 This page is a central hub summarising the various Git repos/folders are being used.
 
+***
+
 ## 1. SEMIPROmpt
 
 > **Description**: Desktop app to manage text prompting.
@@ -19,4 +21,6 @@ This page is a central hub summarising the various Git repos/folders are being u
 
 ## To Do Tasks
 
-- [ ] Create repo or folder in repo for _SemiPrompt_.
+- [x] Create repo or folder in repo for _SemiPrompt_.
+
+***

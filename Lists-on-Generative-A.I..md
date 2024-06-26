@@ -28,6 +28,8 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
   - [Programming Tools, Frameworks, and Libraries](#programming-tools-frameworks-and-libraries)
   - [Local LLM Hosting](#local-llm-hosting)
   - [Vector Databases (for RAG)](#vector-databases-for-rag)
+- [Model Training](#model-training)
+  - [](#)
 - [To-do List](#to-do-list)
   - [Completed To-do](#completed-to-do)
 
@@ -161,6 +163,9 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
 | [Phidata](https://pypi.org/project/phidata) | framework for building AI Agents with memory storage, contextual knowledge |
+| [OpenPrompt](https://github.com/thunlp/OpenPrompt) | Add Python library |
+| [Word2Vec] / [Glove] / {BERT Other }
+| [Lambda AI Stack]() Installation and managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers
 
 ### Local LLM Hosting
 
@@ -177,9 +182,9 @@ _Unless indicated, entries are open source, free and locally hosted._
 
 ### Vector Databases (for RAG)
 
-_Vector databases are required for Retrieval-Augmentation-Generation (RAG), this methodology uses embedding models to processing documents/files, with the resulting file stored in Vector databases._
+_Vector databases_ are required for _Retrieval-Augmentation-Generation (RAG)_, this methodology uses embedding models to processing documents/files, with the resulting file stored in Vector databases._
 
-_LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
+N.B. LLMs using RAG, are called Retrieval-augmented language models (RALMs)
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -187,6 +192,12 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 | [Pinecone](https://www.pinecone.io) | OSS |
 | [LanceDb](https://lancedb.com) | OSS embeddable vector db |
 | [PgVector](https://github.com/pgvector/pgvector) | Vector model addon to PostgreSQL |
+
+## Model Training
+
+### 
+
+The simplest, fastest repository for training/finetuning medium-sized GPTs.
 
 ## To-do List
 
@@ -217,6 +228,11 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [Agentic] - ?
 - [ ] Add [Autogen] - ?
 - [ ] Add [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories). It is a data set, new table?
+- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT)
+- [ ] Add []()
+- [ ] Add []
+- [ ] Add []
+- [ ] Add []
 
 ### Completed To-do
 

@@ -11,6 +11,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
+## UI Generators and other Tools
+
+| URLs                              | My Notes              |
+| :-------------------------------- | :-------------------- |
+| https://v0.dev *                  | Non-OSS UI generator  |
+| https://makereal.tldraw.com       | Hand-drawn image to web UI | 
+| https://github.com/wandb/openui * | UI generator          |
+
+
 ### Visual design tools, assets and trinkets
 
 | URL                                                              | My Notes                                     |
@@ -18,12 +27,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts, good for CLI Terminals, IDE text |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
 | [Asciiflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
+| [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/#/) | A mardown visual design tool|
 
 ### UI Component Libraries
 
 | SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION |
 |:------------------------------------------------ |:-------- |:----------- |:----------- |
-| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Component   | A React-ready editable data grid |
+| [Daisy UI](https://grid.glideapps.com)           | JS CSS   | Component   | Component library for Tailwind CSS |
+| [Flowbite](https://flowbite.com/)                | CSS      | Component   | - |
+| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Component   | React-ready editable data grid |
 | [Plain Admin](https://plainadmin.com)            | JS CSS   | UI library  | Component library |
 | [Preline](https://preline.co)                    | JS CSS   | UI ???      | React, Vue, and HTML5 ready |
 | [Radix](https://radix-ui.com)                    | JS CSS   | UI library  | Component library optimized for fast development |  
@@ -40,29 +52,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Mid-Middle-land
 
-### Libraries
-
-| URL                      | LANGUAGE | DESCRIPTION |
-|:------------------------ |:-------- |:------------|
-| [Requests](https://pypi.org/project/requests/) | Python   | HTTP requests library |
-| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Library for chunking text by meaning (used in LLM RAG method) |
-| [HTTPIE](https://httpie.io) | Python | An open-source API testing client |
-| [Ice cream](https://github.com/gruns/icecream) | Python | Enhanced clarity while debugging |
-| [Textualise/Textual] | Python | Lean application (terminal and web) framework to build UI from a simple Python API |
-| [Textualise/Rich](https://github.com/Textualize/rich) | Python | Library for rich text,  beautiful formatting in the terminal |
-| [Pydantic](https://github.com/pydantic/pydantic) | Python | Data validation using Python type hints |
-| [Trio](https://github.com/python-trio/trio) | Python | Library cover for async concurrency and I/O |
-| [Mistune](https://github.com/lepture/mistune) | Python | Python markdown parser |
-| [Manim](https://www.manim.community) | Python | Library for creating mathematical animations. |
-
-
-
-## Back-end
-
-
-
-
-
 ### Frameworks for Web Apps
 
 | SYSTEM NAME                                  | LANGUAGE | GROUPING      | DESCRIPTION |
@@ -76,24 +65,27 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Pyramid](https://trypyramid.com)            | Python   | Web framework | Middle path web-app framework |
 | [Svelte](https://github.com/sveltejs/svelte) | JS       | Framework     | - |
 | [SvelteKit](https://github.com/sveltejs/kit) | JS       | Framework     | - |
+| [Docsify](https://docsify.js.org/)           | JS       | Framework     | A simple and lightweight                                                                            documentation site generator.; No statically built html files
 
+## Back-end
 
+### Libraries
 
-| [SunEditor](https://github.com/JiHong88/SunEditor) | OSS text
-| https://turso.tech/libsql      | SQLite-like database     |
-| https://github.com/httpie/cli  | CLI for http requests |
-| [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
-| [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
-| [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
-
-
-## UI Generators and other Tools
-
-| URLs                              | My Notes              |
-| :-------------------------------- | :-------------------- |
-| https://v0.dev *                  | Non-OSS UI generator  |
-| https://makereal.tldraw.com       | Hand-drawn image to web UI | 
-| https://github.com/wandb/openui * | UI generator          |
+| URL                      | LANGUAGE | DESCRIPTION |
+|:------------------------ |:-------- |:------------|
+| [Requests](https://pypi.org/project/requests/) | Python   | HTTP requests library |
+| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Library for chunking text by meaning (used in LLM RAG method) |
+| [HTTPIE](https://httpie.io) | Python | An open-source API testing client |
+| [HTTPIE](https://github.com/httpie/cli) | Python | CLI for http requests |
+| [Ice cream](https://github.com/gruns/icecream) | Python | Enhanced clarity while debugging |
+| [Textualise/Textual] | Python | Lean application (terminal and web) framework to build UI from a simple Python API |
+| [Textualise/Rich](https://github.com/Textualize/rich) | Python | Library for rich text,  beautiful formatting in the terminal |
+| [Pydantic](https://github.com/pydantic/pydantic) | Python | Data validation using Python type hints |
+| [Trio](https://github.com/python-trio/trio) | Python | Library cover for async concurrency and I/O |
+| [Mistune](https://github.com/lepture/mistune) | Python | Python markdown parser |
+| [Manim](https://www.manim.community) | Python | Library for creating mathematical animations. |
+| [libSQL](https://turso.tech/libsql) | ? | SQLite-like database     |
+| [SunEditor](https://github.com/JiHong88/SunEditor) | ? | OSS text |
 
 ## Testing Tools
 
@@ -101,7 +93,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:--------------------------------------------------- |:-------- |:-------------|:----------- |
 | [Locust](https://locust.io)                         | Python   | Testing      | Python load testing       |
 | [Gatling](https://gatling.io)                       | -        | Testing      | OSS performance testing   |
-| [Playwright](https://playwright.dev/python)         | JS       | Testing      | E2E / functional testing  |
+| [Playwright](https://playwright.dev/python)         | Python   | Testing      | E2E / functional testing  |
 | [Puppetry](https://puppetry.app)                    | -        | Testing      | No code automation E2e    |
 | [Katalon](https://katalon.com)                      | -        | Testing      | E2E testing, CI runnable  |
 | [Browserless](https://browserless.io)               | -        | Testing      | Cloud test automation     |
@@ -115,16 +107,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## To-Do Page Updates
 
-- [ ]Add [RunMe](https://runme.dev) 
-- [x] Add Taipy - Web Application Development
-- [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
-- [ ] Add Python library [OpenPrompt](https://github.com/thunlp/OpenPrompt)
-- [x] Add [Reflex](https://reflex.dev/)
-- [ ] Add Dragonflydb.io, Skyvern
-- [ ] Add Python libraries for AI / NLP Word2Vec / Glove / BERT
-- [ ] Add [GlideApps](https://grid.glideapps.com) | | | A react data grid  |
-- [x] Add [WindUI](https://wind-ui.com),
+| [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
+| | [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
+| | [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
+| [ ]Add [RunMe](https://runme.dev) 
+| [x] Add Taipy - Web Application Development
+| [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
+- [ ] Add Dragonflydb.io, 
+- [ ] Skyvern
+- [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid |
+- [ ] [NanoGPT](managed upgradefor PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers).
+- [x] Add [WindUI](https://wind-ui.com)
 - [x] Add https://github.com/google/mesop
 - [x] Add [Mistune] Markdown parser with renderers and plugins
 
-## Heading TBC 1
+- [ ] Add Docsify
+
