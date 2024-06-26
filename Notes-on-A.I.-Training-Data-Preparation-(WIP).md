@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img13.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+
 Notes on how to prepare AI input data (training, finetuning, and RAG) from sources such as a personal or company knowledge base.
 
 ## Word2Vec

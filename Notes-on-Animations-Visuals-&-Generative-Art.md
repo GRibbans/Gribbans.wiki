@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img7.jpg|Image of glitched tv-static noise]]
+[[/images/ghwiki-header-img10.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
 _Electronic Art and Digital Visualisation_
 
@@ -23,7 +23,7 @@ Covering JavaScript and CSS3 tools.
 - [React Spring](https://react-spring.dev) - Animation library for React applications.
 - [Sal.js](https://mciastek.github.io/sal) - Lightweight JavaScript scroll animation library
 - [Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
-- [Tween.js](http://createjs.com/tweenjs) -JavaScript library for tweening and animating HTML5 and JavaScript properties.
+- [Tween.js](http://createjs.com/tweenjs) - Library for tweening, animating HTML5 and JS properties.
 - [Velocity.js](http://velocityjs.org) - Animation engine with the same API as jQuery's $.animate().
 - [Vivus.js](https://github.com/maxwellito/vivus) - Lightweight JavaScript class to animate SVGs.
 

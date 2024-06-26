@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img3.jpg|Generative AI Page header of glitched geometric lines]]
+[[/images/ghwiki-header-img9.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
 ## Best practices
 
