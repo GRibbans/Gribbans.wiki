@@ -72,3 +72,29 @@ However, it has the distinct advantage of maintaining semantic consistency withi
 It's a method to cut back on details and make your life more manageable.
 
 Chunking is often assumed to help bypassing the limited capacity of working memory (WM)
+
+***
+
+## Next Steps for the Note
+
+### 5 Levels Of Text Splitting
+
+> - https://github.com/FullStackRetrieval-com/RetrievalTutorials/blob/main/tutorials/LevelsOfTextSplitting/5_Levels_Of_Text_Splitting.ipynb
+
+Level 1: _Character Splitting_
+- Simple static character chunks of data
+
+Level 2: _Recursive Character Text Splitting_ 
+- Recursive chunking based on a list of separators
+
+Level 3: _Document Specific Splitting_ 
+- Various chunking methods for different document types (PDF, Python, Markdown)
+
+Level 4: _Semantic Splitting_ 
+- Embedding walk based chunking
+
+Level 5: _Agentic Splitting_ 
+- Experimental method of splitting text with an agent-like system. Good for if you believe that token cost will trend to $0.00
+
+Bonus Level: _Alternative Representation Chunking + Indexing_
+- Derivative representations of your raw text that will aid in retrieval and indexing
