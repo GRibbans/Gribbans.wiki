@@ -1,3 +1,5 @@
+[[/images/ghwiki-header-img18.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+
 ## The 'Double Diamond' Model
 
 The [Double Diamond Model](https://www.designcouncil.org.uk/our-resources/framework-for-innovation/) is from the Design Council, 2004, _the UK's national strategic advisor for design_.
