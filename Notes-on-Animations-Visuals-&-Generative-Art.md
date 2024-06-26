@@ -27,7 +27,7 @@ Covering JavaScript and CSS3 tools.
 - [Velocity.js](http://velocityjs.org) - Animation engine with the same API as jQuery's $.animate().
 - [Vivus.js](https://github.com/maxwellito/vivus) - Lightweight JavaScript class to animate SVGs.
 
-## 2D and 3D Engines 
+## 2D and 3D Engines
 
 GLSL and WebGL2 are the standards affecting browser graphics.
 

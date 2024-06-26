@@ -2,15 +2,70 @@
 
 This wiki page for useful links on Generative A.I. technology, systems, tools, and research & analysis.
 
+Unless stated, all detailed are Open-source software (OSS/FOSS)
+
 ```
 '*' = marks those I use and would recommend taking a look at.
-(OSS) = Open-source software (and free)
-~~(F) = Free~~
 ```
 
-## A.I. End-User Systems
+***
 
-### LLM Interaction
+# THE PLANNED PAGE SECTIONS
+
+LLM-Interacting End-User Systems
+
+    chat apps, Prompt mgmt, prompt builders, coding support 
+
+Developing LLM-Interacting End-User Systems
+    
+    RAG
+    Vector db
+    Agents
+    LiteLLM
+
+Infrastructure for LLM-enabled End-User Systems
+    
+    AI models
+    Host server
+    vLLM
+
+***
+
+# END OF BLOCK
+
+***
+
+## AI Models
+
+_Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
+
+_Used when locally hosting AI LLMs._
+
+| LLM NAME | PARAMETER | FILE SIZE | DESCRIPTION |
+| ------------- | --------- | ---- | ----------- |
+| [Llama3 Instruct](https://ollama.com/library/llama3) * | 8B | 4.7GB | By Meta, 8B is the budget mode from its latest release |
+| [Phi 3 Small](https://ollama.com/library/phi3) * | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
+| [Codestral](https://mistral.ai/news/codestral/) | 22B | 13GB | Mistrals first model focused on code generation |
+| [Qwen v2](https://github.com/QwenLM/Qwen2) * | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
+| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | General purpose AI |
+| [Openhermes v2.5](https://ollama.com/library/openhermes) | 7.24B | 4.1GB | fine-tuned by Teknium on Mistral with fully open datasets |
+| [Wizard LM2](https://ollama.com/library/wizardlm2) | 7B | 4.1GB | Microsoft SOTA LLM, May 2024. Fastest model (worst reasoning in WLM2 range) |
+| [Yi v1.5](https://ollama.com/library/yi) | 6B | 3.5GB | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data |
+| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Its highest test score: Python coding |
+| [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
+| [CodeQwen 2.0](https://ollama.com/library/codeqwen) * | 7B | 4.4GB | Its highest test score: JS |
+| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) * | 16B | 8.9GB | - |
+| [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
+| ------------- | --------- | ---- | ----------- |
+| [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
+| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669 MB | Embedding (RAG) model |
+| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274 MB | Embedding (RAG) model |
+
+_N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
+
+## End-User Systems with LLM Interaction
+
+### LLM is Locally Hosted
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -21,7 +76,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 | *[PromptMixer](https://www.promptmixer.dev) | Desktop UI with decent prompt text management |
 | [Verba](https://github.com/weaviate/Verba) | Enables RAG capabilities to local LLM chat |
 
-### 3rd Party LLM Hosting
+### LLM is 3rd Party Hosted
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -37,7 +92,7 @@ This wiki page for useful links on Generative A.I. technology, systems, tools, a
 | [HuggingFace Chat](https://huggingface.co/chat) * | Playground allowing access to a wide range of hosted models. |
 | [GroqAI](https://console.groq.com/playground) * | Playground allowing access to a wide range of hosted models. |
 
-## A.I. Application Development
+## Application Development with LLM
 
 ### Coding Assistants
 
@@ -59,7 +114,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Tabnine](https://www.tabnine.com) | Independent company, one of the first |
 | [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
 
-### A.I. and LLM System Development Tools
+### LLM System Development Tools
 
 #### Locally Hosted
 
@@ -93,7 +148,7 @@ _Unless indicated, entries are open source, free and locally hosted._
 | [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
 | [VectorShift](https://vectorshift.ai) | No-Low Code to build AI focused apps and workflows |
 
-## A.I. Infrastructure
+## LLM Infrastructure
 
 ### Programming Tools, Frameworks, and Libraries
 
@@ -101,37 +156,11 @@ _Unless indicated, entries are open source, free and locally hosted._
 | ----------- | ----------- |
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
 | [LLMX](https://github.com/victordibia/llmx) | Python package giving a unified interface to LLM providers |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient LLM inference and serving engine |
+| [LiteLLM](https://github.com/BerriAI/litellm) | Load balances, and unifies disparate LLM connectivity to OpenAI format |
 | [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
 | [Phidata](https://pypi.org/project/phidata) | framework for building AI Agents with memory storage, contextual knowledge |
-
-### Models for LLM Systems & RAG Databases
-
-_Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
-
-_Used when locally hosting AI LLMs._
-
-| AI MODEL NAME | PARAMETER | SIZE | DESCRIPTION |
-| ------------- | --------- | ---- | ----------- |
-| [Llama3 Instruct](https://ollama.com/library/llama3) * | 8B | 4.7GB | By Meta, 8B is the budget mode from its latest release |
-| [Phi 3 Small](https://ollama.com/library/phi3) * | 3.8B | 2.3GB | Microsofts small, 3.8B param (equiv. GPT 3.5) |
-| [Codestral](https://mistral.ai/news/codestral/) | 22B | 13GB | Mistrals first model focused on code generation |
-| [Qwen v2](https://github.com/QwenLM/Qwen2) * | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
-| [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | General purpose AI |
-| [Openhermes v2.5](https://ollama.com/library/openhermes) | 7.24B | 4.1GB | fine-tuned by Teknium on Mistral with fully open datasets |
-| [Wizard LM2](https://ollama.com/library/wizardlm2) | 7B | 4.1GB | Microsoft SOTA LLM, May 2024. Fastest model (worst reasoning in WLM2 range) |
-| [Yi v1.5](https://ollama.com/library/yi) | 6B | 3.5GB | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data |
-| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Python coding |
-| [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
-| [CodeQwen 2.0](https://ollama.com/library/codeqwen) * | 7B | 4.4GB | Code (best at JS) |
-| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) * | 16B | 8.9GB | - |
-| [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
-| ------------- | --------- | ---- | ----------- |
-| [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
-| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669 MB | Embedding (RAG) model |
-| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274 MB | Embedding (RAG) model |
-
-_N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
 ### Local LLM Hosting
 
@@ -164,11 +193,11 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
-- [x] Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?
+- [x] ~~Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?~~
 - [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code) - ?
-- [x] Add [Smith.Langchain.com](https://smith.langchain.com) - ?
+- [x] ~~Add [Smith.Langchain.com](https://smith.langchain.com) - ?~~
 - [ ] Add [Promptmetheus.com](https://promptmetheus.com) - ?
-- [x] Add [Promptchainer.io](https://promptchainer.io) - ?
+- [x] ~~Add [Promptchainer.io](https://promptchainer.io) - ?~~
 - [ ] Add [Lightning AI Studio](https://lightning.ai) - ?
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
@@ -187,12 +216,12 @@ _LLMs using RAG, are called Retrieval-augmented language models (RALMs)_
 - [ ] Add [Draw-a-UI](https://www.draw-a-ui.com) - convert image to code
 - [ ] Add [Agentic] - ?
 - [ ] Add [Autogen] - ?
-- [ ] Add [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories)
+- [ ] Add [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories). It is a data set, new table?
 
 ### Completed To-do
 
-- [x] Rearchitect the page - new structure and groupings
-- [X] Add n8n as it now added AI Agent capability
+- [x] ~~Rearchitect the page - new structure and groupings~~
+- [X] ~~Add n8n as it now added AI Agent capability~~
 - [x] ~~Add coding / IDE assistant table, reallocate other table entries~~
 - [x] ~~Add table on local hosting models: Llama3, Mistral, Gemma, and Phi 3~~
 - [x] ~~Add link to HuggingFace site list~~
