@@ -90,11 +90,11 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | URL                      | LANGUAGE | DESCRIPTION |
 |:------------------------ |:-------- |:------------|
 | [Requests](https://pypi.org/project/requests/)                             | Python   | HTTP requests library |
-| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Library for chunking text by meaning (used in LLM RAG method) |
+| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python | Library for chunking text by meaning (used in LLM RAG method) |
 | [HTTPIE](https://httpie.io)                                                | Python | An open-source API testing client |
 | [HTTPIE](https://github.com/httpie/cli)                                    | Python | CLI for http requests |
 | [Ice cream](https://github.com/gruns/icecream)                             | Python | Enhanced clarity while debugging |
-| [Textualise/Textual]                                                       | Python | Lean application (terminal and web) framework to build UI from a simple Python API |
+| [Textualise/Textual](https://textual.textualize.io)                        | Python | Rapid application (terminal and web) framework to build UI from a simple Python API |
 | [Textualise/Rich](https://github.com/Textualize/rich)                      | Python | Library for rich text,  beautiful formatting in the terminal |
 | [Pydantic](https://github.com/pydantic/pydantic)                           | Python | Data validation using Python type hints |
 | [Trio](https://github.com/python-trio/trio)                                | Python | Library cover for async concurrency and I/O |
@@ -103,28 +103,42 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [libSQL](https://turso.tech/libsql)                                        | ?      | SQLite-like database |
 | [SunEditor](https://github.com/JiHong88/SunEditor)                         | ?      | OSS text |
 
-### Terminals and CLIs
+### Terminal and CLIs
 
 | URL                      | LANGUAGE | DESCRIPTION |
 |:------------------------ |:-------- |:------------|
-|                          |          |             |
+| fd |  |  |
+| gh *GitHub CLI |  |  |
+| gitui |  |  |
+| hyper |  |  |
+| glow |  |  |
+| lazydocker |  |  |
+| lazygit |  |  |
+| less |  |  |
+| midnight commander |  |  |
+| tabby |  |  |
+| termius |  |  |
+| tre-command |  |  |
+| ttyd |  |  |
+| WIndows Terminal |  |  |
+| Wishlight |  |  |
+
 ***
 
-## To-Do Page Updates
+## Note Next Steps
 
-| [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
-| | [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
-| | [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
-| [ ]Add [RunMe](https://runme.dev) 
-| [x] Add Taipy - Web Application Development
-| [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
-- [ ] Add Dragonflydb.io, 
-- [ ] Skyvern
-- [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid |
-- [ ] [NanoGPT](managed upgradefor PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers).
+ [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
+ [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
+ [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
+
+- [ ] Add [Docsify]()
+- [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
+- [ ] Add [Dragonflydb.io]()
+- [ ] [Skyvern]()
+- [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid 
+- [ ] [NanoGPT]() managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers.
+- [ ] Add [RunMe](https://runme.dev)
+- [x] Add Taipy - Web Application Development
 - [x] Add [WindUI](https://wind-ui.com)
-- [x] Add https://github.com/google/mesop
-- [x] Add [Mistune] Markdown parser with renderers and plugins
-
-- [ ] Add Docsify
-
+- [x] Add [Mesop](https://github.com/google/mesop)
+- [x] Add [Mistune]() Markdown parser with renderers and plugins
