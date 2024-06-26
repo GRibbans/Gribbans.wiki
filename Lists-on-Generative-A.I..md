@@ -8,30 +8,33 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 '*' = marks those I use and would recommend taking a look at.
 ```
 
-***
+## Table of Contents
 
-# THE PLANNED PAGE SECTIONS
 
-LLM-Interacting End-User Systems
 
-    chat apps, Prompt mgmt, prompt builders, coding support 
 
-Developing LLM-Interacting End-User Systems
-    
-    RAG
-    Vector db
-    Agents
-    LiteLLM
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
-Infrastructure for LLM-enabled End-User Systems
-    
-    AI models
-    Host server
-    vLLM
+<!-- code_chunk_output -->
 
-***
+- [Table of Contents](#table-of-contents)
+- [AI Models](#ai-models)
+- [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
+  - [LLM is Locally Hosted](#llm-is-locally-hosted)
+  - [LLM is 3rd Party Hosted](#llm-is-3rd-party-hosted)
+- [Application Development with LLM](#application-development-with-llm)
+  - [Coding Assistants](#coding-assistants)
+  - [LLM System Development Tools](#llm-system-development-tools)
+    - [Locally Hosted](#locally-hosted)
+    - [3rd Party Hosted](#3rd-party-hosted)
+- [LLM Infrastructure](#llm-infrastructure)
+  - [Programming Tools, Frameworks, and Libraries](#programming-tools-frameworks-and-libraries)
+  - [Local LLM Hosting](#local-llm-hosting)
+  - [Vector Databases (for RAG)](#vector-databases-for-rag)
+- [To-do List](#to-do-list)
+  - [Completed To-do](#completed-to-do)
 
-# END OF BLOCK
+<!-- /code_chunk_output -->
 
 ***
 
