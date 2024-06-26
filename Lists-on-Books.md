@@ -21,3 +21,8 @@ A mixed platter of only non-fiction books I like, that others recommended to me 
 | Code is for Humans                           | Zohar Jackson                |                                                                      |
 | Python for Everybody                         | Charles Severance            |                                                                      |
 | Working Effectively with Legacy Code         | Michael C Feather            |                                                                      |
+| Modern Software Engineering                  | Dave Farley                  |                                                                      |
+| Structured Analytic Techniques               | R.H. Pherson and R.J. Heur   |                                                                      |
+| The Crux - How Leaders Become Strategists    | R. Rumelt                    |                                                                      |
+| Specification By Example                     | G. Adzic                     | How Successful Teams Deliver The Right Software                      |
+| This is Lean                                 | N. Modig and P. Ahlstrom     |                                                                      |
