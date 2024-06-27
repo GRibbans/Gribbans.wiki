@@ -111,10 +111,7 @@ https://github.com/DesignRevision/shards-react
 | [Mistune](https://github.com/lepture/mistune)                              | Python   | Python markdown parser |
 | [Manim](https://www.manim.community)                                       | Python   | Library for creating mathematical animations. |
 | [Starlette](https://www.starlette.io/)                                     | Python   | Lightweight ASGI framework/toolkit, for async web services |
-
-| https://github.com/karpathy/nanoGPT
-ShellGPT
-https://github.com/oven-sh/bun/ | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
+| [HttpX](https://www.python-httpx.org/)                                     | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 
 ### Terminal and CLIs
 
@@ -141,16 +138,18 @@ https://github.com/oven-sh/bun/ | JS | fast JavaScript runtime, bundler, test ru
 
 ## Note Next Steps
 
- [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
- [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
- [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
-
+- [ ] Add [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
+- [ ] Add [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
+- [ ] Add [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
+- [ ] Add NanoGPT https://github.com/karpathy/nanoGPT
+- [ ] Add ShellGPT
+- [ ] Add Bun https://github.com/oven-sh/bun/ | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
 - [ ] Add [Docsify]()
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
 - [ ] Add [Dragonflydb.io]()
-- [ ] [Skyvern]()
+- [ ] Add [Skyvern]()
 - [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid 
-- [ ] [NanoGPT]() managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers.
+- [ ] Add [NanoGPT]() managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers.
 - [ ] Add [RunMe](https://runme.dev)
 - [x] ~~Add Taipy - Web Application Development~~
 - [x] ~~Add [WindUI](https://wind-ui.com)~~
