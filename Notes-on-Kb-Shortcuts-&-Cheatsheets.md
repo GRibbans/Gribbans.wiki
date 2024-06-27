@@ -14,7 +14,11 @@
 | --- | --- |
 | `Ctrl + L` | Move cursor to URL input area |
 
-## Git Markdown 
+## Links to Lists of Commands
+
+- [GitHub CLI](https://cli.github.com/manual/gh)
+
+## Markdown in GitHub
 
 ### External resource links
 

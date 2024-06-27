@@ -11,29 +11,34 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
-## UI Generators and other Tools
+## UI Generators
 
-| URLs                              | My Notes                   |
-| :-------------------------------- | :------------------------- |
-| https://v0.dev *                  | Non-OSS UI generator       |
-| https://makereal.tldraw.com       | Hand-drawn image to web UI | 
-| https://github.com/wandb/openui * | UI generator               |
+| SYSTEM NAME                                      | DESCRIPTION                    |
+| :----------------------------------------------- | :----------------------------- |
+| [V0](https://v0.dev) *                           | Non-OSS UI generator           |
+| [TLDRaw](https://makereal.tldraw.com) *          | Hand-drawn image to web UI     |
+| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
+| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
+| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
 
-### Visual design tools, assets and trinkets
+### Standalone Assets, Components, and Tools
 
-| URL                                                              | My Notes                                     |
+| SYSTEM NAME                                                      | DESCRIPTION                                  |
 | :--------------------------------------------------------------- | :------------------------------------------- |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts, good for CLI Terminals, IDE text |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
-| [Asciiflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
-| [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/#/) | A markdown visual design tool|
+| [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
+| [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
+| [SunEditor](https://github.com/JiHong88/SunEditor)               | OSS text |
+| [libSQL](https://turso.tech/libsql)                              | SQLite-like database |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                  | List of tools related to SVG, and vector design |
 
-### UI Component Libraries
+### Component Libraries
 
 | SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION |
 |:------------------------------------------------ |:-------- |:----------- |:----------- |
 | [Daisy UI](https://grid.glideapps.com)           | JS CSS   | Component   | Component library for Tailwind CSS |
-| [Fancyapps UI](https://fancyapps.com)            |          | Component   |  library of JavaScript UI components |
+| [Fancyapps UI](https://fancyapps.com)            |          | Component   | Library of JavaScript UI components |
 | [Flowbite](https://flowbite.com/)                | CSS      | Component   | Versions for React, Vue, Svelte etc. |
 | [GlideApps](https://grid.glideapps.com)          | JS CSS   | Component   | React-ready editable data grid |
 | [Plain Admin](https://plainadmin.com)            | JS CSS   | UI library  | Component library |
@@ -50,9 +55,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Windstatic](https://windstatic.com)             | JS CSS   | UI ???      | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                    | JS CSS   | UI ???      | - |
 
-## Mid-Middle-land
+| https://github.com/fancyapps/ui | | | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |
+https://github.com/DesignRevision/shards-react
+https://github.com/DesignRevision/shards-vue
+https://github.com/DesignRevision/shards-react
 
-### Frameworks for Web Apps
+## End to End
+
+### Framework (Web Apps)
 
 | SYSTEM NAME                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:-------------------------------------------- |:-------- |:------------- |:----------- |
@@ -65,62 +75,66 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Pyramid](https://trypyramid.com)            | Python   | Web framework | Middle path web-app framework |
 | [Svelte](https://github.com/sveltejs/svelte) | JS       | Framework     | - |
 | [SvelteKit](https://github.com/sveltejs/kit) | JS       | Framework     | - |
-| [Docsify](https://docsify.js.org/)           | JS       | Framework     | A simple and lightweight                                                                            documentation site generator.; No statically built html files
+| [Docsify](https://docsify.js.org/)           | JS       | Framework     | Markdown to HTML on-the-fly, good as documentation site generator. |
 
-## Testing Tools
+## Testing
 
 | SYSTEM NAME                                         | LANGUAGE | GROUPING     | DESCRIPTION |
 |:--------------------------------------------------- |:-------- |:-------------|:----------- |
-| [Locust](https://locust.io)                         | Python   | Testing      | Python load testing       |
-| [Gatling](https://gatling.io)                       | -        | Testing      | OSS performance testing   |
-| [Playwright](https://playwright.dev/python)         | Python   | Testing      | E2E / functional testing  |
-| [Puppetry](https://puppetry.app)                    | -        | Testing      | No code automation E2e    |
-| [Katalon](https://katalon.com)                      | -        | Testing      | E2E testing, CI runnable  |
-| [Browserless](https://browserless.io)               | -        | Testing      | Cloud test automation     |
-| [K6](https://k6.io/open-source)                     | -        | Testing      | OSS load testing          |
+| [Locust](https://locust.io)                         | Python   | Testing      | Python load testing |
+| [Gatling](https://gatling.io)                       | -        | Testing      | OSS performance testing |
+| [Playwright](https://playwright.dev/python)         | Python   | Testing      | E2E / functional testing |
+| [Puppetry](https://puppetry.app)                    | -        | Testing      | No code automation E2e |
+| [Katalon](https://katalon.com)                      | -        | Testing      | E2E testing, CI runnable |
+| [Browserless](https://browserless.io)               | -        | Testing      | Cloud test automation |
+| [K6](https://k6.io/open-source)                     | -        | Testing      | OSS load testing |
 | [Nose2](https://nose2.io)                           | Python   | Testing      | Improved Python: unittest |
-| [LambdaTest](https://www.lambdatest.com)            | -        | Testing      | Cloud testing platform    |
-| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | -        | -            | -                         |
-| [Tesbo](https://tesbo-doc.readthedocs.io/en/latest) | -        | -            | -                         |
+| [LambdaTest](https://www.lambdatest.com)            | -        | Testing      | Cloud testing platform |
+| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | -        | -            | - |
+| [Tesbo](https://tesbo-doc.readthedocs.io/en/latest) | -        | -            | - |
 
 ## Back-end
 
 ### Libraries
 
-| URL                      | LANGUAGE | DESCRIPTION |
-|:------------------------ |:-------- |:------------|
+| SYSTEM NAME                                                                | LANGUAGE | DESCRIPTION |
+|:-------------------------------------------------------------------------- |:-------- |:------------|
 | [Requests](https://pypi.org/project/requests/)                             | Python   | HTTP requests library |
-| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python | Library for chunking text by meaning (used in LLM RAG method) |
-| [HTTPIE](https://httpie.io)                                                | Python | An open-source API testing client |
-| [HTTPIE](https://github.com/httpie/cli)                                    | Python | CLI for http requests |
-| [Ice cream](https://github.com/gruns/icecream)                             | Python | Enhanced clarity while debugging |
-| [Textualise/Textual](https://textual.textualize.io)                        | Python | Rapid application (terminal and web) framework to build UI from a simple Python API |
-| [Textualise/Rich](https://github.com/Textualize/rich)                      | Python | Library for rich text,  beautiful formatting in the terminal |
-| [Pydantic](https://github.com/pydantic/pydantic)                           | Python | Data validation using Python type hints |
-| [Trio](https://github.com/python-trio/trio)                                | Python | Library cover for async concurrency and I/O |
-| [Mistune](https://github.com/lepture/mistune)                              | Python | Python markdown parser |
-| [Manim](https://www.manim.community)                                       | Python | Library for creating mathematical animations. |
-| [libSQL](https://turso.tech/libsql)                                        | ?      | SQLite-like database |
-| [SunEditor](https://github.com/JiHong88/SunEditor)                         | ?      | OSS text |
+| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python   | Library for chunking text by meaning (used in LLM RAG method) |
+| [HTTPIE](https://httpie.io)                                                | Python   | An open-source API testing client |
+| [HTTPIE](https://github.com/httpie/cli)                                    | Python   | CLI for http requests |
+| [Ice cream](https://github.com/gruns/icecream)                             | Python   | Enhanced clarity while debugging |
+| [Textualise/Textual](https://textual.textualize.io)                        | Python   | Rapid application (terminal and web) framework to build UI from a simple Python API |
+| [Textualise/Rich](https://github.com/Textualize/rich)                      | Python   | Library for rich text,  beautiful formatting in the terminal |
+| [Pydantic](https://github.com/pydantic/pydantic)                           | Python   | Data validation using Python type hints |
+| [Trio](https://github.com/python-trio/trio)                                | Python   | Library cover for async concurrency and I/O |
+| [Mistune](https://github.com/lepture/mistune)                              | Python   | Python markdown parser |
+| [Manim](https://www.manim.community)                                       | Python   | Library for creating mathematical animations. |
+| [Starlette](https://www.starlette.io/)                                     | Python   | Lightweight ASGI framework/toolkit, for async web services |
+
+| https://github.com/karpathy/nanoGPT
+ShellGPT
+https://github.com/oven-sh/bun/ | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
 
 ### Terminal and CLIs
 
-| URL                      | LANGUAGE | DESCRIPTION |
-|:------------------------ |:-------- |:------------|
-| fd |  |  |
-| gh *GitHub CLI |  |  |
-| gitui |  |  |
-| hyper |  |  |
+| SYSTEM NAME                                  | LANGUAGE | GROUPING | DESCRIPTION |
+|:-------------------------------------------- |:-------- |:-------- |:------------|
+| [fd](https://github.com/sharkdp/fd)          | N/A      | Program  | fast and user-friendly alternative to 'find' |
+| [gh](https://cli.github.com/) *              | N/A      | CLI      | GitHubs CLI |
+| [gitui](https://github.com/extrawurst/gitui) |  |       |
+| [Hyper](https://github.com/vercel/hyper)     | N/A      | Terminal | By Vercel,  |
 | glow |  |  |
 | lazydocker |  |  |
 | lazygit |  |  |
 | less |  |  |
 | midnight commander |  |  |
-| tabby |  |  |
-| termius |  |  |
+| tabby |  | Terminal |
+| termius |  | Terminal |
 | tre-command |  |  |
 | ttyd |  |  |
-| WIndows Terminal |  |  |
+| Windows Terminal |  | Terminal |
+| PowerShell | | Terminal |
 | Wishlight |  |  |
 
 ***
@@ -138,7 +152,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid 
 - [ ] [NanoGPT]() managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers.
 - [ ] Add [RunMe](https://runme.dev)
-- [x] Add Taipy - Web Application Development
-- [x] Add [WindUI](https://wind-ui.com)
-- [x] Add [Mesop](https://github.com/google/mesop)
-- [x] Add [Mistune]() Markdown parser with renderers and plugins
+- [x] ~~Add Taipy - Web Application Development~~
+- [x] ~~Add [WindUI](https://wind-ui.com)~~
+- [x] ~~Add [Mesop](https://github.com/google/mesop)~~
+- [x] ~~Add [Mistune]() Markdown parser with renderers and plugins~~
