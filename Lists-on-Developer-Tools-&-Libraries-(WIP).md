@@ -76,6 +76,8 @@ https://github.com/DesignRevision/shards-react
 | [Svelte](https://github.com/sveltejs/svelte) | JS       | Framework     | - |
 | [SvelteKit](https://github.com/sveltejs/kit) | JS       | Framework     | - |
 | [Docsify](https://docsify.js.org/)           | JS       | Framework     | Markdown to HTML on-the-fly, good as documentation site generator. |
+| [FastAPI](https://fastapi.tiangolo.com/)     | Python   | Web framework | Modern, high-performance, web framework for building APIs |
+| [Starlette](https://www.starlette.io/)       | Python   | Framework     | Lightweight ASGI framework/toolkit, for async web services |
 
 ## Testing
 
@@ -110,7 +112,6 @@ https://github.com/DesignRevision/shards-react
 | [Trio](https://github.com/python-trio/trio)                                | Python   | Library cover for async concurrency and I/O |
 | [Mistune](https://github.com/lepture/mistune)                              | Python   | Python markdown parser |
 | [Manim](https://www.manim.community)                                       | Python   | Library for creating mathematical animations. |
-| [Starlette](https://www.starlette.io/)                                     | Python   | Lightweight ASGI framework/toolkit, for async web services |
 | [HttpX](https://www.python-httpx.org/)                                     | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 
 ### Terminal and CLIs
