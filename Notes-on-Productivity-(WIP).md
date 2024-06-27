@@ -14,43 +14,41 @@
 
 ### Capturing, Extracting and Processing
 
-#### Download HTML Pages and Sites
-
-##### WinHTTrack
+#### WinHTTrack (Download HTML Sites)
 
 <mark>WinHTTrack</mark>
 
 #### Download Video and/or Audio
 
-##### Stacher
+*Stacher*
 
 <mark>Stacher</mark>
 
 #### Convert Images to Text
 
-##### Google Keep
+*Google Keep*
 
 <mark>Google Keep</mark>
 
-##### Office Day
+*Office Day*
 
 <mark>Office Day</mark>
 
-##### Microsoft OneNot
+*Microsoft OneNote*
 
 <mark>Microsoft OneNote</mark>
 
 #### Convert Audio to Text
 
-##### Da Vinci Resolve
+*Da Vinci Resolve*
 
 The video editor [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) from version 18.5, has a new clip option of _Transcribe Audio_.
 
-##### MicroSoft Word
+*MicroSoft Word*
 
 <mark>Word</mark>
 
-##### Google Mobile App Keyboard aka GBoard
+*Google Mobile App Keyboard* aka GBoard
 
 <mark>Google GBoard</mark>
 
