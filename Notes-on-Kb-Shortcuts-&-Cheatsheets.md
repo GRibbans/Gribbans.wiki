@@ -22,42 +22,42 @@
 
 ### External resource links
 
-* [Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ### Alert (obsidian 'call-outs')
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
 
-```
+```markdown
 > [!NOTE]  
 ```
 
 > [!TIP]
 > Optional information to help a user be more successful.
 
-```
+```markdown
 > [!TIP]
 ```
 
 > [!IMPORTANT]  
 > Crucial information necessary for users to succeed.
 
-```
+```markdown
 > [!IMPORTANT]  
 ```
 
 > [!WARNING]  
 > Critical content demanding immediate user attention due to potential risks.
 
-```
+```markdown
 > [!WARNING]  
 ```
 
 > [!CAUTION]
 > Negative potential consequences of an action.
 
-```
+```markdown
 > [!CAUTION]
 ```
 
@@ -69,7 +69,7 @@
 
 Expanding reveals additional example content within collapsed block.
 
-```
+```ascii
 +----------------------------------+---------+------------------------+----------------+
 |               Col1               |  Col2   |          Col3          | Numeric Column |
 +----------------------------------+---------+------------------------+----------------+
@@ -81,6 +81,5 @@ Expanding reveals additional example content within collapsed block.
 ```
 
 </details>
-
 
 ---
