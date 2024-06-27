@@ -5,6 +5,7 @@
 <mark>TBD
 
 ### Operating System
+
 <mark>Libraries</mark>
 
 <mark>Task Bar</mark>
@@ -12,6 +13,14 @@
 ## Research and References (Source Material)
 
 ### Capturing, Extracting and Processing
+
+#### Download HTML Pages and Sites
+
+<mark>WinHTTrack</mark>
+
+#### Download Video and/or Audio
+
+<mark>Stacher</mark>
 
 #### Convert Images to Text
 
@@ -22,7 +31,9 @@
 <mark>Microsoft OneNote</mark>
 
 #### Convert Audio to Text
+
 ##### Da Vinci Resolve
+
 The video editor [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) from version 18.5, has a new clip option of _Transcribe Audio_.
 
 <mark>Word</mark>
@@ -36,4 +47,3 @@ The video editor [DaVinci Resolve](https://www.blackmagicdesign.com/products/dav
 <mark>Zotero</mark>
 
 <mark>Note-making</mark>
-
