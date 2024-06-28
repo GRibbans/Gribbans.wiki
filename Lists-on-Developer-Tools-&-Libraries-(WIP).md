@@ -20,7 +20,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
 | [Taipy](https://taipy.io)                        | Data & AI web application builder |
 | [TLDRaw](https://makereal.tldraw.com)            | Hand-drawn image to web UI     |
-| [V0](https://v0.dev) *                           | Non-OSS UI generator           |
+| [V0](https://v0.dev) *                           | UI generator (limited free)    |
 | [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
 
 ### Frameworks, Libraries, and Components
