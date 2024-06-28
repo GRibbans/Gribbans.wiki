@@ -64,22 +64,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Windstatic](https://windstatic.com)             | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                    | JS CSS   | Components  | - |
 
-## Testing
-
-| SYSTEM NAME                                         | LANGUAGE | GROUPING | DESCRIPTION |
-|:--------------------------------------------------- |:-------- |:-------- |:----------- |
-| [Locust](https://locust.io)                         | Python   | Testing  | Python load testing |
-| [Gatling](https://gatling.io)                       | -        | Testing  | OSS performance testing |
-| [Playwright](https://playwright.dev/python)         | Python   | Testing  | E2E / functional testing |
-| [Puppetry](https://puppetry.app)                    | -        | Testing  | No code automation E2e |
-| [Katalon](https://katalon.com)                      | -        | Testing  | E2E testing, CI runnable |
-| [Browserless](https://browserless.io)               | -        | Testing  | Cloud test automation |
-| [K6](https://k6.io/open-source)                     | -        | Testing  | OSS load testing |
-| [Nose2](https://nose2.io)                           | Python   | Testing  | Improved Python: unittest |
-| [LambdaTest](https://www.lambdatest.com)            | -        | Testing  | Cloud testing platform |
-| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | -        | -        | - |
-| [Tesbo](https://tesbo-doc.readthedocs.io/en/latest) | -        | -        | - |
-
 ## Back-end
 
 ### Libraries
@@ -98,6 +82,24 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Manim](https://www.manim.community)                        | Python   | Library for creating mathematical animations. |
 | [HttpX](https://www.python-httpx.org)                       | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)         | Python   | - |
+
+## Miscellaneous
+
+## Testing
+
+| SYSTEM NAME                                         | LANGUAGE | GROUPING | DESCRIPTION |
+|:--------------------------------------------------- |:-------- |:-------- |:----------- |
+| [Locust](https://locust.io)                         | Python   | Testing  | Python load testing |
+| [Gatling](https://gatling.io)                       | -        | Testing  | OSS performance testing |
+| [Playwright](https://playwright.dev/python)         | Python   | Testing  | E2E / functional testing |
+| [Puppetry](https://puppetry.app)                    | -        | Testing  | No code automation E2e |
+| [Katalon](https://katalon.com)                      | -        | Testing  | E2E testing, CI runnable |
+| [Browserless](https://browserless.io)               | -        | Testing  | Cloud test automation |
+| [K6](https://k6.io/open-source)                     | -        | Testing  | OSS load testing |
+| [Nose2](https://nose2.io)                           | Python   | Testing  | Improved Python: unittest |
+| [LambdaTest](https://www.lambdatest.com)            | -        | Testing  | Cloud testing platform |
+| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | -        | -        | - |
+| [Tesbo](https://tesbo-doc.readthedocs.io/en/latest) | -        | -        | - |
 
 ### Terminal and CLIs
 
@@ -123,8 +125,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [sd](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
-
-## Miscellaneous
 
 ### Standalone Tech
 
