@@ -64,6 +64,11 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Rich](https://github.com/Textualize/rich)   | Python   | CLI Framework | Library for rich text, beautiful formatting in the terminal |
 | [Textual](https://textual.textualize.io)     | Python   | Framework     | AppDev framework to build UI from a simple Python API |
 | - | - | - | - |
+| [Pico CSS](https://github.com/picocss/pico)            | CSS      | Framework   | Minimal CSS Framework for semantic HTML              |
+| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)   | CSS      | Framework   | Utility complete framework < 45kb                    |
+| [Spruce](https://github.com/conedevelopment/sprucecss) | CSS      | Framework   | framework, design system built on Sass               |
+| [Atomizer](https://github.com/acss-io/atomizer)        | CSS      | Framework   | Interesting tool to apply styles and build CSS files |
+| - | - | - | - |
 | [FastAPI](https://fastapi.tiangolo.com/)     | Python   | Web framework | Modern, high-performance, web framework for building APIs |
 | [HyperDiv](https://hyperdiv.io)              | Python   | Web Framework | Python tool for reactive browser UI apps |
 | [Mesop](https://github.com/google/mesop)     | Python   | Web framework | Build with AI, web apps powered by Flask |
