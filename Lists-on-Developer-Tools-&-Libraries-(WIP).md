@@ -11,7 +11,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
-### UI Generators
+### UI Generators 
+
+<mark>MOVE GENERATORS TO SYSTEM PAGE</mark>
 
 | SYSTEM NAME                                      | DESCRIPTION                    |
 | :----------------------------------------------- | :----------------------------- |
@@ -26,7 +28,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ### Frameworks, Libraries, and Components
 
 | SYSTEM NAME                                  | LANGUAGE | GROUPING      | DESCRIPTION |
-|:-------------------------------------------- |:-------- |:------------- |:----------- |
+|:-------------------------------------------- |:-------- |:-------------- |:----------- |
 | [Flet](https://flet.dev)                     | Python   | Framework     | Create web, mobile and desktop apps using Flutter |
 | [Rich](https://github.com/Textualize/rich)   | Python   | CLI Framework | Library for rich text, beautiful formatting in the terminal |
 | [Textual](https://textual.textualize.io)     | Python   | Framework     | AppDev framework to build UI from a simple Python API |
@@ -59,10 +61,27 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | Components  | Unofficial port to Vue                              |
 | [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | Components  | Unofficial port to Svelte                           |
 | [Shoelace](https://shoelace.style)               | JS CSS   | Components  | Forward-thinking library of web components          |
+| [SkeletonUI]() | - | Component Lib | tbd |
+| [Headless UI Svelte]() | - | Primitive Lib | tbd |
+| [MeltUI]() | - | Primitive Lib | tbd |
+| [BitsUI]() | - | Primitive Lib | tbd |
+| [Svelte UX](https://svelte-ux.techniq.dev) | - | - | tbd |
+| [Bulma](https://bulma.io) | - | - | Useful for SvelteKit, until ecosystem matures |
+https://sveltestrap.js.org/
+
+
+
+
 | [Tailgrids](https://tailgrids.com)               | JS CSS   | Components  | - |
 | [Tailwind UI](https://tailwindui.com)            | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Windstatic](https://windstatic.com)             | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                    | JS CSS   | Components  | - |
+
+https://superforms.rocks/ SvelteKit form library for server/client form validation
+https://formsnap.dev/ - Accessible form components for SvelteKits SuperForms
+| [DivJoy](https://divjoy.com) | - | - | - |
+https://www.animaapp.com/
+
 
 ## Back-end
 
@@ -145,6 +164,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Next Steps
 
+- [ ] Add [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
 - [ ] Add [Shards Vue](https://github.com/DesignRevision/shards-vue)
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
