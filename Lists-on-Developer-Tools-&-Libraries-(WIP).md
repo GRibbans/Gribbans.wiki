@@ -128,16 +128,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Standalone Tech
 
-| SYSTEM NAME                                                      | DESCRIPTION                                  |
-| :--------------------------------------------------------------- | :------------------------------------------- |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts collectin, focused on terminals   |
-| [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
-| [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
-| [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
-| [Sun Editor](https://github.com/JiHong88/SunEditor)               | Open source text editor for web apps |
-| [libSQL](https://turso.tech/libsql)                              | SQLite-like database |
-| [SVG Repo Tools](https://www.svgrepo.com/tools)                  | List of tools related to SVG, and vector design |
-| [Modern Font Stacks](https://modernfontstacks.com)                 | List of CSS typeface classification for every modern OS |
+| SYSTEM NAME                                                               | DESCRIPTION                                  |
+| :------------------------------------------------------------------------ | :------------------------------------------- |
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                    | Free fonts collectin, focused on terminals   |
+| [React Diagrams](https://github.com/projectstorm/react-diagrams)          | Diagramming tool                             |
+| [ASCIIflow](https://github.com/lewish/asciiflow)                          | ASCII diagramming tool                       |
+| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
+| [Sun Editor](https://github.com/JiHong88/SunEditor)                       | Open source text editor for web apps |
+| [libSQL](https://turso.tech/libsql)                                       | SQLite-like database |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                           | List of tools related to SVG, and vector design |
+| [Modern Font Stacks](https://modernfontstacks.com)                        | List of CSS typeface classification for every modern OS |
+| [VectorMaker](https://vectormaker.co/)                                    | Convert images into vector SVG |
+| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH plus RGB, HSL, HSV |
+
 
 ***
 
