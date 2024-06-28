@@ -118,24 +118,28 @@ https://github.com/DesignRevision/shards-react
 
 ### Terminal and CLIs
 
-| SYSTEM NAME                                               | LANGUAGE | GROUPING | DESCRIPTION |
-|:--------------------------------------------------------- |:-------- |:-------- |:------------|
-| [Fd](https://github.com/sharkdp/fd)                       | N/A      | Program  | fast and user-friendly alternative to 'find' |
-| [GitHub CLI (Gh)](https://cli.github.com/) *                           | N/A      | CLI      | GitHubs CLI |
-| [Gitui](https://github.com/extrawurst/gitui)              | N/A      | CLI      | - |
-| [Hyper](https://github.com/vercel/hyper)                  | N/A      | Terminal | By Vercel |
-| [Glow](https://github.com/charmbracelet/glow)             | N/A      | CLI      | Terminal based markdown reader |
-| [Lazydocker](https://github.com/jesseduffield/lazydocker) | N/A      | CLI      | Terminal UI for both docker and docker-compose |
-| [Lazygit](https://github.com/jesseduffield/lazygit)       | N/A      | CLI      | Simple terminal UI for git commands |
-| Less |  |  |
-| Midnight Commander |  |  |
-| Tabby |  | Terminal |
-| Termius |  | Terminal |
-| Tre-command |  |  |
-| TTYD |  |  |
-| Windows Terminal |  | Terminal |
-| PowerShell | | Terminal |
-| Wishlight |  |  |
+| SYSTEM NAME                                                   | LANGUAGE | GROUPING | DESCRIPTION |
+|:------------------------------------------------------------- |:-------- |:-------- |:------------|
+| [Hyper](https://github.com/vercel/hyper)                      | N/A      | Terminal | By Vercel, modern terminal application |
+| [PowerShell](https://github.com/PowerShell/PowerShell)        | N/A      | Terminal | Updated terminal |
+| [Tabby](https://github.com/Eugeny/tabby)                      | N/A      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
+| [Termius](https://termius.com/)                               | N/A      | Terminal | SSH and terminal in one, with encrypted credential vault |
+| [Windows Terminal](https://github.com/microsoft/terminal)     | N/A      | Terminal | Microsofts new multi-tabbed terminal |
+| - | - | - | - |
+| [bat](https://github.com/sharkdp/bat)                         | N/A      | CLI      | CAT clone, view files, contents with syntax highlighting |
+| [ctop](https://github.com/bcicen/ctop)                        | N/A      | CLI      | Graphical overview of real-time metrics for multiple containers |
+| [curl](https://github.com/curl/curl)                          | N/A      | CLI      | CLI and library for transferring data with URL syntax |
+| [Fd](https://github.com/sharkdp/fd)                           | N/A      | CLI      | fast and user-friendly alternative to 'find' |
+| [GitHub CLI (Gh)](https://cli.github.com/) *                  | N/A      | CLI      | GitHubs CLI |
+| [Gitui](https://github.com/extrawurst/gitui)                  | N/A      | CLI      | CLI for managing Git |
+| [Glow](https://github.com/charmbracelet/glow)                 | N/A      | CLI      | A markdown reader |
+| [Lazydocker](https://github.com/jesseduffield/lazydocker)     | N/A      | CLI      | UI for both docker and docker-compose |
+| [Lazygit](https://github.com/jesseduffield/lazygit)           | N/A      | CLI      | Simple terminal UI for git commands |
+| [Midnight Commander](https://github.com/MidnightCommander/mc) | N/A      | CLI      | User shell with  text-mode full-screen interface |
+| [sd](https://github.com/chmln/sd)                             | N/A      | CLI      | Find & replace CLI (sed alternative), no Regex |
+| [Tre-command](https://github.com/dduan/tre)                   | N/A      | CLI      | A modern alternative to the tree command |
+| [TTYD](https://github.com/tsl0922/ttyd)                       | N/A      | CLI      | CLI tool for sharing terminal over the web |
+| [Wishlight](https://github.com/charmbracelet/wishlist)        | N/A      | CLI      | SSH with TailScale (VPN), run as SSH client or server |
 
 ***
 
