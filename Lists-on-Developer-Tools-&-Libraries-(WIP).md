@@ -11,37 +11,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
-### CSS Systems
-
-| SYSTEM NAME                                            | LANGUAGE | GROUPING    | DESCRIPTION                                          |
-|:------------------------------------------------------ |:-------- |:----------- |:---------------------------------------------------- |
-| [Pico CSS](https://github.com/picocss/pico)            | CSS      | Framework   | Minimal CSS Framework for semantic HTML              |
-| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)   | CSS      | Framework   | Utility complete framework < 45kb                    |
-| [Spruce](https://github.com/conedevelopment/sprucecss) | CSS      | Framework   | framework, design system built on Sass               |
-| [Atomizer](https://github.com/acss-io/atomizer)        | CSS      | Framework   | Interesting tool to apply styles and build CSS files |
-
-### Component Libraries
-
-| SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION                                         |
-|:------------------------------------------------ |:-------- |:----------- |:--------------------------------------------------- |
-| [Daisy UI](https://grid.glideapps.com)           | JS CSS   | Components  | Component library for Tailwind CSS                  |
-| [Fancyapps UI](https://fancyapps.com)            | JS CSS   | Components  | Library of JavaScript UI components                 |
-| [Flowbite](https://flowbite.com/)                | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                |
-| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Components  | React-ready editable data grid                      |
-| [Plain Admin](https://plainadmin.com)            | JS CSS   | Components  | Component library                                   |
-| [Preline](https://preline.co)                    | JS CSS   | Components  | React, Vue, and HTML5 ready                         |
-| [Radix](https://radix-ui.com)                    | JS CSS   | Components  | Component library optimized for fast development    |  
-| [React-Admin](https://marmelab.com/react-admin)  | JS CSS   | Components  | - |
-| [Sailboat](https://sailboatui.com)               | JS CSS   | Components  | - |
-| [Shadcn](https://ui.shadcn.com)                  | JS CSS   | Components  | Minimal styled component library                    |
-| [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | Components  | Unofficial port to Vue                              |
-| [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | Components  | Unofficial port to Svelte                           |
-| [Shoelace](https://shoelace.style)               | JS CSS   | Components  | Forward-thinking library of web components          |
-| [Tailgrids](https://tailgrids.com)               | JS CSS   | Components  | - |
-| [Tailwind UI](https://tailwindui.com)            | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
-| [Windstatic](https://windstatic.com)             | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
-| [WindUI](https://wind-ui.com)                    | JS CSS   | Components  | - |
-
 ## UI Generators
 
 | SYSTEM NAME                                      | DESCRIPTION                    |
@@ -54,9 +23,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [V0](https://v0.dev) *                           | Non-OSS UI generator           |
 | [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
 
-## End to End Tools
-
-### Frameworks
+### Frameworks, Libraries, and Components
 
 | SYSTEM NAME                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:-------------------------------------------- |:-------- |:------------- |:----------- |
@@ -167,10 +134,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
 | [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
 | [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
-| [SunEditor](https://github.com/JiHong88/SunEditor)               | Open source text editor for web apps |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)               | Open source text editor for web apps |
 | [libSQL](https://turso.tech/libsql)                              | SQLite-like database |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                  | List of tools related to SVG, and vector design |
-| [ModernFontStacks](https://modernfontstacks.com)                 | List of CSS typeface classification for every modern OS |
+| [Modern Font Stacks](https://modernfontstacks.com)                 | List of CSS typeface classification for every modern OS |
 
 ***
 
