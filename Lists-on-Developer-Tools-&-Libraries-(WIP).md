@@ -11,28 +11,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
-## UI Generators
-
-| SYSTEM NAME                                      | DESCRIPTION                    |
-| :----------------------------------------------- | :----------------------------- |
-| [V0](https://v0.dev) *                           | Non-OSS UI generator           |
-| [TLDRaw](https://makereal.tldraw.com) *          | Hand-drawn image to web UI     |
-| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
-| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
-| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
-
-### Standalone Assets, Components, and Tools
-
-| SYSTEM NAME                                                      | DESCRIPTION                                  |
-| :--------------------------------------------------------------- | :------------------------------------------- |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts, good for CLI Terminals, IDE text |
-| [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
-| [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
-| [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
-| [SunEditor](https://github.com/JiHong88/SunEditor)               | OSS text |
-| [libSQL](https://turso.tech/libsql)                              | SQLite-like database |
-| [SVG Repo Tools](https://www.svgrepo.com/tools)                  | List of tools related to SVG, and vector design |
-
 ### Component Libraries
 
 | SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION |
@@ -60,7 +38,17 @@ https://github.com/DesignRevision/shards-react
 https://github.com/DesignRevision/shards-vue
 https://github.com/DesignRevision/shards-react
 
-## End to End
+## UI Generators
+
+| SYSTEM NAME                                      | DESCRIPTION                    |
+| :----------------------------------------------- | :----------------------------- |
+| [V0](https://v0.dev) *                           | Non-OSS UI generator           |
+| [TLDRaw](https://makereal.tldraw.com) *          | Hand-drawn image to web UI     |
+| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
+| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
+| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
+
+## End to End Tools
 
 ### Framework (Web Apps)
 
@@ -78,6 +66,8 @@ https://github.com/DesignRevision/shards-react
 | [Docsify](https://docsify.js.org/)           | JS       | Framework     | Markdown to HTML on-the-fly, good as documentation site generator. |
 | [FastAPI](https://fastapi.tiangolo.com/)     | Python   | Web framework | Modern, high-performance, web framework for building APIs |
 | [Starlette](https://www.starlette.io/)       | Python   | Framework     | Lightweight ASGI framework/toolkit, for async web services |
+| [Textual](https://textual.textualize.io)     | Python   | Framework     | R.A.D. framework to build UI from a simple Python API |
+| [Rich](https://github.com/Textualize/rich)   | Python   | Framework     | Library for rich text, beautiful formatting in the terminal |
 
 ## Testing
 
@@ -103,12 +93,10 @@ https://github.com/DesignRevision/shards-react
 |:----------------------------------------------------------- |:-------- |:------------|
 | [Requests](https://pypi.org/project/requests/)              | Python   | HTTP requests library |
 | [Text-splitter](https://github.com/benbrandt/text-splitter) | Python   | Semantic chunking of text (used in LLM RAG method) |
-| [semchunk](https://github.com/umarbutler/semchunk)          | Python   | - |
+| [Semchunk](https://github.com/umarbutler/semchunk)          | Python   | - |
 | [HTTPIE](https://httpie.io)                                 | Python   | An open-source API testing client |
 | [HTTPIE](https://github.com/httpie/cli)                     | Python   | CLI for http requests |
 | [Ice cream](https://github.com/gruns/icecream)              | Python   | Enhanced clarity while debugging |
-| [Textual](https://textual.textualize.io)                    | Python   | R.A.D. framework to build UI from a simple Python API |
-| [Rich](https://github.com/Textualize/rich)                  | Python   | Library for rich text,  beautiful formatting in the terminal |
 | [Pydantic](https://github.com/pydantic/pydantic)            | Python   | Data validation using Python type hints |
 | [Trio](https://github.com/python-trio/trio)                 | Python   | Library cover for async concurrency and I/O |
 | [Mistune](https://github.com/lepture/mistune)               | Python   | Python markdown parser |
@@ -140,6 +128,20 @@ https://github.com/DesignRevision/shards-react
 | [Tre-command](https://github.com/dduan/tre)                   | N/A      | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | N/A      | CLI      | CLI tool for sharing terminal over the web |
 | [Wishlight](https://github.com/charmbracelet/wishlist)        | N/A      | CLI      | SSH with TailScale (VPN), run as SSH client or server |
+
+## Miscellaneous
+
+### Standalone Tech
+
+| SYSTEM NAME                                                      | DESCRIPTION                                  |
+| :--------------------------------------------------------------- | :------------------------------------------- |
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts, good for CLI Terminals, IDE text |
+| [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
+| [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
+| [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
+| [SunEditor](https://github.com/JiHong88/SunEditor)               | OSS text |
+| [libSQL](https://turso.tech/libsql)                              | SQLite-like database |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                  | List of tools related to SVG, and vector design |
 
 ***
 
