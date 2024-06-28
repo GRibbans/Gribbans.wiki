@@ -33,11 +33,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Windstatic](https://windstatic.com)             | JS CSS   | UI ???      | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                    | JS CSS   | UI ???      | - |
 
-| https://github.com/fancyapps/ui | | | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |
-https://github.com/DesignRevision/shards-react
-https://github.com/DesignRevision/shards-vue
-https://github.com/DesignRevision/shards-react
-
 ## UI Generators
 
 | SYSTEM NAME                                      | DESCRIPTION                    |
@@ -113,6 +108,7 @@ https://github.com/DesignRevision/shards-react
 | [Tabby](https://github.com/Eugeny/tabby)                      | N/A      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
 | [Termius](https://termius.com/)                               | N/A      | Terminal | SSH and terminal in one, with encrypted credential vault |
 | [Windows Terminal](https://github.com/microsoft/terminal)     | N/A      | Terminal | Microsofts new multi-tabbed terminal |
+| [Wishlight](https://github.com/charmbracelet/wishlist)        | N/A      | Terminal | SSH with TailScale (VPN), run as SSH client or server |
 | - | - | - | - |
 | [bat](https://github.com/sharkdp/bat)                         | N/A      | CLI      | CAT clone, view files, contents with syntax highlighting |
 | [ctop](https://github.com/bcicen/ctop)                        | N/A      | CLI      | Graphical overview of real-time metrics for multiple containers |
@@ -127,7 +123,6 @@ https://github.com/DesignRevision/shards-react
 | [sd](https://github.com/chmln/sd)                             | N/A      | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | N/A      | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | N/A      | CLI      | CLI tool for sharing terminal over the web |
-| [Wishlight](https://github.com/charmbracelet/wishlist)        | N/A      | CLI      | SSH with TailScale (VPN), run as SSH client or server |
 
 ## Miscellaneous
 
@@ -135,32 +130,36 @@ https://github.com/DesignRevision/shards-react
 
 | SYSTEM NAME                                                      | DESCRIPTION                                  |
 | :--------------------------------------------------------------- | :------------------------------------------- |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts, good for CLI Terminals, IDE text |
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)           | Free fonts collectin, focused on terminals   |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                             |
 | [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                       |
 | [Markdown Preview Enhanced](https://shd101wyy.github.io/markdown-preview-enhanced/) | A markdown visual design tool|
-| [SunEditor](https://github.com/JiHong88/SunEditor)               | OSS text |
+| [SunEditor](https://github.com/JiHong88/SunEditor)               | Open source text editor for web apps |
 | [libSQL](https://turso.tech/libsql)                              | SQLite-like database |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                  | List of tools related to SVG, and vector design |
+| [ModernFontStacks](https://modernfontstacks.com)                 | List of CSS typeface classification for every modern OS |
 
 ***
 
 ## Note Next Steps
 
+- [ ] Add [Fancyapps UI](https://github.com/fancyapps/ui) | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |
+- [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
+- [ ] Add [Shards Vue](https://github.com/DesignRevision/shards-vue)
+- [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
 - [ ] Add [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
 - [ ] Add [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
 - [ ] Add [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
-- [ ] Add NanoGPT https://github.com/karpathy/nanoGPT
-- [ ] Add ShellGPT
-- [ ] Add Bun https://github.com/oven-sh/bun/ | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
-- [ ] Add [Docsify]()
+- [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
+- [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
+- [ ] Add [Docsify](https://github.com/docsifyjs/docsify)
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
-- [ ] Add [Dragonflydb.io]()
-- [ ] Add [Skyvern]()
-- [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid 
-- [ ] Add [NanoGPT]() managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers.
+- [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) - MOVE TO AI NOTE
+- [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
+- [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid
+- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
 - [ ] Add [RunMe](https://runme.dev)
-- [x] ~~Add Taipy - Web Application Development~~
+- [x] ~~Add [Taipy](https://taipy.io) - Web Application Development~~
 - [x] ~~Add [WindUI](https://wind-ui.com)~~
 - [x] ~~Add [Mesop](https://github.com/google/mesop)~~
 - [x] ~~Add [Mistune]() Markdown parser with renderers and plugins~~
