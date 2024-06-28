@@ -11,7 +11,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
-## UI Generators
+### UI Generators
 
 | SYSTEM NAME                                      | DESCRIPTION                    |
 | :----------------------------------------------- | :----------------------------- |
@@ -85,7 +85,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Miscellaneous
 
-## Testing
+### Testing
 
 | SYSTEM NAME                                         | LANGUAGE | GROUPING | DESCRIPTION |
 |:--------------------------------------------------- |:-------- |:-------- |:----------- |
@@ -140,7 +140,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Modern Font Stacks](https://modernfontstacks.com)                        | List of CSS typeface classification for every modern OS |
 | [VectorMaker](https://vectormaker.co/)                                    | Convert images into vector SVG |
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH plus RGB, HSL, HSV |
-
 
 ***
 
