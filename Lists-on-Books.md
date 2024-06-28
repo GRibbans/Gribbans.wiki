@@ -15,7 +15,7 @@ A mixed platter of only non-fiction books I like, that others recommended to me 
 | Fluent Python                                | Luciano Ramalho                    |                                                                |
 | Team Topology                                | Matthew Skelton, Manuel Pais       |                                                                |
 | Soft Systems Methodology in Action           | Peter Checkland, Jim Scholes       |                                                                |
-| Certain to Win                               | Chet Richards                      | Col. Jon Boyd (noted for OODA loop), and strategy in business  |
+| Certain to Win                               | Chet Richards                      | On Col. Jon Boyd (OODA loop), and strategy for business        |
 | The Human Condition                          | Hannah Arendt                      | _Vita activa_ vs. _vita contemplativa_                         |
 | The Shareholder Value Myth                   | Lynn Stout                         |                                                                |
 | Code is for Humans                           | Zohar Jackson                      |                                                                |
