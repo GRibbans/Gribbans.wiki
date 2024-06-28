@@ -11,58 +11,86 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
+### CSS Systems
+
+| SYSTEM NAME                                            | LANGUAGE | GROUPING    | DESCRIPTION                                          |
+|:------------------------------------------------------ |:-------- |:----------- |:---------------------------------------------------- |
+| [Pico CSS](https://github.com/picocss/pico)            | CSS      | Framework   | Minimal CSS Framework for semantic HTML              |
+| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)   | CSS      | Framework   | Utility complete framework < 45kb                    |
+| [Spruce](https://github.com/conedevelopment/sprucecss) | CSS      | Framework   | framework, design system built on Sass               |
+| [Atomizer](https://github.com/acss-io/atomizer)        | CSS      | Framework   | Interesting tool to apply styles and build CSS files |
+
 ### Component Libraries
 
-| SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION |
-|:------------------------------------------------ |:-------- |:----------- |:----------- |
-| [Daisy UI](https://grid.glideapps.com)           | JS CSS   | Component   | Component library for Tailwind CSS |
-| [Fancyapps UI](https://fancyapps.com)            |          | Component   | Library of JavaScript UI components |
-| [Flowbite](https://flowbite.com/)                | CSS      | Component   | Versions for React, Vue, Svelte etc. |
-| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Component   | React-ready editable data grid |
-| [Plain Admin](https://plainadmin.com)            | JS CSS   | UI library  | Component library |
-| [Preline](https://preline.co)                    | JS CSS   | UI ???      | React, Vue, and HTML5 ready |
-| [Radix](https://radix-ui.com)                    | JS CSS   | UI library  | Component library optimized for fast development |  
-| [React-Admin](https://marmelab.com/react-admin)  | JS       | UI kit      | - |
-| [Sailboat](https://sailboatui.com)               | JS CSS   | UI ???      | - |
-| [Shadcn](https://ui.shadcn.com)                  | JS CSS   | UI library  | Minimal styled component library |
-| [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | UI library  | Unofficial port to Vue |
-| [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | UI library  | Unofficial port to Svelte |
-| [Shoelace](https://shoelace.style)               | JS CSS   | UI ???      | Forward-thinking library of web components |
-| [Tailgrids](https://tailgrids.com)               | JS CSS   | UI ???      | - |
-| [Tailwind UI](https://tailwindui.com)            | JS CSS   | UI library  | React and Vue ready, plus vanilla HTML/CSS |
-| [Windstatic](https://windstatic.com)             | JS CSS   | UI ???      | Elements & layouts using Tailwind CSS and Alpine.JS |
-| [WindUI](https://wind-ui.com)                    | JS CSS   | UI ???      | - |
+| SYSTEM NAME                                      | LANGUAGE | GROUPING    | DESCRIPTION                                         |
+|:------------------------------------------------ |:-------- |:----------- |:--------------------------------------------------- |
+| [Daisy UI](https://grid.glideapps.com)           | JS CSS   | Components  | Component library for Tailwind CSS                  |
+| [Fancyapps UI](https://fancyapps.com)            | JS CSS   | Components  | Library of JavaScript UI components                 |
+| [Flowbite](https://flowbite.com/)                | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                |
+| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Components  | React-ready editable data grid                      |
+| [Plain Admin](https://plainadmin.com)            | JS CSS   | Components  | Component library                                   |
+| [Preline](https://preline.co)                    | JS CSS   | Components  | React, Vue, and HTML5 ready                         |
+| [Radix](https://radix-ui.com)                    | JS CSS   | Components  | Component library optimized for fast development    |  
+| [React-Admin](https://marmelab.com/react-admin)  | JS CSS   | Components  | - |
+| [Sailboat](https://sailboatui.com)               | JS CSS   | Components  | - |
+| [Shadcn](https://ui.shadcn.com)                  | JS CSS   | Components  | Minimal styled component library                    |
+| [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | Components  | Unofficial port to Vue                              |
+| [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | Components  | Unofficial port to Svelte                           |
+| [Shoelace](https://shoelace.style)               | JS CSS   | Components  | Forward-thinking library of web components          |
+| [Tailgrids](https://tailgrids.com)               | JS CSS   | Components  | - |
+| [Tailwind UI](https://tailwindui.com)            | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
+| [Windstatic](https://windstatic.com)             | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
+| [WindUI](https://wind-ui.com)                    | JS CSS   | Components  | - |
 
 ## UI Generators
 
 | SYSTEM NAME                                      | DESCRIPTION                    |
 | :----------------------------------------------- | :----------------------------- |
-| [V0](https://v0.dev) *                           | Non-OSS UI generator           |
-| [TLDRaw](https://makereal.tldraw.com) *          | Hand-drawn image to web UI     |
+| [Docsify](https://docsify.js.org/)               | Markdown to HTML on-the-fly, good as documentation sites |
 | [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
-| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
+| [Taipy](https://taipy.io)                        | Data & AI web application builder |
+| [TLDRaw](https://makereal.tldraw.com)            | Hand-drawn image to web UI     |
+| [V0](https://v0.dev) *                           | Non-OSS UI generator           |
+| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
 
 ## End to End Tools
 
-### Framework (Web Apps)
+### Frameworks
 
 | SYSTEM NAME                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:-------------------------------------------- |:-------- |:------------- |:----------- |
-| [Mesop](https://github.com/google/mesop)     | Python   | Framework     | Web apps powered by Flask |
-| [Reflex](https://reflex.dev)                 | Python   | Framework     | Framework with ready-made componhent for web apps  |
 | [Flet](https://flet.dev)                     | Python   | Framework     | Create web, mobile and desktop apps using Flutter |
-| [HyperDiv](https://hyperdiv.io)              | Python   | Framework     | Components for reactive browser UI apps |
-| [Taipy](https://taipy.io)                    | Python   | Framework     | Data & AI web application builder |
-| [NiceGUI](https://nicegui.io)                | Python   | UI library    | Web-based user interface |
-| [Pyramid](https://trypyramid.com)            | Python   | Web framework | Middle path web-app framework |
-| [Svelte](https://github.com/sveltejs/svelte) | JS       | Framework     | - |
-| [SvelteKit](https://github.com/sveltejs/kit) | JS       | Framework     | - |
-| [Docsify](https://docsify.js.org/)           | JS       | Framework     | Markdown to HTML on-the-fly, good as documentation site generator. |
+| [Rich](https://github.com/Textualize/rich)   | Python   | CLI Framework | Library for rich text, beautiful formatting in the terminal |
+| [Textual](https://textual.textualize.io)     | Python   | Framework     | AppDev framework to build UI from a simple Python API |
+| - | - | - | - |
 | [FastAPI](https://fastapi.tiangolo.com/)     | Python   | Web framework | Modern, high-performance, web framework for building APIs |
-| [Starlette](https://www.starlette.io/)       | Python   | Framework     | Lightweight ASGI framework/toolkit, for async web services |
-| [Textual](https://textual.textualize.io)     | Python   | Framework     | R.A.D. framework to build UI from a simple Python API |
-| [Rich](https://github.com/Textualize/rich)   | Python   | Framework     | Library for rich text, beautiful formatting in the terminal |
+| [HyperDiv](https://hyperdiv.io)              | Python   | Web Framework | Python tool for reactive browser UI apps |
+| [Mesop](https://github.com/google/mesop)     | Python   | Web framework | Build with AI, web apps powered by Flask |
+| [NiceGUI](https://nicegui.io)                | Python   | Web framework | Web-based user interface |
+| [Pyramid](https://trypyramid.com)            | Python   | Web framework | Lighter than Django, more than Flask |
+| [Quasar](https://quasar.dev/)                | JS CSS   | Web framework | Vue.JS based framework |
+| [Reflex](https://reflex.dev)                 | Python   | Web framework | Framework including ready-made components for web apps  |
+| [Starlette](https://www.starlette.io/)       | Python   | Web framework | Lightweight ASGI framework/toolkit, for async web services |
+| [SvelteKit](https://github.com/sveltejs/kit) | JS       | Web framework | - |
+| - | - | - | - |
+| [Daisy UI](https://grid.glideapps.com)           | JS CSS   | Components  | Component library for Tailwind CSS                  |
+| [Fancyapps UI](https://fancyapps.com)            | JS CSS   | Components  | Library of JavaScript UI components                 |
+| [Flowbite](https://flowbite.com/)                | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                |
+| [GlideApps](https://grid.glideapps.com)          | JS CSS   | Components  | React-ready editable data grid                      |
+| [Plain Admin](https://plainadmin.com)            | JS CSS   | Components  | Component library                                   |
+| [Preline](https://preline.co)                    | JS CSS   | Components  | React, Vue, and HTML5 ready                         |
+| [Radix](https://radix-ui.com)                    | JS CSS   | Components  | Component library optimized for fast development    |  
+| [React-Admin](https://marmelab.com/react-admin)  | JS CSS   | Components  | - |
+| [Sailboat](https://sailboatui.com)               | JS CSS   | Components  | - |
+| [Shadcn](https://ui.shadcn.com)                  | JS CSS   | Components  | Minimal styled component library                    |
+| [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | Components  | Unofficial port to Vue                              |
+| [Shadcn (Svelte)](https://www.shadcn-svelte.com) | JS CSS   | Components  | Unofficial port to Svelte                           |
+| [Shoelace](https://shoelace.style)               | JS CSS   | Components  | Forward-thinking library of web components          |
+| [Tailgrids](https://tailgrids.com)               | JS CSS   | Components  | - |
+| [Tailwind UI](https://tailwindui.com)            | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
+| [Windstatic](https://windstatic.com)             | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
+| [WindUI](https://wind-ui.com)                    | JS CSS   | Components  | - |
 
 ## Testing
 
