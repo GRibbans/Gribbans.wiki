@@ -229,7 +229,7 @@ The simplest, fastest repository for training/finetuning medium-sized GPTs.
 - [ ] Add [Autogen] - ?
 - [ ] Add [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories). It is a data set, new table?
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT)
-- [ ] Add []()
+- [ ] Add [Claude-engineer](https://github.com/Doriandarko/claude-engineer)
 - [ ] Add []
 - [ ] Add []
 - [ ] Add []

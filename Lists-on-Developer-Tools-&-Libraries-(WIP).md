@@ -81,56 +81,58 @@ https://github.com/DesignRevision/shards-react
 
 ## Testing
 
-| SYSTEM NAME                                         | LANGUAGE | GROUPING     | DESCRIPTION |
-|:--------------------------------------------------- |:-------- |:-------------|:----------- |
-| [Locust](https://locust.io)                         | Python   | Testing      | Python load testing |
-| [Gatling](https://gatling.io)                       | -        | Testing      | OSS performance testing |
-| [Playwright](https://playwright.dev/python)         | Python   | Testing      | E2E / functional testing |
-| [Puppetry](https://puppetry.app)                    | -        | Testing      | No code automation E2e |
-| [Katalon](https://katalon.com)                      | -        | Testing      | E2E testing, CI runnable |
-| [Browserless](https://browserless.io)               | -        | Testing      | Cloud test automation |
-| [K6](https://k6.io/open-source)                     | -        | Testing      | OSS load testing |
-| [Nose2](https://nose2.io)                           | Python   | Testing      | Improved Python: unittest |
-| [LambdaTest](https://www.lambdatest.com)            | -        | Testing      | Cloud testing platform |
-| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | -        | -            | - |
-| [Tesbo](https://tesbo-doc.readthedocs.io/en/latest) | -        | -            | - |
+| SYSTEM NAME                                         | LANGUAGE | GROUPING | DESCRIPTION |
+|:--------------------------------------------------- |:-------- |:-------- |:----------- |
+| [Locust](https://locust.io)                         | Python   | Testing  | Python load testing |
+| [Gatling](https://gatling.io)                       | -        | Testing  | OSS performance testing |
+| [Playwright](https://playwright.dev/python)         | Python   | Testing  | E2E / functional testing |
+| [Puppetry](https://puppetry.app)                    | -        | Testing  | No code automation E2e |
+| [Katalon](https://katalon.com)                      | -        | Testing  | E2E testing, CI runnable |
+| [Browserless](https://browserless.io)               | -        | Testing  | Cloud test automation |
+| [K6](https://k6.io/open-source)                     | -        | Testing  | OSS load testing |
+| [Nose2](https://nose2.io)                           | Python   | Testing  | Improved Python: unittest |
+| [LambdaTest](https://www.lambdatest.com)            | -        | Testing  | Cloud testing platform |
+| [Pyppeteer](https://github.com/pyppeteer/pyppeteer) | -        | -        | - |
+| [Tesbo](https://tesbo-doc.readthedocs.io/en/latest) | -        | -        | - |
 
 ## Back-end
 
 ### Libraries
 
-| SYSTEM NAME                                                                | LANGUAGE | DESCRIPTION |
-|:-------------------------------------------------------------------------- |:-------- |:------------|
-| [Requests](https://pypi.org/project/requests/)                             | Python   | HTTP requests library |
-| [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python   | Library for chunking text by meaning (used in LLM RAG method) |
-| [HTTPIE](https://httpie.io)                                                | Python   | An open-source API testing client |
-| [HTTPIE](https://github.com/httpie/cli)                                    | Python   | CLI for http requests |
-| [Ice cream](https://github.com/gruns/icecream)                             | Python   | Enhanced clarity while debugging |
-| [Textualise/Textual](https://textual.textualize.io)                        | Python   | Rapid application (terminal and web) framework to build UI from a simple Python API |
-| [Textualise/Rich](https://github.com/Textualize/rich)                      | Python   | Library for rich text,  beautiful formatting in the terminal |
-| [Pydantic](https://github.com/pydantic/pydantic)                           | Python   | Data validation using Python type hints |
-| [Trio](https://github.com/python-trio/trio)                                | Python   | Library cover for async concurrency and I/O |
-| [Mistune](https://github.com/lepture/mistune)                              | Python   | Python markdown parser |
-| [Manim](https://www.manim.community)                                       | Python   | Library for creating mathematical animations. |
-| [HttpX](https://www.python-httpx.org/)                                     | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
+| SYSTEM NAME                                                 | LANGUAGE | DESCRIPTION |
+|:----------------------------------------------------------- |:-------- |:------------|
+| [Requests](https://pypi.org/project/requests/)              | Python   | HTTP requests library |
+| [Text-splitter](https://github.com/benbrandt/text-splitter) | Python   | Semantic chunking of text (used in LLM RAG method) |
+| [semchunk](https://github.com/umarbutler/semchunk)          | Python   | - |
+| [HTTPIE](https://httpie.io)                                 | Python   | An open-source API testing client |
+| [HTTPIE](https://github.com/httpie/cli)                     | Python   | CLI for http requests |
+| [Ice cream](https://github.com/gruns/icecream)              | Python   | Enhanced clarity while debugging |
+| [Textual](https://textual.textualize.io)                    | Python   | R.A.D. framework to build UI from a simple Python API |
+| [Rich](https://github.com/Textualize/rich)                  | Python   | Library for rich text,  beautiful formatting in the terminal |
+| [Pydantic](https://github.com/pydantic/pydantic)            | Python   | Data validation using Python type hints |
+| [Trio](https://github.com/python-trio/trio)                 | Python   | Library cover for async concurrency and I/O |
+| [Mistune](https://github.com/lepture/mistune)               | Python   | Python markdown parser |
+| [Manim](https://www.manim.community)                        | Python   | Library for creating mathematical animations. |
+| [HttpX](https://www.python-httpx.org)                       | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
+| [Inline-CSS](https://github.com/jonkemp/inline-css)         | Python   | - |
 
 ### Terminal and CLIs
 
-| SYSTEM NAME                                  | LANGUAGE | GROUPING | DESCRIPTION |
-|:-------------------------------------------- |:-------- |:-------- |:------------|
-| [fd](https://github.com/sharkdp/fd)          | N/A      | Program  | fast and user-friendly alternative to 'find' |
-| [gh](https://cli.github.com/) *              | N/A      | CLI      | GitHubs CLI |
-| [gitui](https://github.com/extrawurst/gitui) |  |       |
-| [Hyper](https://github.com/vercel/hyper)     | N/A      | Terminal | By Vercel,  |
-| glow |  |  |
-| lazydocker |  |  |
-| lazygit |  |  |
-| less |  |  |
-| midnight commander |  |  |
-| tabby |  | Terminal |
-| termius |  | Terminal |
-| tre-command |  |  |
-| ttyd |  |  |
+| SYSTEM NAME                                               | LANGUAGE | GROUPING | DESCRIPTION |
+|:--------------------------------------------------------- |:-------- |:-------- |:------------|
+| [Fd](https://github.com/sharkdp/fd)                       | N/A      | Program  | fast and user-friendly alternative to 'find' |
+| [GitHub CLI (Gh)](https://cli.github.com/) *                           | N/A      | CLI      | GitHubs CLI |
+| [Gitui](https://github.com/extrawurst/gitui)              | N/A      | CLI      | - |
+| [Hyper](https://github.com/vercel/hyper)                  | N/A      | Terminal | By Vercel |
+| [Glow](https://github.com/charmbracelet/glow)             | N/A      | CLI      | Terminal based markdown reader |
+| [Lazydocker](https://github.com/jesseduffield/lazydocker) | N/A      | CLI      | Terminal UI for both docker and docker-compose |
+| [Lazygit](https://github.com/jesseduffield/lazygit)       | N/A      | CLI      | Simple terminal UI for git commands |
+| Less |  |  |
+| Midnight Commander |  |  |
+| Tabby |  | Terminal |
+| Termius |  | Terminal |
+| Tre-command |  |  |
+| TTYD |  |  |
 | Windows Terminal |  | Terminal |
 | PowerShell | | Terminal |
 | Wishlight |  |  |
