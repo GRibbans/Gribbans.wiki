@@ -31,10 +31,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Rich](https://github.com/Textualize/rich)   | Python   | CLI Framework | Library for rich text, beautiful formatting in the terminal |
 | [Textual](https://textual.textualize.io)     | Python   | Framework     | AppDev framework to build UI from a simple Python API |
 | - | - | - | - |
-| [Pico CSS](https://github.com/picocss/pico)            | CSS      | Framework   | Minimal CSS Framework for semantic HTML              |
-| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)   | CSS      | Framework   | Utility complete framework < 45kb                    |
-| [Spruce](https://github.com/conedevelopment/sprucecss) | CSS      | Framework   | framework, design system built on Sass               |
 | [Atomizer](https://github.com/acss-io/atomizer)        | CSS      | Framework   | Interesting tool to apply styles and build CSS files |
+| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)   | CSS      | Framework   | Utility complete framework < 45kb                    |
+| [Pico CSS](https://github.com/picocss/pico)            | CSS      | Framework   | Minimal CSS Framework for semantic HTML              |
+| [Spruce](https://github.com/conedevelopment/sprucecss) | CSS      | Framework   | framework, design system built on Sass               |
 | - | - | - | - |
 | [FastAPI](https://fastapi.tiangolo.com/)     | Python   | Web framework | Modern, high-performance, web framework for building APIs |
 | [HyperDiv](https://hyperdiv.io)              | Python   | Web Framework | Python tool for reactive browser UI apps |
@@ -143,7 +143,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Next Steps
 
-- [ ] Add [Fancyapps UI](https://github.com/fancyapps/ui) | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
 - [ ] Add [Shards Vue](https://github.com/DesignRevision/shards-vue)
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
@@ -152,13 +151,17 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
 - [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
 - [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
-- [ ] Add [Docsify](https://github.com/docsifyjs/docsify)
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
-- [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) - MOVE TO AI NOTE
+- [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) -
 - [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
-- [ ] Add [GlideApps](https://grid.glideapps.com) - A React data grid
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
 - [ ] Add [RunMe](https://runme.dev)
+
+### Completed ToDo Items
+
+- [x] ~~Add [GlideApps](https://grid.glideapps.com) - A React data grid~~
+- [X] ~~Add [Fancyapps UI](https://github.com/fancyapps/ui) | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |~~
+- [X] ~~Add [Docsify](https://github.com/docsifyjs/docsify)~~
 - [x] ~~Add [Taipy](https://taipy.io) - Web Application Development~~
 - [x] ~~Add [WindUI](https://wind-ui.com)~~
 - [x] ~~Add [Mesop](https://github.com/google/mesop)~~
