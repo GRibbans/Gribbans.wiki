@@ -14,18 +14,20 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 
 [[/svg-logos/affinityphoto.svg|fancy button for my tech stack]]
-[[/svg-logos/figma.svg|fancy button for my tech stack]]
-[[/svg-logos/css3.svg|fancy button for my tech stack]]
+[[/svg-logos/python.svg|fancy button for my tech stack]]
 [[/svg-logos/html5.svg|fancy button for my tech stack]]
-[[/svg-logos/docker.svg|fancy button for my tech stack]]
-[[/svg-logos/gunicorn.svg|fancy button for my tech stack]]
-[[/svg-logos/kubernetes.svg|fancy button for my tech stack]]
+[[/svg-logos/powershell.svg|fancy button for my tech stack]]
+
+[[/svg-logos/figma.svg|fancy button for my tech stack]]
 [[/svg-logos/javascript.svg|fancy button for my tech stack]]
 [[/svg-logos/postgres.svg|fancy button for my tech stack]]
+[[/svg-logos/kubernetes.svg|fancy button for my tech stack]]
+
+[[/svg-logos/gunicorn.svg|fancy button for my tech stack]]
 [[/svg-logos/svelte.svg|fancy button for my tech stack]]
-[[/svg-logos/python.svg|fancy button for my tech stack]]
+[[/svg-logos/css3.svg|fancy button for my tech stack]]
 [[/svg-logos/tauri.svg|fancy button for my tech stack]]
-[[/svg-logos/powershell.svg|fancy button for my tech stack]]
+[[/svg-logos/docker.svg|fancy button for my tech stack]]
 
 [//]: # ([[/svg-logos/vscodium_cnl.svg|vscodium IDE logo]] TEMP COMMENT-OUT )
 
@@ -36,15 +38,18 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 - [Typora](https://typora.io)
 - [WriterSide](https://www.jetbrains.com/writerside)
 - [Affinity](https://affinity.serif.com/en-gb/)
-- [-Justinmind](https://www.justinmind.com)
+- [Justinmind](https://www.justinmind.com)
 - [Figma](https://www.figma.com)
 - [DrawIO](https://app.diagrams.net)
-- [VSCodium]
-- [SublimeText]
-- [PyScripter](https://github.com/pyscripter/pyscripter)
+
+### IDE & CLI
+
 - [Cursor.sh](https://cursor.sh)
-- [Windows Terminal]
+- [PyScripter](https://github.com/pyscripter/pyscripter)
+- [VSCodium](https://vscodium.com)  
 - [GitUI](https://github.com/extrawurst/gitui)
+- [Windows Terminal]
+
 
 AI Model
 
