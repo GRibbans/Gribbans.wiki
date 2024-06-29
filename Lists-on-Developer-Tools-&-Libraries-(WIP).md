@@ -146,8 +146,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Next Steps
 
+- [ ] Add [Superfile](https://github.com/yorukot/superfile)
+- [ ] Add [podman-tui](https://github.com/containers/podman-tui)
+- [ ] Add [Dry](https://github.com/moncho/dry) -  terminal application to manage Docker and Docker Swarm.
+- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql)
+- [ ] Add [kDash](https://github.com/kdash-rs/kdash)
 - [ ] Add [Alpine JS](https://alpinejs.dev)
-- [ ] Add https://github.com/nhn/tui.editor and https://github.com/nhn/tui.calendar
+- [ ] Add [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
 - [ ] Add [DivJoy](https://divjoy.com) & [AnimaApp](https://www.animaapp.com)
 - [ ] Add [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
