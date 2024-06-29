@@ -71,28 +71,27 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| *[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Adds RAG making LLMs into Retrieval-augmented language models (RALMs) |
+| [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)* | Adds RAG making LLMs into Retrieval-augmented language models (RALMs) |
 | [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
 | [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
-| *[Msty](https://msty.app) | Focused and high quality LLM chat |
-| *[PromptMixer](https://www.promptmixer.dev) | Desktop UI with decent prompt text management |
+| [Msty](https://msty.app)* | Focused and high quality LLM chat |
+| [PromptMixer](https://www.promptmixer.dev)* | Desktop UI with decent prompt text management |
 | [Verba](https://github.com/weaviate/Verba) | Enables RAG capabilities to local LLM chat |
 
 ### LLM is 3rd Party Hosted
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Google AI Studio](https://aistudio.google.com) * | Prototype text-based prompts |
-| [ChatGPT (OpenAI)](https://chat.openai.com) | The famous one |
-| [Gemma (Google)](https://gemini.google.com/app) | NEW v1.5 models, ability to analyse / create images. |
+| [ChatGPT (OpenAI)](https://chat.openai.com) | No.2  |
 | [Claude (Anthropic)](https://claude.ai/chats) * | One of the best models for natural and original text. |
-| [Co-Pilot (Bing)](https://copilot.microsoft.com) | Integration with MS tooling |
+| [Google AI Studio](https://aistudio.google.com) * | Prototype text-based prompts |
+| [Gemma (Google)](https://gemini.google.com/app) | NEW v1.5 models, ability to analyse / create images. |
+| [GroqAI](https://console.groq.com/playground) * | AI Playground with fast inferrence. |
+| [Humata (Tilda)](https://www.humata.ai) | Model focused on the person, natural and realistic text. |
+| [HuggingFace Chat](https://huggingface.co/chat) * | Playground allowing access to a wide range of hosted models. |
 | [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
 | [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
 | [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |
-| [Humata (Tilda)](https://www.humata.ai) | Model focused on the person, natural and realistic text. |
-| [HuggingFace Chat](https://huggingface.co/chat) * | Playground allowing access to a wide range of hosted models. |
-| [GroqAI](https://console.groq.com/playground) * | Playground allowing access to a wide range of hosted models. |
 
 ## Application Development with LLM
 
