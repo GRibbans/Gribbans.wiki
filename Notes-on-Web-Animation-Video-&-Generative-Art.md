@@ -59,7 +59,9 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 - https://www.shadertoy.com/view/ddcGW8
 - https://www.shadertoy.com/view/XsBXWt
 
-## IDE Extensions (variations of VS Code/Codium)
+## IDE Extensions 
+
+N.B. For derivatives of VS Code/Codium.
 
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer)
 - [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
