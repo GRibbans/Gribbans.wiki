@@ -89,18 +89,18 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Testing
 
-| SYSTEM NAME                                         | LANGUAGE | GROUPING | DESCRIPTION |
-|:--------------------------------------------------- |:-------- |:-------- |:----------- |
-| [Locust](https://locust.io)                         | Python   | Testing  | Python load testing |
-| [Gatling](https://gatling.io)                       | JS       | Testing  | OSS performance testing |
-| [Playwright Python](https://playwright.dev/python)  | Python   | Testing  | E2E / functional testing |
-| [Puppetry](https://puppetry.app)                    | DSL      | Testing  | No code automation E2E |
-| [Puppeteer](https://pptr.dev/)                      | JS       | Testing  | Node.js library high-level API control (Chrome / Firefox) |
-| [Katalon](https://katalon.com)                      | VARIOUS  | Testing  | UI and API testing, CI runnable |
-| [Browserless](https://browserless.io)               | -        | Testing  | Cloud test automation |
-| [K6](https://k6.io/open-source)                     | JS       | Testing  | OSS load testing |
-| [Nose2](https://nose2.io)                           | Python   | Testing  | Improved Python: unittest |
-| [LambdaTest](https://www.lambdatest.com)            | VARIOUS  | Testing  | Cloud testing platform |
+| SYSTEM NAME                                          | LANGUAGE | GROUPING | DESCRIPTION |
+|:---------------------------------------------------- |:-------- |:-------- |:----------- |
+| [Locust](https://locust.io)                          | Python   | Testing  | Python load testing |
+| [Gatling](https://gatling.io)                        | JS       | Testing  | OSS performance testing |
+| [Playwright (Python)](https://playwright.dev/python) | Python   | Testing  | E2E / functional testing |
+| [Puppetry](https://puppetry.app)                     | DSL      | Testing  | No code automation E2E |
+| [Puppeteer](https://pptr.dev/)                       | JS       | Testing  | Node.js library high-level API control (Chrome / Firefox) |
+| [Katalon](https://katalon.com)                       | VARIOUS  | Testing  | UI and API testing, CI runnable |
+| [Browserless](https://browserless.io)                | -        | Testing  | Cloud test automation |
+| [K6](https://k6.io/open-source)                      | JS       | Testing  | OSS load testing |
+| [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python: unittest |
+| [LambdaTest](https://www.lambdatest.com)             | VARIOUS  | Testing  | Cloud testing platform |
 
 ### Terminal and CLIs
 
@@ -116,12 +116,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [bat](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
 | [ctop](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
 | [curl](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
-| [Fd](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
-| [GitHub CLI (Gh)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
+| [fd](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
+| [gh (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
 | [Gitui](https://github.com/extrawurst/gitui)                  | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
 | [Lazygit](https://github.com/jesseduffield/lazygit)           | CLI      | Simple terminal UI for git commands |
+| [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
 | [Midnight Commander](https://github.com/MidnightCommander/mc) | CLI      | User shell with  text-mode full-screen interface |
 | [sd](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
@@ -141,19 +142,21 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Modern Font Stacks](https://modernfontstacks.com)                        | List of CSS typeface classification for every modern OS |
 | [VectorMaker](https://vectormaker.co/)                                    | Convert images into vector SVG |
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH plus RGB, HSL, HSV |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/) | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
 
 ***
 
 ## Note Next Steps
 
-- [ ] Add [Superfile](https://github.com/yorukot/superfile)
-- [ ] Add [podman-tui](https://github.com/containers/podman-tui)
-- [ ] Add [Dry](https://github.com/moncho/dry) -  terminal application to manage Docker and Docker Swarm.
-- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql)
-- [ ] Add [kDash](https://github.com/kdash-rs/kdash)
-- [ ] Add [Alpine JS](https://alpinejs.dev)
+- [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application 
+- [ ] Add [podman-tui](https://github.com/containers/podman-tui) - terminal application 
+- [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
+- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application 
+- [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application 
+- [ ] Add [Alpine JS](https://alpinejs.dev) - lightweight JS library
 - [ ] Add [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
-- [ ] Add [DivJoy](https://divjoy.com) & [AnimaApp](https://www.animaapp.com)
+- [ ] Add [DivJoy](https://divjoy.com) - ADD TO UI GENERATORS?
+- [ ] Add [AnimaApp](https://www.animaapp.com) - ADD TO UI GENERATORS?
 - [ ] Add [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
 - [ ] Add [Shards Vue](https://github.com/DesignRevision/shards-vue)
@@ -162,12 +165,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
 - [ ] Add [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
 - [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
-- [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | fast JavaScript runtime, bundler, test runner, and package manager  |
+- [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | fast JavaScript runtime, bundler, test runner, and package manager |
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative, written in Rust
-- [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) - Key-value store, performant drop in replacement for Redis
+- [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) - Key-value store, performant drop in replacement for Redis. MOVE TO SYSTEM?
 - [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
-- [ ] Add [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter.
+- [ ] Add [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. MOVE TO SYSTEM?
 
 ### UI Generators
 
