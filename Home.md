@@ -8,11 +8,6 @@
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
-## My Tech-stack
-
-💬
-_I use [Scoop](https://scoop.sh/) as my Windows package manager._
-
 [[/svg-logos/affinityphoto.svg|fancy button for my tech stack]]
 [[/svg-logos/python.svg|fancy button for my tech stack]]
 [[/svg-logos/html5.svg|fancy button for my tech stack]]
@@ -31,15 +26,20 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 
 [//]: # ([[/svg-logos/vscodium_cnl.svg|vscodium IDE logo]] TEMP COMMENT-OUT )
 
+## My Tech-stack
+
+💬
+_I use [Scoop](https://scoop.sh/) as my Windows package manager._
+
 - Workflow [Linear](https://linear.app), [Obsidian](https://obsidian.md), [Sengi for Mastodon](https://github.com/NicolasConstant/sengi-electron).
 - IDE [Cursor.sh](https://cursor.sh), [PyScripter](https://github.com/pyscripter/pyscripter),  [VSCodium](https://vscodium.com). 
-- Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit], [Scoop](https://scoop.sh/)
+- Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit]
 - Text [IA Writer](https://ia.net/writer), [Typora](https://typora.io), [WriterSide](https://www.jetbrains.com/writerside)
 - Visual: [Affinity](https://affinity.serif.com/en-gb/), [Justinmind](https://www.justinmind.com),  [Figma](https://www.figma.com), [DrawIO](https://app.diagrams.net), and DaVinci Resolve
 - AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), and [AnythingLLM](https://useanything.com). 
 - AI Models (top 3): [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2)
 
-## Wiki Tasks To-do
+## To-do - Wiki Tasks
 
 <table>
     <thead></thead>
