@@ -1,7 +1,5 @@
 [[/images/ghwiki-header-img20.jpg|Generative AI Page header of glitched geometric lines]]
 
-## 🌴_Wiki-wiki-wiki_[🦜](https://www.youtube.com/watch?v=Q2XyJcRZndc)__
-
 <div align="center">
 
 > _'To change something, build a new model that makes the existing model obsolete.'_
@@ -9,6 +7,8 @@
  `Buckminster Fuller (1895-1983)`
 
 </div>
+
+## 🌴_Wiki-wiki-wiki_[🦜](https://www.youtube.com/watch?v=Q2XyJcRZndc)__
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
