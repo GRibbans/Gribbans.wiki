@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img18.jpg|Generative AI Page header of glitched geometric lines]]
+[[/images/ghwiki-header-img20.jpg|Generative AI Page header of glitched geometric lines]]
 
 ## 🌴_Wiki-wiki-wiki_[🦜](https://www.youtube.com/watch?v=Q2XyJcRZndc)__
 
