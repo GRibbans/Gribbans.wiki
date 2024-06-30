@@ -40,7 +40,9 @@ _Table entries are open source and free, unless indicated._
 | SYSTEM NAME                                                 | DESCRIPTION                                         |
 | :-----------------------------------------------------------| :-------------------------------------------------- |
 | [Argo CD](https://github.com/argoproj/argo-cd)              | Argo CD                                             |
+| [Buddy](https://buddy.works)                                |                                                   - |
 | [CircleCI](https://circleci.com)                            | Circle CI                                           |
+| [Concourse CI](https://concourse-ci.org/)                   |                                                   - |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                        |
 | [Gogs](https://gogs.io)                                     | Gogs                                                |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local Git with SSH server                           |
@@ -71,6 +73,7 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [Coder](https://github.com/coder/coder) | Remote development environments via Terraform |
 | [Daytona](https://github.com/daytonaio/daytona) | Dev env on any infrastructure, with a single command |
 | [GitHub CodeSpaces](https://github.com/codespaces) | 120 hr/pm free, cloud-based developer env |
 | [GitPod](https://www.gitpod.io/) | 50 hr/pm free, cloud-based developer envs |
@@ -78,6 +81,7 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | [Kasm](https://kasmweb.com) | Access remote desktops via browser |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env |
 | [Replit](https://replit.com) * | Cloud development platform with AI |
+
 
 ## Operating Systems
 
@@ -93,25 +97,27 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 | [Micro OS](https://microos.opensuse.org) | By openSUSE, atomic, 1GB RAM, designed for containers |
-| PhotonOS | TBC|
+| PhotonOS | - |
+| UnRaid | - |
 
 ---
 
 ## To-do Task List
 
 - [ ] https://github.com/GoogleContainerTools
-- [ ] HomeLab OS: PhotonOS, UnRaid, ~~Proxmox~~, ~~OpenMediaServer~~, ~~True NAS Scale~~
+
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: TailScale, LetsEncrypt etc.
 - [ ] Tigerbeetle - what should the section title be?
-- [ ] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [ ] Add entry for MiniKube, K3D, K3S, K0S, ~~and Garden.io~~
 - [ ] Add IDE cursor.sh (built in AI assistant)
-- [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~
 
 ### Completed To-do
 
+- [x] ~~HomeLab OS: PhotonOS, UnRaid, Proxmox OpenMediaServer True NAS Scale~~
+- [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~
 - [x] ~~Create table for CDE's~~
+- [x] Rebase the page. Sharpen up entries and provide clear use case for each table.
 - [x] ~~Add DevContainers / TestContainer desktop~~
 - [x] ~~Add Kestra, n8n, Windmill~~
 - [x] ~~Add ToolJet, Retool~~

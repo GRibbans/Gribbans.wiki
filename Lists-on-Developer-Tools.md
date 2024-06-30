@@ -186,6 +186,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [V0](https://v0.dev) *                           | UI generator (limited free)    |
 | [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
 | [Tailwind CSS Generator](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool by Design Tools Hub |
+| [Yeoman](https://yeoman.io/generators) | - |
+| [PyHipster](https://pyhipster.github.io) | - |
 
 ### Completed ToDo Items
 
