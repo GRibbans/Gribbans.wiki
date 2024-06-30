@@ -12,14 +12,14 @@ Covering JavaScript and CSS3 tools.
 - [Anime.js](https://animejs.com) - Lightweight JavaScript animation library.
 - [Bounce](http://bouncejs.com) - CSS3 web animations.
 - [Create.js](https://createjs.com) - A suite of modular Javascript libraries and tools.
-- [Easel.js](https://createjs.com/easeljs) - JavaScript library simplifying use of HTML5 Canvas elements.
-- [Easing.js](http://robertpenner.com/easing) - Easing function to affect motion.
+- [Easel.js](https://createjs.com/easeljs) - JS library simplifying use of HTML5 Canvas elements.
+- [Easing.js](http://robertpenner.com/easing) - Easing function to play with feeling-of motion.
 - [GSAP.js](https://gsap.com) - Premier web animation library.
 - [Kute.js](https://thednp.github.io/kute.js) - Javascript animation engine.
-- [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) - Browser scroll library with smooth and parallax effects.
+- [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) - Browser scroll, smoothing, and parallax effects.
 - [Popmotion.js](https://popmotion.io) - Javascript animation toolbox.
-- [Preload.js](https://createjs.com/preloadjs) - A JavaScript library to manage and co-ordinate loading of assets and data.
-- [Raphael.js](http://raphaeljs.com) - JavaScript library to simplify using vector graphics on the web.
+- [Preload.js](https://createjs.com/preloadjs) - A JS library to manage and co-ordinate loading of assets and data.
+- [Raphael.js](http://raphaeljs.com) - JS library to simplify using vector graphics on the web.
 - [React Spring](https://react-spring.dev) - Animation library for React applications.
 - [Sal.js](https://mciastek.github.io/sal) - Lightweight JavaScript scroll animation library
 - [Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
@@ -38,16 +38,16 @@ GLSL and WebGL2 are the standards affecting browser graphics.
 
 ### Web-based and Desktop
 
-- [Processing.org](https://processing.org) Desktop engine with IDE and plauer for electronic art and computed visuals
+- [Processing.org](https://processing.org) Desktop engine with IDE, player for gemerative art and computed visuals
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
 - [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
 
-### Shaders (GLSL)
+## Shaders (GLSL)
 
 Small programs running on the GPU to decide how the pixels will behave on the computer monitor.
 
-#### Resources for OpenGL and WebGL fragment and vertex shaders.
+### OpenGL and WebGL fragment and vertex shaders
 
 - [ShaderToy](https://www.shadertoy.com/) - Shaders created and shared by users / visitors
 - [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
@@ -68,10 +68,13 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 
 ## Visual Development and Performance
 
-- [Touch Designer]()
+- [Touch Designer]() - (OSS)
 - [VDMX]()
-- [Fugio]()
+- [Fugio]() - (OSS)
 - [Madmapper]()
+
+## Video Processing
+
 - [DaVinci Resolve]()
 - [Cathodemer]()
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
@@ -79,11 +82,11 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 - [VirtualDub2]()
 - [AviSynth]()
 - [AvsPmod]()
-- [UpScaylr](https://github.com/upscayl/upscayl)
-- [Topaz AI](https://www.topazlabs.com) - AI image and video 
-- [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - create proxy LQ files for editing, use HQ once for export.
+- [UpScaylr](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
+- [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling.
+- [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
-- [Handbrake](https://handbrake.fr)
+- [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
 
 ## Audio Visualisation
 

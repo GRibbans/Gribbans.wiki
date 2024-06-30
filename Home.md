@@ -33,11 +33,11 @@ _I use [Scoop](https://scoop.sh/) as my Windows package manager._
 
 - Workflow [Linear](https://linear.app), [Obsidian](https://obsidian.md), [Sengi for Mastodon](https://github.com/NicolasConstant/sengi-electron).
 - IDE [Cursor.sh](https://cursor.sh), [PyScripter](https://github.com/pyscripter/pyscripter),  [VSCodium](https://vscodium.com). 
-- [GitUI](https://github.com/extrawurst/gitui), [Windows Terminal]
+- Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit], [Scoop](https://scoop.sh/)
 - Text [IA Writer](https://ia.net/writer), [Typora](https://typora.io), [WriterSide](https://www.jetbrains.com/writerside)
 - Visual: [Affinity](https://affinity.serif.com/en-gb/), [Justinmind](https://www.justinmind.com),  [Figma](https://www.figma.com), [DrawIO](https://app.diagrams.net), and DaVinci Resolve
-- AI Hosts [Ollama](https://ollama.com), [Msty](https://msty.app), and [AnythingLLM](https://useanything.com). 
-- AI Models [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2)
+- AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), and [AnythingLLM](https://useanything.com). 
+- AI Models (top 3): [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2)
 
 ## Wiki Tasks To-do
 

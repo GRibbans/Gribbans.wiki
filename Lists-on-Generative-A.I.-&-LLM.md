@@ -183,6 +183,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
+- [ ] Look into https://github.com/ShishirPatil/gorilla
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]
 - [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp

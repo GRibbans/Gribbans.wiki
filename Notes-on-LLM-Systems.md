@@ -98,3 +98,9 @@ Level 5: _Agentic Splitting_
 
 Bonus Level: _Alternative Representation Chunking + Indexing_
 - Derivative representations of your raw text that will aid in retrieval and indexing
+
+## Wiki Todo List
+
+- [ ] RALM (LLM + RAG)
+- [ ] RAFT “Retrieval-Augmented Fine-Tuning” combines RAG and Fine-Tuning for better domain adaptation.
+- [ ] Domain-specific Fine-tuning (DSF)
