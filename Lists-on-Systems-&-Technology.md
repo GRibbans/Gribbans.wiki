@@ -71,10 +71,12 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [GitPod](https://www.gitpod.io/) | 50 hr/pm free, cloud-based developer envs |
+| [Daytona](https://github.com/daytonaio/daytona) | Dev env on any infrastructure, with a single command |
 | [GitHub CodeSpaces](https://github.com/codespaces) | 120 hr/pm free, cloud-based developer env |
+| [GitPod](https://www.gitpod.io/) | 50 hr/pm free, cloud-based developer envs |
 | [Guacamole](https://guacamole.apache.org) | Browser remote access your desktop PC |
 | [Kasm](https://kasmweb.com) | Access remote desktops via browser |
+| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env |
 | [Replit](https://replit.com) * | Cloud development platform with AI |
 
 ## Operating Systems
@@ -85,12 +87,13 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | ----------- | ----------- |
 | [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
 | [Alpine Linux](https://alpinelinux.org) * | Tiny container OS |
-| +[Alpine at Docker Hub](https://hub.docker.com/_/alpine) * | Sub 5MB container image |
-| +[Alpine at GitHub](https://github.com/gliderlabs/docker-alpine) | Sub 5MB container image |
+| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) * | Sub 5MB container image |
+| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine) | Sub 5MB container image |
 | [Proxmox](https://www.proxmox.com/en) | Support for running VM and Containers  |
 | [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 | [Micro OS](https://microos.opensuse.org) | By openSUSE, atomic, 1GB RAM, designed for containers |
+| PhotonOS | TBC|
 
 ---
 

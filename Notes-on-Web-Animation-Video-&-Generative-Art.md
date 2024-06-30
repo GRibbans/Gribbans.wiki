@@ -72,11 +72,12 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 - [VDMX]()
 - [Fugio]() - (OSS)
 - [Madmapper]()
+- [Lumen](https://lumen-app.com/)
+- [Cathodemer]()
 
 ## Video Processing
 
 - [DaVinci Resolve]()
-- [Cathodemer]()
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
 - [Avidemux]()
 - [VirtualDub2]()
