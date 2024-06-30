@@ -111,38 +111,38 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tabby](https://github.com/Eugeny/tabby)                      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
 | [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
 | [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
-| [Wishlight](https://github.com/charmbracelet/wishlist)        | Terminal | SSH with TailScale (VPN), run as SSH client or server |
+| [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | SSH with TailScale (VPN), run as SSH client or server |
 | - | - | - |
 | [bat](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
 | [ctop](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
 | [curl](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
 | [fd](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
 | [gh (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
-| [Gitui](https://github.com/extrawurst/gitui)                  | CLI      | CLI for managing Git |
+| [Gitui](https://github.com/extrawurst/gitui) *                | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
-| [Lazygit](https://github.com/jesseduffield/lazygit)           | CLI      | Simple terminal UI for git commands |
+| [Lazygit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
 | [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
-| [Midnight Commander](https://github.com/MidnightCommander/mc) | CLI      | User shell with  text-mode full-screen interface |
+| [Midnight Commander](https://github.com/MidnightCommander/mc)*| CLI      | User shell with  text-mode full-screen interface |
 | [sd](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
 
 ### Standalone Tech
 
-| SYSTEM NAME                                                               | DESCRIPTION                                  |
-| :------------------------------------------------------------------------ | :------------------------------------------- |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                    | Free fonts collectin, focused on terminals   |
-| [React Diagrams](https://github.com/projectstorm/react-diagrams)          | Diagramming tool                             |
-| [ASCIIflow](https://github.com/lewish/asciiflow)                          | ASCII diagramming tool                       |
-| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced) | A markdown visual design tool|
-| [Sun Editor](https://github.com/JiHong88/SunEditor)                       | Open source text editor for web apps |
-| [libSQL](https://turso.tech/libsql)                                       | SQLite-like database |
-| [SVG Repo Tools](https://www.svgrepo.com/tools)                           | List of tools related to SVG, and vector design |
-| [Modern Font Stacks](https://modernfontstacks.com)                        | List of CSS typeface classification for every modern OS |
-| [VectorMaker](https://vectormaker.co/)                                    | Convert images into vector SVG |
-| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH plus RGB, HSL, HSV |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/) | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
+| SYSTEM NAME                                                                  | DESCRIPTION |
+| :--------------------------------------------------------------------------- | :---------- |
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                       | Free fonts collection, good for bitmap-style terminals fonts |
+| [React Diagrams](https://github.com/projectstorm/react-diagrams)             | Diagramming tool |
+| [ASCIIflow](https://github.com/lewish/asciiflow)                             | ASCII diagramming tool |
+| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)     | A markdown visual design tool|
+| [Sun Editor](https://github.com/JiHong88/SunEditor)                          | Open source text editor for web apps |
+| [libSQL](https://turso.tech/libsql)                                          | SQLite-like database |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                              | List of tools related to SVG, and vector design |
+| [Modern Font Stacks](https://modernfontstacks.com)                           | List of CSS typeface classification for every modern OS |
+| [VectorMaker](https://vectormaker.co/)                                       | Convert images into vector SVG |
+| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
 
 ***
 
