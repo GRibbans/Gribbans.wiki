@@ -79,8 +79,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                  | LANGUAGE | DESCRIPTION                                                       |
 |:------------------------------------------------------------ |:-------- |:----------------------------------------------------------------- |
 | [Requests](https://pypi.org/project/requests/)               | Python   | HTTP requests library                                             |
-| [Text-splitter](https://github.com/benbrandt/text-splitter)  | Python   | Semantic chunking of text (used in LLM RAG method)                |
-| [Semchunk](https://github.com/umarbutler/semchunk)           | Python   | Semantic chunking of text (used in LLM RAG method)                |
+
 | [HTTPIE](https://httpie.io)                                  | Python   | An open-source API testing client                                 |
 | [HTTPIE](https://github.com/httpie/cli)                      | Python   | CLI for http requests                                             |
 | [Ice cream](https://github.com/gruns/icecream)               | Python   | Enhanced clarity while debugging                                  |
@@ -91,6 +90,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [HttpX](https://www.python-httpx.org)                        | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)          | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [React Markdown](https://github.com/remarkjs/react-markdown) | JS       | Markdown component for React                                      |
+| [Gridsome](https://gridsome.org)                             | JS       | JAMstack framework for Vue.JS |
 
 ## Miscellaneous
 

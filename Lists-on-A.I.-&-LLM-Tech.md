@@ -148,23 +148,27 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 ### Locally Hosted System Development
 
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
 | [Lambda AI Stack](https://lambdalabs.com/lambda-stack-deep-learning-software) | AI Training environment, managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
-| [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances | ==THIS==
+| [Semchunk](https://github.com/umarbutler/semchunk) | Semantic chunking of text (used in LLM RAG method) |
+| [Text-splitter](https://github.com/benbrandt/text-splitter) | Semantic chunking of text (used in LLM RAG method) |
+| [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
 
 ### Local Hosting LLM Servers
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Ollama](https://ollama.com) * | OSS backend |
-| [LM Studio](https://lmstudio.ai) * | OSS backend |
-| [Oobabooga](https://github.com/oobabooga/text-generation-webui) | OSS backend |
-| [LocalAI](https://localai.io) | OSS backend |
-| [NVIDIA ChatRTX](https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx) | LLM on a GFX card |
-| [OpenLLM](https://github.com/bentoml/OpenLLM) | Run OSS LLM, OpenAI-compatible API endpoints |
-| [llama.cpp](https://github.com/ggerganov/llama.cpp) | For models coming from Meta, and its fine-tuned derivatives.  |
 | [gpt4all.cpp](https://github.com/zanussbaum/gpt4all.cpp) | Run "Assistant-Tuned Chat-Style LLM". I have not used. |
+| [LocalAI](https://localai.io) | OSS backend |
+| [llama.cpp](https://github.com/ggerganov/llama.cpp) | For models coming from Meta, and its fine-tuned derivatives.  |
+| [LM Studio](https://lmstudio.ai) * | OSS backend |
+| [NVIDIA ChatRTX](https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx) | LLM on a GFX card |
+| [Oobabooga](https://github.com/oobabooga/text-generation-webui) | OSS backend |
+| [Ollama](https://ollama.com) * | OSS backend |
+| [OpenLLM](https://github.com/bentoml/OpenLLM) | Run OSS LLM, OpenAI-compatible API endpoints |
 
 ### Vector Databases (for RAG)
 
@@ -184,9 +188,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 ## To-do List
 
 - [ ] [GorillaLLM](https://github.com/ShishirPatil/gorilla)
-- [ ] Look into https://github.com/ShishirPatil/gorilla
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]
-- [ ] Option: Add table for AI related libraries e.g. [semantic-text-splitter](https://pypi.org/project/semantic-text-splitter)
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
 - [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code) - ?
@@ -215,6 +217,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ### Completed To-do
 
+- [X] ~~Option: Add table for AI related libraries e.g. [semantic-text-splitter]~~
 - [x] ~~Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?~~
 - [x] ~~Add [Smith.Langchain.com](https://smith.langchain.com) - ?~~
 - [x] ~~Add [Promptchainer.io](https://promptchainer.io) - ?~~
