@@ -47,6 +47,7 @@ _Table entries are open source and free, unless indicated._
 | [Gogs](https://gogs.io)                                     | Gogs                                                |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local Git with SSH server                           |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally |
+| [Codeberg](https://codeberg.org/) | - |
 
 ## I.T. Infrastructure
 
@@ -82,7 +83,6 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env |
 | [Replit](https://replit.com) * | Cloud development platform with AI |
 
-
 ## Operating Systems
 
 _Table entries unless indicated, are free, OSS, and self-hosted._
@@ -100,12 +100,25 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | PhotonOS | - |
 | UnRaid | - |
 
+## Miscellaneous
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+|[Jetbrains Aqua](https://www.jetbrains.com/aqua/)| - |
+
 ---
 
 ## To-do Task List
 
+https://codeberg.org/
+Serenity VDD / Allure framework
+Docker dev containers
+FOrgejo
+Sidekick browser
+Zeal
+- COdeberg
+- Jetbrains COde Canvas
 - [ ] https://github.com/GoogleContainerTools
-
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: TailScale, LetsEncrypt etc.
 - [ ] Tigerbeetle - what should the section title be?

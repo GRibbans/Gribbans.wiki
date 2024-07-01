@@ -30,6 +30,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [HyperDiv](https://hyperdiv.io)              | Python   | Web framework | Python tool for reactive browser UI apps |
 | [Mesop](https://github.com/google/mesop)     | Python   | Web framework | Build with AI, web apps powered by Flask |
 | [NiceGUI](https://nicegui.io)                | Python   | Web framework | Web-based user interface |
+| [Preact](https://preactjs.com)               | JS CSS   | Web framework | - |
 | [Pyramid](https://trypyramid.com)            | Python   | Web framework | Lighter than Django, more than Flask |
 | [Quasar](https://quasar.dev/)                | JS CSS   | Web framework | Vue.JS based framework |
 | [Reflex](https://reflex.dev)                 | Python   | Web framework | Framework including ready-made components for web apps  |
@@ -46,11 +47,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Fancyapps UI](https://fancyapps.com)            | JS CSS   | Components  | Library of JavaScript UI components                 |
 | [Flowbite](https://flowbite.com/)                | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                |
 | [GlideApps](https://grid.glideapps.com)          | JS CSS   | Components  | React-ready editable data grid                      |
+| [Marko](https://markojs.com)                     | JS CSS   | Components  | Extends HTML for dynamic sites |
 | [Plain Admin](https://plainadmin.com)            | JS CSS   | Components  | Component library                                   |
 | [Preline](https://preline.co)                    | JS CSS   | Components  | React, Vue, and HTML5 ready                         |
-| [Radix](https://radix-ui.com)                    | JS CSS   | Components  | Component library optimized for fast development    |  
+| [Radix](https://radix-ui.com)                    | JS CSS   | Components  | Component library optimized for fast development    |
+| [Radix Primitives](https://github.com/radix-ui/primitives) | JS CSS   | Components  | - |
+| [Radix-Vue](https://radix-vue.com)               |
 | [React-Admin](https://marmelab.com/react-admin)  | JS CSS   | Components  | React Framework for B2B Apps                        |
 | [Sailboat](https://sailboatui.com)               | JS CSS   | Components  | UI component library for Tailwind CSS               |
+| [Semantic UI](http://www.semantic-ui.com/)       | JS CSS   | Components  | CSS components                                      |
 | [SemanticUI React](https://react.semantic-ui.com)| JS CSS   | Components  | Official React integration for Semantic UI          |
 | [Shadcn](https://ui.shadcn.com)                  | JS CSS   | Components  | Minimal styled component library                    |
 | [Shadcn (Vue)](https://shadcn-vue.com)           | JS CSS   | Components  | Unofficial port to Vue                              |
@@ -60,8 +65,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Svelte Material UI](https://sveltematerialui.com) | JS CSS   | Components  | Svelte Material UI components                     |
 | [Svelte UX](https://svelte-ux.techniq.dev)         | JS CSS   | Components  | Collection of Svelte components                   |
 | [Tailgrids](https://tailgrids.com)               | JS CSS   | Components  | Tailwind CSS UI components                          |
+| [Tailkit](https://www.tailwind-kit.com/)         | JS CSS   | Components  | - |
 | [Tailwind Elements](https://tw-elements.com)     | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS    |
 | [Tailwind UI](https://tailwindui.com)            | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
+| [Vuetify](https://github.com/vuetifyjs/vuetify)  | JS CSS   | Components  | - |
 | [Windstatic](https://windstatic.com)             | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                    | JS CSS   | Components  | - |
 
@@ -143,16 +150,26 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [VectorMaker](https://vectormaker.co/)                                       | Convert images into vector SVG |
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
+| [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
 
 ***
 
-## Note Next Steps
+## Note Todo
 
-- [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application 
-- [ ] Add [podman-tui](https://github.com/containers/podman-tui) - terminal application 
+= [ ] Add https://en.bem.info/methodology/ - rules for design system
+- [ ] Add https://github.com/yacir/CollectionViewSlantedLayout
+- [ ] Add https://github.com/primefaces/primereact React UI Component
+- [ ] Add https://pro-components.antdigital.dev/
+- [ ] Add https://d.umijs.org/, https://alitajs.com/
+= [ ] Add [Nuxt UI](https://ui.nuxt.com) 
+- [ ] Add [Zeal]() [YouTrack]() [Codeberg]() [Forgejo]() [Coder]() [Sidekick Browser]()
+- [ ] Add [Notabug]() [Sphinx]() [readthedocs]() [gitbook]() [Penpot]() 
+- [ ] Add [Tenacity]() on PyPi [Golden Layout](https://github.com/golden-layout/golden-layout)
+- [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
+- [ ] Add [podman-tui](https://github.com/containers/podman-tui) - terminal application
 - [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
-- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application 
-- [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application 
+- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
+- [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
 - [ ] Add [Alpine JS](https://alpinejs.dev) - lightweight JS library
 - [ ] Add [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
 - [ ] Add [DivJoy](https://divjoy.com) - ADD TO UI GENERATORS?
