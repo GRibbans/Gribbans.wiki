@@ -2,8 +2,6 @@
 
 Lists of software worth investigating for use in future projects.
 
-_Tables used to simulate multiple columns. Read columns as pairs (link + desc note)_
-
 ## PAAS
 
 _List of self hosted, OSS platform-as-a-source (PAAS)._
@@ -28,12 +26,12 @@ _Table entries are open source and free, unless indicated._
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Automation (data/workflow)                     |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow automation platform (OSS)  |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                      |
-| [Plasmic](https://www.plasmic.app)   | Local/Cloud  | React focused B2C app dev                      |
+| [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                      |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                    |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                     |
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host                           |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                    |
-| [Windmill](https://windmill.dev)      | Local/Cloud  | Dev and task automation (OSS)                  |
+| [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)    |
 
 ## GitOps & DevOps Tooling
 
