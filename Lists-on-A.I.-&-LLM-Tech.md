@@ -36,9 +36,9 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 ## AI Models
 
-_Embedding models are specialist AI models dedicated to creating embeddings. Used with Vector databases and the RAG process._
+_Embedding models_ are specialist AI models dedicated to creating embeddings. They are used with Vector databases and the RAG process._
 
-_Used when locally hosting AI LLMs._
+All LLM models below have been released to the public, and so can be hosted locally.
 
 | LLM NAME | PARAMETER | FILE SIZE | DESCRIPTION |
 | ------------- | --------- | ---- | ----------- |
@@ -117,6 +117,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [Dify.ai](https://www.dify.ai) | LLM app dev platform with RAG, Agents, and LLMOps process |
 | [LangChain](https://www.langchain.com)| A framework to easily construct LLM‑powered apps. |
 | [LangSmith](https://www.langchain.com/langsmith) | Build LLM powered applications |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |

@@ -79,9 +79,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                  | LANGUAGE | DESCRIPTION                                                       |
 |:------------------------------------------------------------ |:-------- |:----------------------------------------------------------------- |
 | [Requests](https://pypi.org/project/requests/)               | Python   | HTTP requests library                                             |
-
 | [HTTPIE](https://httpie.io)                                  | Python   | An open-source API testing client                                 |
-| [HTTPIE](https://github.com/httpie/cli)                      | Python   | CLI for http requests                                             |
+| + [HTTPIE](https://github.com/httpie/cli)                    | Python   | CLI for http requests                                             |
 | [Ice cream](https://github.com/gruns/icecream)               | Python   | Enhanced clarity while debugging                                  |
 | [Pydantic](https://github.com/pydantic/pydantic)             | Python   | Data validation using Python type hints                           |
 | [Trio](https://github.com/python-trio/trio)                  | Python   | Library cover for async concurrency and I/O                       |
@@ -135,6 +134,22 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
 
+### UI Generators & App Scaffolding
+
+| SYSTEM NAME                                      | DESCRIPTION                    |
+| :----------------------------------------------- | :----------------------------- |
+| [Docsify](https://docsify.js.org/)               | Markdown to HTML on-the-fly, good as documentation sites |
+| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
+| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
+| [Taipy](https://taipy.io)                        | Data & AI web application builder |
+| [TLDRaw](https://makereal.tldraw.com)            | Hand-drawn image to web UI     |
+| [V0](https://v0.dev) *                           | UI generator (limited free)    |
+| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
+| [Tailwind CSS Generator](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool by Design Tools Hub |
+| [Yeoman](https://yeoman.io/generators) | - |
+| [PyHipster](https://pyhipster.github.io) | - |
+| [Scaffoldhub](https://www.scaffoldhub.io) | - |
+
 ### Standalone Tech
 
 | SYSTEM NAME                                                                  | DESCRIPTION |
@@ -151,12 +166,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
 | [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
+| [Penpot](https://penpot.app/)                                                | Web-based open-source design-to-dev tool |
 
 ***
 
 ## Note Todo
 
-= [ ] Add https://en.bem.info/methodology/ - rules for design system
+- [ ] Add https://en.bem.info/methodology/ - rules for design system
 - [ ] Add https://github.com/yacir/CollectionViewSlantedLayout
 - [ ] Add https://github.com/primefaces/primereact React UI Component
 - [ ] Add https://pro-components.antdigital.dev/
@@ -188,23 +204,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
 - [ ] Add [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. MOVE TO SYSTEM?
-
-### UI Generators
-
-<mark>MOVE GENERATORS TO SYSTEM PAGE / AI PAGE OR KEEP HERE?</mark>
-
-| SYSTEM NAME                                      | DESCRIPTION                    |
-| :----------------------------------------------- | :----------------------------- |
-| [Docsify](https://docsify.js.org/)               | Markdown to HTML on-the-fly, good as documentation sites |
-| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
-| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
-| [Taipy](https://taipy.io)                        | Data & AI web application builder |
-| [TLDRaw](https://makereal.tldraw.com)            | Hand-drawn image to web UI     |
-| [V0](https://v0.dev) *                           | UI generator (limited free)    |
-| [Websim.ai](https://websim.ai)                   | 3rd party hosted UI generator  |
-| [Tailwind CSS Generator](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool by Design Tools Hub |
-| [Yeoman](https://yeoman.io/generators) | - |
-| [PyHipster](https://pyhipster.github.io) | - |
 
 ### Completed ToDo Items
 
