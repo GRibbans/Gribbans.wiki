@@ -25,23 +25,25 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)  |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                      |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                      |
+| [Refine](https://refine.dev/)         | - | - |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                    |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                     |
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                    |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                    |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)    |
+| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres |
 
 ## GitOps & DevOps Tooling
 
 | SYSTEM NAME                                                 | DESCRIPTION                                         |
 | :-----------------------------------------------------------| :-------------------------------------------------- |
-| [Argo CD](https://github.com/argoproj/argo-cd)              | Argo CD                                             |
-| [Buddy](https://buddy.works)                                |                                                   - |
-| [CircleCI](https://circleci.com)                            | Circle CI                                           |
-| [Codeberg](https://codeberg.org/)                           | 3rd party Git host, free for OSS |
-| [Concourse CI](https://concourse-ci.org/)                   |                                                   - |
+| [Argo CD](https://github.com/argoproj/argo-cd)              | -                                                   |
+| [Buddy](https://buddy.works)                                | -                                                   |
+| [CircleCI](https://circleci.com)                            | -                                                   |
+| [Codeberg](https://codeberg.org/)                           | Git remote host, free for OSS code                  |
+| [Concourse CI](https://concourse-ci.org/)                   | -                                                 - |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                        |
-| [Gogs](https://gogs.io)                                     | Gogs                                                |
+| [Gogs](https://gogs.io)                                     | -                                                   |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local Git with SSH server                           |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally |
 
@@ -51,7 +53,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | ----------- | ----------- |
 | [Codes and Box](https://codesandbox.io)| - |
 | [DevPod](https://devpod.sh) * | - |
-| [Docker](https://docker.io) * | - |
+| [Docker](https://docker.io) * | The original containers |
 | [Garden](https://garden.io) | Ephemeral Kubernetes environments for dev and |
 | [Guacamole](https://guacamole.apache.org) | Browser remote access your desktop PC |
 | [JetBrains Spaces](https://www.jetbrains.com/space) | Manage remote development VMs |

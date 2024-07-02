@@ -42,6 +42,8 @@ GLSL and WebGL2 are the standards affecting browser graphics.
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
 - [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
+- [Spline](https://spline.design) - 3d collaborative design tool
+- +[React compnents for Spline](https://github.com/splinetool/react-spline)
 
 ## Shaders (GLSL)
 
@@ -109,6 +111,7 @@ N.B. For derivatives of VS Code/Codium.
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
 | shadertoy-unofficial-plug | - |
+| [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
 
 ***
 

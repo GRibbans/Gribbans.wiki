@@ -31,7 +31,7 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
   - [Completed To-do](#completed-to-do)
 
 <!-- /code_chunk_output -->
-
+ 
 ***
 
 ## AI Models

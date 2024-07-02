@@ -172,6 +172,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+https://www.11ty.dev/
+https://shoelace.style/
 - [ ] Add https://en.bem.info/methodology/ - rules for design system
 - [ ] Add https://github.com/yacir/CollectionViewSlantedLayout
 - [ ] Add https://github.com/primefaces/primereact React UI Component
