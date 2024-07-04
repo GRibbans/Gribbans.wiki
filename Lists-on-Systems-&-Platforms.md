@@ -24,6 +24,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation          |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)  |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                      |
+| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                      |
 | [Refine](https://refine.dev/)         | - | - |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                    |
@@ -31,7 +32,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                    |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                    |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)    |
-| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres |
 
 ## GitOps & DevOps Tooling
 
