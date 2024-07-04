@@ -33,24 +33,24 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
 
-| SYSTEM NAME                                      | LANGUAGE | GROUPING       | DESCRIPTION |
-|:------------------------------------------------ |:-------- |:-------------- |:----------- |
-| [Atomizer](https://github.com/acss-io/atomizer)         | CSS           | Framework   | Interesting tool to apply styles and build CSS files |
-| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)    | CSS           | Framework   | Utility complete framework < 45kb |
-| [Bulma](https://bulma.io)                               | CSS           | Framework   | Useful for SvelteKit, until ecosystem matures |
-| [Pico CSS](https://github.com/picocss/pico)             | CSS           | Framework   | Minimal CSS Framework for semantic HTML |
-| [Spruce](https://github.com/conedevelopment/sprucecss)  | CSS           | Framework   | CSS design system built on Sass |
+| SYSTEM NAME                                                 | LANGUAGE | GROUPING      | DESCRIPTION |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------- |
+| [Atomizer](https://github.com/acss-io/atomizer)             | CSS      | Framework     | Interesting tool to apply styles and build CSS files |
+| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)        | CSS      | Framework     | Utility complete framework < 45kb |
+| [Bulma](https://bulma.io)                                   | CSS      | Framework     | Useful for SvelteKit, until ecosystem matures |
+| [Pico CSS](https://github.com/picocss/pico)                 | CSS      | Framework     | Minimal CSS Framework for semantic HTML |
+| [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass |
 | - | - | - | - |
-| [AlpineJS](https://alpinejs.dev)                        | JS CSS   | Web framework | Lightweight, JavaScript framework |
-| [Gridsome](https://gridsome.org)                        | JS       | Web framework | JAMstack framework for Vue.JS |
-| [Preact](https://preactjs.com)                          | JS CSS   | Web framework | - |
-| [Quasar](https://quasar.dev/)                           | JS CSS   | Web framework | Vue.JS based framework |
-| [SolidJS](https://www.solidjs.com)                      | JS CSS   | Web framwwork | Responsive, UI framework |
-| [SvelteKit](https://github.com/sveltejs/kit)            | JS       | Web framework | Svelte JS refocused for the web |
+| [AlpineJS](https://alpinejs.dev)                            | JS CSS   | Web framework | Lightweight, JavaScript framework |
+| [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS |
+| [Preact](https://preactjs.com)                              | JS CSS   | Web framework | - |
+| [Quasar](https://quasar.dev/)                               | JS CSS   | Web framework | Vue.JS based framework |
+| [SolidJS](https://www.solidjs.com)                          | JS CSS   | Web framwwork | Responsive, UI framework |
+| [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web |
 | - | - | - | - |
-| [BitsUI](https://www.bits-ui.com)                          | -        | Primitive Lib | a collection of headless component primitives |
-| [Headless](https://github.com/rgossiaux/svelte-headlessui) | -        | Primitive Lib | tbd |
-| [MeltUI](https://melt-ui.com)                              | -        | Primitive Lib | low-level builder APIM creating headless components |
+| [BitsUI](https://www.bits-ui.com)                           | -        | Primitive Lib | a collection of headless component primitives |
+| [Headless](https://github.com/rgossiaux/svelte-headlessui)  | -        | Primitive Lib | tbd |
+| [MeltUI](https://melt-ui.com)                               | -        | Primitive Lib | low-level builder APIM creating headless components |
 | - | - | - | - |
 | [Chakra v2](https://v2.chakra-ui.com/)                      | JS CSS   | Components  | Modular, accessible library for React               |
 | [Daisy UI](https://grid.glideapps.com)                      | JS CSS   | Components  | Component library for Tailwind CSS                  |
@@ -62,14 +62,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Preline](https://preline.co)                               | JS CSS   | Components  | React, Vue, and HTML5 ready                         |
 | [Radix](https://radix-ui.com)                               | JS CSS   | Components  | Component library optimized for fast development    |
 | + [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Components  | - |
-| + [Radix-Vue](https://radix-vue.com)                          | JS CSS   | Components  | - |
+| + [Radix-Vue](https://radix-vue.com)                        | JS CSS   | Components  | - |
 | [React-Admin](https://marmelab.com/react-admin)             | JS CSS   | Components  | React Framework for B2B Apps                        |
 | [Sailboat](https://sailboatui.com)                          | JS CSS   | Components  | UI component library for Tailwind CSS               |
 | [Semantic UI](http://www.semantic-ui.com/)                  | JS CSS   | Components  | CSS components                                      |
-| + [SemanticUI React](https://react.semantic-ui.com)           | JS CSS   | Components  | Official React integration for Semantic UI          |
+| + [SemanticUI React](https://react.semantic-ui.com)         | JS CSS   | Components  | Official React integration for Semantic UI          |
 | [Shadcn](https://ui.shadcn.com)                             | JS CSS   | Components  | Minimal styled component library                    |
-| + [Shadcn (Vue)](https://shadcn-vue.com)                      | JS CSS   | Components  | Unofficial port to Vue                              |
-| + [Shadcn (Svelte)](https://www.shadcn-svelte.com)            | JS CSS   | Components  | Unofficial port to Svelte                           |
+| + [Shadcn (Vue)](https://shadcn-vue.com)                    | JS CSS   | Components  | Unofficial port to Vue                              |
+| + [Shadcn (Svelte)](https://www.shadcn-svelte.com)          | JS CSS   | Components  | Unofficial port to Svelte                           |
 | [Shoelace](https://shoelace.style)                          | JS CSS   | Components  | Forward-thinking library of web components          |
 | [SkeletonUI](https://www.skeleton.dev)                      | JS CSS   | Components  | Decent, like DaisyUI                              |
 | [Svelte Material UI](https://sveltematerialui.com)          | JS CSS   | Components  | Svelte Material UI components                     |
@@ -79,46 +79,49 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tailwind Elements](https://tw-elements.com)                | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS    |
 | [Tailwind UI](https://tailwindui.com)                       | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | - |
+| [Vuetify Snips](https://snips.vuetifyjs.com)                | JS CSS   | Components  | Paid, UI collection built with Vuetify |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
-| [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | - |
+| [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML |
 
 ### UI Generators & App Scaffolding
 
-| SYSTEM NAME                                      | DESCRIPTION                    |
-| :----------------------------------------------- | :----------------------------- |
+| SYSTEM NAME                                      | DESCRIPTION                                              |
+| :----------------------------------------------- | :------------------------------------------------------- |
 | [Docsify](https://docsify.js.org/)               | Markdown to HTML on-the-fly, good as documentation sites |
-| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator |
-| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator |
-| [PyHipster](https://pyhipster.github.io)         | - |
-| [Scaffoldhub](https://www.scaffoldhub.io)        | - |
-| [Tailwind CSS Generator](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool by Design Tools Hub |
-| [TLDRaw](https://makereal.tldraw.com)            | Hand-drawn image to web UI     |
-| [V0](https://v0.dev) *                           | UI generator (limited free)    |
-| [Websim.ai](https://websim.ai)                   | 3rd party hosted AI-based UI generator  |
-| [Yeoman](https://yeoman.io/generators)           | - |
+| [OpenUI](https://github.com/wandb/openui) *      | Locally-hosted AI UI generator                           |
+| [Prompt2ui](https://github.com/sullyo/prompt2ui) | Locally-hosted AI UI generator                           |
+| [PyHipster](https://pyhipster.github.io)         | -                                                        |
+| [Scaffoldhub](https://www.scaffoldhub.io)        | -                                                        |
+| [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool by Design Tools Hub |
+| [TLDRaw](https://makereal.tldraw.com)            | Hand-drawn image to web UI                               |
+| [V0](https://v0.dev) *                           | UI generator (limited free)                              |
+| [Websim.ai](https://websim.ai)                   | 3rd party hosted AI-based UI generator                   |
+| [Yeoman](https://yeoman.io/generators)           | -                                                        |
 
-## Web Animation Libraries
+### Web Animation Libraries
 
 Covering JavaScript and CSS3 tools.
 
-- [Animate.CSS](https://animate.style) - Cross-browser CSS3 animations.
-- [Anime.js](https://animejs.com) - Lightweight JavaScript animation library.
-- [Bounce](http://bouncejs.com) - CSS3 web animations.
-- [Create.js](https://createjs.com) - A suite of modular Javascript libraries and tools.
-- [Easel.js](https://createjs.com/easeljs) - JS library simplifying use of HTML5 Canvas elements.
-- [Easing.js](http://robertpenner.com/easing) - Easing function to play with feeling-of motion.
-- [GSAP.js](https://gsap.com) - Premier web animation library.
-- [Kute.js](https://thednp.github.io/kute.js) - Javascript animation engine.
-- [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) - Browser scroll, smoothing, and parallax effects.
-- [Popmotion.js](https://popmotion.io) - Javascript animation toolbox.
-- [Preload.js](https://createjs.com/preloadjs) - A JS library to manage and co-ordinate loading of assets and data.
-- [Raphael.js](http://raphaeljs.com) - JS library to simplify using vector graphics on the web.
-- [React Spring](https://react-spring.dev) - Animation library for React applications.
-- [Sal.js](https://mciastek.github.io/sal) - Lightweight JavaScript scroll animation library
-- [Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
-- [Tween.js](http://createjs.com/tweenjs) - Library for tweening, animating HTML5 and JS properties.
-- [Velocity.js](http://velocityjs.org) - Animation engine with the same API as jQuery's $.animate().
-- [Vivus.js](https://github.com/maxwellito/vivus) - Lightweight JavaScript class to animate SVGs.
+| SYSTEM NAME                                      | DESCRIPTION                                                        |
+| :----------------------------------------------- | :----------------------------------------------------------------- |
+| [Animate.CSS](https://animate.style)             | Cross-browser CSS3 animations.                                     |
+| [Anime.js](https://animejs.com)                  | Lightweight JavaScript animation library.                          |
+| [Bounce](http://bouncejs.com)                    | CSS3 web animations.                                               |
+| [Create.js](https://createjs.com)                | A suite of modular Javascript libraries and tools.                 |
+| [Easel.js](https://createjs.com/easeljs)         | JS library simplifying use of HTML5 Canvas elements.               |
+| [Easing.js](http://robertpenner.com/easing)      | Easing function to play with feeling-of motion.                    |
+| [GSAP.js](https://gsap.com)                      | Premier web animation library.                                     |
+| [Kute.js](https://thednp.github.io/kute.js)      | Javascript animation engine.                                       |
+| [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects. |
+| [Popmotion.js](https://popmotion.io)             | Javascript animation toolbox.                                      |
+| [Preload.js](https://createjs.com/preloadjs)     | A JS library to manage and co-ordinate loading of assets and data. |
+| [Raphael.js](http://raphaeljs.com)               | JS library to simplify using vector graphics on the web.           |
+| [React Spring](https://react-spring.dev)         | Animation library for React applications.                          |
+| [Sal.js](https://mciastek.github.io/sal)         | Lightweight JavaScript scroll animation library                    |
+| [Theatre](https://www.theatrejs.com)             | JS animation library, interacts with THREE.js.                     |
+| [Tween.js](http://createjs.com/tweenjs)          | Library for tweening, animating HTML5 and JS properties.           |
+| [Velocity.js](http://velocityjs.org)             | Animation engine with the same API as jQuery's $.animate().        |
+| [Vivus.js](https://github.com/maxwellito/vivus)  | Lightweight JavaScript class to animate SVGs.                      |
 
 ## Back-end
 
@@ -132,13 +135,14 @@ Covering JavaScript and CSS3 tools.
 | + [HTTPIE](https://github.com/httpie/cli)                    | Python   | CLI for http requests                                             |
 | [Ice cream](https://github.com/gruns/icecream)               | Python   | Enhanced clarity while debugging                                  |
 | [Pydantic](https://github.com/pydantic/pydantic)             | Python   | Data validation using Python type hints                           |
-| [Sun Editor](https://github.com/JiHong88/SunEditor)          | TBC      | Open source text editor for web apps |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)          | TBC      | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                  | Python   | Library cover for async concurrency and I/O                       |
 | [Mistune](https://github.com/lepture/mistune)                | Python   | Python markdown parser                                            |
 | [Manim](https://www.manim.community)                         | Python   | Library for creating mathematical animations.                     |
 | [HttpX](https://www.python-httpx.org)                        | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)          | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [React Markdown](https://github.com/remarkjs/react-markdown) | JS       | Markdown component for React                                      |
+| [Bokeh](https://github.com/bokeh/bokeh)                      | Python   | Data visualisation / charting tool                                |
 
 ## Miscellaneous
 
@@ -204,6 +208,8 @@ Covering JavaScript and CSS3 tools.
 
 ## Note Todo
 
+- [ ] Add https://micropython.org/
+- [ ] Add [Pyodide](https://github.com/pyodide/pyodide)
 - [ ] Add [11ty](https://www.11ty.dev) - decent static site generator
 - [ ] Add [Docsify](https://docsify.js.org) - documentation site generator from markdown files
 - [ ] Add [shoelace](https://shoelace.style) - React-ready library of web components
