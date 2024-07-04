@@ -75,7 +75,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [GitHub CodeSpaces](https://github.com/codespaces) | 120 hr/pm free, cloud-based developer env |
 | [GitPod](https://www.gitpod.io/) | 50 hr/pm free, cloud-based developer envs |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env |
-| [Replit](https://replit.com) * | Cloud development platform with AI |
+| [Replit](https://replit.com) * | Cloud development platform with AI, has a decent free tier |
 | [TestContainers](https://testcontainers.com) * | Spin up and test specific apps/envs |
 
 ## Operating Systems
@@ -92,7 +92,7 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 | [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 | [Micro OS](https://microos.opensuse.org) | By openSUSE, atomic, 1GB RAM, designed for containers |
-| [PhotonOS] | https://github.com/vmware/photon/wiki/Downloading-Photon-OS |
+| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS) | Linux OS from VMWare, enterprise grade container OS build |
 | [UnRaid](https://unraid.net) | Container-ready O/S focused on self-hosted servers and NAS |
 
 ## Miscellaneous
