@@ -62,7 +62,7 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Image Processing
 
-- [Darktable](https://www.darktable.org/) | A digital image workflow app inc. Lightroom (OSS) |
+- [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling.
 - [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
 
@@ -100,7 +100,6 @@ N.B. For derivatives of VS Code/Codium.
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
-| TBA | Browser extension: shadertoy-unofficial-plugin |
 | [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
 | [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins |
 
@@ -112,3 +111,9 @@ A collection of useful or interesting learning resources.
 
 - [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY)
 - [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
+
+***
+
+## Note Todo List
+
+- [ ] | TBA | Browser extension: shadertoy-unofficial-plugin |
