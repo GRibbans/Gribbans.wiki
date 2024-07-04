@@ -97,6 +97,29 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Websim.ai](https://websim.ai)                   | 3rd party hosted AI-based UI generator  |
 | [Yeoman](https://yeoman.io/generators)           | - |
 
+## Web Animation Libraries
+
+Covering JavaScript and CSS3 tools.
+
+- [Animate.CSS](https://animate.style) - Cross-browser CSS3 animations.
+- [Anime.js](https://animejs.com) - Lightweight JavaScript animation library.
+- [Bounce](http://bouncejs.com) - CSS3 web animations.
+- [Create.js](https://createjs.com) - A suite of modular Javascript libraries and tools.
+- [Easel.js](https://createjs.com/easeljs) - JS library simplifying use of HTML5 Canvas elements.
+- [Easing.js](http://robertpenner.com/easing) - Easing function to play with feeling-of motion.
+- [GSAP.js](https://gsap.com) - Premier web animation library.
+- [Kute.js](https://thednp.github.io/kute.js) - Javascript animation engine.
+- [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) - Browser scroll, smoothing, and parallax effects.
+- [Popmotion.js](https://popmotion.io) - Javascript animation toolbox.
+- [Preload.js](https://createjs.com/preloadjs) - A JS library to manage and co-ordinate loading of assets and data.
+- [Raphael.js](http://raphaeljs.com) - JS library to simplify using vector graphics on the web.
+- [React Spring](https://react-spring.dev) - Animation library for React applications.
+- [Sal.js](https://mciastek.github.io/sal) - Lightweight JavaScript scroll animation library
+- [Theatre](https://www.theatrejs.com) - JS animation library, interacts with THREE.js.
+- [Tween.js](http://createjs.com/tweenjs) - Library for tweening, animating HTML5 and JS properties.
+- [Velocity.js](http://velocityjs.org) - Animation engine with the same API as jQuery's $.animate().
+- [Vivus.js](https://github.com/maxwellito/vivus) - Lightweight JavaScript class to animate SVGs.
+
 ## Back-end
 
 ### Libraries & Tools
