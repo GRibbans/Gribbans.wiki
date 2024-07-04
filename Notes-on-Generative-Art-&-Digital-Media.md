@@ -1,0 +1,114 @@
+[[/images/ghwiki-header-img10.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+
+# Resources for Digtal Media and Electronic Art
+
+Resources for 2D/3D graphics, generative art, and digital image / video creativity.
+
+## 2D and 3D Engines
+
+GLSL and WebGL2 are the standards affecting browser graphics.
+
+### Web-based and Desktop
+
+- [Processing.org](https://processing.org) Desktop engine with IDE, player for gemerative art and computed visuals
+- [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
+- [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
+- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
+- [Spline](https://spline.design) - 3D collaborative design tool
+- +[React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
+
+### 3rd Party Platforms
+
+- [Improviz](https://improviz.rumblesan.com/) - generative art tool
+- [Hydra at ojack](https://hydra.ojack.xyz/) - generative art tool
+
+## Shader (GLSL) Related
+
+Small programs running on the GPU to decide how the pixels will behave on the computer monitor.
+
+### OpenGL and WebGL Playground
+
+Gallery of ideas, for fragment and vertex shaders.
+
+- [ShaderToy](https://www.shadertoy.com/) - Shaders created and shared by users / visitors
+- [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
+- [ShaderFrog](https://shaderfrog.com/app) - Shaders created and shared by users / visitors
+
+#### Examples of shaders
+
+- https://www.shadertoy.com/view/XtS3DD
+- https://www.shadertoy.com/view/ddcGW8
+- https://www.shadertoy.com/view/XsBXWt
+
+### IDE Extensions
+
+N.B. For derivatives of VS Code/Codium.
+
+- [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer)
+- [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
+- [WebGL Shader Viewer](https://marketplace.visualstudio.com/items?itemName=mateuszmigas.webgl-shader-viewer)
+- [glsl-canvas](https://marketplace.visualstudio.com/items?itemName=circledev.glsl-canvas)
+
+## Digital Image & Video Tools
+
+### Live Visual Performance
+
+- [Touch Designer](https://derivative.ca) - (OSS)
+- [VDMX](https://vidvox.net)
+- [Fugio](https://github.com/bigfug/Fugio) - (OSS)
+- [Madmapper](https://madmapper.com)
+- [Lumen](https://lumen-app.com)
+- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
+
+### Image Processing
+
+- [Darktable](https://www.darktable.org/) | A digital image workflow app inc. Lightroom (OSS) |
+- [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling.
+- [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
+
+### Video Processing
+
+- [Akascape 'Super'](https://akascape.gumroad.com/l/super-retro-bundle) - Davinci Resolve Fusion bundle of, SuperNTSC + SuperCRT + SuperVHS
+- [Akascape Inference](https://akascape.gumroad.com/l/supermodulation) - extremley decent plugin also SuperRetro.
+- [AviSynth]()
+- [AvsPmod]()
+- [Avidemux]()
+- [DaVinci Resolve]() - Top tier video editor, colour, audio, rendering etc.
+- [Da Vinci glitch plugins](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve)
+- [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
+- [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
+- [Rutt Etra effect](https://www.akascape.com/rutt-etra-davinci-resolve)
+- [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
+- [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
+- [Topaz AI](https://www.topazlabs.com) - AI video enhancement, and upscaling.
+- [VirtualDub2]()
+
+### Audio Visualisation
+
+- [Gibber.js](https://gibber.cc) - An audiovisual live coding environment for the browser.
+- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio)
+- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
+- [ProjectM](https://github.com/projectM-visualizer/projectm)
+
+## Miscellaneous Tools
+
+| SYSTEM NAME                                 | DESCRIPTION         |
+|:------------------------------------------- |:------------------- |
+| [Spector.js](https://spector.babylonjs.com) | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
+| [Tone.js](https://tonejs.github.io)         | Web Audio framework for creating interactive music in the browser. |
+| [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
+| [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
+| [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
+| TBA | Browser extension: shadertoy-unofficial-plugin |
+| [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
+| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins |
+
+***
+
+## Tutorials
+
+A collection of useful or interesting learning resources.
+
+- [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY)
+- [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
