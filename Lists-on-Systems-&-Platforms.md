@@ -80,20 +80,19 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 ## Operating Systems
 
-_Table entries unless indicated, are free, OSS, and self-hosted._
-
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
+
 | [Alpine Linux](https://alpinelinux.org) * | Tiny container OS |
 | + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) * | Sub 5MB container image |
 | + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine) | Sub 5MB container image |
-| [Proxmox](https://www.proxmox.com/en) | Support for running VM and Containers  |
-| [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
-| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
 | [Micro OS](https://microos.opensuse.org) | By openSUSE, atomic, 1GB RAM, designed for containers |
 | [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS) | Linux OS from VMWare, enterprise grade container OS build |
+| [Proxmox](https://www.proxmox.com/en) | Support for running VM and Containers  |
+| [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
 | [UnRaid](https://unraid.net) | Container-ready O/S focused on self-hosted servers and NAS |
+| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
 ## Miscellaneous
 
@@ -105,24 +104,23 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 ## To-do Task List
 
-- [ ] [Prismic](https://prismic.io)
-- [ ] [Preline](https://preline.co)
+- [ ] [Prismic](https://prismic.io) - MOVE TO DEV NOTE
+- [ ] [Preline](https://preline.co) - MOVE TO DEV NOTE
 - [ ] [Open Props](https://open-props.style)
-- [ ] [Forgejo](https://forgejo.org/compare)
 - [ ] [SourceHut](https://sourcehut.org)
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors?
-- [ ] [LocalAI](https://github.com/mudler/LocalAI)
-- [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator)
+- [ ] [LocalAI](https://github.com/mudler/LocalAI) - MOVE TO AI/llm NOTE
+- [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) - MOVE TO DEV NOTE
 - [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
-- [ ] [tinymce](https://github.com/tinymce/tinymce)
-- [ ] [Python Rio](https://rio.dev)
+- [ ] [tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
+- [ ] [Python Rio](https://rio.dev) - MOVE TO DEV NOTE
 - [ ] [Codeberg](https://codeberg.org)
-- [ ] [Serenity BDD] - Testing
-- [ ] [Allure framework] - Test reporting
+- [ ] [Serenity BDD] - Testing - MOVE TO DEV NOTE
+- [ ] [Allure framework] - Test reporting - MOVE TO DEV NOTE
 - [ ] Docker dev containers
-- [ ] [Forgejo] - self-hosted lightweight software 'forge' (Git, )
+- [ ] [Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )
 - [ ] [Sidekick browser]
-- [ ] [Zeal]
+
 - [ ] Jetbrains Code Canvas
 - [ ] https://github.com/GoogleContainerTools
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
@@ -133,6 +131,7 @@ _Table entries unless indicated, are free, OSS, and self-hosted._
 
 ### Completed To-do
 
+- [x] ~~Zeal~~
 - [x] ~~HomeLab OS: PhotonOS, UnRaid, Proxmox OpenMediaServer True NAS Scale~~
 - [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~
 - [x] ~~Create table for CDE's~~
