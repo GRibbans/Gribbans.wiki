@@ -61,7 +61,7 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 - https://www.shadertoy.com/view/ddcGW8
 - https://www.shadertoy.com/view/XsBXWt
 
-## IDE Extensions 
+## IDE Extensions
 
 N.B. For derivatives of VS Code/Codium.
 
@@ -82,12 +82,16 @@ N.B. For derivatives of VS Code/Codium.
 ## Video Processing
 
 - [DaVinci Resolve]()
+- [Da Vinci glitch plugins](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve)
+- [Rutt Etra effect](https://www.akascape.com/rutt-etra-davinci-resolve)
+- [Akascape 'Super'](https://akascape.gumroad.com/l/super-retro-bundle) - Davinci Resolve Fusion bundle of, SuperNTSC + SuperCRT + SuperVHS
+- [Akascape Inference](https://akascape.gumroad.com/l/supermodulation) - extremley decent plugin also SuperRetro.
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
 - [Avidemux]()
 - [VirtualDub2]()
 - [AviSynth]()
 - [AvsPmod]()
-- [UpScaylr](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
+- [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling.
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
@@ -110,8 +114,10 @@ N.B. For derivatives of VS Code/Codium.
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
-| shadertoy-unofficial-plug | - |
+| TBA | Browser extension: shadertoy-unofficial-plugin |
 | [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
+| [Darktable](https://www.darktable.org/) | A digital workflow app inc. Lightroom (OSS) |
+| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins |
 
 ***
 
