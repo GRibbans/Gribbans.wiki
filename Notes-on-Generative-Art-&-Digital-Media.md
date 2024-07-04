@@ -70,10 +70,10 @@ N.B. For derivatives of VS Code/Codium.
 
 - [Akascape 'Super'](https://akascape.gumroad.com/l/super-retro-bundle) - Davinci Resolve Fusion bundle of, SuperNTSC + SuperCRT + SuperVHS
 - [Akascape Inference](https://akascape.gumroad.com/l/supermodulation) - extremley decent plugin also SuperRetro.
-- [AviSynth]()
-- [AvsPmod]()
-- [Avidemux]()
-- [DaVinci Resolve]() - Top tier video editor, colour, audio, rendering etc.
+- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production.
+- [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
+- [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files.
+- [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
 - [Da Vinci glitch plugins](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve)
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
 - [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
@@ -81,7 +81,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement, and upscaling.
-- [VirtualDub2]()
+- [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
 
 ### Audio Visualisation
 
