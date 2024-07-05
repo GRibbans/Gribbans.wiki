@@ -74,6 +74,8 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Video Processing
 
+- [Natron](https://natrongithub.github.io) - OSS compositor for visual effects
+- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Bundle of Natron community plugins
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
