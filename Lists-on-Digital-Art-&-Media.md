@@ -91,12 +91,20 @@ N.B. For derivatives of VS Code/Codium.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement, and upscaling.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
+obs studio
 - Motion VFX
 AE Juice
 Reactor Fusion
 Turbulent Noise
 Dehancer
 XF CHroma Fuse
+
+#### Best Practices
+
+4:2:2 10bit captures
+StaxRip or QTGMC - deinterlace and upscale / Or AMD new library
+Topaz tro move into HD or up into the ranks
+Bulinear pixel movements
 
 ### Audio Visualisation
 
@@ -141,6 +149,13 @@ A collection of useful or interesting learning resources.
 - [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
 
 ***
+
+
+
+
+
+
+
 
 ## Note Todo List
 
