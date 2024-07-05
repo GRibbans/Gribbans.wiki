@@ -109,6 +109,7 @@ N.B. For derivatives of VS Code/Codium.
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [AMD Open SDK](https://gpuopen.com)         | AMD OSS rendering libraries etc |
+| DaVinci Resolve Fusion Reactor addon manager | MT_GlitchTools: ColourRama / Ground Loop / PixelDance / EdgeStretch / VHS Strip |
 
 ***
 
