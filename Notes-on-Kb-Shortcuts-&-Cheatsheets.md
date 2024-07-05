@@ -1,36 +1,55 @@
 [[/images/ghwiki-header-img20.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
+# List of KB Shortcuts
+
 ## IDE
 
-### Cursor
+<details>
 
+<summary>
+    <strong>Cursor.sh</strong>
+</summary>
 
+| Command             | Description                    |
+|:------------------- |:------------------------------ |
+| `Ctrl + Shift +  G` | Move to VSC Commit input field |
+| `Ctrl + Shift +  E` | View project folder contents   |
+</details>
 
 ## Web Browsers
 
-### Chrome Commands
+<details>
+<summary>
+    <strong>Chrome Commands</strong>
+</summary>
 
-| Command | Description |
-| --- | --- |
+| Command             | Description                    |
+|:------------------- |:------------------------------ |
 | `Ctrl + L` | Move cursor to URL input area |
 
-### Firefox Commands
+</details>
 
-| Command | Description |
-| --- | --- |
+<details>
+<summary>
+    <strong>Firefox Commands</strong>
+</summary>
+
+| Command             | Description                    |
+|:------------------- |:------------------------------ |
 | `Ctrl + L` | Move cursor to URL input area |
-
-## Links to Lists of Commands
-
-- [GitHub CLI](https://cli.github.com/manual/gh)
+</details>
 
 ## Markdown in GitHub
 
-### External resource links
-
+- [GitHub CLI](https://cli.github.com/manual/gh)
 - [Git Markdown Guide](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-### Alert (obsidian 'call-outs')
+<details>
+<summary>
+    <strong>Alerts (aka 'call-outs')</strong>
+</summary>
+
+### Alerts (aka 'call-outs')
 
 > [!NOTE]  
 > Highlights information that users should take into account, even when skimming.
@@ -67,11 +86,11 @@
 > [!CAUTION]
 ```
 
-### Content block (collapsed)
+</details>
+
 
 <details>
-
-<summary><strong>Content block displayed text is between summary tags</strong></summary>
+<summary><strong>Content block Collapsed</strong></summary>
 
 Expanding reveals additional example content within collapsed block.
 
