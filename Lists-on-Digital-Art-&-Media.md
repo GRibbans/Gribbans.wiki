@@ -106,7 +106,7 @@ N.B. For derivatives of VS Code/Codium.
 | [Tone.js](https://tonejs.github.io)         | Web Audio framework for creating interactive music in the browser. |
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
-| [AMD Open SDK](https://gpuopen.com)         | AMD OSS rendering libraries etc |
+| [AMD Open SDK](https://gpuopen.com)         | AMD GPU rendering libraries (OSS) |
 
 ## DaVinci Resolve: Fusion Reactor Addon Manager
 
