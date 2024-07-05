@@ -103,7 +103,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 ## To-do Task List
 
-- [ ] https://www.prefect.io/opensource
+- [ ] [Prefect](https://www.prefect.io/opensource)
 - [ ] [Prismic](https://prismic.io) - MOVE TO DEV NOTE
 - [ ] [Preline](https://preline.co) - MOVE TO DEV NOTE
 - [ ] [Open Props](https://open-props.style)
@@ -119,11 +119,18 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 - [ ] [Allure framework] - Test reporting - MOVE TO DEV NOTE
 - [ ] [Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas/) - secure remote-access dev env
-- [ ] https://github.com/GoogleContainerTools
-- [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
-- [ ] HomeLab security: [TailScale], [LetsEncrypt] etc.
-- [ ] Tigerbeetle - what should the section title be?
-- [ ] Add entry for [MiniKube], [K3D], [K3S], [K0S], ~~and Garden.io~~
+- [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
+- [ ] [Dashy](https://dashy.to/) - HomeLab dashboard:
+- [ ] [Heimdall](https://heimdall.site/)
+- [ ] [Homearr](https://homarr.dev/)
+- [ ] [Webmin](https://webmin.com/) for bare-metal servers
+- [ ] [TailScale] - HomeLab security:
+- [ ] [LetsEncrypt]
+- [ ] [Tigerbeetle] - what should the section title be?
+- [ ] [MiniKube]
+- [ ] [K3D]
+- [ ] [K3S]
+- [ ] [K0S] ~~and Garden.io~~
 - [ ] Add IDE cursor.sh (built in AI assistant)
 
 ### Completed To-do
