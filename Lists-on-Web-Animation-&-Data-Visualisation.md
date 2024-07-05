@@ -27,9 +27,18 @@ Covering JavaScript and CSS3 tools.
 | [Velocity.js](http://velocityjs.org)             | Animation engine with the same API as jQuery's $.animate().        |
 | [Vivus.js](https://github.com/maxwellito/vivus)  | Lightweight JavaScript class to animate SVGs.                      |
 
-## Data Visualation Tools
+## Diagramming & Data Visualation Tools
 
-w
+| SYSTEM NAME                                                      | DESCRIPTION                                                   |
+| :--------------------------------------------------------------- | :------------------------------------------------------------ |
+| [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                                        |
+| [D3](https://d3js.org/)                                          | JS based library to assist with custom dynamic visualizations |
+| [DrawIO](https://app.diagrams.net)                               | Free desktop / online diagram software                        |
+| [Eraser](https://www.eraser.io)                                  | Markdown editor, collaboration, and diagram-as-code builder   |
+| [Mermaid](https://mermaid.js.org)                                | JS based diagramming and charting tool                        |
+| [Manim](https://github.com/3b1b/manim)                           | An engine for precise programmatic animations                 |
+| [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                                              |
+| [Sphinx](https://www.sphinx-doc.org/)                            | Generate from code, structured technical documents            |
 
 ***
 
@@ -37,3 +46,4 @@ w
 
 - [ ] Add 
 - [ ] Add 
+- [ ] Add https://jscharting.com/

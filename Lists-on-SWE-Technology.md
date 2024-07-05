@@ -168,15 +168,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                                  | DESCRIPTION |
 | :--------------------------------------------------------------------------- | :---------- |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                       | Free fonts collection, good for bitmap-style terminals fonts |
-| [React Diagrams](https://github.com/projectstorm/react-diagrams)             | Diagramming tool |
-| [ASCIIflow](https://github.com/lewish/asciiflow)                             | ASCII diagramming tool |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)     | A markdown visual design tool|
 | [libSQL](https://turso.tech/libsql)                                          | SQLite-like database |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                              | List of tools related to SVG, and vector design |
 | [Modern Font Stacks](https://modernfontstacks.com)                           | List of CSS typeface classification for every modern OS |
 | [VectorMaker](https://vectormaker.co/)                                       | Convert images into vector SVG |
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app for SQLite databases. Manage structure, run SQL etc. |
 | [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
 
@@ -192,7 +190,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add https://github.com/haxzie/snipp.in
 - [ ] Add https://octo.app/
 - [ ] Add https://vuestripe.com/
-- [ ] Add https://jscharting.com/
 - [ ] Add https://freedomevenden.com/projects/vue-markdown-it
 - [ ] Add https://github.com/f3ve/vue-markdown-it
 - [ ] Add https://yikoyu.github.io/vuetify-pro-tiptap
@@ -202,7 +199,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Docsify](https://docsify.js.org) - documentation site generator from markdown files
 - [ ] Add [shoelace](https://shoelace.style) - React-ready library of web components
 - [ ] Add [Bem](https://en.bem.info/methodology) - rules for design system
-- [ ] Add [Slanted VIewport](https://github.com/yacir/CollectionViewSlantedLayout)
+- [ ] Add [Slanted Viewport](https://github.com/yacir/CollectionViewSlantedLayout)
 - [ ] Add [PrimeReact](https://github.com/primefaces/primereact) React UI Component
 - [ ] Add [Ant Pro Components](https://pro-components.antdigital.dev)
 - [ ] Add [UmiJS](https://d.umijs.org) - static site framework for component development
