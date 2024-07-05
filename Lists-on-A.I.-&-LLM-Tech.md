@@ -189,6 +189,9 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
+- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
+- [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
+- [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
 - [ ] [GorillaLLM](https://github.com/ShishirPatil/gorilla)
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp

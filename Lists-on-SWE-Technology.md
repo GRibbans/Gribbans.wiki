@@ -105,7 +105,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                  | LANGUAGE | DESCRIPTION                                                       |
 |:------------------------------------------------------------ |:-------- |:----------------------------------------------------------------- |
-| [Bokeh](https://github.com/bokeh/bokeh)                      | Python   | Python visualization library for modern web browsers              |
 | [Requests](https://pypi.org/project/requests/)               | Python   | HTTP requests library                                             |
 | [HTTPIE](https://httpie.io)                                  | Python   | An open-source API testing client                                 |
 | + [HTTPIE](https://github.com/httpie/cli)                    | Python   | CLI for http requests                                             |
@@ -114,11 +113,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Sun Editor](https://github.com/JiHong88/SunEditor)          | JS       | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                  | Python   | Library cover for async concurrency and I/O                       |
 | [Mistune](https://github.com/lepture/mistune)                | Python   | Python markdown parser                                            |
-| [Manim](https://www.manim.community)                         | Python   | Library for creating mathematical animations.                     |
 | [HttpX](https://www.python-httpx.org)                        | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)          | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [React Markdown](https://github.com/remarkjs/react-markdown) | JS       | Markdown component for React                                      |
-| [Bokeh](https://github.com/bokeh/bokeh)                      | Python   | Data visualisation / charting tool                                |
 
 ## Miscellaneous
 
@@ -233,9 +230,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites)), written in Rust
 - [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) - Key-value store, performant drop in replacement for Redis. MOVE TO SYSTEM?
-- [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
-- [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
-- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
 - [ ] Add [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. MOVE TO SYSTEM?
 
 ### Completed ToDo Items

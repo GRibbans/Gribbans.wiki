@@ -32,6 +32,7 @@ Covering JavaScript and CSS3 tools.
 | SYSTEM NAME                                                      | DESCRIPTION                                                   |
 | :--------------------------------------------------------------- | :------------------------------------------------------------ |
 | [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                                        |
+| [Bokeh](https://github.com/bokeh/bokeh)                          | Python Data visualisation / charting tool                     |
 | [D3](https://d3js.org/)                                          | JS based library to assist with custom dynamic visualizations |
 | [DrawIO](https://app.diagrams.net)                               | Free desktop / online diagram software                        |
 | [Eraser](https://www.eraser.io)                                  | Markdown editor, collaboration, and diagram-as-code builder   |
