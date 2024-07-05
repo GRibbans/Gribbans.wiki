@@ -82,7 +82,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-
 | [Alpine Linux](https://alpinelinux.org) * | Tiny container OS |
 | + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) * | Sub 5MB container image |
 | + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine) | Sub 5MB container image |
@@ -115,13 +114,10 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 - [ ] [tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
 - [ ] [Python Rio](https://rio.dev) - MOVE TO DEV NOTE
 - [ ] [Codeberg](https://codeberg.org)
-- [ ] [Serenity BDD] - Testing - MOVE TO DEV NOTE
+- [ ] [Serenity BDD] - (OSS) testing libary, write acceptance tests as executable specification. MOVE TO DEV NOTE - Behave
 - [ ] [Allure framework] - Test reporting - MOVE TO DEV NOTE
-- [ ] Docker dev containers
 - [ ] [Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )
-- [ ] [Sidekick browser]
-
-- [ ] Jetbrains Code Canvas
+- [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas/) - secure remote-access dev env
 - [ ] https://github.com/GoogleContainerTools
 - [ ] HomeLab dashboard: [Dashy](https://dashy.to/), [Heimdall](https://heimdall.site/), [Homearr](https://homarr.dev/), for bare-metal servers [Webmin](https://webmin.com/)
 - [ ] HomeLab security: [TailScale], [LetsEncrypt] etc.
@@ -135,7 +131,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 - [x] ~~HomeLab OS: PhotonOS, UnRaid, Proxmox OpenMediaServer True NAS Scale~~
 - [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~
 - [x] ~~Create table for CDE's~~
-- [x] Rebase the page. Sharpen up entries and provide clear use case for each table.
+- [x] ~~Rebase the page. Sharpen up entries and provide clear use case for each table.~~
 - [x] ~~Add DevContainers / TestContainer desktop~~
 - [x] ~~Add Kestra, n8n, Windmill~~
 - [x] ~~Add ToolJet, Retool~~

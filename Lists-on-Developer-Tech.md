@@ -202,7 +202,7 @@ Covering JavaScript and CSS3 tools.
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app to work with SQLite databases. Manage structure, run SQL etc. |
 | [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
-| [Penpot](https://penpot.app/)                                                | Open-source Figma, self-hosted option available |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
 
 ***
 

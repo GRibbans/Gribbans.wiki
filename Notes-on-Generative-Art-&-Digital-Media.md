@@ -63,16 +63,22 @@ N.B. For derivatives of VS Code/Codium.
 ### Image Processing
 
 - [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS)
-- [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling.
+- [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS)
 - [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
+
+### Digital Art & Design Platforms
+
+- [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS)
+- [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
+- [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
 
 ### Video Processing
 
 - [Akascape 'Super'](https://akascape.gumroad.com/l/super-retro-bundle) - Davinci Resolve Fusion bundle of, SuperNTSC + SuperCRT + SuperVHS
-- [Akascape Inference](https://akascape.gumroad.com/l/supermodulation) - extremley decent plugin also SuperRetro.
-- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production.
+- [Akascape Inference](https://akascape.gumroad.com/l/supermodulation) - HQ, solo dev studio, offering decent plugins (also SuperRetro)
+- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
-- [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files.
+- [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
 - [Da Vinci glitch plugins](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve)
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
