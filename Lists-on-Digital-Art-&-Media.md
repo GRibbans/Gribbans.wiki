@@ -74,16 +74,12 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Video Processing
 
-- [Akascape 'Super'](https://akascape.gumroad.com/l/super-retro-bundle) - Davinci Resolve Fusion bundle of, SuperNTSC + SuperCRT + SuperVHS
-- [Akascape Inference](https://akascape.gumroad.com/l/supermodulation) - HQ, solo dev studio, offering decent plugins (also SuperRetro)
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
-- [Da Vinci glitch plugins](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve)
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
 - [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
-- [Rutt Etra effect](https://www.akascape.com/rutt-etra-davinci-resolve)
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement, and upscaling.
@@ -109,7 +105,18 @@ N.B. For derivatives of VS Code/Codium.
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [AMD Open SDK](https://gpuopen.com)         | AMD OSS rendering libraries etc |
-| DaVinci Resolve Fusion Reactor addon manager | MT_GlitchTools: ColourRama / Ground Loop / PixelDance / EdgeStretch / VHS Strip |
+
+## DaVinci Resolve: Fusion Reactor Addon Manager
+
+| SYSTEM NAME      | DESCRIPTION                                                       |
+|:-----------------|:--------------------------- ------------------------------------- |
+| [MT_GlitchTools] | ColourRama / Ground Loop / Pixel Dance / Edge Stretch / VHS Strip |
+| [STX]            | StrangeLoop / HiPass / Temporal Filter                            |
+| [Various]        | XGlow / XF Chroma Fuse                                            |
+| ['Super Retro'](https://akascape.gumroad.com/l/super-retro-bundle) | By Akascape: SuperNTSC + SuperCRT + SuperVHS |
+| [Inference](https://akascape.gumroad.com/l/supermodulation) | By Akascape: HQ. Solo dev studio offering decent plugins |
+| [Extreme Glitch](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | By Akascape: HQ. Solo dev studio offering decent plugins |
+| [Rutt Etra](https://www.akascape.com/rutt-etra-davinci-resolve) | By Akascape: HQ. Solo dev studio offering decent plugins |
 
 ***
 
