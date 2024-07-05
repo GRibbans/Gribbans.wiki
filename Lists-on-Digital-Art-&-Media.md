@@ -74,6 +74,8 @@ N.B. For derivatives of VS Code/Codium.
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
 - [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
 - [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS)
+- [ReCraft]
+- [Khroma]
 
 ### Video Processing
 
@@ -89,6 +91,12 @@ N.B. For derivatives of VS Code/Codium.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement, and upscaling.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
+- Motion VFX
+AE Juice
+Reactor Fusion
+Turbulent Noise
+Dehancer
+XF CHroma Fuse
 
 ### Audio Visualisation
 
