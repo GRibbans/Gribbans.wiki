@@ -110,15 +110,15 @@ N.B. For derivatives of VS Code/Codium.
 
 ## DaVinci Resolve: Fusion Reactor Addon Manager
 
-| SYSTEM NAME      | DESCRIPTION                                                       |
-|:-----------------|:--------------------------- ------------------------------------- |
-| [MT_GlitchTools] | ColourRama / Ground Loop / Pixel Dance / Edge Stretch / VHS Strip |
-| [STX]            | StrangeLoop / HiPass / Temporal Filter                            |
-| [Various]        | XGlow / XF Chroma Fuse                                            |
-| ['Super Retro'](https://akascape.gumroad.com/l/super-retro-bundle) | By Akascape: SuperNTSC + SuperCRT + SuperVHS |
-| [Inference](https://akascape.gumroad.com/l/supermodulation) | By Akascape: HQ. Solo dev studio offering decent plugins |
-| [Extreme Glitch](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | By Akascape: HQ. Solo dev studio offering decent plugins |
-| [Rutt Etra](https://www.akascape.com/rutt-etra-davinci-resolve) | By Akascape: HQ. Solo dev studio offering decent plugins |
+| SYSTEM NAME                                                                          | DESCRIPTION                                                   |
+|:------------------------------------------------------------------------------------ |:------------------------------------------------------------- |
+| [MT_GlitchTools]                                                                     | ColourRama, Ground Loop, Pixel Dance, Edge Stretch, VHS Strip |
+| [STX]                                                                                | StrangeLoop / HiPass / Temporal Filter                        |
+| [Various]                                                                            | XGlow / XF Chroma                                             |
+| ['Super Retro'](https://akascape.gumroad.com/l/super-retro-bundle)                   | By Akascape: SuperNTSC + SuperCRT + SuperVHS                  |
+| [Inference](https://akascape.gumroad.com/l/supermodulation)                          | By Akascape: HQ. Solo dev studio offering decent plugins      |
+| [Extreme Glitch](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | By Akascape: HQ. Solo dev studio offering decent plugins      |
+| [Rutt Etra](https://www.akascape.com/rutt-etra-davinci-resolve)                      | By Akascape: HQ. Solo dev studio offering decent plugins      |
 
 ***
 
