@@ -103,6 +103,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 ## To-do Task List
 
+- [ ] https://www.prefect.io/opensource
 - [ ] [Prismic](https://prismic.io) - MOVE TO DEV NOTE
 - [ ] [Preline](https://preline.co) - MOVE TO DEV NOTE
 - [ ] [Open Props](https://open-props.style)
