@@ -65,6 +65,9 @@ N.B. For derivatives of VS Code/Codium.
 - [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS)
 - [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
+- Stitch_n_Glitch_3
+- GmicPlugin_x64
+- PixelDrifter
 
 ### Digital Art & Design Platforms
 
@@ -75,12 +78,12 @@ N.B. For derivatives of VS Code/Codium.
 ### Video Processing
 
 - [Natron](https://natrongithub.github.io) - OSS compositor for visual effects
-- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Bundle of Natron community plugins
+- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
-- [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video
+- [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video
 - [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)

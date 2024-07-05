@@ -1,6 +1,6 @@
-[[/images/ghwiki-header-img10.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+[[/images/ghwiki-header-img23.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
-_Website interactivity, animations and Data Visualisation_
+_Page Scope: web and data interactivity, animation, and visualisation_
 
 ## Web Animation Libraries
 
@@ -27,7 +27,7 @@ Covering JavaScript and CSS3 tools.
 | [Velocity.js](http://velocityjs.org)             | Animation engine with the same API as jQuery's $.animate().        |
 | [Vivus.js](https://github.com/maxwellito/vivus)  | Lightweight JavaScript class to animate SVGs.                      |
 
-## Diagramming & Data Visualation Tools
+## Diagramming & Data Visualisation Tools
 
 | SYSTEM NAME                                                      | DESCRIPTION                                                   |
 | :--------------------------------------------------------------- | :------------------------------------------------------------ |
@@ -45,6 +45,6 @@ Covering JavaScript and CSS3 tools.
 
 ## Note Todo
 
-- [ ] Add 
-- [ ] Add 
 - [ ] Add https://jscharting.com/
+- [ ] Add 
+- [ ] Add 
