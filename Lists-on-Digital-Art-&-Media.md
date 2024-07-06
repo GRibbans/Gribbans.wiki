@@ -59,6 +59,17 @@ N.B. For derivatives of VS Code/Codium.
 - [Madmapper](https://madmapper.com)
 - [Touch Designer](https://derivative.ca) - (OSS)
 - [VDMX](https://vidvox.net)
+- [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
+- [Spout](https://spout.zeal.co/) - realtime video piping via GPU
+- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree dome mapping made simple
+
+### Audio Visualisation
+
+- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
+- [Gibber.js](https://gibber.cc) - An audiovisual live coding environment for the browser.
+- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
+- [ProjectM](https://github.com/projectM-visualizer/projectm)
+- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio)
 
 ### Image Processing
 
@@ -74,8 +85,8 @@ N.B. For derivatives of VS Code/Codium.
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
 - [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
 - [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS)
-- [ReCraft]
-- [Khroma]
+- [ReCraft] - AI and vector / raster image creation
+- [Khroma] - Colour palettes
 
 ### Video Processing
 
@@ -102,14 +113,6 @@ N.B. For derivatives of VS Code/Codium.
 - deinterlace and upscale / Or AMD new library
 - Topaz tro move into HD or up into the ranks
 - Bulinear pixel movements
-
-### Audio Visualisation
-
-- [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
-- [Gibber.js](https://gibber.cc) - An audiovisual live coding environment for the browser.
-- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
-- [ProjectM](https://github.com/projectM-visualizer/projectm)
-- [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio)
 
 ## Miscellaneous Tools
 
