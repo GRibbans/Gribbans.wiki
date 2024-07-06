@@ -76,16 +76,13 @@ N.B. For derivatives of VS Code/Codium.
 - [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS)
 - [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS)
 - [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
-- Stitch_n_Glitch_3
-- GmicPlugin_x64
-- PixelDrifter
 
 ### Digital Art & Design Platforms
 
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
 - [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
 - [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS)
-- [ReCraft] - AI and vector / raster image creation
+- [ReCraft] - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
 - [Khroma] - Colour palettes
 
 ### Video Processing
@@ -104,15 +101,6 @@ N.B. For derivatives of VS Code/Codium.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
 - [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS)
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
-
-#### Best Practices
-
-##### Capture as best possible, 4:2:2 10bit
-
-- StaxRip or QTGMC
-- Deinterlace and upscale
-- Topaz to move into HD or up into the ranks
-- Bilinear pixel movements
 
 ## Miscellaneous Tools
 
@@ -154,6 +142,18 @@ A collection of useful or interesting learning resources.
 
 ## Note Todo List
 
+- [ ] Add QTGMC
+- [ ] Add plugins: Stitch_n_Glitch_3 / GmicPlugin_x64 / PixelDrifter
 - [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse
-- [ ] | TBA | Browser extension: shadertoy-unofficial-plugin |
+- [ ] Add shadertoy-unofficial-plugin browser extension: 
 
+## WIP Area
+
+## Best Practices
+
+### Capture best quality: 4:2:2 10bit
+
+- StaxRip or QTGMC
+- Deinterlace and upscale
+- Topaz to move into HD or up into the ranks
+- Bilinear pixel movements
