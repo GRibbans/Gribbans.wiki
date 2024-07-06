@@ -12,6 +12,12 @@
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
+
+<script type="module" src="https://unpkg.com/@splinetool/viewer/build/spline-viewer.js"></script>
+<spline-viewer url="https://prod.spline.design/UWoeqiir20o49Dah/scene.splinecode"></spline-viewer>
+
+
+
 ## My Tech-stack
 
 💬
