@@ -160,7 +160,7 @@ A collection of useful or interesting learning resources.
 	<table class="ws-table-all colorTable" style="width:100%;white-space: nowrap;font-size:14px;">
 		<tbody>
 			<tr>
-				<td style="width:150px;"/>
+				<td style="width:150px;">Example</td>
 				<td style="text-align:right;text-transform:capitalize;">hue&nbsp;</td>
 				<td>Hex</td>
 				<td>Rgb</td>
