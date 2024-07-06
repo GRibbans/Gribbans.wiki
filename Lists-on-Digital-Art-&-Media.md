@@ -169,7 +169,7 @@ A collection of useful or interesting learning resources.
 			<tr>
 				<td style="cursor:pointer;background-color:#ff6666" onclick="clickColor(&quot;#ff6666&quot;)"/>
 				<td style="text-align:right;">0&nbsp;</td>
-				<td>#ff6666</td>
+				<td style="background-color:#ff6666">#ff6666</td>
 				<td>rgb(255, 102, 102)</td>
 				<td>hsl(0, 100%, 70%)</td>
 			</tr>
