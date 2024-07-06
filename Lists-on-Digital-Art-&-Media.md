@@ -90,29 +90,29 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Video Processing
 
-- [Natron](https://natrongithub.github.io) - OSS compositor for visual effects
+- [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS)
 - [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
-- [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video
+- [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS)
 - [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
-- [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - Ideally use to create proxy LQ files for editing.
+- [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - *tip: use to create proxy LQ files for editing.
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
-- [Topaz AI](https://www.topazlabs.com) - AI video enhancement, and upscaling.
+- [Topaz AI](https://www.topazlabs.com) - AI video enhancement and upscaling.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
-- [obs studio]
-- [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse
+- [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS)
+- [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
 
 #### Best Practices
 
 ##### Capture as best possible, 4:2:2 10bit
 
 - StaxRip or QTGMC
-- deinterlace and upscale / Or AMD new library
-- Topaz tro move into HD or up into the ranks
-- Bulinear pixel movements
+- Deinterlace and upscale
+- Topaz to move into HD or up into the ranks
+- Bilinear pixel movements
 
 ## Miscellaneous Tools
 
@@ -127,7 +127,9 @@ N.B. For derivatives of VS Code/Codium.
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
 | [AMD Open SDK](https://gpuopen.com)         | AMD GPU rendering libraries (OSS) |
 
-## DaVinci Resolve: Fusion Reactor Addon Manager
+## Plugins for Various Design Tools
+
+### DaVinci Resolve: Fusion Reactor Addon Manager
 
 | SYSTEM NAME                                                                          | DESCRIPTION                                                   |
 |:------------------------------------------------------------------------------------ |:------------------------------------------------------------- |
@@ -141,7 +143,7 @@ N.B. For derivatives of VS Code/Codium.
 
 ***
 
-## Tutorials
+## Web Articles and Video Tutorials
 
 A collection of useful or interesting learning resources.
 
@@ -152,204 +154,6 @@ A collection of useful or interesting learning resources.
 
 ## Note Todo List
 
+- [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse
 - [ ] | TBA | Browser extension: shadertoy-unofficial-plugin |
-
-## Colour
-
-<div class="w3-responsive">
-	<table class="ws-table-all colorTable" style="width:100%;white-space: nowrap;font-size:14px;">
-		<tbody>
-			<tr>
-				<td style="width:150px;">Example</td>
-				<td style="text-align:right;text-transform:capitalize;">hue&nbsp;</td>
-				<td>Hex</td>
-				<td>Rgb</td>
-				<td>Hsl</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff6666" onclick="clickColor(&quot;#ff6666&quot;)"/>
-				<td style="text-align:right;">0&nbsp;</td>
-				<td style="background-color:#ff6666">#ff6666</td>
-				<td>rgb(255, 102, 102)</td>
-				<td>hsl(0, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff8c66" onclick="clickColor(&quot;#ff8c66&quot;)"/>
-				<td style="text-align:right;">15&nbsp;</td>
-				<td>#ff8c66</td>
-				<td>rgb(255, 140, 102)</td>
-				<td>hsl(15, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ffb366" onclick="clickColor(&quot;#ffb366&quot;)"/>
-				<td style="text-align:right;">30&nbsp;</td>
-				<td>#ffb366</td>
-				<td>rgb(255, 179, 102)</td>
-				<td>hsl(30, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ffd966" onclick="clickColor(&quot;#ffd966&quot;)"/>
-				<td style="text-align:right;">45&nbsp;</td>
-				<td>#ffd966</td>
-				<td>rgb(255, 217, 102)</td>
-				<td>hsl(45, 100%, 70%)</td>
-			</tr>
-			<tr class="ws-green">
-				<td style="background-color:#ffff66"/>
-				<td style="text-align:right;">
-					<b>60&nbsp;</b>
-				</td>
-				<td>
-					<b>#ffff66</b>
-				</td>
-				<td>
-					<b>rgb(255, 255, 102)</b>
-				</td>
-				<td>
-					<b>hsl(60, 100%, 70%)</b>
-				</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#d9ff66" onclick="clickColor(&quot;#d9ff66&quot;)"/>
-				<td style="text-align:right;">75&nbsp;</td>
-				<td>#d9ff66</td>
-				<td>rgb(217, 255, 102)</td>
-				<td>hsl(75, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#b3ff66" onclick="clickColor(&quot;#b3ff66&quot;)"/>
-				<td style="text-align:right;">90&nbsp;</td>
-				<td>#b3ff66</td>
-				<td>rgb(179, 255, 102)</td>
-				<td>hsl(90, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#8cff66" onclick="clickColor(&quot;#8cff66&quot;)"/>
-				<td style="text-align:right;">105&nbsp;</td>
-				<td>#8cff66</td>
-				<td>rgb(140, 255, 102)</td>
-				<td>hsl(105, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66ff66" onclick="clickColor(&quot;#66ff66&quot;)"/>
-				<td style="text-align:right;">120&nbsp;</td>
-				<td>#66ff66</td>
-				<td>rgb(102, 255, 102)</td>
-				<td>hsl(120, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66ff8c" onclick="clickColor(&quot;#66ff8c&quot;)"/>
-				<td style="text-align:right;">135&nbsp;</td>
-				<td>#66ff8c</td>
-				<td>rgb(102, 255, 140)</td>
-				<td>hsl(135, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66ffb3" onclick="clickColor(&quot;#66ffb3&quot;)"/>
-				<td style="text-align:right;">150&nbsp;</td>
-				<td>#66ffb3</td>
-				<td>rgb(102, 255, 179)</td>
-				<td>hsl(150, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66ffd9" onclick="clickColor(&quot;#66ffd9&quot;)"/>
-				<td style="text-align:right;">165&nbsp;</td>
-				<td>#66ffd9</td>
-				<td>rgb(102, 255, 217)</td>
-				<td>hsl(165, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66ffff" onclick="clickColor(&quot;#66ffff&quot;)"/>
-				<td style="text-align:right;">180&nbsp;</td>
-				<td>#66ffff</td>
-				<td>rgb(102, 255, 255)</td>
-				<td>hsl(180, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66d9ff" onclick="clickColor(&quot;#66d9ff&quot;)"/>
-				<td style="text-align:right;">195&nbsp;</td>
-				<td>#66d9ff</td>
-				<td>rgb(102, 217, 255)</td>
-				<td>hsl(195, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#66b3ff" onclick="clickColor(&quot;#66b3ff&quot;)"/>
-				<td style="text-align:right;">210&nbsp;</td>
-				<td>#66b3ff</td>
-				<td>rgb(102, 179, 255)</td>
-				<td>hsl(210, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#668cff" onclick="clickColor(&quot;#668cff&quot;)"/>
-				<td style="text-align:right;">225&nbsp;</td>
-				<td>#668cff</td>
-				<td>rgb(102, 140, 255)</td>
-				<td>hsl(225, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#6666ff" onclick="clickColor(&quot;#6666ff&quot;)"/>
-				<td style="text-align:right;">240&nbsp;</td>
-				<td>#6666ff</td>
-				<td>rgb(102, 102, 255)</td>
-				<td>hsl(240, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#8c66ff" onclick="clickColor(&quot;#8c66ff&quot;)"/>
-				<td style="text-align:right;">255&nbsp;</td>
-				<td>#8c66ff</td>
-				<td>rgb(140, 102, 255)</td>
-				<td>hsl(255, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#b366ff" onclick="clickColor(&quot;#b366ff&quot;)"/>
-				<td style="text-align:right;">270&nbsp;</td>
-				<td>#b366ff</td>
-				<td>rgb(179, 102, 255)</td>
-				<td>hsl(270, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#d966ff" onclick="clickColor(&quot;#d966ff&quot;)"/>
-				<td style="text-align:right;">285&nbsp;</td>
-				<td>#d966ff</td>
-				<td>rgb(217, 102, 255)</td>
-				<td>hsl(285, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff66ff" onclick="clickColor(&quot;#ff66ff&quot;)"/>
-				<td style="text-align:right;">300&nbsp;</td>
-				<td>#ff66ff</td>
-				<td>rgb(255, 102, 255)</td>
-				<td>hsl(300, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff66d9" onclick="clickColor(&quot;#ff66d9&quot;)"/>
-				<td style="text-align:right;">315&nbsp;</td>
-				<td>#ff66d9</td>
-				<td>rgb(255, 102, 217)</td>
-				<td>hsl(315, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff66b3" onclick="clickColor(&quot;#ff66b3&quot;)"/>
-				<td style="text-align:right;">330&nbsp;</td>
-				<td>#ff66b3</td>
-				<td>rgb(255, 102, 179)</td>
-				<td>hsl(330, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff668c" onclick="clickColor(&quot;#ff668c&quot;)"/>
-				<td style="text-align:right;">345&nbsp;</td>
-				<td>#ff668c</td>
-				<td>rgb(255, 102, 140)</td>
-				<td>hsl(345, 100%, 70%)</td>
-			</tr>
-			<tr>
-				<td style="cursor:pointer;background-color:#ff6666" onclick="clickColor(&quot;#ff6666&quot;)"/>
-				<td style="text-align:right;">360&nbsp;</td>
-				<td>#ff6666</td>
-				<td>rgb(255, 102, 102)</td>
-				<td>hsl(0, 100%, 70%)</td>
-			</tr>
-		</tbody>
-	</table>
-</div>
 
