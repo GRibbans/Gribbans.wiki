@@ -13,13 +13,13 @@
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
 
-<script src="https://embed.github.com/view/3d/GRibbans/Gribbans/images/scene.splinecode"></script>
+<script src="https://embed.github.com/view/3d/GRibbans/Gribbans/wiki/images/scene.splinecode"></script>
 
 
 ## My Tech-stack
 
 💬
-_I use [Scoop](https://scoop.sh/) as my Windows package manager._
+_I use [Scoop](https://scoop.sh) as my Windows package manager._
 
 - Workflow [Linear](https://linear.app), [Obsidian](https://obsidian.md), [Sengi for Mastodon](https://github.com/NicolasConstant/sengi-electron).
 - IDE [Cursor.sh](https://cursor.sh), [PyScripter](https://github.com/pyscripter/pyscripter),  [VSCodium](https://vscodium.com). 
