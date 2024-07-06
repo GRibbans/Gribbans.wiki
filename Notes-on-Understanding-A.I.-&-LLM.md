@@ -8,7 +8,7 @@ AvX
 
 A collection of best practices, advice and hopefully a few State-of-the-art (SOTA) ideas.
 
-- Start by making a list.
+For techniques and ideas affecting prompting aka Prompt Engineering, see wiki page ~~TBC~~.
 
 ## Approaches and Techniques Long-form Guides 
 
