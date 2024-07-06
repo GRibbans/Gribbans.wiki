@@ -37,6 +37,7 @@ Covering JavaScript and CSS3 tools.
 | [DrawIO](https://app.diagrams.net)                               | Free desktop / online diagram software                        |
 | [Eraser](https://www.eraser.io)                                  | Markdown editor, collaboration, and diagram-as-code builder   |
 | [Mermaid](https://mermaid.js.org)                                | JS based diagramming and charting tool                        |
+| + [Mermaid Editor](https://mermaid.live/)                        | Free online editor and rendering of Mermaid diagrams          |
 | [Manim](https://github.com/3b1b/manim)                           | An engine for precise programmatic animations                 |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                                              |
 | [Sphinx](https://www.sphinx-doc.org/)                            | Generate from code, structured technical documents            |
