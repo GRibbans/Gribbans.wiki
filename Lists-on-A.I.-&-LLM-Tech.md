@@ -112,7 +112,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Tabnine](https://www.tabnine.com) | Independent company, one of the first |
 | [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
 
-## Application Development with LLM
+## Application Development Platforms with LLM
 
 ### 3rd Party Hosted
 
@@ -189,7 +189,6 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
-- [ ] Add details on CONTEXT CACHING for LLM requests 
 - [ ] Add [Marker](https://github.com/VikParuchuri/marker)
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
 - [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
