@@ -178,6 +178,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                               | - |
+| [NoCoDB](https://github.com/nocodb/nocodb)                                   | - |
 
 ***
 
