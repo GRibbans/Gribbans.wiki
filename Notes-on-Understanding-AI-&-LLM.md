@@ -7,21 +7,22 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 ### ARXIV
 
 > [!NOTE]  
-> Find the journal article on extended training to form geometric learning and recall.
+> Find the journal article on extreme extended training to form geometric learning and recall.
 
-- Demystifying Prompts in Language Models via Perplexity Estimation
-- QLoRA Efficient Finetuning of Quantized LLMs
-- Scaling Instructable Agents Across Many Simulated Worlds
-- LLM In-Context Recall is Prompt Dependent
-- Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery
-- Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach
-- A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT
-- AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT
-- LLM In-Context Recall is Prompt Dependent
-- Emergent Tool Use from Multi-Agent Autocurricula
-- Chain-of-Note -Enhancing robustness in Retrieval Augmented Large Language Models
-- How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models
-- A Taxonomy of Prompt Modifiers for Text-to-Image Generation
+- Demystifying Prompts in Language Models via Perplexity Estimation [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)
+- QLoRA Efficient Finetuning of Quantized LLMs [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)
+- Scaling Instructable Agents Across Many Simulated Worlds [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)
+- LLM In-Context Recall is Prompt Dependent [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)
+- Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)
+- Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach [arXiv.2101.00135](https://doi.org/10.48550/arXiv.2101.00135)
+- A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT [arXiv.2302.11382](https://doi.org/10.48550/arXiv.2302.11382)
+- AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT [2405.14906](https://arxiv.org/pdf/2405.14906)
+- LLM In-Context Recall is Prompt Dependent [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)
+- Emergent Tool Use from Multi-Agent Autocurricula [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)
+- Chain-of-Note - Enhancing robustness in Retrieval Augmented Large Language Models [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210)
+- How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models [arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)
+- A Taxonomy of Prompt Modifiers for Text-to-Image Generation [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)
+- Knowledge Technologies by Nick Milton [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)
 
 A few from left-fieldish, as programming for ontology, reasoning, evaluation etc. are the hard part still being worked on.
  
