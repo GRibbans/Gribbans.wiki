@@ -1,18 +1,50 @@
 [[/images/ghwiki-header-img9.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
-## A.I. and LLM Academic Articles
+## Academic Articles on AI and LLM 
 
-AvX
+Collection of journal articles, mainly found across HuggingFace posts, and certain YouTube channels.
 
-## Best Practice Methods (Short-form Guides)
+### ARXIV
+
+- Demystifying Prompts in Language Models via Perplexity Estimation
+- QLoRA Efficient Finetuning of Quantized LLMs
+- Scaling Instructable Agents Across Many Simulated Worlds
+- LLM In-Context Recall is Prompt Dependent
+- Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery
+- Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach
+- Demystifying Prompts in Language Models via Perplexity Estimation (Journal Article)
+- A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT
+- AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT
+- LLM In-Context Recall is Prompt Dependent
+- Emergent Tool Use from Multi-Agent Autocurricula
+- Chain-of-Note -Enhancing robustness in Retrieval Augmented Large Language Models
+- How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models
+- A Taxonomy of Prompt Modifiers for Text-to-Image Generation
+- Continual Learning, Fast and Slow
+
+A few from left-fieldish, as programming for ontology, reasoning, evaluation etc. are the hard part still being worked on.
+ 
+- Events as Entities in Ontology-Driven Conceptual Modeling
+- Types and taxonomic structures in conceptual modeling - A novel ontological theory and engineering support
+- 'The Role of the Systemic View in Foundational Ontologies' by Riichiro Mizoguchi and Stefano Borgo
+
+## Best Practice Methods
+
+> [!IMPORTANT]  
+> For techniques and ideas on Prompt Engineering, see wiki page __TBC__.
 
 A collection of best practices, advice and hopefully a few State-of-the-art (SOTA) ideas.
 
-For techniques and ideas affecting prompting aka Prompt Engineering, see wiki page ~~TBC~~.
 
-## Approaches and Techniques Long-form Guides 
+## Approaches and Techniques 
 
-### Context caching
+> [!NOTE]  
+> Approach aka theoretical Method, a set of procedures based on the theories.
+> Techniques aka strategy used for a specific goal, including overcoming expected obstacles. 
+
+### Finance, Cost and VFM
+
+#### Context caching
 
 [Context Caching by Google AI](https://ai.google.dev/gemini-api/docs/caching?lang=python)
 
@@ -25,6 +57,6 @@ Context caching is particularly well suited to scenarios where a substantial ini
 - Recurring queries against large document sets
 - Frequent code repository analysis or bug fixing
 
-For Google AI offerings, you can set a _new ttl_ or _expire_time_ for a cache. The minimum input token count for context caching is 32,768,
+For Google AI offerings, you can set a "_new ttl_" or "_expire_time_" for a cache. The minimum input token count for context caching is 32,768,
 
-The model doesn't make any distinction between cached tokens and regular input tokens. _Cached content is simply a prefix to the prompt_.
+The model doesn't make any distinction between cached tokens and regular input tokens. __Cached content is simply a prefix to the prompt__.

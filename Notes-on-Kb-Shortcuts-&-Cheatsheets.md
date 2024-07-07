@@ -10,12 +10,13 @@
     <strong>Cursor.sh</strong>
 </summary>
 
-| Command              | Description                     |
-|:-------------------- |:------------------------------  |
-| `Ctrl + Shift +  G`  | Move to VSC Commit input field  |
-| `Ctrl + Shift +  E`  | View project folder contents    |
-| `Alt + Up/Down Arrow`| Move text element up/down rows  |
-| `Ctrl + Shift +  E`  | View project folder contents    |
+| Command                      | Description                     |
+|:---------------------------- |:------------------------------  |
+| `Ctrl + Shift +  G`          | Move to VSC Commit input field  |
+| `Ctrl + Shift +  E`          | View project folder contents    |
+| `Alt + Up/Down Arrow`        | Move text element up/down rows  |
+| `Ctrl + Shift +  E`          | View project folder contents    |
+| `Ctrl + Alt + Up/Down Arrow` | Add cursor up/down              |
 
 </details>
 
