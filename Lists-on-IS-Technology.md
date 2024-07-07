@@ -16,25 +16,25 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 | SYSTEM NAME                           | HOST         | DESCRIPTION                                         |
 | ------------------------------------- | ------------ | --------------------------------------------------- |
-| [Appwrite](https://appwrite.io)       | Cloud        | Dev platform                                        |
 | [AppSmith](https://appsmith.com)      | Local        | App-dev for internal tools                          |
+| [Appwrite](https://appwrite.io)       | Cloud        | Dev platform                                        |
 | [Bildr](https://www.bildr.com)        | Cloud        | B2C web app developer platform                      |
 | [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform                      |
 | [Flutterflow](https://flutterflow.io) | Cloud        | Developer platform for cross platform B2C apps      |
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation               |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)       |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                           |
-| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
+| [Pipedream](https://pipedream.com/)   | Cloud        | Workflow middleware (like Zapier), generous free    |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                           |
+| [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
+| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
 | [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                         |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                          |
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                         |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                         |
-| [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)         |
 | [Trigger](https://trigger.dev/)       | Cloud        | Task management, handle long running jobs           |
-| [Pipedream](https://pipedream.com/)   | Cloud        | Workflow middleware (like Zapier), generous free    |
-| [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
+| [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)         |
 
 ## GitOps & DevOps Tooling
 
