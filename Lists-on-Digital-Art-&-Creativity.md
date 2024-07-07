@@ -110,6 +110,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement and upscaling.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
+- [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
 
 ## Miscellaneous Tools
 
