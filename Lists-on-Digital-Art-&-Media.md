@@ -66,7 +66,6 @@ N.B. For derivatives of VS Code/Codium.
 - [VDMX](https://vidvox.net)
 - [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
 
-
 ### Audio Visualisation
 
 - [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
@@ -84,30 +83,30 @@ N.B. For derivatives of VS Code/Codium.
 ### Digital Art & Design Platforms
 
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
+- [Khroma] - Colour palettes
 - [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
 - [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS)
 - [ReCraft] - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
-- [Khroma] - Colour palettes
 
 ### Video Processing
 
-- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
-- [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS)
-- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
+- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
 - [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS)
 - [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - *tip: use to create proxy LQ files for editing.
+- [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS)
+- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins
+- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projectiondome mapping made simple
+- [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS)
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
+- [Spout](https://spout.zeal.co/) - realtime video piping via GPU
+- [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement and upscaling.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
-- [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS)
-- [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
-- [Spout](https://spout.zeal.co/) - realtime video piping via GPU
-- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projectiondome mapping made simple
 
 ## Miscellaneous Tools
 
