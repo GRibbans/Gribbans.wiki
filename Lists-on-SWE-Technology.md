@@ -94,7 +94,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                           |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                           |
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                        |
-| [Scaffoldhub](https://www.scaffoldhub.io)                                      | -                                                        |
+| [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS   |
 | [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                            |
 | [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                               |
 | [V0](https://v0.dev) *                                                         | UI generator (limited free)                              |
@@ -123,7 +123,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Ruff](https://github.com/astral-sh/ruff)                    | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
 | [PyOxidizer](https://github.com/indygreg/PyOxidizer)         | Python   | - |
 | [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python | - |
-|  |||
 
 ## Miscellaneous
 
