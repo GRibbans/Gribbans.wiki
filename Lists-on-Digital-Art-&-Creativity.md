@@ -58,21 +58,23 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Live Visual Performance
 
-- [Fugio](https://github.com/bigfug/Fugio) - (OSS)
-- [Chataigne](https://benjamin.kuperberg.fr/chataigne/en)
-- [Isadora](https://troikatronix.com/)
-- [Lumen](https://lumen-app.com)
-- [Madmapper](https://madmapper.com)
+- [Fugio](https://github.com/bigfug/Fugio) __update__ (OSS)
+- [Chataigne](https://benjamin.kuperberg.fr/chataigne/en) Artist-friendly Modular Machine for Art and Technology
+- [Isadora](https://troikatronix.com/) __update__
+- [Lumen](https://lumen-app.com) __update__
+- [Madmapper](https://madmapper.com) __update__
 - [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
-- [Touch Designer](https://derivative.ca) - (OSS)
-- [VDMX](https://vidvox.net)
+- [Touch Designer](https://derivative.ca) __update__ (OSS)
+- [VDMX](https://vidvox.net) __update__
+- [HeavyM](https://www.heavym.net/heavym-software/) - Projection mapping, with library of visual effects. 
+- [Millimin](https://www.millumin.com/v4/index.php) - AV show software
 
 ### Audio Visualisation
 
 - [BeatDrop](https://github.com/OfficialIncubo/BeatDrop-Music-Visualizer)
 - [Gibber.js](https://gibber.cc) - An audiovisual live coding environment for the browser.
-- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3)
-- [ProjectM](https://github.com/projectM-visualizer/projectm)
+- [Milkdrop](https://github.com/milkdrop2077/MilkDrop3) __update__
+- [ProjectM](https://github.com/projectM-visualizer/projectm) __update__
 - [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio)
 
 ### Image Processing

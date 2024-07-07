@@ -24,12 +24,12 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 _I use [Scoop](https://scoop.sh) as my Windows package manager._
 
 - Workflow [Linear](https://linear.app), [Obsidian](https://obsidian.md), [Sengi for Mastodon](https://github.com/NicolasConstant/sengi-electron).
-- IDE [Cursor.sh](https://cursor.sh), [PyScripter](https://github.com/pyscripter/pyscripter),  [VSCodium](https://vscodium.com). 
+- IDE [Cursor.sh](https://cursor.sh), [PyScripter](https://github.com/pyscripter/pyscripter),  [VSCodium](https://vscodium.com) 
 - Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit]
 - Text [IA Writer](https://ia.net/writer), [Typora](https://typora.io), [WriterSide](https://www.jetbrains.com/writerside)
-- Visual: [Affinity](https://affinity.serif.com/en-gb/), [Justinmind](https://www.justinmind.com),  [Figma](https://www.figma.com), [DrawIO](https://app.diagrams.net), and DaVinci Resolve
-- AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), and [AnythingLLM](https://useanything.com). 
-- AI Models (top 3): [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2)
+- Visual: [Affinity](https://affinity.serif.com/en-gb/), [Justinmind](https://www.justinmind.com),  [Figma](https://www.figma.com), [DrawIO](https://app.diagrams.net), [PenPot](https://www.penpot.app/), [ReCraft.ai](https://www.recraft.ai/), and [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve)
+- AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), [AnythingLLM](https://useanything.com), [Twinny (AI Code Assistant)](https://github.com/twinnydotdev/twinny)
+- AI Models (top 3): [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2) 
 
 ## To-do - Wiki Tasks
 

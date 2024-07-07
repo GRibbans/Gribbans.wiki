@@ -28,6 +28,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                           |
 | [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
 | [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
+| [Prisma](https://www.prisma.io)       | Local/Cloud  | ORM for NodeJS, database tool                       |
 | [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                         |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                          |
@@ -35,6 +36,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                         |
 | [Trigger](https://trigger.dev/)       | Cloud        | Task management, handle long running jobs           |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)         |
+| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud | Multi-region cloud database |
 
 ## GitOps & DevOps Tooling
 

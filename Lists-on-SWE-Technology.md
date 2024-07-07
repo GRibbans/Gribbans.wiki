@@ -116,6 +116,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [HttpX](https://www.python-httpx.org)                        | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)          | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [React Markdown](https://github.com/remarkjs/react-markdown) | JS       | Markdown component for React                                      |
+| [Rye](https://github.com/astral-sh/rye)                      | Python   | Project and package management, inc. Ruff, UV among others        |
+| [UV](https://github.com/astral-sh/uv)                        | Python   | Package installer and resolver. Replaces `PIP`                    |
+| [Ruff](https://github.com/astral-sh/ruff)                    | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
+| [PyOxidizer](https://github.com/indygreg/PyOxidizer)         | Python   | - |
+| [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python | - |
+|  |||
 
 ## Miscellaneous
 
