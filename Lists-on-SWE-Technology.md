@@ -28,6 +28,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PyWebIO](https://github.com/pywebio/PyWebIO)    | Python   | Web framework  | Low code web framework |
 | [Reflex](https://reflex.dev)                     | Python   | Web framework  | Framework including ready-made components for web apps  |
 | [Rich](https://github.com/Textualize/rich)       | Python   | CLI            | Library for rich text formatting in the terminal |
+| [Rio](https://rio.dev)                           | Python   | Web framework  | Full-Stack in pure Python. No HTML, CSS needed |
 | [Taipy](https://taipy.io)                        | Python   | Web framework  | Data & AI web application builder |
 | [Textual](https://textual.textualize.io)         | Python   | X-Browser      | AppDev framework to enable Terminal Python UIs |
 | [Starlette](https://www.starlette.io)            | Python   | Web framework  | Lightweight ASGI framework/toolkit, for async web services |
