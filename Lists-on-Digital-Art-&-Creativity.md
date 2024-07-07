@@ -98,6 +98,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
 - [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
+- [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
 - [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS)
 - [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - *tip: use to create proxy LQ files for editing.
@@ -110,7 +111,6 @@ N.B. For derivatives of VS Code/Codium.
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement and upscaling.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
-- [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
 
 ## Miscellaneous Tools
 
