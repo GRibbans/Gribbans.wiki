@@ -8,14 +8,18 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
 
 GLSL and WebGL2 are the standards affecting browser graphics.
 
-### Web-based and Desktop
+### Web Frameworks
 
 - [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
-- [Processing.org](https://processing.org) Desktop engine with IDE, player for gemerative art and computed visuals
-- + [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
-- [Spline](https://spline.design) - 3D collaborative design tool
+- [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
 - [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
+
+### Desktop Applications
+
+- [Blender](https://www.blender.org/) - 3D creation suite, from 3D modeling, animation, rendering to video editing.
+- [Processing.org](https://processing.org) Desktop engine with IDE, player for gemerative art and computed visuals
+- [Spline](https://spline.design) - 3D collaborative design tool
 
 ### 3rd Party Platforms
 
