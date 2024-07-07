@@ -13,14 +13,15 @@ GLSL and WebGL2 are the standards affecting browser graphics.
 - [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [Processing.org](https://processing.org) Desktop engine with IDE, player for gemerative art and computed visuals
-- +[React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
+- + [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
 - [Spline](https://spline.design) - 3D collaborative design tool
 - [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
 
 ### 3rd Party Platforms
 
-- [Improviz](https://improviz.rumblesan.com/) - generative art tool
-- [Hydra at ojack](https://hydra.ojack.xyz/) - generative art tool
+- [Improviz](https://improviz.rumblesan.com/) - web-based generative graphic platform
+- [Hydra at ojack](https://hydra.ojack.xyz/) - web-based generative graphic platform
+- [P5 Live](https://teddavis.org/p5live/) - web-based generative graphic platform
 
 ## Shader (GLSL) Related
 

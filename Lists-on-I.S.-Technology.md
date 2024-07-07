@@ -18,15 +18,15 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | ------------------------------------- | ------------ | ---------------------------------------------- |
 | [Appwrite](https://appwrite.io)       | Cloud        | Dev platform                                   |
 | [AppSmith](https://appsmith.com)      | Local        | App-dev for internal tools                     |
-| [Bildr](https://www.bildr.com)        | Cloud        | B2C web app developer platform                                   |
+| [Bildr](https://www.bildr.com)        | Cloud        | B2C web app developer platform                 |
 | [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform                 |
 | [Flutterflow](https://flutterflow.io) | Cloud        | Developer platform for cross platform B2C apps |
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation          |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)  |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                      |
-| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres |
+| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres                            |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                      |
-| [Refine](https://refine.dev/)         | - | - |
+| [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                    |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                     |
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                    |
@@ -39,9 +39,9 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | :-----------------------------------------------------------| :-------------------------------------------------- |
 | [Argo CD](https://github.com/argoproj/argo-cd)              | -                                                   |
 | [Buddy](https://buddy.works)                                | -                                                   |
-| [CircleCI](https://circleci.com)                            | -                                                   |
+| [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours    |                                                  |
 | [Codeberg](https://codeberg.org/)                           | Git remote host, free for OSS code                  |
-| [Concourse CI](https://concourse-ci.org/)                   | -                                                 - |
+| [Concourse CI](https://concourse-ci.org/)                   | -                                                   |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                        |
 | [Gogs](https://gogs.io)                                     | -                                                   |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local Git with SSH server                           |
@@ -49,55 +49,55 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 ## I.T. Infrastructure
 
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-| [Codes and Box](https://codesandbox.io)| - |
-| [DevPod](https://devpod.sh) * | - |
-| [Docker](https://docker.io) * | The original containers |
-| [Garden](https://garden.io) | Ephemeral Kubernetes environments for dev and |
-| [Guacamole](https://guacamole.apache.org) | Browser remote access your desktop PC |
-| [JetBrains Spaces](https://www.jetbrains.com/space) | Manage remote development VMs |
-| [Kasm](https://kasmweb.com) | Access remote desktops via browser |
-| [Kind](https://kind.sigs.k8s.io) | Host Kubernetes Docker |
-| [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers |
-| [Podman](https://podman.io) * | Run Kubernetes pods, Docker/Kuber containers |
-| [Portainer](https://www.portainer.io) | Container manager |
-| [Rancher](https://rancherdesktop.io) | Container runner, manager |
-| [VirtualBox](https://virtualbox.org) * | Run Virtual Machines |
+| SYSTEM NAME                                                            | DESCRIPTION                                   |
+| ---------------------------------------------------------------------- | --------------------------------------------- |
+| [Codes and Box](https://codesandbox.io)                                | -                                             |
+| [DevPod](https://devpod.sh) *                                          | -                                             |
+| [Docker](https://docker.io) *                                          | The original containers                       |
+| [Garden](https://garden.io)                                            | Ephemeral Kubernetes environments for dev and |
+| [Guacamole](https://guacamole.apache.org)                              | Browser remote access your desktop PC         |
+| [JetBrains Spaces](https://www.jetbrains.com/space)                    | Manage remote development VMs                 |
+| [Kasm](https://kasmweb.com)                                            | Access remote desktops via browser            |
+| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes Docker                        |
+| [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers                    |
+| [Podman](https://podman.io) *                                          | Run Kubernetes pods, Docker/Kuber containers  |
+| [Portainer](https://www.portainer.io)                                  | Container manager                             |
+| [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
+| [VirtualBox](https://virtualbox.org) *                                 | Run Virtual Machines                          |
 
 ## Environments as a Service (EAAS)
 
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-| [Coder](https://github.com/coder/coder) | Remote development environments via Terraform |
-| [Containers.dev](https://containers.dev) | Repo for developer containers |
-| [Daytona](https://github.com/daytonaio/daytona) | Dev env on any infrastructure, with a single command |
-| [GitHub CodeSpaces](https://github.com/codespaces) | 120 hr/pm free, cloud-based developer env |
-| [GitPod](https://www.gitpod.io/) | 50 hr/pm free, cloud-based developer envs |
-| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env |
-| [Replit](https://replit.com) * | Cloud development platform with AI, has a decent free tier |
-| [TestContainers](https://testcontainers.com) * | Spin up and test specific apps/envs |
+| SYSTEM NAME                                                                                  | DESCRIPTION                                                |
+| -------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| [Coder](https://github.com/coder/coder)                                                      | Remote development environments via Terraform              |
+| [Containers.dev](https://containers.dev)                                                     | Repo for developer containers                              |
+| [Daytona](https://github.com/daytonaio/daytona)                                              | Dev env on any infrastructure, with a single command       |
+| [GitHub CodeSpaces](https://github.com/codespaces)                                           | 120 hr/pm free, cloud-based developer env                  |
+| [GitPod](https://www.gitpod.io/)                                                             | 50 hr/pm free, cloud-based developer envs                  |
+| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env                                             |
+| [Replit](https://replit.com) *                                                               | Cloud development platform with AI, has a decent free tier |
+| [TestContainers](https://testcontainers.com) *                                               | Spin up and test specific apps/envs                        |
 
 ## Operating Systems
 
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-| [Alpine Linux](https://alpinelinux.org) * | Tiny container OS |
-| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) * | Sub 5MB container image |
-| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine) | Sub 5MB container image |
-| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway) | Immutable atomic OS |
-| [Micro OS](https://microos.opensuse.org) | By openSUSE, atomic, 1GB RAM, designed for containers |
-| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS) | Linux OS from VMWare, enterprise grade container OS build |
-| [Proxmox](https://www.proxmox.com/en) | Support for running VM and Containers  |
-| [TrueNAS Scale](https://www.truenas.com/truenas-scale) | Host OS, support for running VM and Containers |
-| [UnRaid](https://unraid.net) | Container-ready O/S focused on self-hosted servers and NAS |
+| SYSTEM NAME                                                                                    | DESCRIPTION                                                       |
+| ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [Alpine Linux](https://alpinelinux.org) *                                                      | Tiny container OS                                                 |
+| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) *                                    | Sub 5MB container image                                           |
+| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine)                              | Sub 5MB container image                                           |
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway)                          | Immutable atomic OS                                               |
+| [Micro OS](https://microos.opensuse.org)                                                       | By openSUSE, atomic, 1GB RAM, designed for containers             |
+| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)                        | Linux OS from VMWare, enterprise grade container OS build         |
+| [Proxmox](https://www.proxmox.com/en)                                                          | Support for running VM and Containers                             |
+| [TrueNAS Scale](https://www.truenas.com/truenas-scale)                                         | Host OS, support for running VM and Containers                    |
+| [UnRaid](https://unraid.net)                                                                   | Container-ready O/S focused on self-hosted servers and NAS        |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
 ## Miscellaneous
 
-| SYSTEM NAME | DESCRIPTION |
-| ----------- | ----------- |
-|[Jetbrains Aqua](https://www.jetbrains.com/aqua/)| - |
+| SYSTEM NAME                                      | DESCRIPTION |
+| ------------------------------------------------ | ----------- |
+|[Jetbrains Aqua](https://www.jetbrains.com/aqua/) | -           |
 
 ---
 
