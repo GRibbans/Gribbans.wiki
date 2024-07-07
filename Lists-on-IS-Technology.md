@@ -30,6 +30,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
 | [Prisma](https://www.prisma.io)       | Local/Cloud  | ORM for NodeJS, database tool                       |
 | [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
+| [Relume](https://www.relume.io)       |              | - |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                         |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                          |
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                         |
