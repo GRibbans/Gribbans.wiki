@@ -25,7 +25,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 - A Taxonomy of Prompt Modifiers for Text-to-Image Generation [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)
 - Knowledge Technologies by Nick Milton [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)
 
-A few from left-fieldish, as programming for ontology, reasoning, evaluation etc. are the hard part still being worked on.
+A few from left-fieldish, as programming for ontology, reasoning, semantics etc. are the hard part still being worked on.
  
 - Continual Learning, Fast and Slow
 - Events as Entities in Ontology-Driven Conceptual Modeling

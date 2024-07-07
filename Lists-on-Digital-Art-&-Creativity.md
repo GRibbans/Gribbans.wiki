@@ -60,11 +60,12 @@ N.B. For derivatives of VS Code/Codium.
 
 - [Fugio](https://github.com/bigfug/Fugio) - (OSS)
 - [Chataigne](https://benjamin.kuperberg.fr/chataigne/en)
+- [Isadora](https://troikatronix.com/)
 - [Lumen](https://lumen-app.com)
 - [Madmapper](https://madmapper.com)
+- [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
 - [Touch Designer](https://derivative.ca) - (OSS)
 - [VDMX](https://vidvox.net)
-- [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
 
 ### Audio Visualisation
 
