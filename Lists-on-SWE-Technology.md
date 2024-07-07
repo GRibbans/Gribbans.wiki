@@ -174,6 +174,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app for SQLite databases. Manage structure, run SQL etc. |
 | [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
+| [Snipp.in](https://github.com/haxzie/snipp.in)                               | - |
 
 ***
 
