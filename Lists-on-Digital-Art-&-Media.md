@@ -58,15 +58,14 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Live Visual Performance
 
-- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
 - [Fugio](https://github.com/bigfug/Fugio) - (OSS)
+- [Chataigne](https://benjamin.kuperberg.fr/chataigne/en)
 - [Lumen](https://lumen-app.com)
 - [Madmapper](https://madmapper.com)
 - [Touch Designer](https://derivative.ca) - (OSS)
 - [VDMX](https://vidvox.net)
 - [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
-- [Spout](https://spout.zeal.co/) - realtime video piping via GPU
-- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree dome mapping made simple
+
 
 ### Audio Visualisation
 
@@ -92,6 +91,7 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Video Processing
 
+- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
 - [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS)
 - [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
@@ -106,6 +106,8 @@ N.B. For derivatives of VS Code/Codium.
 - [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
 - [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS)
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
+- [Spout](https://spout.zeal.co/) - realtime video piping via GPU
+- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projectiondome mapping made simple
 
 ## Miscellaneous Tools
 
