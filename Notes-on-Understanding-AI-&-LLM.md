@@ -9,6 +9,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 > [!NOTE]  
 > Find the journal article on extreme extended training to form geometric learning and recall.
 
+- Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)
 - Demystifying Prompts in Language Models via Perplexity Estimation [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)
 - QLoRA Efficient Finetuning of Quantized LLMs [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)
 - Scaling Instructable Agents Across Many Simulated Worlds [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)
@@ -30,6 +31,7 @@ A few from left-fieldish, as programming for ontology, reasoning, evaluation etc
 - Events as Entities in Ontology-Driven Conceptual Modeling
 - Types and taxonomic structures in conceptual modeling - A novel ontological theory and engineering support
 - 'The Role of the Systemic View in Foundational Ontologies' by Riichiro Mizoguchi and Stefano Borgo
+- Language of Thought Hypothesis [Archive.org](https://web.archive.org/web/20190302182756/http://pdfs.semanticscholar.org/a794/f8274c67ac0975506011dfa5c7c12bc69a21.pdf)
 
 ## Best Practice Methods
 
@@ -44,6 +46,12 @@ A collection of best practices, advice and hopefully a few State-of-the-art (SOT
 > [!NOTE]  
 > Approach aka theoretical Method, a set of procedures based on the theories.
 > Techniques aka strategy used for a specific goal, including overcoming expected obstacles. 
+
+### Improving LLM Response Quality
+
+BoT Buffer of Thoughts
+CoT Chain of Thoughts
+
 
 ### Finance, Cost and VFM
 
@@ -63,3 +71,9 @@ Context caching is particularly well suited to scenarios where a substantial ini
 For Google AI offerings, you can set a "_new ttl_" or "_expire_time_" for a cache. The minimum input token count for context caching is 32,768,
 
 The model doesn't make any distinction between cached tokens and regular input tokens. __Cached content is simply a prefix to the prompt__.
+
+## Ideas on Thought
+
+[Language of Thought Hypothesis](https://en.wikipedia.org/wiki/Language_of_thought_hypothesis)
+
+
