@@ -20,6 +20,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Appwrite](https://appwrite.io)       | Cloud        | Dev platform                                        |
 | [Bildr](https://www.bildr.com)        | Cloud        | B2C web app developer platform                      |
 | [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform                      |
+| [DronaHQ](https://www.dronahq.com)    | Cloud        | Low code app development platform for internal apps |
 | [Flutterflow](https://flutterflow.io) | Cloud        | Developer platform for cross platform B2C apps      |
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation               |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)       |
@@ -32,6 +33,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
 | [Relume](https://www.relume.io)       |              | - |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                         |
+| [RunMe](https://runme.dev)            | Local/Cloud  | Run code snippets directly from documentation       |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                          |
 | [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                         |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                         |
