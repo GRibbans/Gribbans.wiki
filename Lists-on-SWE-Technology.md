@@ -162,6 +162,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Standalone Tech
 
+> [!IMPORTANT]  
+> Review, and decide id the best place might be the note on IS Technology.
+
 | SYSTEM NAME                                                                  | DESCRIPTION |
 | :--------------------------------------------------------------------------- | :---------- |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                       | Free fonts collection, good for bitmap-style terminals fonts |
