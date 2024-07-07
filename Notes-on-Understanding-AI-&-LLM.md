@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img9.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+[[/images/ghwiki-header-img13.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
 ## Academic Articles on AI and LLM 
 
@@ -6,13 +6,15 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 ### ARXIV
 
+> [!NOTE]  
+> Find the journal article on extended training to form geometric learning and recall.
+
 - Demystifying Prompts in Language Models via Perplexity Estimation
 - QLoRA Efficient Finetuning of Quantized LLMs
 - Scaling Instructable Agents Across Many Simulated Worlds
 - LLM In-Context Recall is Prompt Dependent
 - Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery
 - Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach
-- Demystifying Prompts in Language Models via Perplexity Estimation (Journal Article)
 - A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT
 - AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT
 - LLM In-Context Recall is Prompt Dependent
@@ -20,10 +22,10 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 - Chain-of-Note -Enhancing robustness in Retrieval Augmented Large Language Models
 - How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models
 - A Taxonomy of Prompt Modifiers for Text-to-Image Generation
-- Continual Learning, Fast and Slow
 
 A few from left-fieldish, as programming for ontology, reasoning, evaluation etc. are the hard part still being worked on.
  
+- Continual Learning, Fast and Slow
 - Events as Entities in Ontology-Driven Conceptual Modeling
 - Types and taxonomic structures in conceptual modeling - A novel ontological theory and engineering support
 - 'The Role of the Systemic View in Foundational Ontologies' by Riichiro Mizoguchi and Stefano Borgo

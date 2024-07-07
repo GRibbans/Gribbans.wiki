@@ -93,12 +93,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [UnRaid](https://unraid.net)                                                                   | Container-ready O/S focused on self-hosted servers and NAS        |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
-## Miscellaneous
-
-| SYSTEM NAME                                      | DESCRIPTION |
-| ------------------------------------------------ | ----------- |
-|[Jetbrains Aqua](https://www.jetbrains.com/aqua/) | -           |
-
 ---
 
 ## To-do Task List
