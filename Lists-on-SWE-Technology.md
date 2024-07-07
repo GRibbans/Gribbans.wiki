@@ -17,6 +17,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:------------------------------------------------ |:-------- |:-------------- |:----------- |
 | [Brython](https://brython.info)                  | Python   | Web framework  | Replace JS as your web scripting language |
 | [FastAPI](https://fastapi.tiangolo.com)          | Python   | Web framework  | Modern, high-performance, web framework for building APIs |
+| [Flask](https://github.com/pallets/flask/)       | Python   | Web framework  | Micro framework for building web applications |
 | [Flet](https://flet.dev)                         | Python   | Desktop        | Create web, mobile and desktop apps using Flutter |
 | [HyperDiv](https://hyperdiv.io)                  | Python   | Web framework  | Python tool for reactive browser UI apps |
 | [Mesop](https://github.com/google/mesop)         | Python   | Web framework  | Build with AI, web apps powered by Flask |
