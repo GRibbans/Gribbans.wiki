@@ -17,9 +17,11 @@ GLSL and WebGL2 are the standards affecting browser graphics.
 
 ### Desktop Applications
 
-- [Blender](https://www.blender.org/) - 3D creation suite, from 3D modeling, animation, rendering to video editing.
-- [Processing.org](https://processing.org) Desktop engine with IDE, player for gemerative art and computed visuals
-- [Spline](https://spline.design) - 3D collaborative design tool
+- [Blender](https://www.blender.org/) - Full-size 3D creation suite: 3D modeling, animation, rendering to video editing +.
+- [Processing.org](https://processing.org) Generative art application, with runner/viewer
+- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity
+- [Godot](https://godotengine.org) - 2D/3D game engine
+- [PyGame](https://www.pygame.org) - game and multimedia application engine
 
 ### 3rd Party Platforms
 
