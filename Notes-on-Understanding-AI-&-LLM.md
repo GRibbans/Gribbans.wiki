@@ -9,6 +9,8 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 > [!NOTE]  
 > Find the journal article on extreme extended training to form geometric learning and recall.
 
+| SYSTEM NAME                                                                                  | DESCRIPTION                                 |
+| :------------------------------------------------------------------------------------------- | :------------------------------------------ |
 | Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)| 
 | Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 
 | QLoRA Efficient Finetuning of Quantized LLMs | [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)| 
@@ -28,20 +30,16 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 A few from left-fieldish, as programming for ontology, reasoning, semantics etc. are one of the hard parts in this space.
  
+ | SYSTEM NAME                                                                                  | DESCRIPTION                                 |
+| :------------------------------------------------------------------------------------------- | :------------------------------------------ |
 | Continual Learning, Fast and Slow | [arXiv.2209.02370](https://doi.org/10.48550/arXiv.2209.02370) |
 | Events as Entities in Ontology-Driven Conceptual Modeling | [Springer](http://dx.doi.org/10.1007/978-3-030-33223-5_39)
 | Types and taxonomic structures in conceptual modeling | A novel ontological theory and engineering support | [Elsevier](https://doi.org/10.1016/j.datak.2021.101891) |
-
 | 'The Role of the Systemic View in Foundational Ontologies' | [Semantic Scholar](https://www.semanticscholar.org/paper/The-Role-of-the-Systemic-View-in-Foundational-Mizoguchi-Borgo/f5834ec8d84d7859abf75bc436f417134cfb2bcb) |
-
 | Buffer of Thoughts | Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271) |
-
 | Language of Thought Hypothesis | [Archive.org](https://web.archive.org/web/20190302182756/http://pdfs.semanticscholar.org/a794/f8274c67ac0975506011dfa5c7c12bc69a21.pdf) |
-
 | A critical review of argument visualization tools: do users become better reasoners? | [ResearchGate](https://www.researchgate.net/publication/27708440_A_critical_review_of_argument_visualization_tools_Do_users_become_better_reasoners) |
-
 | Defeasible Logic Programming: An Argumentative Approach | [arXiv.cs/0302029](https://doi.org/10.48550/arXiv.cs/0302029) |
-
 
 ## Best Practice Methods
 
