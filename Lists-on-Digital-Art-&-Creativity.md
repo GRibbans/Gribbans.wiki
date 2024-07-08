@@ -13,7 +13,8 @@ GLSL and WebGL2 are the standards affecting browser graphics.
 - [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
-- [Three.js](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL
+- [Three.JS](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL.
+- [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web
 
 ### Desktop Applications
 
