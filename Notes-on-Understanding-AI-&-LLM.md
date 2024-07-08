@@ -9,33 +9,39 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 > [!NOTE]  
 > Find the journal article on extreme extended training to form geometric learning and recall.
 
-- Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)
-- Demystifying Prompts in Language Models via Perplexity Estimation [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)
-- QLoRA Efficient Finetuning of Quantized LLMs [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)
-- Scaling Instructable Agents Across Many Simulated Worlds [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)
-- LLM In-Context Recall is Prompt Dependent [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)
-- Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)
-- Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach [arXiv.2101.00135](https://doi.org/10.48550/arXiv.2101.00135)
-- A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT [arXiv.2302.11382](https://doi.org/10.48550/arXiv.2302.11382)
-- AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT [2405.14906](https://arxiv.org/pdf/2405.14906)
-- LLM In-Context Recall is Prompt Dependent [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)
-- Emergent Tool Use from Multi-Agent Autocurricula [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)
-- Chain-of-Note - Enhancing robustness in Retrieval Augmented Large Language Models [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210)
-- How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models [arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)
-- A Taxonomy of Prompt Modifiers for Text-to-Image Generation [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)
-- Knowledge Technologies by Nick Milton [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)
-- RAFT - A new way to teach LLMs to be better at RAG [arXiv.2403.10131](https://doi.org/10.48550/arXiv.2403.10131)
+| Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)| 
+| Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 
+| QLoRA Efficient Finetuning of Quantized LLMs | [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)| 
+| Scaling Instructable Agents Across Many Simulated Worlds | [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)| 
+| LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
+| Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery | [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)| 
+| Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach | [arXiv.2101.00135](https://doi.org/10.48550/arXiv.2101.00135)| 
+| A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT | [arXiv.2302.11382](https://doi.org/10.48550/arXiv.2302.11382)| 
+| AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906)| 
+| LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
+| Emergent Tool Use from Multi-Agent Autocurricula | [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)| 
+| Chain-of-Note | Enhancing robustness in Retrieval Augmented Large Language Models | [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210)| 
+| How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models [arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)| 
+| A Taxonomy of Prompt Modifiers for Text-to-Image Generation | [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)| 
+| Knowledge Technologies by Nick Milton|  [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)| 
+| RAFT - A new way to teach LLMs to be better at RAG | [arXiv.2403.10131](https://doi.org/10.48550/arXiv.2403.10131)| 
 
 A few from left-fieldish, as programming for ontology, reasoning, semantics etc. are one of the hard parts in this space.
  
-- Continual Learning, Fast and Slow [arXiv.2209.02370](https://doi.org/10.48550/arXiv.2209.02370)
-- Events as Entities in Ontology-Driven Conceptual Modeling [Springer](http://dx.doi.org/10.1007/978-3-030-33223-5_39)
-- Types and taxonomic structures in conceptual modeling - A novel ontological theory and engineering support [Elsevier](https://doi.org/10.1016/j.datak.2021.101891)
-- 'The Role of the Systemic View in Foundational Ontologies' [Semantic Scholar](https://www.semanticscholar.org/paper/The-Role-of-the-Systemic-View-in-Foundational-Mizoguchi-Borgo/f5834ec8d84d7859abf75bc436f417134cfb2bcb)
-- Buffer of Thoughts - Thought-Augmented Reasoning with Large Language Models [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)
-- Language of Thought Hypothesis [Archive.org](https://web.archive.org/web/20190302182756/http://pdfs.semanticscholar.org/a794/f8274c67ac0975506011dfa5c7c12bc69a21.pdf)
-- A critical review of argument visualization tools: do users become better reasoners? [ResearchGate](https://www.researchgate.net/publication/27708440_A_critical_review_of_argument_visualization_tools_Do_users_become_better_reasoners)
-- Defeasible Logic Programming: An Argumentative Approach [arXiv.cs/0302029](https://doi.org/10.48550/arXiv.cs/0302029)
+| Continual Learning, Fast and Slow | [arXiv.2209.02370](https://doi.org/10.48550/arXiv.2209.02370) |
+| Events as Entities in Ontology-Driven Conceptual Modeling | [Springer](http://dx.doi.org/10.1007/978-3-030-33223-5_39)
+| Types and taxonomic structures in conceptual modeling | A novel ontological theory and engineering support | [Elsevier](https://doi.org/10.1016/j.datak.2021.101891) |
+
+| 'The Role of the Systemic View in Foundational Ontologies' | [Semantic Scholar](https://www.semanticscholar.org/paper/The-Role-of-the-Systemic-View-in-Foundational-Mizoguchi-Borgo/f5834ec8d84d7859abf75bc436f417134cfb2bcb) |
+
+| Buffer of Thoughts | Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271) |
+
+| Language of Thought Hypothesis | [Archive.org](https://web.archive.org/web/20190302182756/http://pdfs.semanticscholar.org/a794/f8274c67ac0975506011dfa5c7c12bc69a21.pdf) |
+
+| A critical review of argument visualization tools: do users become better reasoners? | [ResearchGate](https://www.researchgate.net/publication/27708440_A_critical_review_of_argument_visualization_tools_Do_users_become_better_reasoners) |
+
+| Defeasible Logic Programming: An Argumentative Approach | [arXiv.cs/0302029](https://doi.org/10.48550/arXiv.cs/0302029) |
+
 
 ## Best Practice Methods
 

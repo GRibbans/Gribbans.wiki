@@ -22,7 +22,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform                      |
 | [DronaHQ](https://www.dronahq.com)    | Cloud        | Low code app development platform for internal apps |
 | [Flutterflow](https://flutterflow.io) | Cloud        | Developer platform for cross platform B2C apps      |
-| [Glide](https://www.glideapps.com)    | Cloud        | Developer platform for internal apps, generous free |X
+| [Glide](https://www.glideapps.com)    | Cloud        | Developer platform for internal apps, generous free |
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation               |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)       |
 | [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                           |
