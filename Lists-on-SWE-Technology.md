@@ -187,13 +187,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                               | - |
 
-
 ***
 
 ## Note Todo
 
-- [ ] Add 
-
+Anime.js
+Parsley form validation
+Pixi.js  open-source, cross-platform 2D engine
+JavaScript InfoVis 
+- [ ] Add Aurelia, Meteor, Astro, Preact
+- [ ] Add Animate On Scroll library
+- [ ] Add Moment.js
+- [ ] Add Socket.io
+- [ ] Add Polymer
 - [ ] Add https://dexie.org
 - [ ] Add https://microsoft.github.io/monaco-editor/
 - [ ] Add https://prosemirror.net/
