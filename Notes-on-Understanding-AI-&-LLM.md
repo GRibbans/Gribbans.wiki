@@ -22,7 +22,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 | AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906)| 
 | LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
 | Emergent Tool Use from Multi-Agent Autocurricula | [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)| 
-| Chain-of-Note | Enhancing robustness in Retrieval Augmented Large Language Models | [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210)| 
+| Chain-of-Note - Enhancing robustness in Retrieval Augmented Large Language Models | [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210)| 
 | How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models [arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)| 
 | A Taxonomy of Prompt Modifiers for Text-to-Image Generation | [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)| 
 | Knowledge Technologies by Nick Milton|  [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)| 
