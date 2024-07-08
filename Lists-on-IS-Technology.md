@@ -25,7 +25,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Glide](https://www.glideapps.com)    | Cloud        | Developer platform for internal apps, generous free |
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation               |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)       |
-| [Noodl](https://noodl.net)            | Local        | Local AI assisted app dev                           |
+| [Noodl](https://noodl.net)            | Local        | Free local AI assisted app development (OSS)        |
 | [Pipedream](https://pipedream.com/)   | Cloud        | Workflow middleware (like Zapier), generous free    |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                           |
 | [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
