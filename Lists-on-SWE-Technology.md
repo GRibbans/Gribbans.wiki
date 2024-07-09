@@ -24,13 +24,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [NiceGUI](https://nicegui.io)                    | Python   | Web framework  | Web-based user interface |
 | [Pyramid](https://trypyramid.com)                | Python   | Web framework  | Lighter than Django, more than Flask |
 | [PyFire](https://pyfyre.netlify.app)             | Python   | Web framework  | Python UI framework for reactive web user interfaces |
-| [PyScript](https://github.com/pyscript/pyscript) | Python   | X-Browser      | Enables Python apps/tools made to work in web browsers |
+| [PyScript](https://github.com/pyscript/pyscript) | Python   | Web framework  | Enables Python apps/tools made to work in web browsers |
 | [PyWebIO](https://github.com/pywebio/PyWebIO)    | Python   | Web framework  | Low code web framework |
 | [Reflex](https://reflex.dev)                     | Python   | Web framework  | Framework including ready-made components for web apps  |
 | [Rich](https://github.com/Textualize/rich)       | Python   | CLI            | Library for rich text formatting in the terminal |
 | [Rio](https://rio.dev)                           | Python   | Web framework  | Full-Stack in pure Python. No HTML, CSS needed |
 | [Taipy](https://taipy.io)                        | Python   | Web framework  | Data & AI web application builder |
-| [Textual](https://textual.textualize.io)         | Python   | X-Browser      | AppDev framework to enable Terminal Python UIs |
+| [Textual](https://textual.textualize.io)         | Python   | X-OS framework | AppDev framework to enable Terminal Python UIs |
+| [Toga](https://github.com/beeware/toga)          | Python   | Desktop        | Native UI framework |
 | [Starlette](https://www.starlette.io)            | Python   | Web framework  | Lightweight ASGI framework/toolkit, for async web services |
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
@@ -108,8 +109,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                  | LANGUAGE | DESCRIPTION                                                       |
 |:------------------------------------------------------------ |:-------- |:----------------------------------------------------------------- |
 | [Requests](https://pypi.org/project/requests/)               | Python   | HTTP requests library                                             |
-| [HTTPIE](https://httpie.io)                                  | Python   | An open-source API testing client                                 |
-| + [HTTPIE](https://github.com/httpie/cli)                    | Python   | CLI for http requests                                             |
+| [HTTPIE](https://httpie.io)                                  | Python   | A desktop API testing client, handles JSON.                                  |
+| + [HTTPIE](https://github.com/httpie/cli)                    | Python   | Also available CLI for http requests                                             |
 | [Ice cream](https://github.com/gruns/icecream)               | Python   | Enhanced clarity while debugging                                  |
 | [Pydantic](https://github.com/pydantic/pydantic)             | Python   | Data validation using Python type hints                           |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)          | JS       | Open source text editor for web apps                              |
