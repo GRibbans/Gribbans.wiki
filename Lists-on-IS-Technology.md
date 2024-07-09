@@ -28,8 +28,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Noodl](https://noodl.net)            | Local        | Free local AI assisted app development (OSS)        |
 | [Pipedream](https://pipedream.com/)   | Cloud        | Workflow middleware (like Zapier), generous free    |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                           |
-| [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
-| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
 | [Prisma](https://www.prisma.io)       | Local/Cloud  | ORM for NodeJS, database tool                       |
 | [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
 | [Relume](https://www.relume.io)       | Cloud        | AI assited noloco developer platform                |
@@ -74,7 +72,16 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
 | [VirtualBox](https://virtualbox.org) *                                 | Run Virtual Machines                          |
 
+### IT Infrastructure > Database
+
+| SYSTEM NAME                           | HOST         | DESCRIPTION                                         |
+| ------------------------------------- | ------------ | --------------------------------------------------- |
+| [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
+| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
+
 ## Environments as a Service (EAAS)
+
+For hosting technology see _Infrastructure_.
 
 | SYSTEM NAME                                                                                  | DESCRIPTION                                                |
 | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
@@ -101,6 +108,14 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [TrueNAS Scale](https://www.truenas.com/truenas-scale)                                         | Host OS, support for running VM and Containers                    |
 | [UnRaid](https://unraid.net)                                                                   | Container-ready O/S focused on self-hosted servers and NAS        |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
+
+## Content 
+
+Scope: Generation / Manipulation / Analysis / Management
+
+Docear
+Freeplane
+ArgDown
 
 ---
 
