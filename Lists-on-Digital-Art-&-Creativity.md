@@ -6,29 +6,30 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
 
 ## 2D and 3D Engines
 
-GLSL and WebGL2 are the standards affecting browser graphics.
+GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics.
 
 ### Web Frameworks
 
-- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics
+- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
-- [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models and 3D work
+- [Pixi.js](https://pixijs.com) - 2D WebGL engine.
+- [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models in browser.
 - [Three.JS](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL.
-- [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web
+- [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web.
 
 ### Desktop Applications
 
 - [Blender](https://www.blender.org/) - Full-size 3D creation suite: 3D modeling, animation, rendering to video editing +.
-- [Processing.org](https://processing.org) Generative art application, with runner/viewer
-- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity
-- [Godot](https://godotengine.org) - 2D/3D game engine
-- [PyGame](https://www.pygame.org) - game and multimedia application engine
+- [Processing.org](https://processing.org) Generative art application, with runner/viewer.
+- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity.
+- [Godot](https://godotengine.org) - 2D/3D game engine.
+- [PyGame](https://www.pygame.org) - game and multimedia application engine.
 
 ### 3rd Party Platforms
 
-- [Improviz](https://improviz.rumblesan.com/) - web-based generative graphic platform
-- [Hydra at ojack](https://hydra.ojack.xyz/) - web-based generative graphic platform
-- [P5 Live](https://teddavis.org/p5live/) - web-based generative graphic platform
+- [Improviz](https://improviz.rumblesan.com/) - web-based generative graphic platform.
+- [Hydra at ojack](https://hydra.ojack.xyz/) - web-based generative graphic platform.
+- [P5 Live](https://teddavis.org/p5live/) - web-based generative graphic platform.
 
 ## Shader (GLSL) Related
 
@@ -44,9 +45,9 @@ Small programs running on the GPU to decide how the pixels will behave on the co
 
 Gallery of ideas, for fragment and vertex shaders.
 
-- [ShaderToy](https://www.shadertoy.com/) - Shaders created and shared by users / visitors
-- [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders
-- [ShaderFrog](https://shaderfrog.com/app) - Shaders created and shared by users / visitors
+- [ShaderToy](https://www.shadertoy.com/) - Shaders created and shared by users / visitors.
+- [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders.
+- [ShaderFrog](https://shaderfrog.com/app) - Shaders created and shared by users / visitors.
 
 ### IDE Extensions
 
@@ -82,53 +83,53 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Image Processing
 
-- [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS)
-- [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS)
-- [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS)
+- [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS).
+- [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS).
+- [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS).
 
 ### Digital Art & Design Platforms
 
-- [DrawIO](https://app.diagrams.net) - Diagrams
-- [Figma](https://www.figma.com)  - Design and prototyping tool
-- [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
-- [Khroma] - Colour palettes
-- [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
-- [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS)
+- [DrawIO](https://app.diagrams.net) - Diagramming tool.
+- [Figma](https://www.figma.com)  - Design and prototyping tool.
+- [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app.
+- [Khroma] - Colour palettes.
+- [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS).
+- [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS).
 - [ReCraft] - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
 
 ### Video Processing
 
-- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production
-- [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion
-- [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files
+- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production.
+- [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion.
+- [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files.
 - [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
 - [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
-- [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS)
-- [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS)
+- [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS).
+- [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS).
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - *tip: use to create proxy LQ files for editing.
-- [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS)
-- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins
-- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projectiondome mapping made simple
-- [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS)
-- [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS)
-- [Spout](https://spout.zeal.co/) - realtime video piping via GPU
+- [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS).
+- [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins.
+- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projectiondome mapping made simple.
+- [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS).
+- [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS).
+- [Spout](https://spout.zeal.co/) - realtime video piping via GPU.
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
 - [Topaz AI](https://www.topazlabs.com) - AI video enhancement and upscaling.
-- [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS)
+- [VirtualDub2](http://virtualdub2.com) - Video editor with simple frame-by-frame timeline (OSS).
 
 ## Miscellaneous Tools
 
 | SYSTEM NAME                                 | DESCRIPTION         |
 |:------------------------------------------- |:------------------- |
-| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins |
+| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins. |
 | [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
 | [Spector.js](https://spector.babylonjs.com) | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
 | [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
 | [Tone.js](https://tonejs.github.io)         | Web Audio framework for creating interactive music in the browser. |
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
 | [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
-| [AMD Open SDK](https://gpuopen.com)         | AMD GPU rendering libraries (OSS) |
+| [AMD Open SDK](https://gpuopen.com)         | AMD GPU rendering libraries (OSS). |
 
 ## Plugins for Various Design Tools
 
@@ -158,6 +159,7 @@ A collection of useful or interesting learning resources.
 
 ## Note Todo List
 
+- [ ] Pixi.js  open-source, cross-platform 2D engine
 - [ ] Add QTGMC
 - [ ] Add plugins: Stitch_n_Glitch_3 / GmicPlugin_x64 / PixelDrifter
 - [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse

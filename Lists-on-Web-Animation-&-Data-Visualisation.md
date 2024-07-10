@@ -36,11 +36,12 @@ Covering JavaScript and CSS3 tools.
 | [D3](https://d3js.org/)                                          | JS based library to assist with custom dynamic visualizations |
 | [DrawIO](https://app.diagrams.net)                               | Free desktop / online diagram software                        |
 | [Eraser](https://www.eraser.io)                                  | Markdown editor, collaboration, and diagram-as-code builder   |
+| [Go.JS](https://gojs.net)                                        | Diagramming framework for interactive data visualisation      |
+| [JS Charting](https://jscharting.com)                             | - |
 | [Mermaid](https://mermaid.js.org)                                | JS based diagramming and charting tool                        |
 | + [Mermaid Editor](https://mermaid.live/)                        | Free online editor and rendering of Mermaid diagrams          |
 | [Manim](https://github.com/3b1b/manim)                           | An engine for precise programmatic animations                 |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                                              |
-| [Sphinx](https://www.sphinx-doc.org/)                            | Generate from code, structured technical documents            |
 
 ***
 
@@ -50,8 +51,7 @@ Covering JavaScript and CSS3 tools.
 ## Note Todo
 
 - [ ] Anime.js
-- [ ] Pixi.js  open-source, cross-platform 2D engine
 - [ ] Add Animate On Scroll library
-- [ ] Add https://jscharting.com/
+- [x] Add https://jscharting.com/
 - [ ] Add 
 - [ ] Add 

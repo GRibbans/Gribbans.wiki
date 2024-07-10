@@ -96,3 +96,4 @@ A collection of best practices, advice and hopefully a few State-of-the-art (SOT
 - Micro-Agents
 - Fine-Tuning
 - RAG + Fine-Tuning
+- Parallel running of models
