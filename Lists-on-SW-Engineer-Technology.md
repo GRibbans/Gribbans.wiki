@@ -194,6 +194,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- PySide6
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
 - [ ] Add [Toast Terminal UI Calendar](https://ui.toast.com/tui-calendar) 

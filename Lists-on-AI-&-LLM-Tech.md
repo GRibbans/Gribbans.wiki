@@ -50,11 +50,12 @@ All LLM models below have been released to the public, and so can be hosted loca
 | [Wizard LM2](https://ollama.com/library/wizardlm2) | 7B | 4.1GB | Microsoft previous SOTA LLM, May 2024. Fastest model (worst reasoning in WLM2 range) |
 | [Yi v1.5](https://ollama.com/library/yi) | 6B | 3.5GB | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data |
 | ------------- | --------- | ---- | ----------- |
-| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Its highest test score: Python coding |
+| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Its highest test score is for coding in: Python |
+| [CodeGeex4](https://huggingface.co/THUDM/codegeex4-all-9b) | 9B | 5.5GB | Currently it is highest scoring sub 10B param model for coding | 
 | [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
-| [CodeQwen 2.0](https://ollama.com/library/codeqwen) * | 7B | 4.4GB | Its highest test score: JS |
-| [Codestral](https://mistral.ai/news/codestral/) | 22B | 13GB | Mistrals first model focused on code generation |
-| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) * | 16B | 8.9GB | - |
+| [CodeQwen 2.0](https://ollama.com/library/codeqwen) * | 7B | 4.4GB | Its highest test score is for coding in: JS |
+| [Codestral](https://mistral.ai/news/codestral/) | 22B | 13GB | Mistrals first model focused on code generation, req. large capacity GPU |
+| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) * | 16B | 8.9GB | Best coding model (July 2024), but req. large capacity GPU |
 | [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
 | ------------- | --------- | ---- | ----------- |
 | [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
