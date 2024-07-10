@@ -103,7 +103,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS   |
 | [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                            |
 | [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                               |
-| [V0](https://v0.dev) *                                                         | UI generator (limited free)                              |
+| [V0](https://v0.dev) *                                                         | Created by Vercel, it is a React UI generator (limited free)                              |
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                   |
 | [Yeoman](https://yeoman.io/generators)                                         | -                                                        |
 
