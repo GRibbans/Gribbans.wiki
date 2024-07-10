@@ -43,15 +43,7 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 | A critical review of argument visualization tools: do users become better reasoners? | [ResearchGate](https://www.researchgate.net/publication/27708440_A_critical_review_of_argument_visualization_tools_Do_users_become_better_reasoners) |
 | Defeasible Logic Programming: An Argumentative Approach | [arXiv.cs/0302029](https://doi.org/10.48550/arXiv.cs/0302029) |
 
-## Best Practice Methods
-
-> [!IMPORTANT]  
-> For techniques and ideas on Prompt Engineering, see wiki page __TBC__.
-
-A collection of best practices, advice and hopefully a few State-of-the-art (SOTA) ideas.
-
-
-## Approaches and Techniques 
+## Approaches, Techniques & Methods
 
 > [!NOTE]  
 > Approach aka theoretical Method, a set of procedures based on the theories.
@@ -62,8 +54,11 @@ A collection of best practices, advice and hopefully a few State-of-the-art (SOT
 BoT Buffer of Thoughts
 CoT Chain of Thoughts
 
+#### RAG Retrieval Augmentation
 
-### Finance, Cost and VFM
+__TBA__
+
+### Improving LLM Response Timing
 
 #### Context caching
 
@@ -73,7 +68,7 @@ Using _Context Caching_ feature, you can pass content to the model , it then wil
 
 Context caching is particularly well suited to scenarios where a substantial initial context is referenced repeatedly by shorter requests. Consider using context caching for use cases such as:
 
-- Chatbots with extensive system instructions
+- Chat-bots with extensive system instructions
 - Repetitive analysis of lengthy video files
 - Recurring queries against large document sets
 - Frequent code repository analysis or bug fixing
@@ -82,8 +77,22 @@ For Google AI offerings, you can set a "_new ttl_" or "_expire_time_" for a cach
 
 The model doesn't make any distinction between cached tokens and regular input tokens. __Cached content is simply a prefix to the prompt__.
 
-## Ideas on Thought
+## End-user Prompting Best Practice
+
+> [!IMPORTANT]  
+> For techniques and ideas on Prompt Engineering, see wiki page __TBC__.
+
+A collection of best practices, advice and hopefully a few State-of-the-art (SOTA) ideas.
+
+## Cognition (Thinking/Thought)
 
 [Language of Thought Hypothesis](https://en.wikipedia.org/wiki/Language_of_thought_hypothesis)
 
+## Todo
 
+- RAG / RALM
+- Multi-modal
+- Agents / Agentic
+- Micro-Agents
+- Fine-Tuning
+- RAG + Fine-Tuning
