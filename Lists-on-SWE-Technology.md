@@ -80,12 +80,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [SkeletonUI](https://www.skeleton.dev)                      | JS CSS   | Components  | Decent, like DaisyUI                                |
 | [Svelte Material UI](https://sveltematerialui.com)          | JS CSS   | Components  | Svelte Material UI components                       |
 | [Svelte UX](https://svelte-ux.techniq.dev)                  | JS CSS   | Components  | Collection of Svelte components                     |
-| [Tailgrids](https://tailgrids.com)                          | JS CSS   | Components  | Tailwind CSS UI components                          |
-| [Tailkit](https://www.tailwind-kit.com)                     | JS CSS   | Components  | Tailwind CSS UI component                           |
-| [Tailwind Elements](https://tw-elements.com)                | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS    |
-| [Tailwind UI](https://tailwindui.com)                       | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
+| [_TailWind_](https://tailwindcss.com)                       | CSS      | Framework   | The powerful web styling behemoth                   |
+| + [Tailgrids](https://tailgrids.com)                          | JS CSS   | Components  | Tailwind CSS UI components                          |
+| + [Tailkit](https://www.tailwind-kit.com)                     | JS CSS   | Components  | Tailwind CSS UI components                          |
+| + [Tailwind Elements](https://tw-elements.com)                | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS    |
+| + [Tailwind UI](https://tailwindui.com)                       | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | Vue focused library                                 |
-| [Vuetify Snips](https://snips.vuetifyjs.com)                | JS CSS   | Components  | Paid, UI collection built with Vuetify              |
+| + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components  | Paid, UI collection built with Vuetify              |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
 
