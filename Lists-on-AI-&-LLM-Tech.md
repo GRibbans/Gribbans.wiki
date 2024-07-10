@@ -148,9 +148,15 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Phidata](https://pypi.org/project/phidata) | framework for building AI Agents with memory storage, contextual knowledge |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 
+## LLM Training and Fine-tuning
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+
+
 ## LLM Infrastructure
 
-### Locally Hosted System Development
+### Locally Hosted System Development and Management
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -192,7 +198,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 - [ ] Add [Gollama](https://github.com/sammcj/gollama) - used to manage Ollama models more easily.
 - [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
-- [ ] [LocalAI](https://github.com/mudler/LocalAI) 
+- [x] [LocalAI](https://github.com/mudler/LocalAI) 
 - [ ] Add [Marker](https://github.com/VikParuchuri/marker)
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) 
 - [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) 
