@@ -59,8 +59,8 @@ This is just a list of model I have tried or made note of due to exceptional sco
 | [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
 | ------------- | --------- | ---- | ----------- |
 | [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
-| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669 MB | Embedding (RAG) model |
-| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274 MB | Embedding (RAG) model |
+| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669MB | Embedding (RAG) model |
+| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274MB | Embedding (RAG) model |
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
