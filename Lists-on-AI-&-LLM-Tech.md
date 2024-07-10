@@ -168,7 +168,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Semchunk](https://github.com/umarbutler/semchunk) | Semantic chunking of text (used in LLM RAG method) |
 | [Text-splitter](https://github.com/benbrandt/text-splitter) | Semantic chunking of text (used in LLM RAG method) |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
-| [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient inference and serving engine |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient inference and serving engine. [Journal Paper](https://arxiv.org/abs/2309.06180) |
 
 ### Local Hosting LLM Servers
 
