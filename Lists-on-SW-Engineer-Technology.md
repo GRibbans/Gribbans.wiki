@@ -188,7 +188,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app for SQLite databases. Manage structure, run SQL etc. |
 | [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
-| [NoCoDB](https://github.com/nocodb/nocodb)                                   | - |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                               | - |
 
@@ -250,8 +249,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
 - [ ] Add [Alpine JS](https://alpinejs.dev) - lightweight JS library
 - [ ] Add [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
-- [ ] Add [DivJoy](https://divjoy.com) - ADD TO UI GENERATORS?
-- [ ] Add [AnimaApp](https://www.animaapp.com) - ADD TO UI GENERATORS?
 - [ ] Add [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
 - [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
 - [ ] Add [Shards Vue](https://github.com/DesignRevision/shards-vue)
@@ -265,6 +262,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Completed ToDo Items
 
+- [x] ~~Add [DivJoy](https://divjoy.com)~~
+- [x] ~~Add [AnimaApp](https://www.animaapp.com)~~
 - [x] ~~Add [GlideApps](https://grid.glideapps.com) - A React data grid~~
 - [X] ~~Add [Fancyapps UI](https://github.com/fancyapps/ui) | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |~~
 - [X] ~~Add [Docsify](https://github.com/docsifyjs/docsify)~~
