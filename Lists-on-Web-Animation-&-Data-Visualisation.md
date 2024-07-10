@@ -49,6 +49,9 @@ Covering JavaScript and CSS3 tools.
 
 ## Note Todo
 
+- [ ] Anime.js
+- [ ] Pixi.js  open-source, cross-platform 2D engine
+- [ ] Add Animate On Scroll library
 - [ ] Add https://jscharting.com/
 - [ ] Add 
 - [ ] Add 

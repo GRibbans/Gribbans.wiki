@@ -94,6 +94,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                                    | DESCRIPTION                                              |
 | :----------------------------------------------------------------------------- | :------------------------------------------------------- |
+| [AnimaApp](https://www.animaapp.com)                                           ||
+| [DivJoy](https://divjoy.com)                                                   ||
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites |
 | [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                           |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                           |
@@ -203,25 +205,25 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [Prismic](https://prismic.io) 
 - [ ] [Preline](https://preline.co) 
 - [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) 
-- [ ] Anime.js
-- [ ] Parsley form validation
-- [ ] Pixi.js  open-source, cross-platform 2D engine
-- [ ] JavaScript InfoVis 
-- [ ] Add Aurelia, Meteor, Astro, Preact
-- [ ] Add Animate On Scroll library
+- [ ] Add Parsley form validation
+- [ ] Add JavaScript InfoVis 
+- [ ] Add Aurelia
+- [ ] Add Meteor
+- [ ] Add Astro 
+- [ ] Add Preact
 - [ ] Add Moment.js
 - [ ] Add Socket.io
 - [ ] Add Polymer
-- [ ] Add https://dexie.org
-- [ ] Add https://microsoft.github.io/monaco-editor/
-- [ ] Add https://prosemirror.net/
-- [ ] Add https://github.com/haxzie/snipp.in
-- [ ] Add https://octo.app/
-- [ ] Add https://vuestripe.com/
-- [ ] Add https://freedomevenden.com/projects/vue-markdown-it
-- [ ] Add https://github.com/f3ve/vue-markdown-it
-- [ ] Add https://yikoyu.github.io/vuetify-pro-tiptap
-- [ ] Add https://micropython.org/
+- [ ] Add [Dexie](https://dexie.org)
+- [ ] Add [Monaco Editor](https://microsoft.github.io/monaco-editor/)
+- [ ] Add [Prose Mirror](https://prosemirror.net)
+- [ ] Add [Snipp.in](https://github.com/haxzie/snipp.in)
+- [ ] Add [Octo](https://octo.app)
+- [ ] Add [Vue Stripe](https://vuestripe.com/)
+- [ ] Add [Vue Markdown It](https://freedomevenden.com/projects/vue-markdown-it)
+- [ ] Add [Vuetify Markdown It](https://github.com/f3ve/vue-markdown-it)
+- [ ] Add [Vuetify Tiptap](https://yikoyu.github.io/vuetify-pro-tiptap)
+- [ ] Add [Micro Python](https://micropython.org/)
 - [ ] Add [Pyodide](https://github.com/pyodide/pyodide)
 - [ ] Add [11ty](https://www.11ty.dev) - decent static site generator
 - [ ] Add [Docsify](https://docsify.js.org) - documentation site generator from markdown files
@@ -233,10 +235,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [UmiJS](https://d.umijs.org) - static site framework for component development
 - [ ] Add [Alita JS](https://alitajs.com) - React framework based on umi.
 = [ ] Add [Nuxt UI](https://ui.nuxt.com)
-- [ ] Add [Zeal]() - offline documentation browser for software developers (only recentlyfound these type of apps exist!)
+- [ ] Add [Zeal]() - offline documentation browser for software developers (only recently found these type of apps exist!)
 - [ ] Add [YouTrack]() - Project management, wiki, kanban gantt charts, can be externally accessible e.g. clients etc.
 - [ ] Add [Codeberg]() - Git hosting for OSS projects
-- [ ] Add [Sphinx]() use for documentation websites, self-hostable and far cheaper than [readthedocs]() [gitbook]() 
+- [ ] Add [Sphinx]() use for documentation websites, self-hostable and far cheaper than 
+- [ ] Add [Readthedocs]() 
+- [ ] Add [Gitbook]() 
 - [ ] Add [Tenacity]() on PyPi 
 - [ ] Add [Golden Layout](https://github.com/golden-layout/golden-layout)
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
@@ -258,7 +262,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | JavaScript runtime, bundler, test runner, and package manager |
 - [ ] Add [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites)), written in Rust
-
 
 ### Completed ToDo Items
 
