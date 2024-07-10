@@ -125,16 +125,16 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 ## Database System
 
-| SYSTEM NAME                                                               | HOST        | DESCRIPTION                                       |
-| ------------------------------------------------------------------------- | ----------- | ------------------------------------------------- |
-| [Dragonflydb.io](https://www.dragonflydb.io)                              | -           | Key-value store, drop in replacement for Redis    |
-| [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                       |
-| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud       | Multi-region cloud database                       |
-| [NoCoDB](https://github.com/nocodb/nocodb)                                | -           | - |
-| [Pocketbase](https://pocketbase.io/)                                      | Local       | Embedded database, REST API, authentication (OSS) |
-| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud | Serverless Postgres database                      |
-| [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication         |
-| [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                       |
+| SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                 |
+| ------------------------------------------------------------------------- | ----------- | ----------------------------------------------------------- |
+| [Dragonflydb.io](https://www.dragonflydb.io)                              | -           | Key-value store, drop in replacement for Redis              |
+| [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                                 |
+| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud       | Multi-region cloud database                                 |
+| [NoCoDB](https://github.com/nocodb/nocodb)                                | Local       | Turn databases into spreadsheets, similar to Airtable (OSS) |
+| [Pocketbase](https://pocketbase.io)                                       | Local       | Embedded database, REST API, authentication (OSS)           |
+| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud | Serverless Postgres database                                |
+| [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                   |
+| [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                                 |
 
 ## Container & Cloud Environments as a Service (EAAS) 
 
