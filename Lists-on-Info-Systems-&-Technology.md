@@ -5,9 +5,18 @@
 
 Lists of IS and IT software worth investigating for use in future projects.
 
-## Management & Workflow Platforms
+***
+
+## Content Software
 
 _Scope: Content Generation / Manipulation / Analysis / Management_
+
+For visual creative technology, see page on _Digital Art & Creativity_, and Data Visualisation and Diagrams, see page on _Web Animation & Data Visualisation_.
+
+__TBC__
+
+## Management & Workflow Platforms
+
 _Scope: File / Information / Reference / Project Management_
 
 | SYSTEM NAME                              | DESCRIPTION                                        |
@@ -15,12 +24,12 @@ _Scope: File / Information / Reference / Project Management_
 | [ArgDown](https://argdown.org/)          | Argumentation analysis, outlines lines of reason   |
 | [Docear](https://docear.org/)            | Part information mapper and part reference manager |
 | [Freeplane](https://docs.freeplane.org/) | Tool for concept mapping / information mapping     |
-| GitHub Projects | - |
-| Jira Confluence | - |
-| Linear | - |
-| Notion | - |
-| Plane | - |
-| YouTrack | - |
+| [GitHub Projects](https://github.com/features/issues) | Issues, Projects, Roadmaps per GitHub repo |
+| [Jira Confluence](https://www.atlassian.com/software/confluence) | - |
+| [Linear](https://linear.app) | - |
+| [Notion](https://www.notion.so) | - |
+| [Plane](https://plane.so) | - |
+| [YouTrack](https://www.jetbrains.com/youtrack) | - |
 
 ## Terminal and CLIs
 

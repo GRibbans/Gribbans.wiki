@@ -88,6 +88,8 @@ N.B. For derivatives of VS Code/Codium.
 
 ### Digital Art & Design Platforms
 
+- [DrawIO](https://app.diagrams.net) - Diagrams
+- [Figma](https://www.figma.com)  - Design and prototyping tool
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app
 - [Khroma] - Colour palettes
 - [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS)
@@ -150,7 +152,7 @@ A collection of useful or interesting learning resources.
 
 - [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY)
 - [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
-[Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
+- [Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
 
 ***
 
