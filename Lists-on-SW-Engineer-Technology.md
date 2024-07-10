@@ -111,24 +111,25 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Libraries & Tools
 
-| SYSTEM NAME                                                  | LANGUAGE | DESCRIPTION                                                       |
-|:------------------------------------------------------------ |:-------- |:----------------------------------------------------------------- |
-| [Requests](https://pypi.org/project/requests/)               | Python   | HTTP requests library                                             |
-| [HTTPIE](https://httpie.io)                                  | Python   | A desktop API testing client, handles JSON.                                  |
-| + [HTTPIE](https://github.com/httpie/cli)                    | Python   | Also available CLI for http requests                                             |
-| [Ice cream](https://github.com/gruns/icecream)               | Python   | Enhanced clarity while debugging                                  |
-| [Pydantic](https://github.com/pydantic/pydantic)             | Python   | Data validation using Python type hints                           |
-| [Sun Editor](https://github.com/JiHong88/SunEditor)          | JS       | Open source text editor for web apps                              |
-| [Trio](https://github.com/python-trio/trio)                  | Python   | Library cover for async concurrency and I/O                       |
-| [Mistune](https://github.com/lepture/mistune)                | Python   | Python markdown parser                                            |
-| [HttpX](https://www.python-httpx.org)                        | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
-| [Inline-CSS](https://github.com/jonkemp/inline-css)          | Python   | Convert applicable CSS from linked file to inline (emails)        |
-| [React Markdown](https://github.com/remarkjs/react-markdown) | JS       | Markdown component for React                                      |
-| [Rye](https://github.com/astral-sh/rye)                      | Python   | Project and package management, inc. Ruff, UV among others        |
-| [UV](https://github.com/astral-sh/uv)                        | Python   | Package installer and resolver. Replaces `PIP`                    |
-| [Ruff](https://github.com/astral-sh/ruff)                    | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
-| [PyOxidizer](https://github.com/indygreg/PyOxidizer)         | Python   | - |
-| [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python | - |
+| SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                       |
+|:--------------------------------------------------------------- |:-------- |:----------------------------------------------------------------- |
+| [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
+| [HTTPIE](https://httpie.io)                                     | Python   | A desktop API testing client, handles JSON.                       |
+| + [HTTPIE](https://github.com/httpie/cli)                       | Python   | Also available CLI for `http` requests                            |
+| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Enhanced clarity while debugging                                  |
+| [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                           |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
+| [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
+| [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
+| [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
+| [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
+| [React Markdown](https://github.com/remarkjs/react-markdown)    | JS       | Markdown component for React                                      |
+| [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                 |
+| [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
+| [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
+| [PyOxidizer](https://github.com/indygreg/PyOxidizer)            | Python   | Packing tool utility for producing binaries that embed Python     |
+| [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python   | An alternative Python runner                                      |
+| [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
 
 ## Miscellaneous
 
@@ -144,7 +145,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Katalon](https://katalon.com)                       | VARIOUS  | Testing  | UI and API testing, CI runnable                         |
 | [Browserless](https://browserless.io)                | -        | Testing  | Cloud test automation                                   |
 | [K6](https://k6.io/open-source)                      | JS       | Testing  | OSS load testing                                        |
-| [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python: unittest                               |
+| [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python `unittest`                              |
 | [LambdaTest](https://www.lambdatest.com)             | VARIOUS  | Testing  | Cloud testing platform                                  |
 
 ### Documentation Platforms
@@ -164,26 +165,25 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 > [!IMPORTANT]  
 > Review, and decide id the best place might be the note on IS Technology.
 
-| SYSTEM NAME                                                                  | DESCRIPTION |
-| :--------------------------------------------------------------------------- | :---------- |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                   | Desktop app for SQLite databases. Manage structure, run SQL etc. |
-| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker) | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
-| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)     | A markdown visual design tool|
-| [Modern Font Stacks](https://modernfontstacks.com)                           | List of CSS typeface classification for every modern OS |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                       | Free fonts collection, good for bitmap-style terminals fonts |
-| [Neumorphism CSS](https://neumorphism.io)                                    | Neumorphism element CSS generator |
-| [Readme Tech Stack cards](https://github-readme-tech-stack.vercel.app)       | Create custom tech-stack cards |
-| [Snipp.in](https://github.com/haxzie/snipp.in)                               | - |
-| [SVG Repo Tools](https://www.svgrepo.com/tools)                              | List of tools related to SVG, and vector design |
-| [VectorMaker](https://vectormaker.co/)                                       | Convert images into vector SVG |
-| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                       | Vue 3 library supporting drag and drop in many configurations |
+| SYSTEM NAME                                                                    | DESCRIPTION |
+| :----------------------------------------------------------------------------- | :---------- |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                     | Desktop app for SQLite databases access and management |
+| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)   | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
+| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)       | A markdown visual design tool |
+| [Modern Font Stacks](https://modernfontstacks.com)                             | List of CSS typeface classification for every modern OS |
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                         | Free fonts collection, good for bitmap-style terminals fonts |
+| [Neumorphism CSS](https://neumorphism.io)                                      | Neumorphism element CSS generator |
+| [Tech Stack Shield Cards](https://github.com/0l1v3rr/github-readme-tech-stack) | Create custom tech-stack cards |
+| [Snipp.in](https://github.com/haxzie/snipp.in)                                 | - |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                                | List of tools related to SVG, and vector design |
+| [VectorMaker](https://vectormaker.co/)                                         | Convert images into vector SVG |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                         | Vue 3 library supporting drag and drop in many configurations |
 
 ***
 
 ## Note Todo
 
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
-- [x] [MarkDoc](https://markdoc.dev/) - Markdown authoring framework 
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
 - [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
 - [ ] [Tinymce](https://github.com/tinymce/tinymce) 
@@ -222,14 +222,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Ant Pro Components](https://pro-components.antdigital.dev)
 - [ ] Add [UmiJS](https://d.umijs.org) - static site framework for component development
 - [ ] Add [Alita JS](https://alitajs.com) - React framework based on umi.
-= [ ] Add [Nuxt UI](https://ui.nuxt.com)
+- [ ] Add [Nuxt UI](https://ui.nuxt.com)
 - [ ] Add [Zeal]() - offline documentation browser for software developers (only recently found these type of apps exist!)
-- [ ] Add [YouTrack]() - Project management, wiki, kanban gantt charts, can be externally accessible e.g. clients etc.
 - [ ] Add [Codeberg]() - Git hosting for OSS projects
 - [ ] Add [Tenacity]() on PyPi 
 - [ ] Add [Golden Layout](https://github.com/golden-layout/golden-layout)
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
-- [ ] Add [podman-tui](https://github.com/containers/podman-tui) - terminal application
+- [ ] Add [Podman-tui](https://github.com/containers/podman-tui) - terminal application
 - [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
 - [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
 - [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
@@ -248,6 +247,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Completed ToDo Items
 
+- [x] [MarkDoc](https://markdoc.dev/) - Markdown authoring framework 
 - [x] ~~Add [DivJoy](https://divjoy.com)~~
 - [x] ~~Add [AnimaApp](https://www.animaapp.com)~~
 - [x] ~~Add [GlideApps](https://grid.glideapps.com) - A React data grid~~

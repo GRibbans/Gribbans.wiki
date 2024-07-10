@@ -189,6 +189,9 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
+- [ ] Add [Gollama](https://github.com/sammcj/gollama) - used to manage Ollama models more easily.
+- [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
+- [ ] [LocalAI](https://github.com/mudler/LocalAI) 
 - [ ] Add [Marker](https://github.com/VikParuchuri/marker)
 - [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) 
 - [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) 
@@ -213,7 +216,6 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 - [ ] Add [IllaBuilder](https://github.com/illacloud/illa-builder) -
 - [ ] Add [OpenUI](https://github.com/wandb/openui)
 - [ ] Add [OpenAgents](https://github.com/xlang-ai/OpenAgents)
-- [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
 - [ ] Add [Firecrawl](https://github.com/mendableai/firecrawl) - Convert any website into LLM-ready markdown or structured data
 - [ ] Add [Draw-a-UI](https://www.draw-a-ui.com) - convert image to code
 - [ ] Add [Agentic] - ?

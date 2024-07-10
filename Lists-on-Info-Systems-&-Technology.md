@@ -15,21 +15,30 @@ For visual creative technology, see page on _Digital Art & Creativity_, and Data
 
 __TBC__
 
-## Management & Workflow Platforms
+## Personal Workflow & Time / Information Management
 
 _Scope: File / Information / Reference / Project Management_
 
+| SYSTEM NAME                                                      | DESCRIPTION                                              |
+| :--------------------------------------------------------------- | :------------------------------------------------------- |
+| [ArgDown](https://argdown.org/)                                  | Argumentation analysis, outlines lines of reason         |
+| [Docear](https://docear.org/)                                    | Part information mapper and part reference manager       |
+| [Freeplane](https://docs.freeplane.org/)                         | Tool for concept mapping / information mapping           |
+| [GitHub Projects](https://github.com/features/issues)            | Create Issues, Projects, Roadmaps per GitHub repo        |
+| [Jira Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management              |
+| [Linear](https://linear.app)                                     | Product management tool: Issues, Projects, Initiatives   |
+| [Notion](https://www.notion.so)                                  | Note-taking and workflow app to support organisation     |
+| [Plane](https://plane.so)                                        | Cloud and self-hosted project and product management app |
+| [YouTrack](https://www.jetbrains.com/youtrack)                   | By JetBrains. Bug tracker, Issue and Project management  |
+
+## System Management Dashboard
+
 | SYSTEM NAME                              | DESCRIPTION                                        |
 | :--------------------------------------- | :------------------------------------------------- |
-| [ArgDown](https://argdown.org/)          | Argumentation analysis, outlines lines of reason   |
-| [Docear](https://docear.org/)            | Part information mapper and part reference manager |
-| [Freeplane](https://docs.freeplane.org/) | Tool for concept mapping / information mapping     |
-| [GitHub Projects](https://github.com/features/issues) | Issues, Projects, Roadmaps per GitHub repo |
-| [Jira Confluence](https://www.atlassian.com/software/confluence) | - |
-| [Linear](https://linear.app) | - |
-| [Notion](https://www.notion.so) | - |
-| [Plane](https://plane.so) | - |
-| [YouTrack](https://www.jetbrains.com/youtrack) | - |
+| [Webmin](https://webmin.com)             | UNIX server system administration                  |
+| [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
+| [Heimdall](https://heimdall.site)        | Server application management dashboard            |
+| [Homearr](https://homarr.dev)            | Server management dashboard                        |
 
 ## Terminal and CLIs
 
@@ -151,7 +160,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Replit](https://replit.com) *                                                      | Cloud development platform with AI, has a decent free tier     |
 | [TestContainers](https://testcontainers.com) *                                      | Spin up and test specific apps/envs                            |
 
-## Remote Access Tools
+## Remote Access & VPN
 
 For hosting technology see _Infrastructure_.
 
@@ -159,21 +168,23 @@ For hosting technology see _Infrastructure_.
 | ----------------------------------------- | --------------------------------------------------- |
 | [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                 |
 | [Kasm](https://kasmweb.com)               | Access remote desktops via browser                  |
+| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network   |
 
 ## Operating Systems
 
-| SYSTEM NAME                                                                                    | DESCRIPTION                                                       |
-| ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [Alpine Linux](https://alpinelinux.org) *                                                      | Tiny container OS                                                 |
-| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) *                                    | Sub 5MB container image                                           |
-| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine)                              | Sub 5MB container image                                           |
-| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway)                          | Immutable atomic OS                                               |
-| [Micro OS](https://microos.opensuse.org)                                                       | By openSUSE, atomic, 1GB RAM, designed for containers             |
-| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)                        | Linux OS from VMWare, enterprise grade container OS build         |
-| [Proxmox](https://www.proxmox.com/en)                                                          | Support for running VM and Containers                             |
-| [TrueNAS Scale](https://www.truenas.com/truenas-scale)                                         | Host OS, support for running VM and Containers                    |
-| [UnRaid](https://unraid.net)                                                                   | Container-ready O/S focused on self-hosted servers and NAS        |
-| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
+| SYSTEM NAME                                                                                  | DESCRIPTION                                                       |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [Alpine Linux](https://alpinelinux.org) *                                                    | Tiny container OS                                                 |
+| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) *                                  | Sub 5MB container image                                           |
+| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine)                            | Sub 5MB container image                                           |
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway)                        | Immutable atomic OS                                               |
+| [Micro OS](https://microos.opensuse.org)                                                     | By OpenSUSE, atomic, 1GB RAM, designed for containers             |
+| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)                      | Linux OS from VMWare, enterprise grade container OS build         |
+| [Proxmox](https://www.proxmox.com/en)                                                        | Support for running VM and Containers                             |
+| [TrueNAS Scale](https://www.truenas.com/truenas-scale)                                       | Host OS, support for running VM and Containers                    |
+| [UnRaid](https://unraid.net)                                                                 | Container-ready O/S focused on self-hosted servers and NAS        |
+| [Umbrel OS](http://www.umbrel.com)                                                           | Homelab server focused OS, supports docker containers             |
+| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
 ---
 
@@ -185,14 +196,9 @@ For hosting technology see _Infrastructure_.
 - [ ] [Open Props](https://open-props.style)
 - [ ] [SourceHut](https://sourcehut.org)
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
-- [ ] [LocalAI](https://github.com/mudler/LocalAI) - MOVE TO AI/llm NOTE
+
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
-- [ ] [Dashy](https://dashy.to) - HomeLab dashboard:
-- [ ] [Heimdall](https://heimdall.site)
-- [ ] [Homearr](https://homarr.dev)
-- [ ] [Webmin](https://webmin.com) for bare-metal servers
-- [ ] [TailScale] - HomeLab security:
 - [ ] [LetsEncrypt]
 - [ ] [Tigerbeetle] - what should the section title be?
 - [ ] [MiniKube]
@@ -203,13 +209,18 @@ For hosting technology see _Infrastructure_.
 
 ### Completed To-do
 
+- [x] ~~[Dashy](https://dashy.to) - HomeLab dashboard:~~
+- [x] ~~[Heimdall](https://heimdall.site)~~
+- [x] ~~[Homearr](https://homarr.dev)~~
+- [x] ~~[Webmin](https://webmin.com) for bare-metal servers~~
+- [x] ~~Add [YouTrack]() - Project management, wiki, kanban gantt charts, can be externally accessible e.g. clients etc.~~
+- [x] ~~[TailScale] - HomeLab security:~~
 - [x] ~~Add [Sphinx](https://www.sphinx-doc.org) - use for documentation websites, self-hostable and far cheaper than~~
 - [x] ~~Add [MKDocs](https://www.mkdocs.org)~~
 - [x] ~~Add [Readthedocs](https://about.readthedocs.com)~~
 - [x] ~~Add [Gitbook](https://www.gitbook.com/)~~ 
 - [x] ~~[Codeberg](https://codeberg.org)~~
 - [x] ~~[Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )~~
-- [x] ~~Zeal~~
 - [x] ~~HomeLab OS: PhotonOS, UnRaid, Proxmox OpenMediaServer True NAS Scale~~
 - [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~
 - [x] ~~Create table for CDE's~~
