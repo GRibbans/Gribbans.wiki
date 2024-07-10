@@ -15,16 +15,31 @@ _Scope: Content Generation / Manipulation / Analysis / Management_
 | [Docear](https://docear.org/)            | Part information mapper and part reference manager |
 | [Freeplane](https://docs.freeplane.org/) | Tool for concept mapping / information mapping     |
 
-## Documentation Platforms
+## Terminal and CLIs
 
-| SYSTEM NAME                                  | DESCRIPTION                                                   |
-| :------------------------------------------- | :------------------------------------------------------------ |
-| [Docsify](https://docsify.js.org/)           | Generates HTML documents from .md files on-the-fly            | 
-| [Docusaurus](https://docusaurus.io)          | Uses MDX (markdown superset with JSX) to build HTML and React |
-| [Gitbook](https://www.gitbook.com/)          | Web host for documentation. Expensive, no OSS allowance       |
-| [MKDocs](https://www.mkdocs.org)             | static site generator for project documentation               |
-| [Readthedocs](https://about.readthedocs.com) | Web host for project documentation. Free for OSS projects     |
-| [Sphinx](https://www.sphinx-doc.org)         | Generate from code, structured technical documents            |
+| SYSTEM NAME                                                   | GROUPING | DESCRIPTION |
+|:------------------------------------------------------------- |:-------- |:------------|
+| [Hyper](https://github.com/vercel/hyper)                      | Terminal | By Vercel, modern terminal application |
+| [PowerShell](https://github.com/PowerShell/PowerShell)        | Terminal | Updated terminal |
+| [Tabby](https://github.com/Eugeny/tabby)                      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
+| [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
+| [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
+| [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | SSH with TailScale (VPN), run as SSH client or server |
+| - | - | - |
+| [bat](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
+| [ctop](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
+| [curl](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
+| [fd](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
+| [gh (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
+| [Gitui](https://github.com/extrawurst/gitui) *                | CLI      | CLI for managing Git |
+| [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
+| [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
+| [Lazygit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
+| [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
+| [Midnight Commander](https://github.com/MidnightCommander/mc)*| CLI      | User shell with  text-mode full-screen interface |
+| [sd](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
+| [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
+| [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
 
 ## PAAS
 
@@ -153,7 +168,6 @@ For hosting technology see _Infrastructure_.
 - [ ] [Prefect](https://www.prefect.io/opensource)
 - [ ] [Open Props](https://open-props.style)
 - [ ] [SourceHut](https://sourcehut.org)
-
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [LocalAI](https://github.com/mudler/LocalAI) - MOVE TO AI/llm NOTE
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env

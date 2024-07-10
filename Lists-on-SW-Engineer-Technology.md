@@ -147,31 +147,17 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python: unittest                               |
 | [LambdaTest](https://www.lambdatest.com)             | VARIOUS  | Testing  | Cloud testing platform                                  |
 
-### Terminal and CLIs
+### Documentation Platforms
 
-| SYSTEM NAME                                                   | GROUPING | DESCRIPTION |
-|:------------------------------------------------------------- |:-------- |:------------|
-| [Hyper](https://github.com/vercel/hyper)                      | Terminal | By Vercel, modern terminal application |
-| [PowerShell](https://github.com/PowerShell/PowerShell)        | Terminal | Updated terminal |
-| [Tabby](https://github.com/Eugeny/tabby)                      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
-| [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
-| [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
-| [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | SSH with TailScale (VPN), run as SSH client or server |
-| - | - | - |
-| [bat](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
-| [ctop](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
-| [curl](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
-| [fd](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
-| [gh (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
-| [Gitui](https://github.com/extrawurst/gitui) *                | CLI      | CLI for managing Git |
-| [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
-| [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
-| [Lazygit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
-| [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
-| [Midnight Commander](https://github.com/MidnightCommander/mc)*| CLI      | User shell with  text-mode full-screen interface |
-| [sd](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
-| [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
-| [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
+| SYSTEM NAME                                  | DESCRIPTION                                                   |
+| :------------------------------------------- | :------------------------------------------------------------ |
+| [Docsify](https://docsify.js.org)            | Generates HTML documents from .md files on-the-fly            | 
+| [Docusaurus](https://docusaurus.io)          | Uses MDX (markdown superset with JSX) to build HTML and React |
+| [Gitbook](https://www.gitbook.com)           | Web host for documentation. Expensive, no OSS allowance       |
+| [MarkDoc](https://markdoc.dev)               | - |
+| [MKDocs](https://www.mkdocs.org)             | static site generator for project documentation               |
+| [Readthedocs](https://about.readthedocs.com) | Web host for project documentation. Free for OSS projects     |
+| [Sphinx](https://www.sphinx-doc.org)         | Generate from code, structured technical documents            |
 
 ### Standalone Tech
 
@@ -195,6 +181,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
+- [x] [MarkDoc](https://markdoc.dev/) - Markdown authoring framework 
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
 - [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
 - [ ] [Tinymce](https://github.com/tinymce/tinymce) 
