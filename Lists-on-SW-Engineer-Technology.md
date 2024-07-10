@@ -173,21 +173,22 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ### Standalone Tech
 
 > [!IMPORTANT]  
-> Review, and decide id the best place might be the note on IS Technology.
+> Review, and decide if the best place might be the note on IS Technology.
 
-| SYSTEM NAME                                                                    | DESCRIPTION |
-| :----------------------------------------------------------------------------- | :---------- |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                     | Desktop app for SQLite databases access and management |
-| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)   | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) |
-| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)       | A markdown visual design tool |
-| [Modern Font Stacks](https://modernfontstacks.com)                             | List of CSS typeface classification for every modern OS |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                         | Free fonts collection, good for bitmap-style terminals fonts |
-| [Neumorphism CSS](https://neumorphism.io)                                      | Neumorphism element CSS generator |
-| [Tech Stack Shield Cards](https://github.com/0l1v3rr/github-readme-tech-stack) | Create custom tech-stack cards |
-| [Snipp.in](https://github.com/haxzie/snipp.in)                                 | - |
-| [SVG Repo Tools](https://www.svgrepo.com/tools)                                | List of tools related to SVG, and vector design |
-| [VectorMaker](https://vectormaker.co/)                                         | Convert images into vector SVG |
-| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                         | Vue 3 library supporting drag and drop in many configurations |
+| SYSTEM NAME                                                                   | DESCRIPTION |
+| :---------------------------------------------------------------------------- | :---------- |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                    | Desktop app for SQLite databases access and management |
+| [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)  | Specialist font panel, unique CSS handling, JS debugger | 
+| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)  | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
+| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)      | A markdown visual design tool |
+| [Modern Font Stacks](https://modernfontstacks.com)                            | List of CSS typeface classification for every modern OS |
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                        | Free fonts collection, good for bitmap-style terminals fonts |
+| [Neumorphism CSS](https://neumorphism.io)                                     | Neumorphism element CSS generator |
+| [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack) | Create custom tech-stack cards |
+| [Snipp.in](https://github.com/haxzie/snipp.in)                                | Browser based note taking app, uses the Web API IndexedDB |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                               | List of tools related to SVG, and vector design |
+| [VectorMaker](https://vectormaker.co/)                                        | Convert images into vector SVG |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                        | Vue 3 library supporting drag and drop in many configurations |
 
 ***
 
@@ -195,7 +196,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
-- [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
+- [ ] Add [Toast Terminal UI Calendar](https://ui.toast.com/tui-calendar) 
+- [ ] Add [Toast Terminal UI Tree](https://ui.toast.com/tui-tree)  
+- [ ] Add [Toast Terminal UI Editor](https://ui.toast.com/tui-editor) 
 - [ ] [Tinymce](https://github.com/tinymce/tinymce) 
 - [ ] [Python Rio](https://rio.dev) 
 - [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. - Behave

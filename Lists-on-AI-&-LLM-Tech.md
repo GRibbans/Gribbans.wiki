@@ -139,6 +139,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [ChainForge](https://chainforge.ai) * | LLM prompt engineering tool (OSS) |
 | [CodeAct Agent](https://github.com/xingyaoww/code-act) | Coding agent, uses Mistral |
 | [Cognita](https://github.com/truefoundry/cognita) | RAG framework for building modular applications (OSS) |
+| [CoPilotKit](https://github.com/CopilotKit/CopilotKit) | Incorporate AI into custom applications (OSS) |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
