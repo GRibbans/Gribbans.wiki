@@ -5,15 +5,22 @@
 
 Lists of IS and IT software worth investigating for use in future projects.
 
-## End-User Applications & Workflow Platforms
+## Management & Workflow Platforms
 
 _Scope: Content Generation / Manipulation / Analysis / Management_
+_Scope: File / Information / Reference / Project Management_
 
 | SYSTEM NAME                              | DESCRIPTION                                        |
 | :--------------------------------------- | :------------------------------------------------- |
 | [ArgDown](https://argdown.org/)          | Argumentation analysis, outlines lines of reason   |
 | [Docear](https://docear.org/)            | Part information mapper and part reference manager |
 | [Freeplane](https://docs.freeplane.org/) | Tool for concept mapping / information mapping     |
+| GitHub Projects | - |
+| Jira Confluence | - |
+| Linear | - |
+| Notion | - |
+| Plane | - |
+| YouTrack | - |
 
 ## Terminal and CLIs
 
