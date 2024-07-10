@@ -152,7 +152,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-
+| [NanoGPT](https://github.com/karpathy/nanoGPT) | Lightweight system for training and fine-tuning up to medium size GPT |
 
 ## LLM Infrastructure
 
