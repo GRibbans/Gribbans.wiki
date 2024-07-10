@@ -109,6 +109,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 | [Google Code Transformer](https://labs.google.com/code/transformer) | Very competant model, free access level is generous |
 | [Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
+| [Sourcery ](https://sourcery.ai/)| Python, JS and TS AI code assistant, free for public open source |
 | [Tabnine](https://www.tabnine.com) | Independent company, one of the first |
 | [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
 
