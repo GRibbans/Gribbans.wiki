@@ -38,24 +38,24 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 _Embedding models_ are specialist AI models dedicated to creating embeddings. They are used with Vector databases and the RAG process._
 
-All LLM models below have been released to the public, and so can be hosted locally.
+This is just a list of model I have tried or made note of due to exceptional scoring in tests. All LLM models below have been released to the public, and so can be hosted locally.
 
 | LLM NAME      | PARAMETER | FILE SIZE | DESCRIPTION |
 | ------------- | --------- | --------- | ----------- |
-| [Llama3 Instruct](https://ollama.com/library/llama3) * | 8B | 4.7GB | By Meta, 8B is the budget mode from its latest release |
+| [Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | By Meta, 8B is the budget mode from its latest release |
 | [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | General purpose AI |
 | [Openhermes v2.5](https://ollama.com/library/openhermes) | 7.24B | 4.1GB | fine-tuned by Teknium on Mistral with fully open datasets |
-| [Phi 3 Small](https://ollama.com/library/phi3) * | 3.8B | 2.3GB | Microsofts new small, but powerful (equiv. GPT 3.5) |
-| [Qwen v2](https://github.com/QwenLM/Qwen2) * | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
+| [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts new small, but powerful (equiv. GPT 3.5) |
+| [Qwen v2](https://github.com/QwenLM/Qwen2) | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
 | [Wizard LM2](https://ollama.com/library/wizardlm2) | 7B | 4.1GB | MS's previous SOTA, May 2024. Fastest model (worst reasoning in WLM2 range) |
 | [Yi v1.5](https://ollama.com/library/yi) | 6B | 3.5GB | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data |
 | ------------- | --------- | ---- | ----------- |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b) | 6.7B | 7.2GB | Its highest test score is for coding in: Python |
 | [CodeGeex4](https://huggingface.co/THUDM/codegeex4-all-9b) | 9B | 5.5GB | Currently it is highest scoring sub 10B param model for coding | 
 | [Codegemma Instruct](https://ollama.com/library/codegemma) | 7B | 5.0GB | - |
-| [CodeQwen 2.0](https://ollama.com/library/codeqwen) * | 7B | 4.4GB | Its highest test score is for coding in: JS |
+| [CodeQwen 2.0](https://ollama.com/library/codeqwen) | 7B | 4.4GB | Its highest test score is for coding in: JS |
 | [Codestral](https://mistral.ai/news/codestral/) | 22B | 13GB | Mistrals first model focused on code generation, req. large capacity GPU |
-| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) * | 16B | 8.9GB | Best coding model (July 2024), but req. large capacity GPU |
+| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) | 16B | 8.9GB | Best coding model (July 2024), but req. large capacity GPU |
 | [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder) | 6.7B | 3.8GB | - |
 | ------------- | --------- | ---- | ----------- |
 | [All-minilm](https://ollama.com/library/all-minilm) | 22M | 45MB | Embedding (RAG) model |
