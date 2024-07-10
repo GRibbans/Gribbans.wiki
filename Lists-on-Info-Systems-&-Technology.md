@@ -5,6 +5,16 @@
 
 Lists of IS and IT software worth investigating for use in future projects.
 
+## Table of Contents
+
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+
+
+<!-- /code_chunk_output -->
+
 ***
 
 ## Content Software

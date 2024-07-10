@@ -7,6 +7,16 @@ A few lists collating interesting developer-oriented technologies.
 
 Many have been found tucked away in throw-away Reddit posts/comments, or recommended in Youtube videos/comments. Some I have used, many I have not.
 
+## Table of Contents
+
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+
+
+<!-- /code_chunk_output -->
+
 ***
 
 ## Front-end

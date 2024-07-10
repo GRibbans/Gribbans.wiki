@@ -4,6 +4,18 @@
 
 Resources for 2D/3D graphics, generative art, and digital still / moving images.
 
+## Table of Contents
+
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+
+
+<!-- /code_chunk_output -->
+
+***
+
 ## 2D and 3D Engines
 
 GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics.

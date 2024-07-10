@@ -2,6 +2,18 @@
 
 _Page Scope: web and data interactivity, animation, and visualisation_
 
+## Table of Contents
+
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+
+
+<!-- /code_chunk_output -->
+
+***
+
 ## Web Animation Libraries
 
 Covering JavaScript and CSS3 tools.
