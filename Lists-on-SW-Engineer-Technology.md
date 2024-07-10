@@ -196,13 +196,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
 - [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
-- [ ] [Tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
-- [ ] [Python Rio](https://rio.dev) - MOVE TO DEV NOTE
-- [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. MOVE TO DEV NOTE - Behave
-- [ ] [Allure framework](https://github.com/allure-framework) - Test reporting - MOVE TO DEV NOTE
-- [ ] [Prismic](https://prismic.io) - MOVE TO DEV NOTE
-- [ ] [Preline](https://preline.co) - MOVE TO DEV NOTE
-- [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) - MOVE TO DEV NOTE
+- [ ] [Tinymce](https://github.com/tinymce/tinymce) 
+- [ ] [Python Rio](https://rio.dev) 
+- [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. - Behave
+- [ ] [Allure framework](https://github.com/allure-framework) - Test reporting 
+- [ ] [Prismic](https://prismic.io) 
+- [ ] [Preline](https://preline.co) 
+- [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) 
 - [ ] Anime.js
 - [ ] Parsley form validation
 - [ ] Pixi.js  open-source, cross-platform 2D engine
