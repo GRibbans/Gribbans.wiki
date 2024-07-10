@@ -190,10 +190,10 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 ## To-do List
 
 - [ ] Add [Marker](https://github.com/VikParuchuri/marker)
-- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) managed upgrade for PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers. - MOVE TO AI NOTE
-- [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) - MOVE TO AI NOTE
-- [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - MOVE TO AI NOTE
-- [ ] [GorillaLLM](https://github.com/ShishirPatil/gorilla)
+- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) 
+- [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) 
+- [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - 
+- [ ] Add [GorillaLLM](https://github.com/ShishirPatil/gorilla)
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
@@ -203,7 +203,8 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
-- [ ] Investigate [Julius AI](https://julius.ai) and [Dosu AI](https://dosu.dev)
+- [ ] Investigate [Julius AI](https://julius.ai) and 
+- [ ] Investigate [Dosu AI](https://dosu.dev)
 - [ ] Add [TLDRaw](https://makereal.tldraw.com) - Converts drawings / images to HTML
 - [ ] Add [LangFlow](https://www.langflow.org) - LangChain GUI, designed with react-flow for prototyping AI flows
 - [ ] Add [LangFuse](https://github.com/langfuse) - LLM engineering platform, Docker-ready (OSS)
