@@ -162,6 +162,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
+| [Ollama Python library](https://github.com/ollama/ollama-python) | Integrate Python 3.8+ projects with Ollama |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
 | [Semchunk](https://github.com/umarbutler/semchunk) | Semantic chunking of text (used in LLM RAG method) |
 | [Text-splitter](https://github.com/benbrandt/text-splitter) | Semantic chunking of text (used in LLM RAG method) |
