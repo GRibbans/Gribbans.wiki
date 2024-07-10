@@ -2,6 +2,16 @@
 
 Lists of software worth investigating for use in future projects.
 
+## End-User Applications & Workflow Platforms
+
+_Scope: Content Generation / Manipulation / Analysis / Management_
+
+| SYSTEM NAME                              | DESCRIPTION                                        |
+| :--------------------------------------- | :------------------------------------------------- |
+| [Docear](https://docear.org/)            | Part information mapper and part reference manager |
+| [Freeplane](https://docs.freeplane.org/) | Tool for concept mapping / information mapping     |
+| [ArgDown](https://argdown.org/)          | Argumentation analysis, outlines lines of reason   |
+
 ## PAAS
 
 _List of self hosted, OSS platform-as-a-source (PAAS)._
@@ -26,73 +36,82 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation               |
 | [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)       |
 | [Noodl](https://noodl.net)            | Local        | Free local AI assisted app development (OSS)        |
-| [Pipedream](https://pipedream.com/)   | Cloud        | Workflow middleware (like Zapier), generous free    |
+| [Pipedream](https://pipedream.com)    | Cloud        | Workflow middleware (like Zapier), generous free    |
 | [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                           |
 | [Prisma](https://www.prisma.io)       | Local/Cloud  | ORM for NodeJS, database tool                       |
-| [Refine](https://refine.dev/)         | Local        | React-based meta framework for data-heavy CRUD apps |
-| [Relume](https://www.relume.io)       | Cloud        | AI assited noloco developer platform                |
+| [Refine](https://refine.dev)          | Local        | React-based meta framework for data-heavy CRUD apps |
+| [Relume](https://www.relume.io)       | Cloud        | AI assisted 'NoLoCo' developer platform             |
 | [Retool](https://retool.com)          | Cloud        | Internal developer platform                         |
 | [RunMe](https://runme.dev)            | Local/Cloud  | Run code snippets directly from documentation       |
 | [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                          |
-| [Supabase](https://supabase.com)      | Local/Cloud  | Database, local host option                         |
 | [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                         |
-| [Trigger](https://trigger.dev/)       | Cloud        | Task management, handle long running jobs           |
+| [Trigger](https://trigger.dev)        | Cloud        | Task management, handle long running jobs           |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)         |
-| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud | Multi-region cloud database |
 
-## GitOps & DevOps Tooling
+## SCM, VCS & CI/CD
 
 | SYSTEM NAME                                                 | DESCRIPTION                                         |
 | :-----------------------------------------------------------| :-------------------------------------------------- |
 | [Argo CD](https://github.com/argoproj/argo-cd)              | -                                                   |
 | [Buddy](https://buddy.works)                                | -                                                   |
 | [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours    |                                                  |
-| [Codeberg](https://codeberg.org/)                           | Git remote host, free for OSS code                  |
-| [Concourse CI](https://concourse-ci.org/)                   | -                                                   |
+| [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                  |
+| [Concourse CI](https://concourse-ci.org)                    | -                                                   |
+| [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge'        |
+| [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc. |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                        |
 | [Gogs](https://gogs.io)                                     | -                                                   |
-| [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local Git with SSH server                           |
+| [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server             |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally |
 
-## I.T. Infrastructure
+## Container Host Infrastructure
 
 | SYSTEM NAME                                                            | DESCRIPTION                                   |
 | ---------------------------------------------------------------------- | --------------------------------------------- |
 | [Codes and Box](https://codesandbox.io)                                | -                                             |
 | [DevPod](https://devpod.sh) *                                          | -                                             |
 | [Docker](https://docker.io) *                                          | The original containers                       |
-| [Garden](https://garden.io)                                            | Ephemeral Kubernetes environments for dev and |
-| [Guacamole](https://guacamole.apache.org)                              | Browser remote access your desktop PC         |
-| [JetBrains Spaces](https://www.jetbrains.com/space)                    | Manage remote development VMs                 |
-| [Kasm](https://kasmweb.com)                                            | Access remote desktops via browser            |
-| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes Docker                        |
+| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes, Docker                       |
 | [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers                    |
 | [Podman](https://podman.io) *                                          | Run Kubernetes pods, Docker/Kuber containers  |
 | [Portainer](https://www.portainer.io)                                  | Container manager                             |
 | [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
 | [VirtualBox](https://virtualbox.org) *                                 | Run Virtual Machines                          |
 
-### IT Infrastructure > Database
+## Database System
 
-| SYSTEM NAME                           | HOST         | DESCRIPTION                                         |
-| ------------------------------------- | ------------ | --------------------------------------------------- |
-| [Pocketbase](https://pocketbase.io/)  | Local        | Embedded database, REST API, authentication (OSS)   |
-| [PostgreSQL Neon](https://neon.tech)  | Local/Cloud  | Serverless Postgres database                        |
+| SYSTEM NAME                                                               | HOST         | DESCRIPTION                                       |
+| ------------------------------------------------------------------------- | ------------ | ------------------------------------------------- |
+| [LibSQL](https://turso.tech/libsql)                                       | Local        | SQLite fork                                       |
+| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud        | Multi-region cloud database                       |
+| [Pocketbase](https://pocketbase.io/)                                      | Local        | Embedded database, REST API, authentication (OSS) |
+| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud  | Serverless Postgres database                      |
+| [SQLite](https://github.com/sqlite/sqlite)                                | Local        | SQLite database, REST API, authentication         |
+| [Supabase](https://supabase.com)                                          | Local/Cloud  | Database, local host option                       |
 
-## Environments as a Service (EAAS)
+## Container & Cloud Environments as a Service (EAAS) 
+
+| SYSTEM NAME                                                                         | DESCRIPTION                                                    |
+| ----------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                  |
+| [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                  |
+| [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command |
+| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev and                  |
+| [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                   |
+| [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                   |
+| [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                  |
+| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                 |
+| [Replit](https://replit.com) *                                                      | Cloud development platform with AI, has a decent free tier     |
+| [TestContainers](https://testcontainers.com) *                                      | Spin up and test specific apps/envs                            |
+
+## Remote Access Tools
 
 For hosting technology see _Infrastructure_.
 
-| SYSTEM NAME                                                                                  | DESCRIPTION                                                |
-| -------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| [Coder](https://github.com/coder/coder)                                                      | Remote development environments via Terraform              |
-| [Containers.dev](https://containers.dev)                                                     | Repo for developer containers                              |
-| [Daytona](https://github.com/daytonaio/daytona)                                              | Dev env on any infrastructure, with a single command       |
-| [GitHub CodeSpaces](https://github.com/codespaces)                                           | 120 hr/pm free, cloud-based developer env                  |
-| [GitPod](https://www.gitpod.io/)                                                             | 50 hr/pm free, cloud-based developer envs                  |
-| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces/overview) | Redhat dev env                                             |
-| [Replit](https://replit.com) *                                                               | Cloud development platform with AI, has a decent free tier |
-| [TestContainers](https://testcontainers.com) *                                               | Spin up and test specific apps/envs                        |
+| SYSTEM NAME                               | DESCRIPTION                                         |
+| ----------------------------------------- | --------------------------------------------------- |
+| [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                 |
+| [Kasm](https://kasmweb.com)               | Access remote desktops via browser                  |
 
 ## Operating Systems
 
@@ -109,14 +128,6 @@ For hosting technology see _Infrastructure_.
 | [UnRaid](https://unraid.net)                                                                   | Container-ready O/S focused on self-hosted servers and NAS        |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) * | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
-## Content 
-
-Scope: Generation / Manipulation / Analysis / Management
-
-Docear
-Freeplane
-ArgDown
-
 ---
 
 ## To-do Task List
@@ -130,18 +141,16 @@ ArgDown
 - [ ] [LocalAI](https://github.com/mudler/LocalAI) - MOVE TO AI/llm NOTE
 - [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) - MOVE TO DEV NOTE
 - [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
-- [ ] [tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
+- [ ] [Tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
 - [ ] [Python Rio](https://rio.dev) - MOVE TO DEV NOTE
-- [ ] [Codeberg](https://codeberg.org)
-- [ ] [Serenity BDD] - (OSS) testing libary, write acceptance tests as executable specification. MOVE TO DEV NOTE - Behave
+- [ ] [Serenity BDD] - (OSS) testing library, acceptance tests as executable specification. MOVE TO DEV NOTE - Behave
 - [ ] [Allure framework] - Test reporting - MOVE TO DEV NOTE
-- [ ] [Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )
-- [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas/) - secure remote-access dev env
+- [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
-- [ ] [Dashy](https://dashy.to/) - HomeLab dashboard:
-- [ ] [Heimdall](https://heimdall.site/)
-- [ ] [Homearr](https://homarr.dev/)
-- [ ] [Webmin](https://webmin.com/) for bare-metal servers
+- [ ] [Dashy](https://dashy.to) - HomeLab dashboard:
+- [ ] [Heimdall](https://heimdall.site)
+- [ ] [Homearr](https://homarr.dev)
+- [ ] [Webmin](https://webmin.com) for bare-metal servers
 - [ ] [TailScale] - HomeLab security:
 - [ ] [LetsEncrypt]
 - [ ] [Tigerbeetle] - what should the section title be?
@@ -149,10 +158,12 @@ ArgDown
 - [ ] [K3D]
 - [ ] [K3S]
 - [ ] [K0S] ~~and Garden.io~~
-- [ ] Add IDE cursor.sh (built in AI assistant)
+- [ ] [Cursor.sh] Add IDE cursor.sh (built in AI assistant)
 
 ### Completed To-do
 
+- [x] [Codeberg](https://codeberg.org)
+- [x] [Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )
 - [x] ~~Zeal~~
 - [x] ~~HomeLab OS: PhotonOS, UnRaid, Proxmox OpenMediaServer True NAS Scale~~
 - [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~

@@ -177,7 +177,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | :--------------------------------------------------------------------------- | :---------- |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                       | Free fonts collection, good for bitmap-style terminals fonts |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)     | A markdown visual design tool|
-| [libSQL](https://turso.tech/libsql)                                          | SQLite-like database |
+
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                              | List of tools related to SVG, and vector design |
 | [Modern Font Stacks](https://modernfontstacks.com)                           | List of CSS typeface classification for every modern OS |
 | [VectorMaker](https://vectormaker.co/)                                       | Convert images into vector SVG |
