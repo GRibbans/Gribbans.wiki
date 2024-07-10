@@ -119,6 +119,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Dify.ai](https://www.dify.ai) | LLM app dev platform with RAG, Agents, and LLMOps process |
+| [Lambda AI Stack](https://lambdalabs.com/) | AI training envs, managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN etc. |
 | [LangChain](https://www.langchain.com)| A framework to easily construct LLM‑powered apps. |
 | [LangSmith](https://www.langchain.com/langsmith) | Build LLM powered applications |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
@@ -153,7 +154,6 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
-| [Lambda AI Stack](https://lambdalabs.com/lambda-stack-deep-learning-software) | AI Training environment, managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN, and NVIDIA Drivers |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
 | [Semchunk](https://github.com/umarbutler/semchunk) | Semantic chunking of text (used in LLM RAG method) |
 | [Text-splitter](https://github.com/benbrandt/text-splitter) | Semantic chunking of text (used in LLM RAG method) |
