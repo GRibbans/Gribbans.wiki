@@ -1,6 +1,9 @@
 [[/images/ghwiki-header-img2.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
-Lists of software worth investigating for use in future projects.
+> [!IMPORTANT]  
+> Page is a WIP
+
+Lists of IS and IT software worth investigating for use in future projects.
 
 ## End-User Applications & Workflow Platforms
 
@@ -132,19 +135,15 @@ For hosting technology see _Infrastructure_.
 
 ## To-do Task List
 
+- [ ] [Forgejo]() - LIghtweight self hostable GitHub alternative
+- [ ] [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
+- [ ] [Notabug]() - Free code hosting for OSS projects
 - [ ] [Prefect](https://www.prefect.io/opensource)
-- [ ] [Prismic](https://prismic.io) - MOVE TO DEV NOTE
-- [ ] [Preline](https://preline.co) - MOVE TO DEV NOTE
 - [ ] [Open Props](https://open-props.style)
 - [ ] [SourceHut](https://sourcehut.org)
-- [ ] https://github.com/JefMari/awesome-wysiwyg-editors?
+- [ ] [Dragonflydb.io](https://www.dragonflydb.io) - Key-value store, performant drop in replacement for Redis. 
+- [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [LocalAI](https://github.com/mudler/LocalAI) - MOVE TO AI/llm NOTE
-- [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) - MOVE TO DEV NOTE
-- [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
-- [ ] [Tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
-- [ ] [Python Rio](https://rio.dev) - MOVE TO DEV NOTE
-- [ ] [Serenity BDD] - (OSS) testing library, acceptance tests as executable specification. MOVE TO DEV NOTE - Behave
-- [ ] [Allure framework] - Test reporting - MOVE TO DEV NOTE
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
 - [ ] [Dashy](https://dashy.to) - HomeLab dashboard:

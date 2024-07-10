@@ -177,7 +177,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | :--------------------------------------------------------------------------- | :---------- |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                       | Free fonts collection, good for bitmap-style terminals fonts |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)     | A markdown visual design tool|
-
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                              | List of tools related to SVG, and vector design |
 | [Modern Font Stacks](https://modernfontstacks.com)                           | List of CSS typeface classification for every modern OS |
 | [VectorMaker](https://vectormaker.co/)                                       | Convert images into vector SVG |
@@ -192,10 +191,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-Anime.js
-Parsley form validation
-Pixi.js  open-source, cross-platform 2D engine
-JavaScript InfoVis 
+- [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
+- [ ] [Toast UI](https://ui.toast.com/tui-calendar) / also https://ui.toast.com/tui-tree and https://ui.toast.com/tui-editor
+- [ ] [Tinymce](https://github.com/tinymce/tinymce) - MOVE TO DEV NOTE
+- [ ] [Python Rio](https://rio.dev) - MOVE TO DEV NOTE
+- [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. MOVE TO DEV NOTE - Behave
+- [ ] [Allure framework](https://github.com/allure-framework) - Test reporting - MOVE TO DEV NOTE
+- [ ] [Prismic](https://prismic.io) - MOVE TO DEV NOTE
+- [ ] [Preline](https://preline.co) - MOVE TO DEV NOTE
+- [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) - MOVE TO DEV NOTE
+- [ ] Anime.js
+- [ ] Parsley form validation
+- [ ] Pixi.js  open-source, cross-platform 2D engine
+- [ ] JavaScript InfoVis 
 - [ ] Add Aurelia, Meteor, Astro, Preact
 - [ ] Add Animate On Scroll library
 - [ ] Add Moment.js
@@ -225,11 +233,9 @@ JavaScript InfoVis
 - [ ] Add [Zeal]() - offline documentation browser for software developers (only recentlyfound these type of apps exist!)
 - [ ] Add [YouTrack]() - Project management, wiki, kanban gantt charts, can be externally accessible e.g. clients etc.
 - [ ] Add [Codeberg]() - Git hosting for OSS projects
-- [ ] Add [Forgejo]() - LIghtweight self hostable GitHub alternative
-- [ ] Add [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
-- [ ] Add [Notabug]() - Free code hosting for OSS projects
 - [ ] Add [Sphinx]() use for documentation websites, self-hostable and far cheaper than [readthedocs]() [gitbook]() 
-- [ ] Add [Tenacity]() on PyPi [Golden Layout](https://github.com/golden-layout/golden-layout)
+- [ ] Add [Tenacity]() on PyPi 
+- [ ] Add [Golden Layout](https://github.com/golden-layout/golden-layout)
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
 - [ ] Add [podman-tui](https://github.com/containers/podman-tui) - terminal application
 - [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
@@ -249,8 +255,7 @@ JavaScript InfoVis
 - [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | JavaScript runtime, bundler, test runner, and package manager |
 - [ ] Add [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
 - [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites)), written in Rust
-- [ ] Add [Dragonflydb.io](https://www.dragonflydb.io) - Key-value store, performant drop in replacement for Redis. MOVE TO SYSTEM?
-- [ ] Add [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. MOVE TO SYSTEM?
+
 
 ### Completed ToDo Items
 
