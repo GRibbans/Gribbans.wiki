@@ -237,9 +237,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Zeal]() - offline documentation browser for software developers (only recently found these type of apps exist!)
 - [ ] Add [YouTrack]() - Project management, wiki, kanban gantt charts, can be externally accessible e.g. clients etc.
 - [ ] Add [Codeberg]() - Git hosting for OSS projects
-- [ ] Add [Sphinx]() use for documentation websites, self-hostable and far cheaper than 
-- [ ] Add [Readthedocs]() 
-- [ ] Add [Gitbook]() 
 - [ ] Add [Tenacity]() on PyPi 
 - [ ] Add [Golden Layout](https://github.com/golden-layout/golden-layout)
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application

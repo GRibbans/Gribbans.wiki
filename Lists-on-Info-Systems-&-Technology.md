@@ -11,9 +11,20 @@ _Scope: Content Generation / Manipulation / Analysis / Management_
 
 | SYSTEM NAME                              | DESCRIPTION                                        |
 | :--------------------------------------- | :------------------------------------------------- |
+| [ArgDown](https://argdown.org/)          | Argumentation analysis, outlines lines of reason   |
 | [Docear](https://docear.org/)            | Part information mapper and part reference manager |
 | [Freeplane](https://docs.freeplane.org/) | Tool for concept mapping / information mapping     |
-| [ArgDown](https://argdown.org/)          | Argumentation analysis, outlines lines of reason   |
+
+## Documentation Platforms
+
+| SYSTEM NAME                                  | DESCRIPTION                                                   |
+| :------------------------------------------- | :------------------------------------------------------------ |
+| [Docsify](https://docsify.js.org/)           | Generates HTML documents from .md files on-the-fly            | 
+| [Docusaurus](https://docusaurus.io)          | Uses MDX (markdown superset with JSX) to build HTML and React |
+| [Gitbook](https://www.gitbook.com/)          | Web host for documentation. Expensive, no OSS allowance       |
+| [MKDocs](https://www.mkdocs.org)             | static site generator for project documentation               |
+| [Readthedocs](https://about.readthedocs.com) | Web host for project documentation. Free for OSS projects     |
+| [Sphinx](https://www.sphinx-doc.org)         | Generate from code, structured technical documents            |
 
 ## PAAS
 
@@ -21,9 +32,9 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 | SYSTEM NAME                      | DESCRIPTION                          |
 | :------------------------------- | :----------------------------------- |
+| [Caprover](https://caprover.com) | Web GUI, NGINX, LetsEncrypt SSL cert |
 | [Coolify](https://coolify.io)    | Personal hosting platform            |
 | [Dokploy](https://dokploy.com)   | Uses Docker and Traefik              |
-| [Caprover](https://caprover.com) | Web GUI, NGINX, LetsEncrypt SSL cert |
 
 ## SAAS Cloud and Locally Hosted Platforms
 
@@ -83,15 +94,16 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 
 ## Database System
 
-| SYSTEM NAME                                                               | HOST         | DESCRIPTION                                       |
-| ------------------------------------------------------------------------- | ------------ | ------------------------------------------------- |
-| [LibSQL](https://turso.tech/libsql)                                       | Local        | SQLite fork                                       |
-| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud        | Multi-region cloud database                       |
-| [NoCoDB](https://github.com/nocodb/nocodb)                                | - | - |
-| [Pocketbase](https://pocketbase.io/)                                      | Local        | Embedded database, REST API, authentication (OSS) |
-| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud  | Serverless Postgres database                      |
-| [SQLite](https://github.com/sqlite/sqlite)                                | Local        | SQLite database, REST API, authentication         |
-| [Supabase](https://supabase.com)                                          | Local/Cloud  | Database, local host option                       |
+| SYSTEM NAME                                                               | HOST        | DESCRIPTION                                       |
+| ------------------------------------------------------------------------- | ----------- | ------------------------------------------------- |
+| [Dragonflydb.io](https://www.dragonflydb.io)                              | -           | Key-value store, drop in replacement for Redis    |
+| [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                       |
+| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud       | Multi-region cloud database                       |
+| [NoCoDB](https://github.com/nocodb/nocodb)                                | -           | - |
+| [Pocketbase](https://pocketbase.io/)                                      | Local       | Embedded database, REST API, authentication (OSS) |
+| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud | Serverless Postgres database                      |
+| [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication         |
+| [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                       |
 
 ## Container & Cloud Environments as a Service (EAAS) 
 
@@ -136,13 +148,12 @@ For hosting technology see _Infrastructure_.
 
 ## To-do Task List
 
-- [ ] [Forgejo]() - LIghtweight self hostable GitHub alternative
 - [ ] [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
 - [ ] [Notabug]() - Free code hosting for OSS projects
 - [ ] [Prefect](https://www.prefect.io/opensource)
 - [ ] [Open Props](https://open-props.style)
 - [ ] [SourceHut](https://sourcehut.org)
-- [ ] [Dragonflydb.io](https://www.dragonflydb.io) - Key-value store, performant drop in replacement for Redis. 
+
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [LocalAI](https://github.com/mudler/LocalAI) - MOVE TO AI/llm NOTE
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
@@ -162,8 +173,12 @@ For hosting technology see _Infrastructure_.
 
 ### Completed To-do
 
-- [x] [Codeberg](https://codeberg.org)
-- [x] [Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )
+- [x] ~~Add [Sphinx](https://www.sphinx-doc.org) - use for documentation websites, self-hostable and far cheaper than~~
+- [x] ~~Add [MKDocs](https://www.mkdocs.org)~~
+- [x] ~~Add [Readthedocs](https://about.readthedocs.com)~~
+- [x] ~~Add [Gitbook](https://www.gitbook.com/)~~ 
+- [x] ~~[Codeberg](https://codeberg.org)~~
+- [x] ~~[Forgejo](https://forgejo.org/compare) - self-hosted lightweight software 'forge' (Git, )~~
 - [x] ~~Zeal~~
 - [x] ~~HomeLab OS: PhotonOS, UnRaid, Proxmox OpenMediaServer True NAS Scale~~
 - [x] ~~Add table on terminals, CLI: terminal-xm, aider, nushell.sh, micro, LazyGIT~~
