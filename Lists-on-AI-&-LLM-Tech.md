@@ -100,11 +100,11 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a repo map to improve AI results |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
 | [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
-| [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme |
-| [Codeium](https://codeium.com) | Spidermen 👆 pointing meme |
+| [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme. Different companies, very similarly named |
+| [Codeium](https://codeium.com) | Spidermen 👆 pointing meme. Different companies, very similarly named |
 | [Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
-| [Continue](https://www.continue.dev) * | Open-source IDE code assistant |
+| [Continue](https://www.continue.dev) * | IDE code assistant, can use local LLM hosted models e.g. Ollama |
 | [Cursor IDE](https://www.cursor.com) * | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 | [Google Code Transformer](https://labs.google.com/code/transformer) | Very competant model, free access level is generous |
