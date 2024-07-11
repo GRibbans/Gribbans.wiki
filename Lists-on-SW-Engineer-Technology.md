@@ -166,6 +166,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Docusaurus](https://docusaurus.io)          | Uses MDX (markdown superset with JSX) to build HTML and React |
 | [Gitbook](https://www.gitbook.com)           | Web host for documentation. Expensive, no OSS allowance       |
 | [MarkDoc](https://markdoc.dev)               | - |
+| [Mintlify](https://mintlify.com)             | Customer facing documentation platform |
 | [MKDocs](https://www.mkdocs.org)             | static site generator for project documentation               |
 | [Readthedocs](https://about.readthedocs.com) | Web host for project documentation. Free for OSS projects     |
 | [Sphinx](https://www.sphinx-doc.org)         | Generate from code, structured technical documents            |
