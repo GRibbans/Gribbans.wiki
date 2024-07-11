@@ -148,6 +148,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [OpenPrompt](https://github.com/thunlp/OpenPrompt) | Add Python library |
 | [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
+| [PromptFoo](https://www.promptfoo.dev) | Testing system inc. triggered in CICD, for the process of LLM evaluation (OSS) | 
 | [Phidata](https://pypi.org/project/phidata) | framework for building AI Agents with memory storage, contextual knowledge |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 
