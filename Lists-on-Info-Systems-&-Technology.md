@@ -155,18 +155,19 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                   |
 | [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                                 |
 
-## Container & Cloud Environments as a Service (EAAS) 
+## Environments as a Service (EAAS), Container & Cloud Systems
 
 | SYSTEM NAME                                                                         | DESCRIPTION                                                    |
 | ----------------------------------------------------------------------------------- | -------------------------------------------------------------- |
 | [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                  |
 | [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                  |
 | [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command |
-| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev and                  |
+| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                  |
 | [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                   |
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                   |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                  |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                 |
+| [Release](https://release.com/start) | - |
 | [Replit](https://replit.com) *                                                      | Cloud development platform with AI, has a decent free tier     |
 | [TestContainers](https://testcontainers.com) *                                      | Spin up and test specific apps/envs                            |
 
