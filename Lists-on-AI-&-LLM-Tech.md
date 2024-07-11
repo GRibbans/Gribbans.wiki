@@ -121,7 +121,6 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
-| [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
 | [Dify.ai](https://www.dify.ai) | LLM app dev platform with RAG, Agents, and LLMOps process |
 | [Klu](https://klu.ai) | Collaborative prompt engineering |
 | [Lambda AI Stack](https://lambdalabs.com/) | AI training envs, managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN etc. |
@@ -156,6 +155,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
 | [NanoGPT](https://github.com/karpathy/nanoGPT) | Lightweight system for training and fine-tuning up to medium size GPT |
 
 ## LLM Infrastructure
