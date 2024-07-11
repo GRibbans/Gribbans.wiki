@@ -167,7 +167,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)._
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                   |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                  |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                 |
-| [Release](https://release.com/start) | - |
+| [Release](https://release.com/start) | Environments as a Service platform for web apps |
 | [Replit](https://replit.com) *                                                      | Cloud development platform with AI, has a decent free tier     |
 | [TestContainers](https://testcontainers.com) *                                      | Spin up and test specific apps/envs                            |
 

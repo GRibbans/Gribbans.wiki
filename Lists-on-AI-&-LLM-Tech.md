@@ -120,16 +120,17 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
+| [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
 | [Dify.ai](https://www.dify.ai) | LLM app dev platform with RAG, Agents, and LLMOps process |
+| [Klu](https://klu.ai) | Collaborative prompt engineering |
 | [Lambda AI Stack](https://lambdalabs.com/) | AI training envs, managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN etc. |
 | [LangChain](https://www.langchain.com)| A framework to easily construct LLM‑powered apps. |
 | [LangSmith](https://www.langchain.com/langsmith) | Build LLM powered applications |
-| [Amazon Bedrock](https://aws.amazon.com/bedrock) | Build with foundation models |
-| [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
-| [Klu](https://klu.ai) | Collaborative prompt engineering |
 | [LLMOPS](https://www.comet.com/site/products/llmops) | Evaluate LLM output |
-| [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
 | [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
+| [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
+| [Release.ai](https://release.ai) | AI Development and Deployment platform for private AI apps |
 | [VectorShift](https://vectorshift.ai) | No-Low Code to build AI focused apps and workflows |
 
 ### Locally Hosted
