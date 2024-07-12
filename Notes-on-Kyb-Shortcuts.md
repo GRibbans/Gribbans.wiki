@@ -2,6 +2,14 @@
 
 # List of KB Shortcuts
 
+- [List of KB Shortcuts](#list-of-kb-shortcuts)
+  - [IDE](#ide)
+  - [Web Browsers](#web-browsers)
+  - [Markdown in GitHub](#markdown-in-github)
+    - [Alerts (aka 'call-outs')](#alerts-aka-call-outs)
+
+***
+
 ## IDE
 
 <details>
