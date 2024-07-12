@@ -4,13 +4,11 @@ _Page Scope: web and data interactivity, animation, and visualisation_
 
 ## Table of Contents
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
-
-
-<!-- /code_chunk_output -->
+- [Table of Contents](#table-of-contents)
+- [Web Animation Libraries](#web-animation-libraries)
+- [Diagramming \& Data Visualisation Tools](#diagramming--data-visualisation-tools)
+- [Design Resources](#design-resources)
+- [Note Todo](#note-todo)
 
 ***
 
