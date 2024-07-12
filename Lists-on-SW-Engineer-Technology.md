@@ -9,13 +9,21 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Table of Contents
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
-
-
-<!-- /code_chunk_output -->
+- [Table of Contents](#table-of-contents)
+- [Front-end](#front-end)
+  - [Python UI (Desktop \& Web) Frameworks](#python-ui-desktop--web-frameworks)
+  - [UI Frameworks (Other Languages)](#ui-frameworks-other-languages)
+  - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
+  - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
+  - [UI Component \& Elements](#ui-component--elements)
+- [Back-end](#back-end)
+  - [Libraries \& Tools](#libraries--tools)
+- [Miscellaneous](#miscellaneous)
+  - [Testing](#testing)
+  - [Documentation Platforms](#documentation-platforms)
+  - [Standalone Tech](#standalone-tech)
+- [Note Todo](#note-todo)
+  - [Completed ToDo Items](#completed-todo-items)
 
 ***
 
@@ -45,6 +53,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Rio](https://rio.dev)                           | Python   | Web framework | Full-Stack in pure Python. No HTML, CSS needed |
 | [Taipy](https://taipy.io)                        | Python   | Web framework | Data & AI web application builder |
 | [Starlette](https://www.starlette.io)            | Python   | Web framework | Lightweight ASGI framework/toolkit, for async web services |
+
+### UI Frameworks (Other Languages)
+
+| SYSTEM NAME                                      | LANGUAGE | GROUPING      | DESCRIPTION |
+|:------------------------------------------------ |:-------- |:------------- |:----------- |
+| [Wails](https://github.com/wailsapp/wails)       | Go       | UI framework  | - |
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
 
@@ -117,7 +131,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
 | [Yeoman](https://yeoman.io/generators)                                         | -                                                            |
 
-### UI Libraries
+### UI Component & Elements
 
 | SYSTEM NAME                                                                   | DESCRIPTION                           |
 | :---------------------------------------------------------------------------- | :------------------------------------ |
@@ -138,7 +152,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [text](https://github.com/Akascape/TkNodeSystem) | TKinter element |
 | [text](https://github.com/Akascape/tkinter-toolkit) | TKinter toolkit app |
 | [text](https://github.com/Akascape/CTkListbox) | customtkinter element |
-|  | - |
+| [text](https://github.com/Akascape/TkVisualizer) | - |
 |  | - |
 |  | - |
 
@@ -148,24 +162,24 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                       |
 |:--------------------------------------------------------------- |:-------- |:----------------------------------------------------------------- |
-| [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
+| [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
 | [HTTPIE](https://httpie.io)                                     | Python   | A desktop API testing client, handles JSON.                       |
 | + [HTTPIE](https://github.com/httpie/cli)                       | Python   | Also available CLI for `http` requests                            |
-| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Enhanced clarity while debugging                                  |
-| [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                           |
-| [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
-| [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
-| [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
+| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Enhanced clarity while debugging                                  |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
-| [React Markdown](https://github.com/remarkjs/react-markdown)    | JS       | Markdown component for React                                      |
-| [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                 |
-| [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
-| [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
+| [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
+| [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
+| [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                           |
+| [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | PDF viewer |
 | [PyOxidizer](https://github.com/indygreg/PyOxidizer)            | Python   | Packing tool utility for producing binaries that embed Python     |
 | [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python   | An alternative Python runner                                      |
-| [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
-| [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | - |
+| [React Markdown](https://github.com/remarkjs/react-markdown)    | JS       | Markdown component for React                                      |
+| [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                 |
+| [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
+| [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
+| [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
 
 ## Miscellaneous
 
@@ -173,16 +187,16 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                          | LANGUAGE | GROUPING | DESCRIPTION                                             |
 |:---------------------------------------------------- |:-------- |:-------- |:------------------------------------------------------- |
-| [Locust](https://locust.io)                          | Python   | Testing  | Python load testing                                     |
+| [Browserless](https://browserless.io)                | -        | Testing  | Cloud test automation                                   |
 | [Gatling](https://gatling.io)                        | JS       | Testing  | OSS performance testing                                 |
+| [K6](https://k6.io/open-source)                      | JS       | Testing  | OSS load testing                                        |
+| [Katalon](https://katalon.com)                       | VARIOUS  | Testing  | UI and API testing, CI runnable                         |
+| [LambdaTest](https://www.lambdatest.com)             | VARIOUS  | Testing  | Cloud testing platform                                  |
+| [Locust](https://locust.io)                          | Python   | Testing  | Python load testing                                     |
+| [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python `unittest`                              |
 | [Playwright (Python)](https://playwright.dev/python) | Python   | Testing  | E2E / functional testing                                |
 | [Puppetry](https://puppetry.app)                     | DSL      | Testing  | No code automation E2E                                  |
 | [Puppeteer](https://pptr.dev/)                       | JS       | Testing  | Node.js library high-level API control (Chrome/Firefox) |
-| [Katalon](https://katalon.com)                       | VARIOUS  | Testing  | UI and API testing, CI runnable                         |
-| [Browserless](https://browserless.io)                | -        | Testing  | Cloud test automation                                   |
-| [K6](https://k6.io/open-source)                      | JS       | Testing  | OSS load testing                                        |
-| [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python `unittest`                              |
-| [LambdaTest](https://www.lambdatest.com)             | VARIOUS  | Testing  | Cloud testing platform                                  |
 
 ### Documentation Platforms
 
@@ -215,6 +229,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Reloadium](https://github.com/reloadware/reloadium)                          | Python hot reloading and profiling |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                | Browser based note taking app, uses the Web API IndexedDB |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                               | List of tools related to SVG, and vector design |
+| [TextImage](https://github.com/Akascape/TEXTEMAGE)                            | Desktop app to extract text from images using Tesseract |
 | [VectorMaker](https://vectormaker.co/)                                        | Convert images into vector SVG |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                        | Vue 3 library supporting drag and drop in many configurations |
 
@@ -222,7 +237,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-- PySide6
+- [ ] Add [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
 - [ ] Add [Toast Terminal UI Calendar](https://ui.toast.com/tui-calendar) 
