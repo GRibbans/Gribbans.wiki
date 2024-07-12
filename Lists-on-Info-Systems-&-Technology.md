@@ -33,12 +33,12 @@ _Scope: File / Information / Reference / Project Management_
 | :--------------------------------------------------------------- | :-------------------------------------------------------- |
 | [Aqua](https://www.jetbrains.com/aqua/)                          | By JetBrains           |
 | [ArgDown](https://argdown.org)                                   | Argumentation analysis, outlines lines of reason          |
-| [Brisqi](https://brisqi.com)                                     | desktop Kanban board, feels very good to use for some reason. |
+| [Brisqi](https://brisqi.com)                                     | Desktop Kanban board, feels very good to use for some reason. |
 | [DEVON](https://www.devontechnologies.com/apps/devonthink)       | - |
 | [Docear](https://docear.org/)                                    | Part information mapper and part reference manager        |
 | [Freeplane](https://docs.freeplane.org)                          | Tool for concept mapping / information mapping            |
 | [GitHub Projects](https://github.com/features/issues)            | Create Issues, Projects, Roadmaps per GitHub repo         |
-| IA Writer | - |
+| [IA Writer](https://ia.net/writer)                               | - |
 | [JabRef](https://www.jabref.org)                                 | - |
 | [Jetbrains Aqua](https://www.jetbrains.com/aqua/)                | - |
 | [Jira Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management               |
@@ -52,15 +52,15 @@ _Scope: File / Information / Reference / Project Management_
 | [Notesnook](https://notesnook.com)                               | - |
 | [Notion](https://www.notion.so)                                  | Note-taking and workflow app to support organisation      |
 | [Obsidian](https://obsidian.md)                                  | - |
-| [Plane](https://plane.so)                                        | Cloud and self-hosted project and product management app  |
+| [Plane](https://plane.so)                                        | Cloud and self-hosted project and product management app |
 | [QOwnNotes](https://www.qownnotes.org)                           | - |
 | [Roam Research](https://roamresearch.com)                        | - |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                   | Browser based note taking app, uses the Web API IndexedDB |
-| Trello | - |
+| [Trello](https://trello.com)                                     | - |
 | [Trilium](https://github.com/zadam/trilium)                      | - |
-| Typora | - |
+| [Typora](https://typora.io)                                      | - |
 | [Typst](https://typst.app)                                       | - |
-| [YouTrack](https://www.jetbrains.com/youtrack)                   | By JetBrains. Bug tracker, Issue and Project management   |
+| [YouTrack](https://www.jetbrains.com/youtrack)                   | By JetBrains. Bug tracker, Issue and Project management |
 | [Ulysses](https://ulysses.app)                                   | - |
 | [Zettlr](https://www.zettlr.com)                                 | - |
 | [Zim Wiki](https://zim-wiki.org)                                 | - |
