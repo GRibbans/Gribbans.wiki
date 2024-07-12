@@ -29,18 +29,42 @@ __TBC__
 
 _Scope: File / Information / Reference / Project Management_
 
-| SYSTEM NAME                                                      | DESCRIPTION                                              |
-| :--------------------------------------------------------------- | :------------------------------------------------------- |
-| [ArgDown](https://argdown.org/)                                  | Argumentation analysis, outlines lines of reason         |
-| [Docear](https://docear.org/)                                    | Part information mapper and part reference manager       |
-| [Freeplane](https://docs.freeplane.org/)                         | Tool for concept mapping / information mapping           |
-| [GitHub Projects](https://github.com/features/issues)            | Create Issues, Projects, Roadmaps per GitHub repo        |
-| [Jira Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management              |
-| [Linear](https://linear.app)                                     | Product management tool: Issues, Projects, Initiatives   |
-| [Notion](https://www.notion.so)                                  | Note-taking and workflow app to support organisation     |
-| [Plane](https://plane.so)                                        | Cloud and self-hosted project and product management app |
+| SYSTEM NAME                                                      | DESCRIPTION                                               |
+| :--------------------------------------------------------------- | :-------------------------------------------------------- |
+| [Aqua](https://www.jetbrains.com/aqua/)                          | By JetBrains           |
+| [ArgDown](https://argdown.org)                                   | Argumentation analysis, outlines lines of reason          |
+| [Brisqi](https://brisqi.com)                                     | desktop Kanban board, feels very good to use for some reason. |
+| [DEVON](https://www.devontechnologies.com/apps/devonthink)       | - |
+| [Docear](https://docear.org/)                                    | Part information mapper and part reference manager        |
+| [Freeplane](https://docs.freeplane.org)                          | Tool for concept mapping / information mapping            |
+| [GitHub Projects](https://github.com/features/issues)            | Create Issues, Projects, Roadmaps per GitHub repo         |
+| IA Writer | - |
+| [JabRef](https://www.jabref.org)                                 | - |
+| [Jetbrains Aqua](https://www.jetbrains.com/aqua/)                | - |
+| [Jira Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management               |
+| [Joplin](https://joplinapp.org)                                  | - |
+| [Laverna](https://laverna.cc)                                    | - |
+| [Linear](https://linear.app)                                     | Product management tool: Issues, Projects, Initiatives    |
+| [LogSeq](https://logseq.com)                                     | - |
+| [Markflowy](https://github.com/drl990114/MarkFlowy)              | - |
+| [Mendeley](https://www.mendeley.com/reference-management/reference-manager)| - |
+| [Notable](https://notable.app)                                   | - |
+| [Notesnook](https://notesnook.com)                               | - |
+| [Notion](https://www.notion.so)                                  | Note-taking and workflow app to support organisation      |
+| [Obsidian](https://obsidian.md)                                  | - |
+| [Plane](https://plane.so)                                        | Cloud and self-hosted project and product management app  |
+| [QOwnNotes](https://www.qownnotes.org)                           | - |
+| [Roam Research](https://roamresearch.com)                        | - |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                   | Browser based note taking app, uses the Web API IndexedDB |
-| [YouTrack](https://www.jetbrains.com/youtrack)                   | By JetBrains. Bug tracker, Issue and Project management  |
+| Trello | - |
+| [Trilium](https://github.com/zadam/trilium)                      | - |
+| Typora | - |
+| [Typst](https://typst.app)                                       | - |
+| [YouTrack](https://www.jetbrains.com/youtrack)                   | By JetBrains. Bug tracker, Issue and Project management   |
+| [Ulysses](https://ulysses.app)                                   | - |
+| [Zettlr](https://www.zettlr.com)                                 | - |
+| [Zim Wiki](https://zim-wiki.org)                                 | - |
+| [Zotero](https://www.zotero.org)                                 | - |
 
 ## System Management Dashboard
 
@@ -79,7 +103,7 @@ _Scope: File / Information / Reference / Project Management_
 
 ## PAAS
 
-_List of self hosted, OSS platform-as-a-source (PAAS)._
+_List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                      | DESCRIPTION                          |
 | :------------------------------- | :----------------------------------- |
