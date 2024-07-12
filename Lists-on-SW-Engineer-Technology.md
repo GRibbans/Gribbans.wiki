@@ -186,6 +186,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                        | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                     | Neumorphism element CSS generator |
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack) | Create custom tech-stack cards |
+| [Reloadium](https://github.com/reloadware/reloadium)                          | Python hot reloading and profiling |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                | Browser based note taking app, uses the Web API IndexedDB |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                               | List of tools related to SVG, and vector design |
 | [VectorMaker](https://vectormaker.co/)                                        | Convert images into vector SVG |

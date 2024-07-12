@@ -39,6 +39,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Linear](https://linear.app)                                     | Product management tool: Issues, Projects, Initiatives   |
 | [Notion](https://www.notion.so)                                  | Note-taking and workflow app to support organisation     |
 | [Plane](https://plane.so)                                        | Cloud and self-hosted project and product management app |
+| [Snipp.in](https://github.com/haxzie/snipp.in)                   | Browser based note taking app, uses the Web API IndexedDB |
 | [YouTrack](https://www.jetbrains.com/youtrack)                   | By JetBrains. Bug tracker, Issue and Project management  |
 
 ## System Management Dashboard

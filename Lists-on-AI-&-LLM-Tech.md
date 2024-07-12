@@ -12,6 +12,8 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
+
+
 <!-- code_chunk_output -->
 
 - [Table of Contents](#table-of-contents)
@@ -20,11 +22,12 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
   - [LLM is Locally Hosted](#llm-is-locally-hosted)
   - [LLM is 3rd Party Hosted](#llm-is-3rd-party-hosted)
   - [Coding Assistants](#coding-assistants)
-- [Application Development with LLM](#application-development-with-llm)
+- [Application Development Platforms with LLM](#application-development-platforms-with-llm)
   - [3rd Party Hosted](#3rd-party-hosted)
   - [Locally Hosted](#locally-hosted)
+- [LLM Training and Fine-tuning](#llm-training-and-fine-tuning)
 - [LLM Infrastructure](#llm-infrastructure)
-  - [Locally Hosted System Development](#locally-hosted-system-development)
+  - [Locally Hosted System Development and Management](#locally-hosted-system-development-and-management)
   - [Local Hosting LLM Servers](#local-hosting-llm-servers)
   - [Vector Databases (for RAG)](#vector-databases-for-rag)
 - [To-do List](#to-do-list)
@@ -76,6 +79,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
 | [Msty](https://msty.app) * | Desktop app for LLM chat |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
+| [ShellGPT](https://github.com/TheR1D/shell_gpt) | Add LLM access and use within the terminal |
 | [Verba](https://github.com/weaviate/Verba) | Desktop UI with RAG capabilities to local LLM chat |
 
 ### LLM is 3rd Party Hosted
@@ -126,8 +130,10 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Lambda AI Stack](https://lambdalabs.com/) | AI training envs, managed upgrades for: PyTorch®, TensorFlow, CUDA, cuDNN etc. |
 | [LangChain](https://www.langchain.com)| A framework to easily construct LLM‑powered apps. |
 | [LangSmith](https://www.langchain.com/langsmith) | Build LLM powered applications |
+| [Lightning AI Studio](https://lightning.ai) |  Run AI from external resource, zero setup, 22 Free GPU hours/month  |
 | [LLMOPS](https://www.comet.com/site/products/llmops) | Evaluate LLM output |
 | [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
+| [Promptmetheus.com](https://promptmetheus.com) | - |
 | [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
 | [Release.ai](https://release.ai) | AI Development and Deployment platform for private AI apps |
 | [VectorShift](https://vectorshift.ai) | No-Low Code to build AI focused apps and workflows |
@@ -144,6 +150,8 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [CoPilotKit](https://github.com/CopilotKit/CopilotKit) | Incorporate AI into custom applications (OSS) |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
+| [GorillaLLM](https://github.com/ShishirPatil/gorilla) | API 'link list' for LLM and Agents to access as 'function calls' |
+| [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) | Desktop app supporting LLM evaluation of models, prompts, inferencing |
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [OpenPrompt](https://github.com/thunlp/OpenPrompt) | Add Python library |
 | [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
@@ -177,6 +185,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [Gollama](https://github.com/sammcj/gollama) | Dashboard for managing local hosted Ollama models |
 | [gpt4all.cpp](https://github.com/zanussbaum/gpt4all.cpp) | Run "Assistant-Tuned Chat-Style LLM". I have not used. |
 | [LocalAI](https://localai.io) | OSS backend |
 | [llama.cpp](https://github.com/ggerganov/llama.cpp) | For models coming from Meta, and its fine-tuned derivatives.  |
@@ -203,20 +212,12 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
-- [ ] Add [Gollama](https://github.com/sammcj/gollama) - used to manage Ollama models more easily.
-- [ ] Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models
-- [x] [LocalAI](https://github.com/mudler/LocalAI) 
 - [ ] Add [Marker](https://github.com/VikParuchuri/marker)
-- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT) 
-- [ ] Add [ShellGPT](https://github.com/TheR1D/shell_gpt) 
 - [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - 
-- [ ] Add [GorillaLLM](https://github.com/ShishirPatil/gorilla)
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
 - [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
 - [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code) - ?
-- [ ] Add [Promptmetheus.com](https://promptmetheus.com) - ?
-- [ ] Add [Lightning AI Studio](https://lightning.ai) - ?
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
 - [ ] Add [Llama Index](https://www.llamaindex.ai) - Python-enabled LLM data frameworks
@@ -235,11 +236,18 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 - [ ] Add [Agentic] - ?
 - [ ] Add [Autogen] - ?
 - [ ] Add [TinyStories](https://huggingface.co/datasets/roneneldan/TinyStories). It is a data set, new table?
-- [ ] Add [NanoGPT](https://github.com/karpathy/nanoGPT)
 - [ ] Add [Claude-engineer](https://github.com/Doriandarko/claude-engineer)
 
 ### Completed To-do
 
+- [x] ~~Add [ShellGPT](https://github.com/TheR1D/shell_gpt)~~
+- [x]~~Add [GorillaLLM](https://github.com/ShishirPatil/gorilla)~~
+- [x] ~~Add [Promptmetheus.com](https://promptmetheus.com)~~
+- [x] ~~Add [Lightning AI Studio](https://lightning.ai)~~
+- [x] ~~Add [Gollama](https://github.com/sammcj/gollama) - used to manage Ollama models more easily.~~
+- [x] ~~Add [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) - desktop app to evaluate and compare LLM models~~
+- [x] ~~[LocalAI](https://github.com/mudler/LocalAI)~~
+- [x] ~~Add [NanoGPT](https://github.com/karpathy/nanoGPT)~~
 - [X] ~~Option: Add table for AI related libraries e.g. [semantic-text-splitter]~~
 - [x] ~~Add [Google Code Transformer](https://labs.google.com/code/transformer) - ?~~
 - [x] ~~Add [Smith.Langchain.com](https://smith.langchain.com) - ?~~
