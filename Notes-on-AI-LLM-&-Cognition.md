@@ -2,13 +2,18 @@
 
 ## Table of Contents
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
-
-
-<!-- /code_chunk_output -->
+- [Table of Contents](#table-of-contents)
+- [Academic Articles on AI and LLM](#academic-articles-on-ai-and-llm)
+  - [ARXIV](#arxiv)
+- [Articles on Related Topics](#articles-on-related-topics)
+- [Approaches, Techniques \& Methods](#approaches-techniques--methods)
+  - [Improving LLM Response Quality](#improving-llm-response-quality)
+    - [RAG Retrieval Augmentation](#rag-retrieval-augmentation)
+  - [Improving LLM Response Timing](#improving-llm-response-timing)
+    - [Context caching](#context-caching)
+- [End-user Prompting Best Practice](#end-user-prompting-best-practice)
+- [Cognition (Thinking/Thought)](#cognition-thinkingthought)
+- [Todo](#todo)
 
 ***
 
@@ -25,7 +30,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 | :------------------------------------------------------------------------------------------- | :------------------------------------------ |
 | Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)| 
 | Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 
-| QLoRA Efficient Finetuning of Quantized LLMs | [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)| 
+| QLoRA Efficient Fine-tuning of Quantized LLMs | [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)| 
 | Scaling Instructable Agents Across Many Simulated Worlds | [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)| 
 | LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
 | Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery | [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)| 
