@@ -73,7 +73,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Ulysses](https://ulysses.app)                                             | - |
 | [Zettlr](https://www.zettlr.com)                                           | Markdown editor, focused on recreating a digital Zettlekasten |
 | [Zim Wiki](https://zim-wiki.org)                                           | - |
-| [Zotero](https://www.zotero.org)                                            Source reference manager, for use during academic research. Cloud backup |
+| [Zotero](https://www.zotero.org)                                           | Source reference manager, for use during academic research. Cloud backup |
 
 ## System Management Dashboard
 
