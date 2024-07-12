@@ -20,6 +20,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
 - [Remote Access \& VPN](#remote-access--vpn)
 - [Operating Systems](#operating-systems)
+- [Utilities](#utilities)
 - [To-do Task List](#to-do-task-list)
   - [Completed To-do](#completed-to-do)
 
@@ -231,10 +232,17 @@ For hosting technology see _Infrastructure_.
 | [Umbrel OS](http://www.umbrel.com)                                                           | Homelab server focused OS, supports docker containers             |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
+## Utilities
+
+| SYSTEM NAME                               | DESCRIPTION                                         |
+| ----------------------------------------- | --------------------------------------------------- |
+| - | - |
+
 ---
 
 ## To-do Task List
 
+- [ ] Add AutoHotKey 
 - [ ] [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
 - [ ] [Notabug]() - Free code hosting for OSS projects
 - [ ] [Prefect](https://www.prefect.io/opensource)

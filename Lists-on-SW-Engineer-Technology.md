@@ -102,20 +102,45 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### UI Generators & App Scaffolding
 
-| SYSTEM NAME                                                                    | DESCRIPTION                                              |
-| :----------------------------------------------------------------------------- | :------------------------------------------------------- |
-| [AnimaApp](https://www.animaapp.com)                                           ||
-| [DivJoy](https://divjoy.com)                                                   ||
-| [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites |
-| [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                           |
-| [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                           |
-| [PyHipster](https://pyhipster.github.io)                                       | -                                                        |
-| [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS   |
-| [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                            |
-| [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                               |
-| [V0](https://v0.dev) *                                                         | Created by Vercel, it is a React UI generator (limited free)                              |
-| [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                   |
-| [Yeoman](https://yeoman.io/generators)                                         | -                                                        |
+| SYSTEM NAME                                                                    | DESCRIPTION                                                  |
+| :----------------------------------------------------------------------------- | :----------------------------------------------------------- |
+| [AnimaApp](https://www.animaapp.com)                                           | -                                                            |
+| [DivJoy](https://divjoy.com)                                                   | -                                                            |
+| [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites     |
+| [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                               |
+| [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                               |
+| [PyHipster](https://pyhipster.github.io)                                       | -                                                            |
+| [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS       |
+| [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                |
+| [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                   |
+| [V0](https://v0.dev) *                                                         | Created by Vercel, it is a React UI generator (limited free) |
+| [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
+| [Yeoman](https://yeoman.io/generators)                                         | -                                                            |
+
+### UI Libraries
+
+| SYSTEM NAME                                                                   | DESCRIPTION                           |
+| :---------------------------------------------------------------------------- | :------------------------------------ |
+| [PY Window Styles](https://github.com/Akascape/py-window-styles)              | customtkinter element |
+| [Scrollable dropdown menu](https://github.com/Akascape/CTkScrollableDropdown) | customtkinter element |
+| [Menu bar](https://github.com/Akascape/CTkMenuBar)                            | customtkinter element |
+| [text](https://github.com/Akascape/CTkMessagebox) | customtkinter element |
+| [text](https://github.com/Akascape/CTkColorPicker) | customtkinter element |
+| [text](https://github.com/Akascape/CTkPieChart) | customtkinter element |
+| [text](https://github.com/Akascape/CTkRadarChart) | customtkinter element |
+| [text](https://github.com/Akascape/CTkXYFrame) | scrollable frame for customtkinter |
+| [text](https://github.com/Akascape/CTkTable) | customtkinter element |
+| [text](https://github.com/Akascape/CTkPDFViewer) | customtkinter element |
+| [text](https://github.com/Akascape/tkVideoPlayer) | TKinter element |
+| [text](https://github.com/Akascape/CTkRangeSlider) | customtkinter element |
+| [text](https://github.com/Akascape/CTkToolTip) | customtkinter element |
+| [text](https://github.com/Akascape/CTkThemeMaker) | customtkinter theme toolkit app |
+| [text](https://github.com/Akascape/TkNodeSystem) | TKinter element |
+| [text](https://github.com/Akascape/tkinter-toolkit) | TKinter toolkit app |
+| [text](https://github.com/Akascape/CTkListbox) | customtkinter element |
+|  | - |
+|  | - |
+|  | - |
 
 ## Back-end
 
@@ -140,6 +165,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PyOxidizer](https://github.com/indygreg/PyOxidizer)            | Python   | Packing tool utility for producing binaries that embed Python     |
 | [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python   | An alternative Python runner                                      |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
+| [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | - |
 
 ## Miscellaneous
 
