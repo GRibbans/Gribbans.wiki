@@ -6,13 +6,30 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
 
 ## Table of Contents
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
-
-
-<!-- /code_chunk_output -->
+- [Digtal Art \& Computed Graphics](#digtal-art--computed-graphics)
+  - [Table of Contents](#table-of-contents)
+  - [2D and 3D Engines](#2d-and-3d-engines)
+    - [Web Frameworks](#web-frameworks)
+    - [Desktop Applications](#desktop-applications)
+    - [3rd Party Platforms](#3rd-party-platforms)
+  - [Shader (GLSL) Related](#shader-glsl-related)
+        - [Examples of shaders](#examples-of-shaders)
+    - [OpenGL and WebGL Playground](#opengl-and-webgl-playground)
+    - [IDE Extensions](#ide-extensions)
+  - [Digital Image \& Video Tools](#digital-image--video-tools)
+    - [Live Visual Performance](#live-visual-performance)
+    - [Audio Visualisation](#audio-visualisation)
+    - [Image Processing](#image-processing)
+    - [Digital Art \& Design Platforms](#digital-art--design-platforms)
+    - [Video Processing](#video-processing)
+  - [Miscellaneous Tools](#miscellaneous-tools)
+  - [Plugins for Various Design Tools](#plugins-for-various-design-tools)
+    - [DaVinci Resolve: Fusion Reactor Addon Manager](#davinci-resolve-fusion-reactor-addon-manager)
+  - [Web Articles and Video Tutorials](#web-articles-and-video-tutorials)
+  - [Note Todo List](#note-todo-list)
+  - [WIP Area](#wip-area)
+  - [Best Practices](#best-practices)
+    - [Capture best quality: 4:2:2 10bit](#capture-best-quality-422-10bit)
 
 ***
 
