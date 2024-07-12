@@ -234,9 +234,9 @@ For hosting technology see _Infrastructure_.
 
 ## Utilities
 
-| SYSTEM NAME                               | DESCRIPTION                                         |
-| ----------------------------------------- | --------------------------------------------------- |
-| - | - |
+| SYSTEM NAME                               | DESCRIPTION                 |
+| ----------------------------------------- | --------------------------- |
+| [Prettier](https://github.com/prettier/prettier) | Auto code formatting |
 
 ---
 
@@ -249,7 +249,6 @@ For hosting technology see _Infrastructure_.
 - [ ] [Open Props](https://open-props.style)
 - [ ] [SourceHut](https://sourcehut.org)
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
-
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
 - [ ] [LetsEncrypt]
