@@ -10,12 +10,6 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 ## Table of Contents
 
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-
-
-<!-- code_chunk_output -->
-
 - [Table of Contents](#table-of-contents)
 - [AI Models](#ai-models)
 - [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
@@ -32,8 +26,6 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
   - [Vector Databases (for RAG)](#vector-databases-for-rag)
 - [To-do List](#to-do-list)
   - [Completed To-do](#completed-to-do)
-
-<!-- /code_chunk_output -->
  
 ***
 
