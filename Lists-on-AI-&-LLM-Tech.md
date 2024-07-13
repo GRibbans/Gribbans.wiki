@@ -171,7 +171,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Semchunk](https://github.com/umarbutler/semchunk) | Semantic chunking of text (used in LLM RAG method) |
 | [Text-splitter](https://github.com/benbrandt/text-splitter) | Semantic chunking of text (used in LLM RAG method) |
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
-| [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient inference and serving engine. [Journal Paper](https://arxiv.org/abs/2309.06180) |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient inference engine. [Journal Paper](https://arxiv.org/abs/2309.06180) |
 
 ### Local Hosting LLM Servers
 
@@ -184,7 +184,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [LM Studio](https://lmstudio.ai) * | OSS backend |
 | [NVIDIA ChatRTX](https://www.nvidia.com/en-gb/ai-on-rtx/chatrtx) | LLM on a GFX card |
 | [Oobabooga](https://github.com/oobabooga/text-generation-webui) | OSS backend |
-| [Ollama](https://ollama.com) * | OSS backend |
+| [Ollama](https://ollama.com) * | LLM host backend, as of v0.2 (July) concurrency is enabled! Run multiple models in parallel, great for agentic setup (OSS) |
 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run OSS LLM, OpenAI-compatible API endpoints |
 
 ### Vector Databases (for RAG)

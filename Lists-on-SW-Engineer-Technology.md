@@ -15,7 +15,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [UI Frameworks (Other Languages)](#ui-frameworks-other-languages)
   - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
   - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
-  - [UI Component \& Elements](#ui-component--elements)
+  - [UI Components - Python TKinter \& CustomTKinter](#ui-components---python-tkinter--customtkinter)
 - [Back-end](#back-end)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
@@ -131,30 +131,30 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
 | [Yeoman](https://yeoman.io/generators)                                         | -                                                            |
 
-### UI Component & Elements
+### UI Components - Python TKinter & CustomTKinter
 
-| SYSTEM NAME                                                                   | DESCRIPTION                           |
-| :---------------------------------------------------------------------------- | :------------------------------------ |
-| [PY Window Styles](https://github.com/Akascape/py-window-styles)              | customtkinter element |
-| [Scrollable dropdown menu](https://github.com/Akascape/CTkScrollableDropdown) | customtkinter element |
-| [Menu bar](https://github.com/Akascape/CTkMenuBar)                            | customtkinter element |
-| [text](https://github.com/Akascape/CTkMessagebox) | customtkinter element |
-| [text](https://github.com/Akascape/CTkColorPicker) | customtkinter element |
-| [text](https://github.com/Akascape/CTkPieChart) | customtkinter element |
-| [text](https://github.com/Akascape/CTkRadarChart) | customtkinter element |
-| [text](https://github.com/Akascape/CTkXYFrame) | scrollable frame for customtkinter |
-| [text](https://github.com/Akascape/CTkTable) | customtkinter element |
-| [text](https://github.com/Akascape/CTkPDFViewer) | customtkinter element |
-| [text](https://github.com/Akascape/tkVideoPlayer) | TKinter element |
-| [text](https://github.com/Akascape/CTkRangeSlider) | customtkinter element |
-| [text](https://github.com/Akascape/CTkToolTip) | customtkinter element |
-| [text](https://github.com/Akascape/CTkThemeMaker) | customtkinter theme toolkit app |
-| [text](https://github.com/Akascape/TkNodeSystem) | TKinter element |
-| [text](https://github.com/Akascape/tkinter-toolkit) | TKinter toolkit app |
-| [text](https://github.com/Akascape/CTkListbox) | customtkinter element |
-| [text](https://github.com/Akascape/TkVisualizer) | - |
-|  | - |
-|  | - |
+| SYSTEM NAME                                                        | GROUPING      | DESCRIPTION                        |
+| :----------------------------------------------------------------- |:------------- |----------------------------------- |
+| [PY Window Styles](https://github.com/Akascape/py-window-styles)   | Toolkit       | Standalone Windows theme selector element |
+| [Toolkit](https://github.com/Akascape/tkinter-toolkit)             | Toolkit       | Standalone toolkit app |
+| [Theme Maker](https://github.com/Akascape/CTkThemeMaker)           | Toolkit       | Standalone CustomTKinter theme toolkit app |
+| - | - | - |
+| [Colour picker](https://github.com/Akascape/CTkColorPicker)        | Customtkinter | Standard colour picker element |
+| [Custom tooltips](https://github.com/Akascape/CTkToolTip)          | Customtkinter | Custom pointer icon element |
+| [Dropdown menu](https://github.com/Akascape/CTkScrollableDropdown) | CustomTKinter | Drop down nav-style element |
+| [Listbox](https://github.com/Akascape/CTkListbox)                  | Customtkinter | Selection from list box element |
+| [Menu bar ](https://github.com/Akascape/CTkMenuBar)                | Customtkinter | Drop in menu bar element |
+| [Message box](https://github.com/Akascape/CTkMessagebox)           | Customtkinter | Display popup message box element |
+| [PDF viewer](https://github.com/Akascape/CTkPDFViewer)             | Customtkinter | Element to easily load and view PDF files |
+| [Pie chart](https://github.com/Akascape/CTkPieChart)               | Customtkinter | Pie chart element |
+| [Radar chart](https://github.com/Akascape/CTkRadarChart)           | Customtkinter | Radar chart element |
+| [Range selection](https://github.com/Akascape/CTkRangeSlider)      | Customtkinter | Slider for ranges element |
+| [Table](https://github.com/Akascape/CTkTable)                      | Customtkinter | Data table element |
+| [XY scrollable frame](https://github.com/Akascape/CTkXYFrame)      | Customtkinter | Scrollable window frame  |
+| - | - | - |
+| [Node system](https://github.com/Akascape/TkNodeSystem)            | TKinter       | <expand> element |
+| [Video player](https://github.com/Akascape/tkVideoPlayer)          | TKinter       | Drop in video player element, style how you wish |
+| [?Visualiser?](https://github.com/Akascape/TkVisualizer)           | TKinter       | <expand> element |
 
 ## Back-end
 
@@ -206,7 +206,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Docusaurus](https://docusaurus.io)          | Uses MDX (markdown superset with JSX) to build HTML and React |
 | [Gitbook](https://www.gitbook.com)           | Web host for documentation. Expensive, no OSS allowance       |
 | [MarkDoc](https://markdoc.dev)               | - |
-| [Mintlify](https://mintlify.com)             | Customer facing documentation platform |
+| [Mintlify](https://mintlify.com)             | Customer facing documentation platform                        |
 | [MKDocs](https://www.mkdocs.org)             | static site generator for project documentation               |
 | [Readthedocs](https://about.readthedocs.com) | Web host for project documentation. Free for OSS projects     |
 | [Sphinx](https://www.sphinx-doc.org)         | Generate from code, structured technical documents            |
@@ -237,10 +237,11 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-- [ ] Typer, 
+- [ ] Add [Vite.JS](https://vitejs.dev) - dev env server
+- [ ] Typer - Terminal app framework. 
 - [ ] Add [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
-- [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
+- [ ] Add link list: [List of WYSIWIG Text Editor](https://github.com/JefMari/awesome-wysiwyg-editors) - section on link-lists??
 - [ ] Add [Toast Terminal UI Calendar](https://ui.toast.com/tui-calendar) 
 - [ ] Add [Toast Terminal UI Tree](https://ui.toast.com/tui-tree)  
 - [ ] Add [Toast Terminal UI Editor](https://ui.toast.com/tui-editor) 
@@ -252,15 +253,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) 
 - [ ] Add Parsley form validation
 - [ ] Add JavaScript InfoVis 
-- [ ] Add Aurelia
-- [ ] Add Meteor
-- [ ] Add Astro 
-- [ ] Add Preact
-- [ ] Add Moment.js
+- [ ] Add Aurelia JS
+- [ ] Add Meteor JS
+- [ ] Add Astro JS
+- [ ] Add Preact JS
+- [ ] Add Moment JS
 - [ ] Add Socket.io
-- [ ] Add Polymer
+- [ ] Add Polymer.?? - Web component framework? / library?
 - [ ] Add [Dexie](https://dexie.org)
-- [ ] Add [Monaco Editor](https://microsoft.github.io/monaco-editor/)
+- [ ] Add [Monaco Editor](https://microsoft.github.io/monaco-editor/) - MicroSoft Text Editor component
 - [ ] Add [Prose Mirror](https://prosemirror.net)
 - [ ] Add [Octo](https://octo.app)
 - [ ] Add [Vue Stripe](https://vuestripe.com/)
@@ -276,9 +277,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Slanted Viewport](https://github.com/yacir/CollectionViewSlantedLayout)
 - [ ] Add [PrimeReact](https://github.com/primefaces/primereact) React UI Component
 - [ ] Add [Ant Pro Components](https://pro-components.antdigital.dev)
-- [ ] Add [UmiJS](https://d.umijs.org) - static site framework for component development
-- [ ] Add [Alita JS](https://alitajs.com) - React framework based on umi.
-- [ ] Add [Nuxt UI](https://ui.nuxt.com)
+- [ ] Add [Umi JS](https://d.umijs.org) - static site framework for component development
+- [ ] Add [Alita JS](https://alitajs.com) - React framework based on Umi.
+- [ ] Add [Nuxt UI](https://ui.nuxt.com) - Vue frameworks version of Next.JS (which is linked to React)
 - [ ] Add [Zeal]() - offline documentation browser for software developers (only recently found these type of apps exist!)
 - [ ] Add [Codeberg]() - Git hosting for OSS projects
 - [ ] Add [Tenacity]() on PyPi 
