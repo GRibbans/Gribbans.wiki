@@ -237,6 +237,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- [ ] Typer, 
 - [ ] Add [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
 - [ ] https://github.com/JefMari/awesome-wysiwyg-editors? - section on link-lists??
@@ -244,7 +245,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Toast Terminal UI Tree](https://ui.toast.com/tui-tree)  
 - [ ] Add [Toast Terminal UI Editor](https://ui.toast.com/tui-editor) 
 - [ ] [Tinymce](https://github.com/tinymce/tinymce) 
-- [ ] [Python Rio](https://rio.dev) 
 - [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. - Behave
 - [ ] [Allure framework](https://github.com/allure-framework) - Test reporting 
 - [ ] [Prismic](https://prismic.io) 
@@ -262,7 +262,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Dexie](https://dexie.org)
 - [ ] Add [Monaco Editor](https://microsoft.github.io/monaco-editor/)
 - [ ] Add [Prose Mirror](https://prosemirror.net)
-- [ ] Add [Snipp.in](https://github.com/haxzie/snipp.in)
 - [ ] Add [Octo](https://octo.app)
 - [ ] Add [Vue Stripe](https://vuestripe.com/)
 - [ ] Add [Vue Markdown It](https://freedomevenden.com/projects/vue-markdown-it)
@@ -284,11 +283,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] Add [Codeberg]() - Git hosting for OSS projects
 - [ ] Add [Tenacity]() on PyPi 
 - [ ] Add [Golden Layout](https://github.com/golden-layout/golden-layout)
-- [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
-- [ ] Add [Podman-tui](https://github.com/containers/podman-tui) - terminal application
-- [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
-- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
-- [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
 - [ ] Add [Alpine JS](https://alpinejs.dev) - lightweight JS library
 - [ ] Add [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
 - [ ] Add [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
@@ -304,7 +298,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Completed ToDo Items
 
-- [x] [MarkDoc](https://markdoc.dev/) - Markdown authoring framework 
+- [x] ~~[Python Rio](https://rio.dev)~~
+- [x] ~~Add [Snipp.in](https://github.com/haxzie/snipp.in)~~
+- [x] ~~[MarkDoc](https://markdoc.dev/) - Markdown authoring framework~~ 
 - [x] ~~Add [DivJoy](https://divjoy.com)~~
 - [x] ~~Add [AnimaApp](https://www.animaapp.com)~~
 - [x] ~~Add [GlideApps](https://grid.glideapps.com) - A React data grid~~

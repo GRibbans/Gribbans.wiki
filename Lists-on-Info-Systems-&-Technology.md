@@ -242,6 +242,11 @@ For hosting technology see _Infrastructure_.
 
 ## To-do Task List
 
+- [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
+- [ ] Add [Podman-tui](https://github.com/containers/podman-tui) - terminal application
+- [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
+- [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
+- [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
 - [ ] Add AutoHotKey 
 - [ ] [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
 - [ ] [Notabug]() - Free code hosting for OSS projects
