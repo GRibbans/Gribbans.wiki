@@ -95,7 +95,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a tree map of the repo to improve AI responses |
+| [Aider](https://aider.chat) * | Terminal CLI, pair program with LLMs, builds a tree map of the repo to improve AI responses |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
 | [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
 | [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme. Different companies, very similarly named |
@@ -108,7 +108,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Google Code Transformer](https://labs.google.com/code/transformer) | Very competant model, free access level is generous |
 | [Sourcery ](https://sourcery.ai/)| Python, JS and TS AI code assistant, free for public open source |
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant (OSS) |
-| [Tabnine](https://www.tabnine.com) | Independent company, one of the first. Free autocompletion functionality for public repos |
+| [Tabnine](https://www.tabnine.com) * | Independent company, one of the first. Free autocompletion functionality for public repos |
 | [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
 
 ## Application Development Platforms with LLM
