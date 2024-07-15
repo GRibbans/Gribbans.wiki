@@ -102,7 +102,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Tabby](https://github.com/Eugeny/tabby)                      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
 | [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
 | [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
-| [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | SSH with TailScale (VPN), run as SSH client or server |
+| [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | Terminal, SSH with TailScale (VPN), run as SSH client or server |
 | - | - | - |
 | [bat](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
 | [ctop](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
