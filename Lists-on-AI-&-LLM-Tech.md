@@ -95,7 +95,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a repo map to improve AI results |
+| [Aider](https://aider.chat) | Terminal CLI, pair program with LLMs, builds a tree map of the repo to improve AI responses |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
 | [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
 | [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme. Different companies, very similarly named |
