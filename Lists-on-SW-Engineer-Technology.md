@@ -203,16 +203,17 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Documentation Platforms
 
-| SYSTEM NAME                                  | DESCRIPTION                                                   |
-| :------------------------------------------- | :------------------------------------------------------------ |
-| [Docsify](https://docsify.js.org)            | Generates HTML documents from .md files on-the-fly            | 
-| [Docusaurus](https://docusaurus.io)          | Uses MDX (markdown superset with JSX) to build HTML and React |
-| [Gitbook](https://www.gitbook.com)           | Web host for documentation. Expensive, no OSS allowance       |
-| [MarkDoc](https://markdoc.dev)               | - |
-| [Mintlify](https://mintlify.com)             | Customer facing documentation platform                        |
-| [MKDocs](https://www.mkdocs.org)             | static site generator for project documentation               |
-| [Readthedocs](https://about.readthedocs.com) | Web host for project documentation. Free for OSS projects     |
-| [Sphinx](https://www.sphinx-doc.org)         | Generate from code, structured technical documents            |
+| SYSTEM NAME                                                 | DESCRIPTION                                                      |
+| :---------------------------------------------------------- | :--------------------------------------------------------------- |
+| [Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management. Free for < 10 users |
+| [Docsify](https://docsify.js.org)                           | Generates HTML documents from .md files on-the-fly               | 
+| [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React    |
+| [Gitbook](https://www.gitbook.com)                          | Web host for documentation. Expensive, no OSS allowance          |
+| [MarkDoc](https://markdoc.dev)                              | - |
+| [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                           |
+| [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                  |
+| [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects        |
+| [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents               |
 
 ### Standalone Tech
 
