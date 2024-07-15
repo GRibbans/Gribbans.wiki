@@ -31,28 +31,30 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Python UI (Desktop & Web) Frameworks
 
-| SYSTEM NAME                                      | LANGUAGE | GROUPING      | DESCRIPTION |
-|:------------------------------------------------ |:-------- |:------------- |:----------- |
-| [Flet](https://flet.dev)                         | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
-| [Toga](https://github.com/beeware/toga)          | Python   | Desktop       | Native UI framework |
+| SYSTEM NAME                                                  | LANGUAGE | GROUPING      | DESCRIPTION |
+|:------------------------------------------------------------ |:-------- |:------------- |:----------- |
+| [Rich](https://github.com/Textualize/rich)                   | Python   | CLI           | Library for rich text formatting in the terminal |
+| [Textual](https://textual.textualize.io)                     | Python   | CLI           | AppDev framework to enable Terminal Python UIs |
 | - | - | - | - |
-| [Rich](https://github.com/Textualize/rich)       | Python   | CLI framework | Library for rich text formatting in the terminal |
-| [Textual](https://textual.textualize.io)         | Python   | CLI framework | AppDev framework to enable Terminal Python UIs |
+| [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero |
+| [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
+| [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
 | - | - | - | - |
-| [Brython](https://brython.info)                  | Python   | Web framework | Replace JS as your web scripting language |
-| [FastAPI](https://fastapi.tiangolo.com)          | Python   | Web framework | Modern, high-performance, web framework for building APIs |
-| [Flask](https://github.com/pallets/flask/)       | Python   | Web framework | Micro framework for building web applications |
-| [HyperDiv](https://hyperdiv.io)                  | Python   | Web framework | Python tool for reactive browser UI apps |
-| [Mesop](https://github.com/google/mesop)         | Python   | Web framework | Build with AI, web apps powered by Flask |
-| [NiceGUI](https://nicegui.io)                    | Python   | Web framework | Web-based user interface |
-| [Pyramid](https://trypyramid.com)                | Python   | Web framework | Lighter than Django, more than Flask |
-| [PyFire](https://pyfyre.netlify.app)             | Python   | Web framework | Python UI framework for reactive web user interfaces |
-| [PyScript](https://github.com/pyscript/pyscript) | Python   | Web framework | Enables Python apps/tools made to work in web browsers |
-| [PyWebIO](https://github.com/pywebio/PyWebIO)    | Python   | Web framework | Low code web framework |
-| [Reflex](https://reflex.dev)                     | Python   | Web framework | Framework including ready-made components for web apps  |
-| [Rio](https://rio.dev)                           | Python   | Web framework | Full-Stack in pure Python. No HTML, CSS needed |
-| [Taipy](https://taipy.io)                        | Python   | Web framework | Data & AI web application builder |
-| [Starlette](https://www.starlette.io)            | Python   | Web framework | Lightweight ASGI framework/toolkit, for async web services |
+| [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Web-based user interface |
+| [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
+| - | - | - | - |
+| [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
+| [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
+| [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
+| [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
+| [Mesop](https://github.com/google/mesop)                     | Python   | Web           | Build with AI, web apps powered by Flask |
+| [Pyramid](https://trypyramid.com)                            | Python   | Web           | Lighter than Django, more than Flask |
+| [PyFire](https://pyfyre.netlify.app)                         | Python   | Web           | Python UI framework for reactive web user interfaces |
+| [PyScript](https://github.com/pyscript/pyscript)             | Python   | Web           | Enables Python apps/tools made to work in web browsers |
+| [PyWebIO](https://github.com/pywebio/PyWebIO)                | Python   | Web           | Low code web framework |
+| [Reflex](https://reflex.dev)                                 | Python   | Web           | Framework including ready-made components for web apps  |
+| [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |
+| [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
 
 ### UI Frameworks (Other Languages)
 
