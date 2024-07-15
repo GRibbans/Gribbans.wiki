@@ -170,6 +170,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Ice cream](https://github.com/gruns/icecream)                  | Python   | Enhanced clarity while debugging                                  |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
+| [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                              |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
 | [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                           |
