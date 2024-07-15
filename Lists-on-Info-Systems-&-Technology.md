@@ -11,6 +11,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Content Software](#content-software)
 - [Personal Workflow \& Time / Information Management](#personal-workflow--time--information-management)
 - [System Management Dashboard](#system-management-dashboard)
+- [IDE \& Code Editors](#ide--code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
 - [PAAS](#paas)
 - [SAAS Cloud and Locally Hosted Platforms](#saas-cloud-and-locally-hosted-platforms)
@@ -83,6 +84,14 @@ _Scope: File / Information / Reference / Project Management_
 | [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
 | [Heimdall](https://heimdall.site)        | Server application management dashboard            |
 | [Homearr](https://homarr.dev)            | Server management dashboard                        |
+
+## IDE & Code Editors
+
+| SYSTEM NAME                                                                   | DESCRIPTION                                     |
+| :---------------------------------------------------------------------------- | :---------------------------------------------- |
+| [Cursor](https://www.cursor.com)                                              | Paid (with free tier) IDE with built in AI      |
+| [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)     |
+| [VSCodium](https://github.com/VSCodium/vscodium)                              | Underlying IDE which VSCode is built from (OSS) |
 
 ## Terminal and CLIs
 
