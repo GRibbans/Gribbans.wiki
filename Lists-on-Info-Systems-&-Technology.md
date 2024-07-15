@@ -59,11 +59,11 @@ _Scope: File / Information / Reference / Project Management_
 | [Zettlr](https://www.zettlr.com)                           | Information management | Note taking app, focused on recreating a digital Zettlekasten |
 | [Zim Wiki](https://zim-wiki.org)                           | Information management | Note taking app |
 | - | - | - |
-| [Plane](https://plane.so)                                  | Project management     | Cloud and self-hosted project and product management app |
 | [Brisqi](https://brisqi.com)                               | Project management     | Desktop Kanban board, feels very good to use for some reason. |
 | [GitHub Projects](https://github.com/features/issues)      | Project management     | Create Issues, Projects, Roadmaps per GitHub repo |
 | [Linear](https://linear.app)                               | Project management     | Product management tool: Issues, Projects, Initiatives |
-| [Notion](https://www.notion.so)                            | Project management     | Cloud-based Information management and workflow app, desktop app available.  |
+| [Notion](https://www.notion.so)                            | Project management     | Cloud-based workflow management, desktop app available.  |
+| [Plane](https://plane.so)                                  | Project management     | Cloud and self-hosted project and product management app |
 | [Trello](https://trello.com)                               | Project management     | Kanban, Task lists. |
 | [YouTrack](https://www.jetbrains.com/youtrack)             | Project management     | By JetBrains. Bug tracker, Issue and Project management |
 | - | - | - |
