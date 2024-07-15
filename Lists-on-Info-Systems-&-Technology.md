@@ -106,18 +106,18 @@ _Scope: File / Information / Reference / Project Management_
 | [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
 | [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | Terminal, SSH with TailScale (VPN), run as SSH client or server |
 | - | - | - |
-| [bat](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
-| [ctop](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
-| [curl](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
-| [fd](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
-| [gh (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
+| [BAT](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
+| [CTOP](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
+| [CURL](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
+| [FD](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
+| [GH (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
 | [Gitui](https://github.com/extrawurst/gitui) *                | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
 | [Lazygit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
 | [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
 | [Midnight Commander](https://github.com/MidnightCommander/mc)*| CLI      | User shell with  text-mode full-screen interface |
-| [sd](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
+| [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
 
@@ -135,8 +135,9 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                           | HOST         | DESCRIPTION                                         |
 | ------------------------------------- | ------------ | --------------------------------------------------- |
+| [AirTable](https://www.airtable.com)  | Cloud        | - |
 | [AppSmith](https://appsmith.com)      | Local        | App-dev for internal tools                          |
-| [Appwrite](https://appwrite.io)       | Cloud        | Dev platform                                        |
+| [AppWrite](https://appwrite.io)       | Cloud        | Dev platform                                        |
 | [Bildr](https://www.bildr.com)        | Cloud        | B2C web app developer platform                      |
 | [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform                      |
 | [DronaHQ](https://www.dronahq.com)    | Cloud        | Low code app development platform for internal apps |
