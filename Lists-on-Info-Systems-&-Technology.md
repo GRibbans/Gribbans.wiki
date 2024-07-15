@@ -255,6 +255,8 @@ For hosting technology see _Infrastructure_.
 
 ## To-do Task List
 
+- [ ] Create Cloud / Hosting table
+- [ ] Look into: Split SAAS into dev platforms and other??
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
 - [ ] Add [Podman-tui](https://github.com/containers/podman-tui) - terminal application
 - [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
@@ -275,10 +277,10 @@ For hosting technology see _Infrastructure_.
 - [ ] [K3D]
 - [ ] [K3S]
 - [ ] [K0S] ~~and Garden.io~~
-- [ ] [Cursor.sh] Add IDE cursor.sh (built in AI assistant)
 
 ### Completed To-do
 
+- [x] ~~[Cursor.sh] Add IDE cursor.sh (built in AI assistant)~~
 - [x] ~~[Dashy](https://dashy.to) - HomeLab dashboard:~~
 - [x] ~~[Heimdall](https://heimdall.site)~~
 - [x] ~~[Homearr](https://homarr.dev)~~
