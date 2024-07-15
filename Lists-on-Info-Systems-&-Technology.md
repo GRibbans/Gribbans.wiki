@@ -9,7 +9,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 
 - [Table of Contents](#table-of-contents)
 - [Content Software](#content-software)
-- [Personal Workflow \& Time / Information Management](#personal-workflow--time--information-management)
+- [Personal Workflow](#personal-workflow)
 - [System Management Dashboard](#system-management-dashboard)
 - [IDE \& Code Editors](#ide--code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
@@ -21,7 +21,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
 - [Remote Access \& VPN](#remote-access--vpn)
 - [Operating Systems](#operating-systems)
-- [Utilities](#utilities)
+- [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
 - [To-do Task List](#to-do-task-list)
   - [Completed To-do](#completed-to-do)
 
@@ -35,44 +35,47 @@ For visual creative technology, see page on _Digital Art & Creativity_, and Data
 
 __TBC__
 
-## Personal Workflow & Time / Information Management
+## Personal Workflow 
 
 _Scope: File / Information / Reference / Project Management_
 
-| SYSTEM NAME                                                                | GROUPING | DESCRIPTION                                       |
-| :------------------------------------------------------------------------- |:-------- | :------------------------------------------------ |
-| [ArgDown](https://argdown.org)                                             | - | Argumentation analysis, outlines lines of reason |
-| [Brisqi](https://brisqi.com)                                               | Task management | Desktop Kanban board, feels very good to use for some reason. |
-| [DEVON](https://www.devontechnologies.com/apps/devonthink)                 | - | - |
-| [Docear](https://docear.org/)                                              | - | Part information mapper and part reference manager |
-| [Freeplane](https://docs.freeplane.org)                                    | Ideas | Tool for concept mapping / information mapping |
-| [GitHub Projects](https://github.com/features/issues)                      | - | Create Issues, Projects, Roadmaps per GitHub repo |
-| [IA Writer](https://ia.net/writer)                                         | - | Desktop writing app, text and markdown editor. |
-| [JabRef](https://www.jabref.org)                                           | References | Source reference manager. Search academic journals. |
-| [Jetbrains WriterSide](https://www.jetbrains.com/writerside/)              | - |  |
-| [Joplin](https://joplinapp.org)                                            | Note-taking | open source note-taking app. Uses a database, but export to .md available |
-| [Laverna](https://laverna.cc)                                              | Note-taking | Markdown notes with built in Dropbox support, and encryption |
-| [Linear](https://linear.app)                                               | - | Product management tool: Issues, Projects, Initiatives |
-| [LogSeq](https://logseq.com)                                               | Note-taking | - |
-| [Markflowy](https://github.com/drl990114/MarkFlowy)                        | Text editor | Markdown editor with built in AI support. |
-| [Mendeley](https://www.mendeley.com/reference-management/reference-manager)| References | Source reference manager. |
-| [Notable](https://notable.app)                                             | Note-taking | Markdown editor |
-| [Notesnook](https://notesnook.com)                                         | Note-taking | Encrypted markdown/text note taking app. |
-| [Notion](https://www.notion.so)                                            | - | Cloud-based note-taking and workflow app, desktop app available.  |
-| [Obsidian](https://obsidian.md)                                            | Note-taking | Note-taking app, using .md markdown files, no database. |
-| [Plane](https://plane.so)                                                  | - | Cloud and self-hosted project and product management app |
-| [QOwnNotes](https://www.qownnotes.org)                                     | Note-taking | Text file and markdown note-taking with Nextcloud / OwnCloud integration |
-| [Roam Research](https://roamresearch.com)                                  | Note-taking | Cloud based note taking app |
-| [Snipp.in](https://github.com/haxzie/snipp.in)                             | Note-taking | Browser based note taking app, uses the Web API IndexedDB |
-| [Trello](https://trello.com)                                               | Task management | Kanban, Task lists. |
-| [Trilium](https://github.com/zadam/trilium)                                | Note-taking | - |
-| [Typora](https://typora.io)                                                | Text editor | - |
-| [Typst](https://typst.app)                                                 | - | - |
-| [YouTrack](https://www.jetbrains.com/youtrack)                             | - | By JetBrains. Bug tracker, Issue and Project management |
-| [Ulysses](https://ulysses.app)                                             | Note-taking | - |
-| [Zettlr](https://www.zettlr.com)                                           | Note-taking | Markdown editor, focused on recreating a digital Zettlekasten |
-| [Zim Wiki](https://zim-wiki.org)                                           | Note-taking | - |
-| [Zotero](https://www.zotero.org)                                           | References | Source reference manager, for use during academic research. Cloud backup |
+| SYSTEM NAME                                                | GROUPING               | DESCRIPTION                                       |
+| :--------------------------------------------------------- |:---------------------- | :------------------------------------------------ |
+| [ArgDown](https://argdown.org)                             | Information management | Argumentation analysis, outlines lines of reason |
+| [DEVON](https://www.devontechnologies.com/apps/devonthink) | Information management | - |
+| [Docear](https://docear.org/)                              | Information management | Part information mapper and part reference manager |
+| [Freeplane](https://docs.freeplane.org)                    | Information management | Tool for concept mapping / information mapping |
+| [Joplin](https://joplinapp.org)                            | Information management | open source note-taking app. Uses a database, but export to .md available |
+| [Laverna](https://laverna.cc)                              | Information management | Markdown notes with built in Dropbox support, and encryption |
+| [LogSeq](https://logseq.com)                               | Information management | - |
+| [Notable](https://notable.app)                             | Information management | Markdown editor |
+| [Notesnook](https://notesnook.com)                         | Information management | Encrypted markdown/text note taking app. |
+| [Obsidian](https://obsidian.md)                            | Information management | Information management app, using .md markdown files, no database. |
+| [QOwnNotes](https://www.qownnotes.org)                     | Information management | Text file and markdown Information management with Nextcloud / OwnCloud integration |
+| [Roam Research](https://roamresearch.com)                  | Information management | Cloud based note taking app |
+| [Snipp.in](https://github.com/haxzie/snipp.in)             | Information management | Browser based note taking app, uses the Web API IndexedDB |
+| [Trilium](https://github.com/zadam/trilium)                | Information management | - |
+| [Ulysses](https://ulysses.app)                             | Information management | - |
+| [Zettlr](https://www.zettlr.com)                           | Information management | Note taking app, focused on recreating a digital Zettlekasten |
+| [Zim Wiki](https://zim-wiki.org)                           | Information management | Note taking app |
+| - | - | - |
+| [Plane](https://plane.so)                                  | Project management     | Cloud and self-hosted project and product management app |
+| [Brisqi](https://brisqi.com)                               | Project management     | Desktop Kanban board, feels very good to use for some reason. |
+| [GitHub Projects](https://github.com/features/issues)      | Project management     | Create Issues, Projects, Roadmaps per GitHub repo |
+| [Linear](https://linear.app)                               | Project management     | Product management tool: Issues, Projects, Initiatives |
+| [Notion](https://www.notion.so)                            | Project management     | Cloud-based Information management and workflow app, desktop app available.  |
+| [Trello](https://trello.com)                               | Project management     | Kanban, Task lists. |
+| [YouTrack](https://www.jetbrains.com/youtrack)             | Project management     | By JetBrains. Bug tracker, Issue and Project management |
+| - | - | - |
+| [IA Writer](https://ia.net/writer)                         | Text editor            | Desktop writing app, text and markdown editor. |
+| [Markflowy](https://github.com/drl990114/MarkFlowy)        | Text editor            | Markdown editor with built in AI support. |
+| [Typora](https://typora.io)                                | Text editor            | - |
+| [Typst](https://typst.app)                                 | Text editor            | - |
+| [WriterSide](https://www.jetbrains.com/writerside/)        | Text editor            | - |
+| - | - | - |
+| [JabRef](https://www.jabref.org)                           | Reference management   | Source reference manager. Search academic journals. |
+| [Mendeley](https://www.mendeley.com/reference-management)  | References management  | Source reference manager. |
+| [Zotero](https://www.zotero.org)                           | Reference management   | Source reference manager, for use during academic research. Cloud backup |
 
 ## System Management Dashboard
 
@@ -240,7 +243,7 @@ For hosting technology see _Infrastructure_.
 | [Umbrel OS](http://www.umbrel.com)                                                           | Homelab server focused OS, supports docker containers             |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
-## Utilities
+## Utilities inc. IDE Extensions
 
 | SYSTEM NAME                               | DESCRIPTION                 |
 | ----------------------------------------- | --------------------------- |
