@@ -15,7 +15,7 @@
 <details>
 
 <summary>
-    <strong>Cursor.sh</strong>
+    <strong>VSCodium / VSCode / Cursor.sh</strong>
 </summary>
 
 | Command                      | Description                     |
@@ -25,6 +25,7 @@
 | `Alt + Up/Down Arrow`        | Move text element up/down rows  |
 | `Ctrl + Shift +  E`          | View project folder contents    |
 | `Ctrl + Alt + Up/Down Arrow` | Add cursor up/down              |
+| `Alt + S`                    | Mark text as ~~strikethrough~~  |
 
 </details>
 
@@ -35,9 +36,26 @@
     <strong>Chrome Commands</strong>
 </summary>
 
-| Command             | Description                    |
-|:------------------- |:------------------------------ |
-| `Ctrl + L` | Move cursor to URL input area |
+| Command                       | Description                                                   |
+|:------------------------------|:   ---------------------------------------------------------- |
+| `Ctrl + L`                    | Move cursor to URL input area                                 |
+| `Alt + F`                     | Open the Chrome menu (only way to access Reading List)        |
+| `Ctrl + Shift + O`            | Open the Bookmarks Manager                                    |
+| `F12`                         | Open developer tools                                          |
+| `F12` then `Ctrl + Shift + C` | Open developer tools and activate the elements selection tool |
+| `Ctrl + PgDn / PgUp`          | Move left or right, between open tabs                         |
+| `Alt + Space` then `X`        | Maximise the browser window                                   |
+| `Ctrl + K`                    | Initiate a search using default search engine                 |
+| `Shift + F5`                  | Reload the current page, ignoring cached content              |
+| `Ctrl + U`                    | Display the page's Source Code                                |
+| `Ctrl + +` or `-`             | Make everything on the page bigger (+) or smaller (-)         |
+| `Ctrl + D`                    | Save your current web page as a bookmark                      |
+| `Ctrl + Shift + D`            | Save all open tabs as bookmarks in a new folder               |
+| `Shift + Scroll`              | Scroll horizontally on the page                               |
+| `Alt + Home`                  | Open the Home page in the current tab                         |
+| `Space` or `PgDn`             | Scroll down a web page, a screen at a time                    |
+| `Shift + Space` or `PgUp`     | Scroll up a web page, a screen at a time                      |
+
 
 </details>
 
