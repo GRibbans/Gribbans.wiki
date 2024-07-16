@@ -255,6 +255,13 @@ For hosting technology see _Infrastructure_.
 
 ## To-do Task List
 
+- [DnDR](https://github.com/the-pythonist/tkinter_dndr)
+- [Gitjournal](https://gitjournal.io/), 
+- [Rundeck](https://www.rundeck.com/),
+- [Graphviz](https://graphviz.org/), 
+- Okular, Sengi, Screaming Frog SEO, Sigil, Scrivener, High-Logic MainType, HTTrack, Git Kraken, Double Commander, 
+- Jelly Fin, HFSExplorer, Balena Etcher, SublimeMerge, Git BUtler, GitGraph, Wireshark, ProcessExplorer, Rufus, 
+- Tropy, Rundeck, OpenMediaVault, [httpie](https://httpie.io/)
 - [ ] Create Cloud / Hosting table
 - [ ] Look into: Split SAAS into dev platforms and other??
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application

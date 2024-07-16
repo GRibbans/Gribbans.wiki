@@ -37,6 +37,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Textual](https://textual.textualize.io)                     | Python   | CLI           | AppDev framework to enable Terminal Python UIs |
 | - | - | - | - |
 | [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero |
+| [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
 | [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
 | - | - | - | - |
@@ -200,6 +201,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Playwright (Python)](https://playwright.dev/python) | Python   | Testing  | E2E / functional testing                                |
 | [Puppetry](https://puppetry.app)                     | DSL      | Testing  | No code automation E2E                                  |
 | [Puppeteer](https://pptr.dev/)                       | JS       | Testing  | Node.js library high-level API control (Chrome/Firefox) |
+| VisualTest | | Testing | |
+| Swagger | | |
 
 ### Documentation Platforms
 
@@ -242,16 +245,34 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-- [ ] Add [Vite.JS](https://vitejs.dev) - dev env server
-- [ ] Typer - Terminal app framework. 
-- [ ] Add [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
+
+
+- [ ] [ttkbootstrap @readthedocs](https://ttkbootstrap.readthedocs.io/en/latest/)
+- [ ] [ttkbootstrap](https://github.com/israel-dryer/ttkbootstrap/)
+- [ ] [sentiment analysis](https://github.com/cdipaolo/sentiment) Go library for text analysis
+- [ ] [fyne](https://fyne.io/)
+- [ ] [toolong](https://github.com/Textualize/toolong) view, tail, merge, and search log files 
+- [ ] [memray](https://github.com/bloomberg/memray) -  memory profiler for Python
+- [ ] [dolphie](https://github.com/charles-001/dolphie) real-time analytics into MySQL/MariaDB & ProxySQL
+- [ ] [duckdb](https://duckdb.org/) Easily distributable SQLite alternative, ACID-compliant, no external dependencies ). 
+- [ ] [harlequin](https://harlequin.sh/) - The SQL IDE for Your Terminal.
+- [ ] [frogmouth](https://github.com/textualize/frogmouth)
+- [ ] [chakra-ui](https://v2.chakra-ui.com/)
+- [ ] [python4delphi](https://github.com/Embarcadero/python4delphi)
+- [ ] [DelphiFMX4Python](https://github.com/Embarcadero/DelphiFMX4Python)
+- [ ] [Delphi4PythonExporter](https://github.com/Embarcadero/Delphi4PythonExporter)
+- [ ] [PythonFMXBuilder](https://github.com/Embarcadero/PythonFMXBuilder)
+- [ ] [tkinter_dndr](https://github.com/the-pythonist/tkinter_dndr)
+- [ ] [Vite.JS](https://vitejs.dev) - dev env server
+- [ ] [Typer](https://typer.tiangolo.com/) - Terminal app framework, by the makers of FastAPI.
+- [ ] [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser
-- [ ] Add link list: [List of WYSIWIG Text Editor](https://github.com/JefMari/awesome-wysiwyg-editors) - section on link-lists??
-- [ ] Add [Toast Terminal UI Calendar](https://ui.toast.com/tui-calendar) 
-- [ ] Add [Toast Terminal UI Tree](https://ui.toast.com/tui-tree)  
-- [ ] Add [Toast Terminal UI Editor](https://ui.toast.com/tui-editor) 
+- [ ] [List of WYSIWIG Text Editor](https://github.com/JefMari/awesome-wysiwyg-editors) - section on link-lists??
+- [ ] [Toast Terminal UI Calendar](https://ui.toast.com/tui-calendar) 
+- [ ] [Toast Terminal UI Tree](https://ui.toast.com/tui-tree)  
+- [ ] [Toast Terminal UI Editor](https://ui.toast.com/tui-editor) 
 - [ ] [Tinymce](https://github.com/tinymce/tinymce) 
-- [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. - Behave
+- [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. Behave
 - [ ] [Allure framework](https://github.com/allure-framework) - Test reporting 
 - [ ] [Prismic](https://prismic.io) 
 - [ ] [Preline](https://preline.co) 
