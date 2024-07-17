@@ -22,7 +22,7 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 <table border="0" align="center" style="background-color:#333366;border-collapse:collapse;border:0px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="3">
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg| AI & LLM Technology]] AI & LLM Technology</td>
-        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg| Book List]] Book List</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg| Book List]] Book-List</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg| Digital Art]] Digital Art</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg| I.S. Technology]] I.S. Technology</td>
 	</tr>
