@@ -12,7 +12,7 @@
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
-<table border="0" align="center" width="100%">
+<table border="0" cell-padding="2" align="center" width="100%">
 	<tr>
 		<td width="25%">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]]</td>
         <td width="25%">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]]</td>
