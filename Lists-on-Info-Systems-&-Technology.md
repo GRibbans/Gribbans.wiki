@@ -1,4 +1,4 @@
-[[/images/ghwiki-header-img2.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
+[[/images/ghwiki-header-img8.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
 > [!IMPORTANT]  
 > Page is a WIP
