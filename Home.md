@@ -8,7 +8,7 @@
 
 </div>
 
-## 🌴_Wiki-wiki-wiki_[🦜](https://www.youtube.com/watch?v=Q2XyJcRZndc)__
+## 🌴Wiki Wiki Wiki [🦜](https://www.youtube.com/watch?v=Q2XyJcRZndc)🌴🌴
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
@@ -44,7 +44,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
 - AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), [AnythingLLM](https://useanything.com), [Twinny (AI Code Assistant)](https://github.com/twinnydotdev/twinny)
 - AI Models (top 3): [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2) 
 
-## Wiki Site Mgmt
+## Wiki Site Tasks
 
 ### Todo
 
@@ -70,7 +70,6 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
         <tr>
             <td>⏺ - Combine the three technology lists into one page. Rework to be longer but simpler</td>
         </tr>
-                  <tr></tr>
     </tbody>
 </table>
 
