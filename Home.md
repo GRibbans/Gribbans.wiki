@@ -17,17 +17,24 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg]]</td>
-        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]]</td>
 	</tr>
-    	<tr >
+    <tr>
 		<td>AI & LLM Technology</td>
         <td>Book List</td>
         <td>Digital Art</td>
-        <td>I.S. Technology</td>
 	</tr>
 	<tr>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]]</td>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-sw-eng.jpg|SW Engineer Technology]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-web-animation.jpg|Web Animation & Data Visualisation]]</td>
+	</tr>
+    <tr>
+        <td>I.S. Technology</td>
+		<td>-</td>
+        <td>-</td>
+        <td>-</td>
+	</tr>
+    <tr>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-ai-cognition.jpg|AI LLM & Cognition]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts2.jpg|Keyboard Shortcuts]]</td>
 	</tr>
