@@ -19,12 +19,12 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 -->
 
 
-<table border="2" align="center" cellpadding="2" cellspacing="2">
+<table border="20" align="center" cellpadding="0" cellspacing="5">
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg| AI & LLM Technology]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg| Book List]]</td>
-        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg| I.S. Technology]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg| Digital Art]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg| I.S. Technology]]</td>
 	</tr>
     	<tr>
 		<td>AI & LLM Technology</td>
