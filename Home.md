@@ -19,14 +19,14 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 -->
 
 
-<table border="20" align="center" cellpadding="0" cellspacing="5">
+<table border="20" align="center">
 	<tr>
-		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg| AI & LLM Technology]]</td>
-        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg| Book List]]</td>
-        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg| Digital Art]]</td>
-        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg| I.S. Technology]]</td>
+		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]]</td>
 	</tr>
-    	<tr>
+    	<tr background-color: #96D4D4;>
 		<td>AI & LLM Technology</td>
         <td>Book List</td>
         <td>Digital Art</td>
