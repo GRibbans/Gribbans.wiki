@@ -20,10 +20,6 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]] <i>I.S. Technology</i> </td>
 	</tr>
     <tr>
-		<td></td>
-        <td></td>
-        <td></td>
-        <td></td>
 	</tr>
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-sw-eng.jpg|SW Engineer Technology]]</td>
@@ -32,18 +28,6 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts2.jpg|Keyboard Shortcuts]]</td>
 	</tr>
     <tr>
-        <td>-</td>
-        <td>-</td>
-		<td>-</td>
-        <td>-</td>
- 	</tr>
-    <tr>
-        <td>-</td>
-    </tr>
-    <tr>
-        <td>-</td>
-		<td>-</td>
-        <td>-</td>
  	</tr>
 </table>
 
