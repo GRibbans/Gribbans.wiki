@@ -26,14 +26,14 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
 	</tr>
 	<tr>
-        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
-		<td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
-        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
 	</tr>
 	<tr>
-        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
-		<td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
-        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
+        <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
 	</tr>
 </table>
 
