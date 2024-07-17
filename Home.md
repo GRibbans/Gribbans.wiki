@@ -52,23 +52,23 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
     <thead></thead>
     <tbody>
         <tr>
-            <td>⏺ - Create AI pages covering architecture and prompt design/engineering.</td>
+            <td>✅ - Create AI pages covering architecture and prompt design/engineering.</td>
         </tr>
                   <tr></tr>
         <tr>
-            <td>⏺ - Create list of useful practices for codepen.io; focus on CSS.</td>
+            <td>✅ - Create list of useful practices for codepen.io; focus on CSS.</td>
         </tr>
                   <tr></tr>
         <tr>
-            <td>⏺ - Page dedicated to Testing, perhaps another for Security testing?</td>
+            <td>✅ - Page dedicated to Testing, perhaps another for Security testing?</td>
         </tr>
                   <tr></tr>
         <tr>
-            <td>⏺ - Reorganise the 'Starred' list @ https://github.com/GRibbans?tab=stars.</td>
+            <td>✅ - Reorganise the 'Starred' list @ https://github.com/GRibbans?tab=stars.</td>
         </tr>
                   <tr></tr>
         <tr>
-            <td>⏺ - Combine the three technology lists into one page. Rework to be longer but simpler</td>
+            <td>✅ - Combine the three technology lists into one page. Rework to be longer but simpler</td>
         </tr>
     </tbody>
 </table>
@@ -80,27 +80,27 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
     <tbody>
           <tr></tr>
         <tr>
-            <td>✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td>
+            <td>🔘 - <s>Trial GistPad in VSCodium for wiki editing.</s></td>
         </tr>
         <tr></tr>
         <tr>
-            <td>✅ - <s>List of my tech-stack, in wiki or profile README file.</s></td>
+            <td>🔘 - <s>List of my tech-stack, in wiki or profile README file.</s></td>
         </tr>
                 <tr></tr>
         <tr>
-            <td>✅ - <s>Create Projects Dashboard page</s></td>
+            <td>🔘 - <s>Create Projects Dashboard page</s></td>
         </tr>
                 <tr></tr>
         <tr>
-            <td>✅ - <s>Streamline wiki, consolidate / remove unnecessary wiki pages.</s></td>
+            <td>🔘 - <s>Streamline wiki, consolidate / remove unnecessary wiki pages.</s></td>
         </tr>
                 <tr></tr>
         <tr>
-            <td>✅ - <s>Remove Anki repo; instead keep using Obsidian flashcards.</s></td>
+            <td>🔘 - <s>Remove Anki repo; instead keep using Obsidian flashcards.</s></td>
         </tr>
                 <tr></tr>
         <tr>
-            <td>✅ - <s>Looking into creating a dedicated page for list of AI technology.</s></td>
+            <td>🔘 - <s>Looking into creating a dedicated page for list of AI technology.</s></td>
         </tr>
     </tbody>
 </table>
