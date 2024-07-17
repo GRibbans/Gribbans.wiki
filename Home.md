@@ -21,19 +21,19 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 
 <table border="1" align="center" style="background-color:#333366;border-collapse:collapse;border:3px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="3">
 	<tr>
-		<td>Cell</td>
-		<td>Cell</td>
-        <td>Cell</td>
+		<td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+		<td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
 	</tr>
 	<tr>
-		<td>Cell</td>
-		<td>Cell</td>
-        <td>Cell</td>
+        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+		<td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
 	</tr>
 	<tr>
-		<td>Cell</td>
-		<td>Cell</td>
-        <td>Cell</td>
+        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+		<td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
+        <td>![alt text](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-img-1.jpg)</td>
 	</tr>
 </table>
 
