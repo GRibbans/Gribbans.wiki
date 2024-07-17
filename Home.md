@@ -32,12 +32,17 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
         <td>I.S. Technology</td>
 		<td>-</td>
         <td>-</td>
-        <td>-</td>
-	</tr>
+ 	</tr>
     <tr>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-ai-cognition.jpg|AI LLM & Cognition]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts2.jpg|Keyboard Shortcuts]]</td>
-	</tr>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>-</td>
+		<td>-</td>
+        <td>-</td>
+ 	</tr>
 </table>
 
 ## My Tech-stack
