@@ -98,7 +98,6 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
         <tr>
             <td>✅ - <s>Looking into creating a dedicated page for list of AI technology.</s></td>
         </tr>
-
     </tbody>
 </table>
 
