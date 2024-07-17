@@ -54,18 +54,23 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
         <tr>
             <td>⏺ - Create AI pages covering architecture and prompt design/engineering.</td>
         </tr>
+                  <tr></tr>
         <tr>
             <td>⏺ - Create list of useful practices for codepen.io; focus on CSS.</td>
         </tr>
+                  <tr></tr>
         <tr>
             <td>⏺ - Page dedicated to Testing, perhaps another for Security testing?</td>
         </tr>
+                  <tr></tr>
         <tr>
             <td>⏺ - Reorganise the 'Starred' list @ https://github.com/GRibbans?tab=stars.</td>
         </tr>
+                  <tr></tr>
         <tr>
             <td>⏺ - Combine the three technology lists into one page. Rework to be longer but simpler</td>
         </tr>
+                  <tr></tr>
     </tbody>
 </table>
 
