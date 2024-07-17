@@ -254,7 +254,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [toolong](https://github.com/Textualize/toolong) view, tail, merge, and search log files 
 - [ ] [memray](https://github.com/bloomberg/memray) -  memory profiler for Python
 - [ ] [dolphie](https://github.com/charles-001/dolphie) real-time analytics into MySQL/MariaDB & ProxySQL
-- [ ] [duckdb](https://duckdb.org/) Easily distributable SQLite alternative, ACID-compliant, no external dependencies ). 
+
 - [ ] [harlequin](https://harlequin.sh/) - The SQL IDE for Your Terminal.
 - [ ] [frogmouth](https://github.com/textualize/frogmouth)
 - [ ] [chakra-ui](https://v2.chakra-ui.com/)
