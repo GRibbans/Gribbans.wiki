@@ -12,14 +12,7 @@
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
-<!--
-<script src="https://embed.github.com/view/3d/GRibbans/Gribbans.wiki/images/scene.splinecode"></script>
-
-<iframe height='420' width='620' frameborder='0' src='https://viewscreen.githubusercontent.com/view/solid?url=https%3a%2f%2fraw.githubusercontent.com%2fGRibbans%2fGribbans.wiki%2fimages%2fscene.splinecode' title='scene.splinecode'></iframe>
--->
-
-
-<table border="20" border-style="groove" align="center">
+<table border="1" border-style="groove" align="center">
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]]</td>
@@ -39,7 +32,6 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts2.jpg|Keyboard Shortcuts]]</td>
 	</tr>
 </table>
-
 
 ## My Tech-stack
 
