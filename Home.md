@@ -74,6 +74,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
 <table>
     <thead></thead>
     <tbody>
+          <tr></tr>
         <tr>
             <td>✅ - <s>Trial GistPad in VSCodium for wiki editing.</s></td>
         </tr>
@@ -97,7 +98,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
         <tr>
             <td>✅ - <s>Looking into creating a dedicated page for list of AI technology.</s></td>
         </tr>
-                <tr></tr>
+
     </tbody>
 </table>
 
