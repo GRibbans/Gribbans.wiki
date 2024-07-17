@@ -14,10 +14,10 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 
 <table border="0" cell-padding="4" align="center" width="100%">
 	<tr>
-		<td width="25%">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]] AI & LLM Technology</td>
-        <td width="25%">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]] Book List</td>
-        <td width="25%">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg]]</td>
-        <td width="25%">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]]</td>
+		<td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]] AI & LLM Technology</td>
+        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]] Book List</td>
+        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg]] Digital Art</td>
+        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]] I.S. Technology</td>
 	</tr>
     <tr>
 		<td>AI & LLM Technology</td>
