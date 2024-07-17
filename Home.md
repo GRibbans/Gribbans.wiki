@@ -19,7 +19,7 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 -->
 
 
-<table border="1" align="center" style="background-color:#333366;border-collapse:collapse;border:3px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="3">
+<table border="0" align="center" style="background-color:#333366;border-collapse:collapse;border:0px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="3">
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-imgx200-1.jpg|test]]</td>
