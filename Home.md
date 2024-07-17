@@ -18,6 +18,26 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 <iframe height='420' width='620' frameborder='0' src='https://viewscreen.githubusercontent.com/view/solid?url=https%3a%2f%2fraw.githubusercontent.com%2fGRibbans%2fGribbans.wiki%2fimages%2fscene.splinecode' title='scene.splinecode'></iframe>
 -->
 
+
+<table border="1" align="center" style="background-color:#333366;border-collapse:collapse;border:3px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="3">
+	<tr>
+		<td>Cell</td>
+		<td>Cell</td>
+        <td>Cell</td>
+	</tr>
+	<tr>
+		<td>Cell</td>
+		<td>Cell</td>
+        <td>Cell</td>
+	</tr>
+	<tr>
+		<td>Cell</td>
+		<td>Cell</td>
+        <td>Cell</td>
+	</tr>
+</table>
+
+
 ## My Tech-stack
 
 💬
