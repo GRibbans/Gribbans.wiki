@@ -19,7 +19,7 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 -->
 
 
-<table border="20" align="center" background-color: #96D4D4;>
+<table border="20" border-style: groove align="center">
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]]</td>
