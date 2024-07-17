@@ -19,7 +19,7 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 -->
 
 
-<table border="0" align="center" style="background-color:#333366;border-collapse:collapse;border:0px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="3">
+<table border="1" align="center" style="border-collapse:collapse;border:1px solid #FFFFFF;color:#FFFFFF;width:100%" cellpadding="3" cellspacing="4">
 	<tr>
 		<td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg| AI & LLM Technology]]</td>
         <td>[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg| Book List]]</td>
