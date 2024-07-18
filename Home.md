@@ -1,4 +1,4 @@
-<!--[[/images/ghwiki-nu-header-img1.jpg|Generative AI Page header of glitched geometric lines]]-->
+[[/images/ghwiki-nu-header-img28.jpg|Generative AI Page header of glitched geometric lines]]
 
 <div align="center">
 
