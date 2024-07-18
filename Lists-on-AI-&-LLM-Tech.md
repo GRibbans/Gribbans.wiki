@@ -88,6 +88,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
 | [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
 | [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |
+| COdestral Mamba
 
 ### Coding Assistants
 

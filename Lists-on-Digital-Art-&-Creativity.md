@@ -77,7 +77,8 @@ Gallery of ideas, for fragment and vertex shaders.
 - [ShaderToy](https://www.shadertoy.com/) - Shaders created and shared by users / visitors.
 - [Shaderpark.js](https://shaderpark.com) - JavaScript library for creating interactive procedural 2D and 3D shaders.
 - [ShaderFrog](https://shaderfrog.com/app) - Shaders created and shared by users / visitors.
-
+- [ISF Shader library](https://github.com/sophiadigitalart/ShadersLibrary)
+- 
 ### IDE Extensions
 
 N.B. For derivatives of VS Code/Codium.
@@ -96,6 +97,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Isadora](https://troikatronix.com/) __update__
 - [Lumen](https://lumen-app.com) __update__
 - [Madmapper](https://madmapper.com) __update__
+- [Mosaic](https://mosaic.d3cod3.org/)
 - [NestDrop](https://nestimmersion.ca/nestdrop.php) - Four simultaneous 4k/60fps video feeds
 - [Touch Designer](https://derivative.ca) __update__ (OSS)
 - [VDMX](https://vidvox.net) __update__
