@@ -172,8 +172,10 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc. |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                        |
 | [Gogs](https://gogs.io)                                     | -                                                   |
+| Harness | - |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server             |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally |
+| [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)   |
 
 ## Container Host Infrastructure
 

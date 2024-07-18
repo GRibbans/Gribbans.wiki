@@ -21,6 +21,7 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
     - [Audio Visualisation](#audio-visualisation)
     - [Image Processing](#image-processing)
     - [Digital Art \& Design Platforms](#digital-art--design-platforms)
+    - [AI Video Generation](#ai-video-generation)
     - [Video Processing](#video-processing)
   - [Miscellaneous Tools](#miscellaneous-tools)
   - [Plugins for Various Design Tools](#plugins-for-various-design-tools)
@@ -127,6 +128,13 @@ N.B. For derivatives of VS Code/Codium.
 - [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS).
 - [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS).
 - [ReCraft] - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
+
+### AI Video Generation
+
+- Replicate.com - (OSS)
+- Live-Portrait -- Selfhost option with >16GB RAM (OSS)
+- ToonCrafter - Take a MidJourney and turn into animation
+
 
 ### Video Processing
 
