@@ -145,11 +145,12 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
 | [GorillaLLM](https://github.com/ShishirPatil/gorilla) | API 'link list' for LLM and Agents to access as 'function calls' |
+| [LAgent](https://github.com/InternLM/lagent) | Lightweight framework for LLM-based agent development |
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) | Desktop app supporting LLM evaluation of models, prompts, inferencing |
 | [OpenDevin](https://opendevin.github.io/OpenDevin) | Autonomous app.dev agent |
 | [OpenPrompt](https://github.com/thunlp/OpenPrompt) | Add Python library |
 | [Promptflow](https://github.com/microsoft/promptflow) | Dev tools for E2E creation of LLM-based AI apps |
-| [PromptFoo](https://www.promptfoo.dev) | Testing system inc. triggered in CICD, for the process of LLM evaluation (OSS) | 
+| [PromptFoo](https://www.promptfoo.dev) | Testing system inc. triggered in CI/CD, for the process of LLM evaluation (OSS) | 
 | [Phidata](https://pypi.org/project/phidata) | framework for building AI Agents with memory storage, contextual knowledge |
 | [Tasking AI](https://www.tasking.ai) | LLM application development |
 
@@ -168,6 +169,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
+| [LMDeploy](https://github.com/InternLM/lmdeploy) | Deploy and serve LLMs. Test data shows faster than vLLM |
 | [Ollama Python library](https://github.com/ollama/ollama-python) | Integrate Python 3.8+ projects with Ollama |
 | [RouteLLM](https://github.com/lm-sys/RouteLLM) | Framework for serving and evaluating LLM routers  |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
