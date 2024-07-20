@@ -159,6 +159,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
+| [Lightning AI Studio](https://lightning.ai) |  Cloud hosted e2e AI services, training to LLMApp dev. Zero setup, 22 Free GPU hours/month  |
 | [NanoGPT](https://github.com/karpathy/nanoGPT) | Lightweight system for training and fine-tuning up to medium size GPT |
 | [NVIDIA AI Workbench](https://www.nvidia.com/en-us/deep-learning-ai/solutions/data-science/workbench/) | Free to access LLMApp development, AI training/tuning |
 
