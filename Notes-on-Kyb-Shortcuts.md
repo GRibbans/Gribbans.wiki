@@ -3,6 +3,7 @@
 # List of KB Shortcuts
 
 - [List of KB Shortcuts](#list-of-kb-shortcuts)
+  - [All Applications (and Windows)](#all-applications-and-windows)
   - [IDE](#ide)
   - [Web Browsers](#web-browsers)
   - [Markdown in GitHub](#markdown-in-github)
@@ -30,7 +31,7 @@
 | `Alt + Up/Down Arrow`        | Move text element up/down rows  |
 | `Ctrl + Shift +  E`          | View project folder contents    |
 | `Ctrl + Alt + Up/Down Arrow` | Add cursor up/down              |
-| `Alt + S`                    | Mark text as ~~strikethrough~~  |
+| `Alt + S`                    | Mark text as ~~strike-through~~  |
 
 </details>
 
