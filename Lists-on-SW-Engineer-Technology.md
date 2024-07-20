@@ -204,6 +204,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Puppeteer](https://pptr.dev/)                         | JS       | Testing    | Node.js library high-level API control (Chrome/Firefox) |
 | [VisualTest](https://smartbear.com/product/visualtest) | N/A      | Testing    | By SMartBear. Automated regression comparative testing  |
 | [Squash Test](https://www.squashtest.com)              | N/A      | Functional | Self-hostable test management (OSS)                     |
+| [Squash Test Env](https://www.squash.io)               | N/A      | Functional | Ephemeral test environments                             |
 | [Swagger](https://swagger.io)                          | N/A      | API        | API testing tool by SmartBear                           |
 
 ### Documentation Platforms
