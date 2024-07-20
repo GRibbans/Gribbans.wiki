@@ -21,6 +21,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
   - [Documentation Platforms](#documentation-platforms)
+  - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
   - [Standalone Tech](#standalone-tech)
 - [Note Todo](#note-todo)
   - [Completed ToDo Items](#completed-todo-items)
@@ -204,7 +205,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Puppeteer](https://pptr.dev/)                         | JS       | Testing    | Node.js library high-level API control (Chrome/Firefox) |
 | [VisualTest](https://smartbear.com/product/visualtest) | N/A      | Testing    | By SMartBear. Automated regression comparative testing  |
 | [Squash Test](https://www.squashtest.com)              | N/A      | Functional | Self-hostable test management (OSS)                     |
-| [Squash Test Env](https://www.squash.io)               | N/A      | Functional | Ephemeral test environments                             |
 | [Swagger](https://swagger.io)                          | N/A      | API        | API testing tool by SmartBear                           |
 
 ### Documentation Platforms
@@ -220,6 +220,22 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                  |
 | [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects        |
 | [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents               |
+
+### Environments as a Service (EAAS), Container & Cloud Systems
+
+| SYSTEM NAME                                                                         | DESCRIPTION                                                        |
+| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                      |
+| [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
+| [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
+| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                    |
+| [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                       |
+| [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
+| [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
+| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
+| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |               
+| [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
+
 
 ### Standalone Tech
 
