@@ -10,6 +10,11 @@
 
 ***
 
+## All Applications (and Windows)
+
+`Shift + F10` | Equivalent to right-click, opens a content menu usually
+
+
 ## IDE
 
 <details>

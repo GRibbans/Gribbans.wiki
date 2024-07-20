@@ -159,6 +159,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | ----------- | ----------- |
 | [Amazon SageMaker](https://aws.amazon.com/sagemaker) | Build, train, and deploy machine learning models at scale |
 | [NanoGPT](https://github.com/karpathy/nanoGPT) | Lightweight system for training and fine-tuning up to medium size GPT |
+| [NVIDIA AI Workbench](https://www.nvidia.com/en-us/deep-learning-ai/solutions/data-science/workbench/) | Free to access LLMApp development, AI training/tuning |
 
 ## LLM Infrastructure
 
@@ -206,6 +207,9 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
+[text](https://github.com/Softcatala/whisper-ctranslate2)
+[text](https://github.com/m-bain/whisperX)
+[text](https://github.com/Purfview/whisper-standalone-win)
 - [ ] Add [Marker](https://github.com/VikParuchuri/marker)
 - [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - 
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]

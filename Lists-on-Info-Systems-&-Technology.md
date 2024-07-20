@@ -19,7 +19,6 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Container Host Infrastructure](#container-host-infrastructure)
 - [Database System](#database-system)
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
-- [Remote Access \& VPN](#remote-access--vpn)
 - [Operating Systems](#operating-systems)
 - [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
 - [To-do Task List](#to-do-task-list)
@@ -217,14 +216,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                   |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                  |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                 |
-| [Qovery](https://www.qovery.com)                                                    | Developer support platform, self service ephemeral environments |
-| [Release](https://release.com/start)                                                | Environments as a Service platform for web apps |
-| [Replit](https://replit.com) *                                                      | Cloud development platform with AI, has a decent free tier     |
-| [TestContainers](https://testcontainers.com) *                                      | Spin up and test specific apps/envs                            |
-
-## Remote Access & VPN
-
-For hosting technology see _Infrastructure_.
+| [Qovery](https://www.qovery.com)                
 
 | SYSTEM NAME                               | DESCRIPTION                                         |
 | ----------------------------------------- | --------------------------------------------------- |
@@ -258,35 +250,57 @@ For hosting technology see _Infrastructure_.
 
 ## To-do Task List
 
-- [DnDR](https://github.com/the-pythonist/tkinter_dndr)
-- [Gitjournal](https://gitjournal.io/), 
-- [Rundeck](https://www.rundeck.com/),
-- [Graphviz](https://graphviz.org/), 
-- Okular, Sengi, Screaming Frog SEO, Sigil, Scrivener, High-Logic MainType, HTTrack, Git Kraken, Double Commander, 
-- Jelly Fin, HFSExplorer, Balena Etcher, SublimeMerge, Git BUtler, GitGraph, Wireshark, ProcessExplorer, Rufus, 
-- Tropy, Rundeck, OpenMediaVault, [httpie](https://httpie.io/)
-- [ ] Create Cloud / Hosting table
-- [ ] Look into: Split SAAS into dev platforms and other??
+- [ ] aDD [Medium CLI](https://github.com/djadmin/medium-cli)
+- [ ] Add [Prefect](https://www.prefect.io/)
+- [ ] Add [DAPR](https://dapr.io/)
+- [ ] Add [DnDR](https://github.com/the-pythonist/tkinter_dndr)
+- [ ] Add [Gitjournal](https://gitjournal.io/), 
+- [ ] Add [Rundeck](https://www.rundeck.com/),
+- [ ] Add [Graphviz](https://graphviz.org/), 
+- [ ] Add Okular
+- [ ] Sengi, 
+- [ ] Screaming Frog SEO, 
+- [ ] Sigil, 
+- [ ] Scrivener, 
+- [ ] High-Logic MainType, 
+- [ ] HTTrack, 
+- [ ] Git Kraken, 
+- [ ] Double Commander, 
+- [ ] Add Jelly Fin, 
+- [ ] HFSExplorer, 
+- [ ] Balena Etcher, 
+- [ ] SublimeMerge, 
+- [ ] Git BUtler, 
+- [ ] GitGraph, 
+- [ ] Wireshark, 
+- [ ] ProcessExplorer, 
+- [ ] Rufus, 
+- [ ] Add Tropy, 
+- [ ] Rundeck, 
+- [ ] OpenMediaVault, 
+- [ ] [httpie](https://httpie.io/)
+- [ ] Add Create Cloud / Hosting table
+- [ ] Add Look into: Split SAAS into dev platforms and other??
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
 - [ ] Add [Podman-tui](https://github.com/containers/podman-tui) - terminal application
 - [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
 - [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
 - [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
-- [ ] Add AutoHotKey 
-- [ ] [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
-- [ ] [Notabug]() - Free code hosting for OSS projects
-- [ ] [Prefect](https://www.prefect.io/opensource)
-- [ ] [Open Props](https://open-props.style)
-- [ ] [SourceHut](https://sourcehut.org)
-- [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
-- [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
-- [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
-- [ ] [LetsEncrypt]
-- [ ] [Tigerbeetle] - what should the section title be?
-- [ ] [MiniKube]
-- [ ] [K3D]
-- [ ] [K3S]
-- [ ] [K0S] ~~and Garden.io~~
+- [ ] Add [AutoHotKey](https://www.autohotkey.com/) 
+- [ ] Add [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
+- [ ] Add [Notabug]() - Free code hosting for OSS projects
+- [ ] Add [Prefect](https://www.prefect.io/opensource)
+- [ ] Add [Open Props](https://open-props.style)
+- [ ] Add [SourceHut](https://sourcehut.org)
+- [ ] Add [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
+- [ ] Add [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
+- [ ] Add [Google Container Tools](https://github.com/GoogleContainerTools)
+- [ ] Add [LetsEncrypt]
+- [ ] Add [Tigerbeetle] - what should the section title be?
+- [ ] Add [MiniKube]
+- [ ] Add [K3D]
+- [ ] Add [K3S]
+- [ ] Add [K0S] ~~and Garden.io~~
 
 ### Completed To-do
 

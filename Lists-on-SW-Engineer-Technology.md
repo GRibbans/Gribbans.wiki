@@ -90,6 +90,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Fancyapps UI](https://fancyapps.com)                       | JS CSS   | Components  | Library of JavaScript UI components                 |
 | [Flowbite](https://flowbite.com/)                           | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                |
 | [GlideApps](https://grid.glideapps.com)                     | JS CSS   | Components  | React-ready editable data grid                      |
+| [Hono](https://hono.dev)                                    | JS       | Components  | 
 | [Marko](https://markojs.com)                                | JS CSS   | Components  | Extends HTML for dynamic sites                      |
 | [Nuxt UI](https://ui.nuxt.com)                              | JS CSS   | Components  | Collection of styled, customizable UI components    |
 | [Plain Admin](https://plainadmin.com)                       | JS CSS   | Components  | Component library                                   |
@@ -245,7 +246,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-
+[text](https://mistune.lepture.com/en/latest/)
+[text](https://github.com/alpinejs/alpine/tree/main)
+[text](https://hono.dev/)
+[text](https://github.com/lit/lit)
+[text](https://github.com/reactive-python/reactpy)
+[text](https://lume.land/)
 
 - [ ] [ttkbootstrap @readthedocs](https://ttkbootstrap.readthedocs.io/en/latest/)
 - [ ] [ttkbootstrap](https://github.com/israel-dryer/ttkbootstrap/)

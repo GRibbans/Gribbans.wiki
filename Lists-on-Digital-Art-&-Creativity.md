@@ -135,7 +135,6 @@ N.B. For derivatives of VS Code/Codium.
 - Live-Portrait -- Selfhost option with >16GB RAM (OSS)
 - ToonCrafter - Take a MidJourney and turn into animation
 
-
 ### Video Processing
 
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production.
