@@ -169,7 +169,8 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [Autogen](https://github.com/microsoft/autogen) | Microsoft framework to create multiple agents with LLM access |
-| [LMDeploy](https://github.com/InternLM/lmdeploy) | Deploy and serve LLMs. Test data shows faster than vLLM |
+| [LMDeploy](https://github.com/InternLM/lmdeploy) | Deploy and serve LLMs. Test data faster than vLLM |
+| [OpenAOE](https://github.com/InternLM/OpenAOE) | TBA |
 | [Ollama Python library](https://github.com/ollama/ollama-python) | Integrate Python 3.8+ projects with Ollama |
 | [RouteLLM](https://github.com/lm-sys/RouteLLM) | Framework for serving and evaluating LLM routers  |
 | [Semantic text splitter](https://pypi.org/project/semantic-text-splitter/) | Python chunking by semantics, for RAG method |
