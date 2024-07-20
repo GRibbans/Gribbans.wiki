@@ -190,20 +190,21 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Testing
 
-| SYSTEM NAME                                          | LANGUAGE | GROUPING | DESCRIPTION                                             |
-|:---------------------------------------------------- |:-------- |:-------- |:------------------------------------------------------- |
-| [Browserless](https://browserless.io)                | -        | Testing  | Cloud test automation                                   |
-| [Gatling](https://gatling.io)                        | JS       | Testing  | OSS performance testing                                 |
-| [K6](https://k6.io/open-source)                      | JS       | Testing  | OSS load testing                                        |
-| [Katalon](https://katalon.com)                       | VARIOUS  | Testing  | UI and API testing, CI runnable                         |
-| [LambdaTest](https://www.lambdatest.com)             | VARIOUS  | Testing  | Cloud testing platform                                  |
-| [Locust](https://locust.io)                          | Python   | Testing  | Python load testing                                     |
-| [Nose2](https://nose2.io)                            | Python   | Testing  | Improved Python `unittest`                              |
-| [Playwright (Python)](https://playwright.dev/python) | Python   | Testing  | E2E / functional testing                                |
-| [Puppetry](https://puppetry.app)                     | DSL      | Testing  | No code automation E2E                                  |
-| [Puppeteer](https://pptr.dev/)                       | JS       | Testing  | Node.js library high-level API control (Chrome/Firefox) |
-| VisualTest | | Testing | |
-| Swagger | | |
+| SYSTEM NAME                                            | LANGUAGE | GROUPING   | DESCRIPTION                                             |
+|:------------------------------------------------------ |:-------- |:---------- |:------------------------------------------------------- |
+| [Browserless](https://browserless.io)                  | N/A      | Testing    | Cloud test automation                                   |
+| [Gatling](https://gatling.io)                          | JS       | Testing    | OSS performance testing                                 |
+| [K6](https://k6.io/open-source)                        | JS       | Testing    | OSS load testing                                        |
+| [Katalon](https://katalon.com)                         | VARIOUS  | Testing    | UI and API testing, CI runnable                         |
+| [LambdaTest](https://www.lambdatest.com)               | VARIOUS  | Testing    | Cloud testing platform                                  |
+| [Locust](https://locust.io)                            | Python   | Testing    | Python load testing                                     |
+| [Nose2](https://nose2.io)                              | Python   | Testing    | Improved Python `unittest`                              |
+| [Playwright (Python)](https://playwright.dev/python)   | Python   | Testing    | E2E / functional testing                                |
+| [Puppetry](https://puppetry.app)                       | DSL      | Testing    | No code automation E2E                                  |
+| [Puppeteer](https://pptr.dev/)                         | JS       | Testing    | Node.js library high-level API control (Chrome/Firefox) |
+| [VisualTest](https://smartbear.com/product/visualtest) | N/A      | Testing    | By SMartBear. Automated regression comparative testing  |
+| [Squash Test](https://www.squashtest.com)              | N/A      | Functional | Self-hostable test management (OSS)                     |
+| [Swagger](https://swagger.io)                          | N/A      | API        | API testing tool by SmartBear                           |
 
 ### Documentation Platforms
 

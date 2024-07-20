@@ -43,7 +43,7 @@
 
 | Command                       | Description                                                   |
 |:------------------------------|:   ---------------------------------------------------------- |
-| `Ctrl + L`                    | Move cursor to URL input area                                 |
+| `Ctrl + L` or `F6`            | Move cursor to URL input area                                 |
 | `Alt + F`                     | Open the Chrome menu (only way to access Reading List)        |
 | `Ctrl + Shift + O`            | Open the Bookmarks Manager                                    |
 | `F12`                         | Open developer tools                                          |
