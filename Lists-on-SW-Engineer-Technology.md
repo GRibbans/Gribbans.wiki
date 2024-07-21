@@ -248,6 +248,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | :---------------------------------------------------------------------------- | :---------- |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                    | Desktop app for SQLite databases access and management |
 | [Dendron](https://www.dendron.so)                                             | Extension for note taking within VSCodium/VSCode |
+| [DocTOC](https://github.com/thlorenz/doctoc)                                  | Automatic documentation TOC within Git Readme.md (GitLab, GitHub, BitBucket, Ghost, Node) |
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)  | Specialist font panel, unique CSS handling, JS debugger | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)  | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)      | A markdown visual design tool |
