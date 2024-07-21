@@ -10,15 +10,17 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Table of Contents](#table-of-contents)
 - [Content Software](#content-software)
 - [Personal Workflow](#personal-workflow)
-- [System Management Dashboard](#system-management-dashboard)
 - [IDE \& Code Editors](#ide--code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
-- [PAAS](#paas)
 - [SAAS Cloud and Locally Hosted Platforms](#saas-cloud-and-locally-hosted-platforms)
+- [APM (Application Performance Monitoring) \& Observability](#apm-application-performance-monitoring--observability)
 - [SCM, VCS \& CI/CD](#scm-vcs--cicd)
-- [Container Host Infrastructure](#container-host-infrastructure)
 - [Database System](#database-system)
+- [PAAS](#paas)
+- [Remote Access \& Security](#remote-access--security)
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
+- [Server Management Dashboard](#server-management-dashboard)
+- [Container Host Infrastructure](#container-host-infrastructure)
 - [Operating Systems](#operating-systems)
 - [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
 - [To-do Task List](#to-do-task-list)
@@ -208,6 +210,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                       |
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
+| [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
 | [Qovery](https://www.qovery.com)                                                    | -Internal developer platform for ephemeral dev / test environments |               
 
