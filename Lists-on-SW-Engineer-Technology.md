@@ -206,13 +206,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [LambdaTest](https://www.lambdatest.com)               | VARIOUS  | Testing    | Cloud testing platform                                  |
 | [Locust](https://locust.io)                            | Python   | Testing    | Python load testing                                     |
 | [Nose2](https://nose2.io)                              | Python   | Testing    | Improved Python `unittest`                              |
+| [Nox](https://nox.thea.codes/en/stable/)               | Python   | Testing    | virtual environment management and test CLI (see Tox)   |
 | [Playwright (Python)](https://playwright.dev/python)   | Python   | Testing    | E2E / functional testing                                |
 | [Puppetry](https://puppetry.app)                       | DSL      | Testing    | No code automation E2E                                  |
 | [Puppeteer](https://pptr.dev/)                         | JS       | Testing    | Node.js library high-level API control (Chrome/Firefox) |
 | [VisualTest](https://smartbear.com/product/visualtest) | N/A      | Testing    | By SMartBear. Automated regression comparative testing  |
 | [Squash Test](https://www.squashtest.com)              | N/A      | Functional | Self-hostable test management (OSS)                     |
 | [Swagger](https://swagger.io)                          | N/A      | API        | API testing tool by SmartBear                           |
-| [Tox](https://tox.wiki/en/4.16.0/)                     | Python   | Testing    | virtual environment management and test CLI             |
+| [Tox](https://tox.wiki/en/4.16.0/)                     | Python   | Testing    | virtual environment management and test CLI (see Nox)   |
 
 ### Documentation Platforms
 
