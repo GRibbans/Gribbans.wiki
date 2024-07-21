@@ -133,6 +133,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
 | [GorillaLLM](https://github.com/ShishirPatil/gorilla) | API 'link list' for LLM and Agents to access as 'function calls' |
+| [GPTCache](https://github.com/zilliztech/GPTCache) | Semantic cache for LLMs |
 | [LAgent](https://github.com/InternLM/lagent) | Lightweight framework for LLM-based agent development |
 | [Ollama Grid Search](https://github.com/dezoito/ollama-grid-search) | Desktop app supporting LLM evaluation of models, prompts, inferencing |
 | [OpenAOE](https://github.com/InternLM/OpenAOE) | Chat with multiple LLMs at the same time aka _LLM group chat_ | 
