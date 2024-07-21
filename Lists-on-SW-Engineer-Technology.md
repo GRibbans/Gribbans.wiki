@@ -39,6 +39,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | - | - | - | - |
 | [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero |
 | [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
+| [FlaskWebGUI](https://github.com/ClimenteA/flaskwebgui)      | Python   | Desktop       | (_despite the name_) Create desktop applications with Flask, FastAPI, or Django |
 | [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
 | - | - | - | - |
