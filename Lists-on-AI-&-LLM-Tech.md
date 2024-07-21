@@ -111,6 +111,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant (OSS) |
 | [Tabnine](https://www.tabnine.com) * | Independent company, one of the first. Free autocompletion functionality for public repos |
 | [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
+| [Vanna](https://vanna.ai/) | Python RAG (Retrieval-Augmented Generation) framework for SQL generation (OSS) |
 
 ## Application Development Platforms with LLM
 
