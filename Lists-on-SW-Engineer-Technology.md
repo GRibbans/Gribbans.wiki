@@ -12,10 +12,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [Table of Contents](#table-of-contents)
 - [Front-end](#front-end)
   - [Python UI (Desktop \& Web) Frameworks](#python-ui-desktop--web-frameworks)
-  - [UI Frameworks (Other Languages)](#ui-frameworks-other-languages)
   - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
-  - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
   - [UI Components - Python TKinter \& CustomTKinter](#ui-components---python-tkinter--customtkinter)
+  - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
+  - [Utilities](#utilities)
 - [Back-end](#back-end)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
@@ -60,11 +60,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |
 | [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
 
-### UI Frameworks (Other Languages)
 
-| SYSTEM NAME                                      | LANGUAGE | GROUPING      | DESCRIPTION |
-|:------------------------------------------------ |:-------- |:------------- |:----------- |
-| [Wails](https://github.com/wailsapp/wails)       | Go       | UI framework  | - |
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
 
@@ -75,6 +71,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Bulma](https://bulma.io)                                   | CSS      | Framework     | Useful for SvelteKit, until ecosystem matures     |
 | [Pico CSS](https://github.com/picocss/pico)                 | CSS      | Framework     | Minimal CSS Framework for semantic HTML           |
 | [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass                   |
+| [Wails](https://github.com/wailsapp/wails)                  | Go       | UI framework  | - |
 | - | - | - | - |
 | [AlpineJS](https://alpinejs.dev)                            | JS CSS   | Web framework | Lightweight, JavaScript framework                 |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                     |
@@ -112,31 +109,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Svelte Material UI](https://sveltematerialui.com)          | JS CSS   | Components  | Svelte Material UI components                       |
 | [Svelte UX](https://svelte-ux.techniq.dev)                  | JS CSS   | Components  | Collection of Svelte components                     |
 | [_TailWind_](https://tailwindcss.com)                       | CSS      | Framework   | The powerful web styling behemoth                   |
-| + [Tailgrids](https://tailgrids.com)                          | JS CSS   | Components  | Tailwind CSS UI components                          |
-| + [Tailkit](https://www.tailwind-kit.com)                     | JS CSS   | Components  | Tailwind CSS UI components                          |
-| + [Tailwind Elements](https://tw-elements.com)                | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS    |
-| + [Tailwind UI](https://tailwindui.com)                       | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
+| + [Tailgrids](https://tailgrids.com)                        | JS CSS   | Components  | Tailwind CSS UI components                          |
+| + [Tailkit](https://www.tailwind-kit.com)                   | JS CSS   | Components  | Tailwind CSS UI components                          |
+| + [Tailwind Elements](https://tw-elements.com)              | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS    |
+| + [Tailwind UI](https://tailwindui.com)                     | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | Vue focused library                                 |
 | + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components  | Paid, UI collection built with Vuetify              |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
-
-### UI Generators & App Scaffolding
-
-| SYSTEM NAME                                                                    | DESCRIPTION                                                  |
-| :----------------------------------------------------------------------------- | :----------------------------------------------------------- |
-| [AnimaApp](https://www.animaapp.com)                                           | -                                                            |
-| [DivJoy](https://divjoy.com)                                                   | -                                                            |
-| [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites     |
-| [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                               |
-| [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                               |
-| [PyHipster](https://pyhipster.github.io)                                       | -                                                            |
-| [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS       |
-| [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                |
-| [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                   |
-| [V0](https://v0.dev) *                                                         | Created by Vercel, it is a React UI generator (limited free) |
-| [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
-| [Yeoman](https://yeoman.io/generators)                                         | -                                                            |
 
 ### UI Components - Python TKinter & CustomTKinter
 
@@ -161,7 +141,32 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | - | - | - |
 | [Node system](https://github.com/Akascape/TkNodeSystem)            | TKinter       | <expand> element |
 | [Video player](https://github.com/Akascape/tkVideoPlayer)          | TKinter       | Drop in video player element, style how you wish |
-| [?Visualiser?](https://github.com/Akascape/TkVisualizer)           | TKinter       | <expand> element |
+| [Visualiser](https://github.com/Akascape/TkVisualizer)             | TKinter       | <expand> element |
+
+### UI Generators & App Scaffolding
+
+| SYSTEM NAME                                                                    | DESCRIPTION                                                  |
+| :----------------------------------------------------------------------------- | :----------------------------------------------------------- |
+| [AnimaApp](https://www.animaapp.com)                                           | -                                                            |
+| [DivJoy](https://divjoy.com)                                                   | -                                                            |
+| [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites     |
+| [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                               |
+| [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                               |
+| [PyHipster](https://pyhipster.github.io)                                       | -                                                            |
+| [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS       |
+| [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                |
+| [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                   |
+| [V0](https://v0.dev) *                                                         | Created by Vercel, it is a React UI generator (limited free) |
+| [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
+| [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                            |
+
+### Utilities
+
+| SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
+|:------------------------------------------------------ |:-------- |:----------- |
+| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Automatic documentation TOC within Git Readme.md (GitLab, GitHub, BitBucket, Ghost, Node) |
+| [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
 
 ## Back-end
 
@@ -238,7 +243,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |               
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
 
-
 ### Standalone Tech
 
 > [!IMPORTANT]  
@@ -248,48 +252,46 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | :---------------------------------------------------------------------------- | :---------- |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                    | Desktop app for SQLite databases access and management |
 | [Dendron](https://www.dendron.so)                                             | Extension for note taking within VSCodium/VSCode |
-| [DocTOC](https://github.com/thlorenz/doctoc)                                  | Automatic documentation TOC within Git Readme.md (GitLab, GitHub, BitBucket, Ghost, Node) |
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)  | Specialist font panel, unique CSS handling, JS debugger | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)  | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)      | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                            | List of CSS typeface classification for every modern OS |
+| [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                        | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                     | Neumorphism element CSS generator |
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack) | Create custom tech-stack cards |
-| [Reloadium](https://github.com/reloadware/reloadium)                          | Python hot reloading and profiling |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                | Browser based note taking app, uses the Web API IndexedDB |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                               | List of tools related to SVG, and vector design |
 | [TextImage](https://github.com/Akascape/TEXTEMAGE)                            | Desktop app to extract text from images using Tesseract |
 | [VectorMaker](https://vectormaker.co/)                                        | Convert images into vector SVG |
-| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)                        | Vue 3 library supporting drag and drop in many configurations |
+
 
 ***
 
 ## Note Todo
 
-[text](https://mistune.lepture.com/en/latest/)
-[text](https://github.com/alpinejs/alpine/tree/main)
-[text](https://hono.dev/)
-[text](https://github.com/lit/lit)
-[text](https://github.com/reactive-python/reactpy)
-[text](https://lume.land/)
-
-- [ ] [ttkbootstrap @readthedocs](https://ttkbootstrap.readthedocs.io/en/latest/)
-- [ ] [ttkbootstrap](https://github.com/israel-dryer/ttkbootstrap/)
-- [ ] [sentiment analysis](https://github.com/cdipaolo/sentiment) Go library for text analysis
-- [ ] [fyne](https://fyne.io/)
-- [ ] [toolong](https://github.com/Textualize/toolong) view, tail, merge, and search log files 
-- [ ] [memray](https://github.com/bloomberg/memray) -  memory profiler for Python
-- [ ] [dolphie](https://github.com/charles-001/dolphie) real-time analytics into MySQL/MariaDB & ProxySQL
-
-- [ ] [harlequin](https://harlequin.sh/) - The SQL IDE for Your Terminal.
-- [ ] [frogmouth](https://github.com/textualize/frogmouth)
-- [ ] [chakra-ui](https://v2.chakra-ui.com/)
-- [ ] [python4delphi](https://github.com/Embarcadero/python4delphi)
+- [ ] [Mistune](https://mistune.lepture.com/en/latest/)
+- [ ] [Alpine JS](https://github.com/alpinejs/alpine/tree/main)
+- [ ] [Hono](https://hono.dev/)
+- [ ] [Lit](https://github.com/lit/lit)
+- [ ] [ReactPy](https://github.com/reactive-python/reactpy)
+- [ ] [Lume](https://lume.land/)
+- [ ] [Wired elements](https://github.com/rough-stuff/wired-elements) - hand-drawn / wireframe styled components
+- [ ] [TTKbootstrap @readthedocs](https://ttkbootstrap.readthedocs.io/en/latest/)
+- [ ] [TTKbootstrap](https://github.com/israel-dryer/ttkbootstrap/)
+- [ ] [Sentiment analysis](https://github.com/cdipaolo/sentiment) Go library for text analysis
+- [ ] [Fyne](https://fyne.io/)
+- [ ] [Toolong](https://github.com/Textualize/toolong) view, tail, merge, and search log files 
+- [ ] [Memray](https://github.com/bloomberg/memray) -  memory profiler for Python
+- [ ] [Dolphie](https://github.com/charles-001/dolphie) real-time analytics into MySQL/MariaDB & ProxySQL
+- [ ] [Harlequin](https://harlequin.sh/) - The SQL IDE for Your Terminal.
+- [ ] [Frogmouth](https://github.com/textualize/frogmouth)
+- [ ] [Chakra-ui](https://v2.chakra-ui.com/)
+- [ ] [Python4delphi](https://github.com/Embarcadero/python4delphi)
 - [ ] [DelphiFMX4Python](https://github.com/Embarcadero/DelphiFMX4Python)
 - [ ] [Delphi4PythonExporter](https://github.com/Embarcadero/Delphi4PythonExporter)
 - [ ] [PythonFMXBuilder](https://github.com/Embarcadero/PythonFMXBuilder)
-- [ ] [tkinter_dndr](https://github.com/the-pythonist/tkinter_dndr)
+- [ ] [TKinter_dndr](https://github.com/the-pythonist/tkinter_dndr)
 - [ ] [Vite.JS](https://vitejs.dev) - dev env server
 - [ ] [Typer](https://typer.tiangolo.com/) - Terminal app framework, by the makers of FastAPI.
 - [ ] [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
@@ -306,12 +308,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) 
 - [ ] Add Parsley form validation
 - [ ] Add JavaScript InfoVis 
-- [ ] Add Aurelia JS
-- [ ] Add Meteor JS
-- [ ] Add Astro JS
-- [ ] Add Preact JS
-- [ ] Add Moment JS
-- [ ] Add Socket.io
+- [ ] Add [Aurelia JS](https://aurelia.io/)
+- [ ] [Meteor JS](https://www.meteor.com/)
+- [ ] Add [Astro JS](https://astro.build/)
+- [ ] Add [Preact JS](https://preactjs.com/)
+- [ ] Add [Moment JS](https://momentjs.com/)
+- [ ] Add [Socket.io](https://socket.io/)
 - [ ] Add Polymer.?? - Web component framework? / library?
 - [ ] Add [Dexie](https://dexie.org)
 - [ ] Add [Monaco Editor](https://microsoft.github.io/monaco-editor/) - MicroSoft Text Editor component
