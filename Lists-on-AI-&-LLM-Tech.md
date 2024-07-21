@@ -131,6 +131,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Cognita](https://github.com/truefoundry/cognita) | RAG framework for building modular applications (OSS) |
 | [CoPilotKit](https://github.com/CopilotKit/CopilotKit) | Incorporate AI into custom applications (OSS) |
 | [CrewAI](https://www.crewai.com) | Multi-agent automation |
+| [DSpy](https://github.com/stanfordnlp/dspy) |  framework for algorithmically optimizing LM prompts and weights |  
 | [Flowise](https://github.com/FlowiseAI/Flowise) | Low code LLM application builder (OSS) |
 | [GorillaLLM](https://github.com/ShishirPatil/gorilla) | API 'link list' for LLM and Agents to access as 'function calls' |
 | [GPTCache](https://github.com/zilliztech/GPTCache) | Semantic cache for LLMs |
