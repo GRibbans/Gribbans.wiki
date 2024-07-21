@@ -38,6 +38,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 | Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 
 | Emergent Tool Use from Multi-Agent Autocurricula | [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)| 
 | Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach | [arXiv.2101.00135](https://doi.org/10.48550/arXiv.2101.00135)| 
+| Fine-Tuning and Prompt Optimization Two Great Steps that Work Better Together | [arXiv-2407.10930](https://arxiv.org/abs/2407.10930) |
 | Grammatical Error Correction - A survey on the SOTA | [arXiv.2211.05166](https://arxiv.org/pdf/2211.05166.pdf) |
 | Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery | [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)| 
 | How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning in Creative Applications of Generative Models |[arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)| 

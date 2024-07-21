@@ -219,6 +219,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Puppetry](https://puppetry.app)                        | DSL      | Testing        | No code automation E2E                                  |
 | [Puppeteer](https://pptr.dev/)                          | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox) |
 | [PyTest](https://docs.pytest.org/en/latest/)            | Python   | Testing        | Python testing                                          |
+|>> [pytest-env](https://pypi.org/project/pytest-env/)    | Python   | Testing        | set test env variables in `pytest.ini`/`pyproject.toml` |
+|>> [PyTest Mock](https://pypi.org/project/pytest-mock/)  | Python   | Testing        | mocker fixture wraps the `mock` package `patching API`  |
 | [Visual Test](https://smartbear.com/product/visualtest) | N/A      | Testing        | By SMartBear. Automated regression comparative testing  |
 | [Squash Test](https://www.squashtest.com)               | N/A      | Functional     | Self-hostable test management (OSS)                     |
 | [Swagger](https://swagger.io)                           | N/A      | API            | API testing tool by SmartBear                           |
