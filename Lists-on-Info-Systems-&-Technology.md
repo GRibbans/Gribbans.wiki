@@ -148,7 +148,7 @@ _Scope: File / Information / Reference / Project Management_
 | SYSTEM NAME                                                 | DESCRIPTION                                                    |
 | :-----------------------------------------------------------| :------------------------------------------------------------- |
 | [SigNoz](https://github.com/SigNoz/signoz)                  | View Logs, metrics, exceptions etc, OSS ver. of New Relic etc. |
-
+| [Sentry](https://sentry.io/welcome) | -Monitoring with self-host (OSS) |
 
 
 
@@ -172,9 +172,12 @@ _Scope: File / Information / Reference / Project Management_
 
 ## Database System
 
+<!-- FIXME - AIRTABLE ENTRY -->
+
 | SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                  |
 | ------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------ |
-| [Baserow](https://baserow.io/)                                            | -           | Generate internal apps from data structures | 
+| **Airtable** |   | |
+| [Baserow](https://baserow.io/)                                            | -           | Generate internal apps from data structures, OSS Airtable alt | 
 | [Dragonflydb.io](https://www.dragonflydb.io)                              | -           | Key-value store, drop in replacement for Redis               |
 | [DuckDB](https://duckdb.org/)                                             | -           | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
 | [InfluxDB](https://github.com/influxdata/influxdb)                        | -           | - |
