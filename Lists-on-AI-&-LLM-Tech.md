@@ -63,7 +63,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 ## Standalone Utility Tools & Apps
 
-[OpenRouter](https://openrouter.ai/)
+[OpenRouter](https://openrouter.ai/) -  unified interface for leveraging various Large Language Models (LLMs)
 
 ## End-User Systems with LLM Interaction
 
