@@ -32,24 +32,24 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 | SYSTEM NAME                                                                                  | DESCRIPTION                                 |
 | :------------------------------------------------------------------------------------------- | :------------------------------------------ |
-| Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)| 
-| Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 
-| QLoRA Efficient Fine-tuning of Quantized LLMs | [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)| 
-| Scaling Instructable Agents Across Many Simulated Worlds | [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)| 
-| LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
-| Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery | [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)| 
-| Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach | [arXiv.2101.00135](https://doi.org/10.48550/arXiv.2101.00135)| 
-| A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT | [arXiv.2302.11382](https://doi.org/10.48550/arXiv.2302.11382)| 
 | AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906)| 
-| LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
-| Emergent Tool Use from Multi-Agent Autocurricula | [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)| 
+| Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271)| 
 | Chain-of-Note - Enhancing robustness in Retrieval Augmented Large Language Models | [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210)| 
-| How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning for Human-AI Interaction in Creative Applications of Generative Models |[arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)| 
-| A Taxonomy of Prompt Modifiers for Text-to-Image Generation | [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)| 
-| Knowledge Technologies by Nick Milton | [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)| 
-| RAFT - A new way to teach LLMs to be better at RAG | [arXiv.2403.10131](https://doi.org/10.48550/arXiv.2403.10131)| 
+| Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 
+| Emergent Tool Use from Multi-Agent Autocurricula | [arXiv.1909.07528](https://doi.org/10.48550/arXiv.1909.07528)| 
+| Faults in Deep Reinforcement Learning Programs: a Taxonomy and a Detection Approach | [arXiv.2101.00135](https://doi.org/10.48550/arXiv.2101.00135)| 
 | Grammatical Error Correction - A survey on the SOTA | [arXiv.2211.05166](https://arxiv.org/pdf/2211.05166.pdf) |
+| Hard Prompts Made Easy: Gradient-Based Discrete Optimization for Prompt Tuning and Discovery | [arXiv.2302.03668](https://doi.org/10.48550/arXiv.2302.03668)| 
+| How to Prompt? Opportunities and Challenges of Zero and Few-shot Learning in Creative Applications of Generative Models |[arXiv.2209.01390](https://doi.org/10.48550/arXiv.2209.01390)| 
+| Knowledge Technologies by Nick Milton | [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)| 
+| LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
+| LLM In-Context Recall is Prompt Dependent | [arXiv.2404.08865](https://doi.org/10.48550/arXiv.2404.08865)| 
+| Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT | [arXiv.2302.11382](https://doi.org/10.48550/arXiv.2302.11382)| 
+| QLoRA Efficient Fine-tuning of Quantized LLMs | [arXiv.2305.14314](https://doi.org/10.48550/arXiv.2305.14314)| 
+| RAFT - A new way to teach LLMs to be better at RAG | [arXiv.2403.10131](https://doi.org/10.48550/arXiv.2403.10131)| 
 | ReAct: Synergizing Reasoning and Acting in Language Models | [arXiv.2210.03629](https://arxiv.org/abs/2210.03629) |
+| Scaling Instructable Agents Across Many Simulated Worlds | [arXiv.2404.10179](https://doi.org/10.48550/arXiv.2404.10179)| 
+| Taxonomy of Prompt Modifiers for Text-to-Image Generation | [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)| 
 
 ## Articles on Related Topics
 
