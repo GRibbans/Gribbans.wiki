@@ -216,6 +216,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Nose2](https://nose2.io)                               | Python   | Testing        | Improved Python `unittest`                              |
 | [Nox](https://nox.thea.codes/en/stable/)                | Python   | Testing        | virtual environment management and test CLI (see Tox)   |
 | [Playwright](https://playwright.dev)                    | VARIOUS  | Testing        | E2E / functional testing                                |
+| [Pre-Commit](https://github.com/pre-commit/pre-commit)  | Git      | Testing        | - |
 | [Puppetry](https://puppetry.app)                        | DSL      | Testing        | No code automation E2E                                  |
 | [Puppeteer](https://pptr.dev/)                          | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox) |
 | [PyTest](https://docs.pytest.org/en/latest/)            | Python   | Testing        | Python testing                                          |

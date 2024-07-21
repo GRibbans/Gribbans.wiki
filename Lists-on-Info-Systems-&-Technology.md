@@ -174,8 +174,10 @@ _Scope: File / Information / Reference / Project Management_
 
 | SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                  |
 | ------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------ |
+| [Baserow](https://baserow.io/)                                            | -           | Generate internal apps from data structures | 
 | [Dragonflydb.io](https://www.dragonflydb.io)                              | -           | Key-value store, drop in replacement for Redis               |
 | [DuckDB](https://duckdb.org/)                                             | -           | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
+| [InfluxDB](https://github.com/influxdata/influxdb)                        | -           | - |
 | [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                                  |
 | [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud       | Multi-region cloud database                                  |
 | [NoCoDB](https://github.com/nocodb/nocodb)                                | Local       | Turn databases into spreadsheets, similar to Airtable (OSS)  |
