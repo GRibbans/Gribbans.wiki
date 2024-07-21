@@ -7,10 +7,11 @@
   - [ARXIV Research Papers](#arxiv-research-papers)
 - [Articles on Related Topics](#articles-on-related-topics)
 - [Approaches \& Techniques for LLM Systems](#approaches--techniques-for-llm-systems)
-  - [Improving Response Quality](#improving-response-quality)
+  - [Improving Response Quality / Ability](#improving-response-quality--ability)
     - [First-call Prompt Engineering](#first-call-prompt-engineering)
     - [Next-Stage Prompt Engineering](#next-stage-prompt-engineering)
     - [RAG Retrieval Augmentation](#rag-retrieval-augmentation)
+    - [Function Calling](#function-calling)
   - [Improving Response Timing](#improving-response-timing)
     - [Routing](#routing)
     - [Context caching](#context-caching)
@@ -71,8 +72,10 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 > Approach aka theoretical Method, a set of procedures based on the theories.
 > Techniques aka strategy used for a specific goal, including overcoming expected obstacles. 
 
-### Improving Response Quality
+> [GenAI Cookbook](https://github.com/dmatrix/genai-cookbook)
 
+
+### Improving Response Quality / Ability
 
 #### First-call Prompt Engineering
 
@@ -92,6 +95,7 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 
 **Example driven prompts** - Use example-driven (few-shot) prompting:
 **CoT Chain of Thought Prompts** - Combine chain-of-thought (CoT) prompts with few-shot prompts:
+"_Let's think through this step by step. Solve each step and explain how you arrived at your answer._"
 **Delimited prompts** - Use delimiters to structure text:
 **ReAct** - _reasoning and acting_ paradigm that guides LLM to respond in a structured manager to complex queries.
 Results suggest that ReAct outperforms other leading methods in language and decision-making tasks, enhances human understanding and trust in large language models (LLMs). 
@@ -104,11 +108,18 @@ It and best when combined with _chain-of-thought (CoT_) steps as individual task
 - *Audience* - who's it for?
 - *Response* - format, Text, Python, SQL, JSON, etc
 
-
-
 #### RAG Retrieval Augmentation
 
 __TBA__
+
+#### Function Calling
+
+Function calling enhances the capabilities of Large Language Models (LLMs) in two main ways:
+
+- Structured Responses: LLMs can generate structured responses, like JSON objects, that can be used as arguments in subsequent functions within LLM applications. 
+  This is a more secured way to ensure that your application is in control of executing a set of functions for which the LLM has generated function arguments.
+- Function Invocation: Optionally, LLMs can directly invoke functions using these structured JSON objects as arguments. 
+  This allows them to utilize external tools such as Python interpreters, search websites, or access external databases, offering vast potentite of possibilities.
 
 _Outline ideal use case - limitations as it it not training data but directly referencing information_
 
