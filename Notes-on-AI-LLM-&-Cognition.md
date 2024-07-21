@@ -76,13 +76,27 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 
 #### First-call Prompt Engineering
 
+- **Direct writing** - Be direct and to the point
+- **Inclusive prompts** - Include your audience in your prompt
+- **Structured format** - E.g. Format prompt: `### Instruction ###, followed by ### Question ###` etc.
+- **Task breakdown** - Break down complicated tasks into multiple prompts:
+- **Positive language** - Use directives like “do” instead of “don’t”
+- **Mandatory instructions** - Use phrases like You MUST e.g. "_You must provide a step-by-step guide to..._"
+- **Penalty warning** - Use phrases like "_You’ll be penalized_"
+- **Natural responses** - Request a simple response e.g. "_answering in a natural, human-like manner..._"
+- **Unbiased descriptions** - Request the LLm to make sure that your answer is unbiased and doesn’t rely on stereotypes
+- Linguistic mimicry - Use the same language as the following paragraph to explain the importance of exercise:
+- Precise instructions - Clearly state the requirements that the model must follow to produce content, in the form of keywords or instructions
+
+
 BoT Buffer of Thoughts
 CoT Chain of Thoughts
 
 #### Next-Stage Prompt Engineering
 
-
-
+Example driven prompts - Use example-driven (few-shot) prompting:
+Chain-of-thought Prompts - Combine chain-of-thought (CoT) prompts with few-shot prompts:
+Delimited prompts - Use delimiters to structure text:
 
 #### RAG Retrieval Augmentation
 
