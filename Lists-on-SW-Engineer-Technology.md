@@ -58,9 +58,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PyWebIO](https://github.com/pywebio/PyWebIO)                | Python   | Web           | Low code web framework |
 | [Reflex](https://reflex.dev)                                 | Python   | Web           | Framework including ready-made components for web apps  |
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |
+| [Sanic](https://sanic.dev/en/)                               | Python   | Web           | Asynchronous web framework |
 | [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
-
-
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
 
