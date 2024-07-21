@@ -225,6 +225,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                           |
 | [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                  |
 | [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects        |
+| [ReDoc](https://github.com/Redocly/redoc)                   | Generate API documentation from OpenAPI (formerly Swagger) definitions (OSS) |
 | [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents               |
 
 ### Environments as a Service (EAAS), Container & Cloud Systems
