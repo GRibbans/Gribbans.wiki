@@ -276,7 +276,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html) - Python ASGI & WSGI web server 
 - [ ] [Uvicorn](https://www.uvicorn.org/)
 - [ ] [Aioquic](https://github.com/aiortc/aioquic) HTTP/3 support
-- [ ] [Mistune](https://mistune.lepture.com/en/latest/)
+- [ ] [Mistune](https://mistune.lepture.com/en/latest/) - Python Markdown parser with renderer
 - [ ] [Alpine JS](https://github.com/alpinejs/alpine/tree/main)
 - [ ] [Hono](https://hono.dev/)
 - [ ] [Lit](https://github.com/lit/lit)
