@@ -200,6 +200,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                            | LANGUAGE | GROUPING   | DESCRIPTION                                             |
 |:------------------------------------------------------ |:-------- |:---------- |:------------------------------------------------------- |
 | [Browserless](https://browserless.io)                  | N/A      | Testing    | Cloud test automation                                   |
+| [DevPi](https://www.devpi.net/)                        | Python   | Testing    | Python testing |
 | [Gatling](https://gatling.io)                          | JS       | Testing    | OSS performance testing                                 |
 | [K6](https://k6.io/open-source)                        | JS       | Testing    | OSS load testing                                        |
 | [Katalon](https://katalon.com)                         | VARIOUS  | Testing    | UI and API testing, CI runnable                         |
