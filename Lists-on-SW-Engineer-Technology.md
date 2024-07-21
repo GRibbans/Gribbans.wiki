@@ -45,6 +45,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | - | - | - | - |
 | [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Web-based user interface |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
+| [Slint](https://slint.dev)                          | Var (inc. Python) | Desktop & Web | 
 | [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Comprehensive framework for complex web apps, especially if req. visualisations / models |
 | - | - | - | - |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
