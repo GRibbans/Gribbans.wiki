@@ -88,15 +88,15 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 - Linguistic mimicry - Use the same language as the following paragraph to explain the importance of exercise:
 - Precise instructions - Clearly state the requirements that the model must follow to produce content, in the form of keywords or instructions
 
-
-BoT Buffer of Thoughts
-CoT Chain of Thoughts
-
 #### Next-Stage Prompt Engineering
 
-Example driven prompts - Use example-driven (few-shot) prompting:
-Chain-of-thought Prompts - Combine chain-of-thought (CoT) prompts with few-shot prompts:
-Delimited prompts - Use delimiters to structure text:
+**Example driven prompts** - Use example-driven (few-shot) prompting:
+**CoT Chain of Thought Prompts** - Combine chain-of-thought (CoT) prompts with few-shot prompts:
+**Delimited prompts** - Use delimiters to structure text:
+**ReAct** - _reasoning and acting_ paradigm that guides LLM to respond in a structured manager to complex queries.
+Results suggest that ReAct outperforms other leading methods in language and decision-making tasks, enhances human understanding and trust in large language models (LLMs). 
+It and best when combined with chain-of-thought (CoT) steps as individual tasks with results being used for the next step, utilizing both internal knowledge and external information during reasoning.
+**BoT Buffer of Thoughts** - 
 
 #### RAG Retrieval Augmentation
 

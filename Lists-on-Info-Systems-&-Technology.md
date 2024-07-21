@@ -206,7 +206,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                                                                         | DESCRIPTION                                                        |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                      |
+| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform (OSS)                |
 | [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
 | [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
 | [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                    |
