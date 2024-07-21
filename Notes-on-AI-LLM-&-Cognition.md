@@ -4,12 +4,13 @@
 
 - [Table of Contents](#table-of-contents)
 - [Academic Articles on AI and LLM](#academic-articles-on-ai-and-llm)
-  - [ARXIV](#arxiv)
+  - [ARXIV Research Papers](#arxiv-research-papers)
 - [Articles on Related Topics](#articles-on-related-topics)
-- [Approaches, Techniques \& Methods](#approaches-techniques--methods)
-  - [Improving LLM Response Quality](#improving-llm-response-quality)
+- [Approaches \& Techniques for LLM Systems](#approaches--techniques-for-llm-systems)
+  - [Improving Response Quality](#improving-response-quality)
     - [RAG Retrieval Augmentation](#rag-retrieval-augmentation)
-  - [Improving LLM Response Timing](#improving-llm-response-timing)
+  - [Improving Response Timing](#improving-response-timing)
+    - [Routing](#routing)
     - [Context caching](#context-caching)
 - [End-user Prompting Best Practice](#end-user-prompting-best-practice)
 - [Cognition (Thinking/Thought)](#cognition-thinkingthought)
@@ -21,7 +22,7 @@
 
 Collection of journal articles, mainly found across HuggingFace posts, and certain YouTube channels.
 
-### ARXIV
+### ARXIV Research Papers
 
 > [!NOTE]  
 > Find the journal article on extreme extended training to form geometric learning and recall.
@@ -61,13 +62,13 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 | A critical review of argument visualization tools: do users become better reasoners? | [ResearchGate](https://www.researchgate.net/publication/27708440_A_critical_review_of_argument_visualization_tools_Do_users_become_better_reasoners) |
 | Defeasible Logic Programming: An Argumentative Approach | [arXiv.cs/0302029](https://doi.org/10.48550/arXiv.cs/0302029) |
 
-## Approaches, Techniques & Methods
+## Approaches & Techniques for LLM Systems
 
-> [!NOTE]  
+> [!NOTE]Definition  
 > Approach aka theoretical Method, a set of procedures based on the theories.
 > Techniques aka strategy used for a specific goal, including overcoming expected obstacles. 
 
-### Improving LLM Response Quality
+### Improving Response Quality
 
 BoT Buffer of Thoughts
 CoT Chain of Thoughts
@@ -76,13 +77,21 @@ CoT Chain of Thoughts
 
 __TBA__
 
-### Improving LLM Response Timing
+_Outline ideal use case - limitations as it it not training data but directly referencing information_
+
+### Improving Response Timing
+
+#### Routing
+
+__TBA__
+
+_Add details on RouteLLM / vLLM / LiteLLM_
 
 #### Context caching
 
-[Context Caching by Google AI](https://ai.google.dev/gemini-api/docs/caching?lang=python)
+See [Context Caching by Google AI](https://ai.google.dev/gemini-api/docs/caching?lang=python)
 
-Using _Context Caching_ feature, you can pass content to the model , it then will cache the input tokens and then refer to the cached tokens for subsequent requests. 
+Using _Context Caching_ feature, you can pass content to the model: _cache the input tokens and then refer to the cached tokens for subsequent requests_. 
 
 Context caching is particularly well suited to scenarios where a substantial initial context is referenced repeatedly by shorter requests. Consider using context caching for use cases such as:
 
@@ -91,10 +100,6 @@ Context caching is particularly well suited to scenarios where a substantial ini
 - Recurring queries against large document sets
 - Frequent code repository analysis or bug fixing
 
-For Google AI offerings, you can set a "_new ttl_" or "_expire_time_" for a cache. The minimum input token count for context caching is 32,768,
-
-The model doesn't make any distinction between cached tokens and regular input tokens. __Cached content is simply a prefix to the prompt__.
-
 ## End-user Prompting Best Practice
 
 > [!IMPORTANT]  
@@ -102,9 +107,13 @@ The model doesn't make any distinction between cached tokens and regular input t
 
 A collection of best practices, advice and hopefully a few State-of-the-art (SOTA) ideas.
 
+***
+
 ## Cognition (Thinking/Thought)
 
 [Language of Thought Hypothesis](https://en.wikipedia.org/wiki/Language_of_thought_hypothesis)
+
+***
 
 ## Todo
 
