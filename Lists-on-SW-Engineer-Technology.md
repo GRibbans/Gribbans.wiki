@@ -57,6 +57,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PyFire](https://pyfyre.netlify.app)                         | Python   | Web           | Python UI framework for reactive web user interfaces |
 | [PyScript](https://github.com/pyscript/pyscript)             | Python   | Web           | Enables Python apps/tools made to work in web browsers |
 | [PyWebIO](https://github.com/pywebio/PyWebIO)                | Python   | Web           | Low code web framework |
+| [Quart](https://github.com/pallets/quart)                    | Python   | Web           | async micro framework for web appl, related to Flask |
 | [ReactPy](https://reactpy.dev)                               | Python   | Web           | Package for making user interfaces (UI) |
 | [Reflex](https://reflex.dev)                                 | Python   | Web           | Framework including ready-made components for web apps  |
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |

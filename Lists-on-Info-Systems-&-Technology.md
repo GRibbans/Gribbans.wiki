@@ -145,9 +145,12 @@ _Scope: File / Information / Reference / Project Management_
 
 ## APM (Application Performance Monitoring) & Observability
 
-| SYSTEM NAME                                                 | DESCRIPTION                                         |
-| :-----------------------------------------------------------| :-------------------------------------------------- |
-|  |  |
+| SYSTEM NAME                                                 | DESCRIPTION                                                    |
+| :-----------------------------------------------------------| :------------------------------------------------------------- |
+| [SigNoz](https://github.com/SigNoz/signoz)                  | View Logs, metrics, exceptions etc, OSS ver. of New Relic etc. |
+
+
+
 
 ## SCM, VCS & CI/CD
 
