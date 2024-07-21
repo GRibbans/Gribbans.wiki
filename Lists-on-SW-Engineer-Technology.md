@@ -269,6 +269,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html)
+- [ ] [Uvicorn](https://www.uvicorn.org/)
+- [ ] [Aioquic](https://github.com/aiortc/aioquic) HTTP/3 support
 - [ ] [Mistune](https://mistune.lepture.com/en/latest/)
 - [ ] [Alpine JS](https://github.com/alpinejs/alpine/tree/main)
 - [ ] [Hono](https://hono.dev/)
