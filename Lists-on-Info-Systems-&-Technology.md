@@ -76,14 +76,6 @@ _Scope: File / Information / Reference / Project Management_
 | [Mendeley](https://www.mendeley.com/reference-management)  | References management  | Source reference manager. |
 | [Zotero](https://www.zotero.org)                           | Reference management   | Source reference manager, for use during academic research. Cloud backup |
 
-## System Management Dashboard
-
-| SYSTEM NAME                              | DESCRIPTION                                        |
-| :--------------------------------------- | :------------------------------------------------- |
-| [Webmin](https://webmin.com)             | UNIX server system administration                  |
-| [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
-| [Heimdall](https://heimdall.site)        | Server application management dashboard            |
-| [Homearr](https://homarr.dev)            | Server management dashboard                        |
 
 ## IDE & Code Editors
 
@@ -120,15 +112,6 @@ _Scope: File / Information / Reference / Project Management_
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
 
-## PAAS
-
-_List of self hosted, OSS platform-as-a-source (PAAS)_
-
-| SYSTEM NAME                      | DESCRIPTION                          |
-| :------------------------------- | :----------------------------------- |
-| [Caprover](https://caprover.com) | Web GUI, NGINX, LetsEncrypt SSL cert |
-| [Coolify](https://coolify.io)    | Personal hosting platform            |
-| [Dokploy](https://dokploy.com)   | Uses Docker and Traefik              |
 
 ## SAAS Cloud and Locally Hosted Platforms
 
@@ -158,6 +141,12 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Thunkable](https://thunkable.com)    | Cloud        | NoLoCode mobile app dev platform                    |
 | [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)         |
 
+## APM (Application Performance Monitoring) & Observability
+
+| SYSTEM NAME                                                 | DESCRIPTION                                         |
+| :-----------------------------------------------------------| :-------------------------------------------------- |
+|  |  |
+
 ## SCM, VCS & CI/CD
 
 | SYSTEM NAME                                                 | DESCRIPTION                                         |
@@ -176,20 +165,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally |
 | [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)   |
 
-## Container Host Infrastructure
-
-| SYSTEM NAME                                                            | DESCRIPTION                                   |
-| ---------------------------------------------------------------------- | --------------------------------------------- |
-| [Codes and Box](https://codesandbox.io)                                | -                                             |
-| [DevPod](https://devpod.sh) *                                          | -                                             |
-| [Docker](https://docker.io) *                                          | The original containers                       |
-| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes, Docker                       |
-| [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers                    |
-| [Podman](https://podman.io) *                                          | Run Kubernetes pods, Docker/Kuber containers  |
-| [Portainer](https://www.portainer.io)                                  | Container manager                             |
-| [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
-| [VirtualBox](https://virtualbox.org) *                                 | Run Virtual Machines                          |
-
 ## Database System
 
 | SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                  |
@@ -204,13 +179,60 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                    |
 | [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                                  |
 
+## PAAS
 
+_List of self hosted, OSS platform-as-a-source (PAAS)_
+
+| SYSTEM NAME                      | DESCRIPTION                          |
+| :------------------------------- | :----------------------------------- |
+| [Caprover](https://caprover.com) | Web GUI, NGINX, LetsEncrypt SSL cert |
+| [Coolify](https://coolify.io)    | Personal hosting platform            |
+| [Dokploy](https://dokploy.com)   | Uses Docker and Traefik              |
+
+## Remote Access & Security
 
 | SYSTEM NAME                               | DESCRIPTION                                         |
 | ----------------------------------------- | --------------------------------------------------- |
 | [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                 |
 | [Kasm](https://kasmweb.com)               | Access remote desktops via browser                  |
 | [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network   |
+
+## Environments as a Service (EAAS), Container & Cloud Systems
+
+| SYSTEM NAME                                                                         | DESCRIPTION                                                        |
+| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                      |
+| [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
+| [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
+| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                    |
+| [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                       |
+| [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
+| [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
+| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
+| [Qovery](https://www.qovery.com)                                                    | -Internal developer platform for ephemeral dev / test environments |               
+
+## Server Management Dashboard
+
+| SYSTEM NAME                              | DESCRIPTION                                        |
+| :--------------------------------------- | :------------------------------------------------- |
+| [Webmin](https://webmin.com)             | UNIX server system administration                  |
+| [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
+| [Heimdall](https://heimdall.site)        | Server application management dashboard            |
+| [Homearr](https://homarr.dev)            | Server management dashboard                        |
+
+## Container Host Infrastructure
+
+| SYSTEM NAME                                                            | DESCRIPTION                                   |
+| ---------------------------------------------------------------------- | --------------------------------------------- |
+| [Codes and Box](https://codesandbox.io)                                | -                                             |
+| [DevPod](https://devpod.sh) *                                          | -                                             |
+| [Docker](https://docker.io) *                                          | The original containers                       |
+| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes, Docker                       |
+| [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers                    |
+| [Podman](https://podman.io) *                                          | Run Kubernetes pods, Docker/Kuber containers  |
+| [Portainer](https://www.portainer.io)                                  | Container manager                             |
+| [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
+| [VirtualBox](https://virtualbox.org) *                                 | Run Virtual Machines                          |
 
 ## Operating Systems
 

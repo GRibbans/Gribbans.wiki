@@ -61,6 +61,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |
 | [Sanic](https://sanic.dev/en/)                               | Python   | Web           | Asynchronous web framework |
 | [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
+| [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
 
