@@ -212,6 +212,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [VisualTest](https://smartbear.com/product/visualtest) | N/A      | Testing    | By SMartBear. Automated regression comparative testing  |
 | [Squash Test](https://www.squashtest.com)              | N/A      | Functional | Self-hostable test management (OSS)                     |
 | [Swagger](https://swagger.io)                          | N/A      | API        | API testing tool by SmartBear                           |
+| [Tox](https://tox.wiki/en/4.16.0/)                     | Python   | Testing    | virtual environment management and test CLI             |
 
 ### Documentation Platforms
 
@@ -269,7 +270,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-- [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html)
+- [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html) - Python ASGI & WSGI web server 
 - [ ] [Uvicorn](https://www.uvicorn.org/)
 - [ ] [Aioquic](https://github.com/aiortc/aioquic) HTTP/3 support
 - [ ] [Mistune](https://mistune.lepture.com/en/latest/)
