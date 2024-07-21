@@ -8,6 +8,8 @@
 - [Articles on Related Topics](#articles-on-related-topics)
 - [Approaches \& Techniques for LLM Systems](#approaches--techniques-for-llm-systems)
   - [Improving Response Quality](#improving-response-quality)
+    - [First-call Prompt Engineering](#first-call-prompt-engineering)
+    - [Next-Stage Prompt Engineering](#next-stage-prompt-engineering)
     - [RAG Retrieval Augmentation](#rag-retrieval-augmentation)
   - [Improving Response Timing](#improving-response-timing)
     - [Routing](#routing)
@@ -70,8 +72,16 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 
 ### Improving Response Quality
 
+
+#### First-call Prompt Engineering
+
 BoT Buffer of Thoughts
 CoT Chain of Thoughts
+
+#### Next-Stage Prompt Engineering
+
+
+
 
 #### RAG Retrieval Augmentation
 

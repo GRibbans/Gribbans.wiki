@@ -12,6 +12,7 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 - [Table of Contents](#table-of-contents)
 - [AI Models](#ai-models)
+- [Standalone Utility Tools \& Apps](#standalone-utility-tools--apps)
 - [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
   - [LLM is Locally Hosted](#llm-is-locally-hosted)
   - [LLM is 3rd Party Hosted](#llm-is-3rd-party-hosted)
@@ -59,6 +60,10 @@ This is just a list of model I have tried or made note of due to exceptional sco
 | [Nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 137M | 274MB | Embedding (RAG) model |
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
+
+## Standalone Utility Tools & Apps
+
+[OpenRouter](https://openrouter.ai/)
 
 ## End-User Systems with LLM Interaction
 
