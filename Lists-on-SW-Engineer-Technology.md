@@ -248,23 +248,22 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 > [!IMPORTANT]  
 > Review, and decide if the best place might be the note on IS Technology.
 
-| SYSTEM NAME                                                                   | DESCRIPTION |
-| :---------------------------------------------------------------------------- | :---------- |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                    | Desktop app for SQLite databases access and management |
-| [Dendron](https://www.dendron.so)                                             | Extension for note taking within VSCodium/VSCode |
-| [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)  | Specialist font panel, unique CSS handling, JS debugger | 
-| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)  | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
-| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)      | A markdown visual design tool |
-| [Modern Font Stacks](https://modernfontstacks.com)                            | List of CSS typeface classification for every modern OS |
+| SYSTEM NAME                                                                           | DESCRIPTION |
+| :------------------------------------------------------------------------------------ | :---------- |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite databases access and management |
+| [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium/VSCode |
+| [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)          | Specialist font panel, unique CSS handling, JS debugger | 
+| [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
+| [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
+| [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option |
-| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                        | Free fonts collection, good for bitmap-style terminals fonts |
-| [Neumorphism CSS](https://neumorphism.io)                                     | Neumorphism element CSS generator |
-| [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack) | Create custom tech-stack cards |
-| [Snipp.in](https://github.com/haxzie/snipp.in)                                | Browser based note taking app, uses the Web API IndexedDB |
-| [SVG Repo Tools](https://www.svgrepo.com/tools)                               | List of tools related to SVG, and vector design |
-| [TextImage](https://github.com/Akascape/TEXTEMAGE)                            | Desktop app to extract text from images using Tesseract |
-| [VectorMaker](https://vectormaker.co/)                                        | Convert images into vector SVG |
-
+| [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                                | Free fonts collection, good for bitmap-style terminals fonts |
+| [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
+| [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
+| [Snipp.in](https://github.com/haxzie/snipp.in)                                        | Browser based note taking app, uses the Web API IndexedDB |
+| [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
+| [TextImage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
+| [VectorMaker](https://vectormaker.co/)                                                | Convert images into vector SVG |
 
 ***
 
