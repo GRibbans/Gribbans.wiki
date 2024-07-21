@@ -44,6 +44,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 | A Taxonomy of Prompt Modifiers for Text-to-Image Generation | [arXiv.2204.13988](https://doi.org/10.48550/arXiv.2204.13988)| 
 | Knowledge Technologies by Nick Milton | [arXiv.0802.3789](https://doi.org/10.48550/arXiv.0802.3789)| 
 | RAFT - A new way to teach LLMs to be better at RAG | [arXiv.2403.10131](https://doi.org/10.48550/arXiv.2403.10131)| 
+| Grammatical Error Correction - A survey on the SOTA | [arXiv.2211.05166](https://arxiv.org/pdf/2211.05166.pdf) |
 
 ## Articles on Related Topics
 
