@@ -95,8 +95,16 @@ A few from left-fieldish, as programming for ontology, reasoning, semantics etc.
 **Delimited prompts** - Use delimiters to structure text:
 **ReAct** - _reasoning and acting_ paradigm that guides LLM to respond in a structured manager to complex queries.
 Results suggest that ReAct outperforms other leading methods in language and decision-making tasks, enhances human understanding and trust in large language models (LLMs). 
-It and best when combined with chain-of-thought (CoT) steps as individual tasks with results being used for the next step, utilizing both internal knowledge and external information during reasoning.
+It and best when combined with _chain-of-thought (CoT_) steps as individual tasks with results being used for the next step, utilizing both internal knowledge and external information during reasoning.
 **BoT Buffer of Thoughts** - 
+**CO-START Framework Prompt Style**
+- *Context* - provide the background
+- *Objective* (or Task) - define the task to be performed
+- *Style* - instruct a writing style. Kind of sentences; formal, informal, magazine style, colloquial, or allude to a know style.
+- *Audience* - who's it for?
+- *Response* - format, Text, Python, SQL, JSON, etc
+
+
 
 #### RAG Retrieval Augmentation
 
