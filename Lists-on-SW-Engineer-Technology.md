@@ -107,6 +107,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Radix](https://radix-ui.com)                               | JS CSS   | Components  | Component library optimized for fast development    |
 | + [Radix-Vue](https://radix-vue.com)                        | JS CSS   | Components  | Vue aligned component collection                    |
 | [React-Admin](https://marmelab.com/react-admin)             | JS CSS   | Components  | React Framework for B2B Apps                        |
+| [Remix](https://remix.run/)                                 | JS CSS   | Components  | Progressive enhancement and accessibility focused
 | [Sailboat](https://sailboatui.com)                          | JS CSS   | Components  | UI component library for Tailwind CSS               |
 | [Semantic UI](http://www.semantic-ui.com)                   | JS CSS   | Components  | CSS components                                      |
 | + [SemanticUI React](https://react.semantic-ui.com)         | JS CSS   | Components  | Official React integration for Semantic UI          |
@@ -205,7 +206,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
 
-
 ## Miscellaneous
 
 ### Testing
@@ -276,7 +276,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Includes new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
-| [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option |
+| [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                                | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
@@ -284,6 +284,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
 | [TextImage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
 | [VectorMaker](https://vectormaker.co/)                                                | Convert images into vector SVG |
+| [Vite.JS](https://vitejs.dev)                                                         | Fast build dev server, pre-bundles dependencies via esbuild       |
 
 ***
 
@@ -360,7 +361,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [Delphi4PythonExporter](https://github.com/Embarcadero/Delphi4PythonExporter)
 - [ ] [PythonFMXBuilder](https://github.com/Embarcadero/PythonFMXBuilder)
 - [ ] [TKinter_dndr](https://github.com/the-pythonist/tkinter_dndr)
-- [ ] [Vite.JS](https://vitejs.dev) - dev env server
+- [x] [Vite.JS](https://vitejs.dev) - dev env server
 - [ ] [Typer](https://typer.tiangolo.com/) - Terminal app framework, by the makers of FastAPI.
 - [ ] [PySide6](https://pypi.org/project/PySide6/) - Python GUI library
 - [ ] [Markdown-IT](https://github.com/markdown-it/markdown-it) - markdown parser

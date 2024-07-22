@@ -169,7 +169,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge'                               |
 | [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.   |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                                               |
-| [GoCD](https://www.gocd.org/) | |
+| [GoCD](https://www.gocd.org/) | Free and open source CICD from THoughtWorks |
 | [Gogs](https://gogs.io)                                     | OSS self-hostable SVC, CI/CD                                               |
 | [Harness](https://www.harness.io)                           | Git repo host, CI/CD, Feature Flags, IaC Management                        |
 | [Semaphore](https://semaphoreci.com/)                       | Aims to streamline developer workflows. Considered very fast. Free 7k cloud min/pm |
@@ -285,6 +285,9 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
+- [ ] 
+- [ ] [Nagare Project](https://github.com/nagareproject) _INTERESTING_
+- [ ] [text](https://svelteflow.dev/)
 - [ ] aDD [Medium CLI](https://github.com/djadmin/medium-cli)
 - [ ] Add [Prefect](https://www.prefect.io/)
 - [ ] Add [DAPR](https://dapr.io/)
