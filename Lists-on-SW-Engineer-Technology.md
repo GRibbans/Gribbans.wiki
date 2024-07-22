@@ -123,6 +123,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Tailwind UI](https://tailwindui.com)                     | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | Vue focused library                                 |
 | + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components  | Paid, UI collection built with Vuetify              |
+| [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components  | - |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
 

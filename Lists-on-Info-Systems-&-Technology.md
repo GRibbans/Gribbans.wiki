@@ -148,7 +148,13 @@ _Scope: File / Information / Reference / Project Management_
 | SYSTEM NAME                                                 | DESCRIPTION                                                    |
 | :-----------------------------------------------------------| :------------------------------------------------------------- |
 | [SigNoz](https://github.com/SigNoz/signoz)                  | View Logs, metrics, exceptions etc, OSS ver. of New Relic etc. |
-| [Sentry](https://sentry.io/welcome) | -Monitoring with self-host (OSS) |
+| [Sentry](https://sentry.io/welcome) | -Monitoring with Docker self-host option (OSS) |
+| [Highlight](https://www.highlight.io/) | - |
+| [Rollbar](https://rollbar.com/) | - |
+| [Airbrake](https://www.airbrake.io/) | - |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry) | - |
+| [Bugsnag](https://www.bugsnag.com/) | - |
+| [Open Telemetry](https://opentelemetry.io) | - |
 
 
 
