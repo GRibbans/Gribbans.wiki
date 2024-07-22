@@ -260,7 +260,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |               
+| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments |
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
 
 ### Standalone Tech
@@ -289,6 +289,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] [text](https://rollupjs.org/)
+- [ ] [text](https://ace.c9.io/)
+- [ ] [text](https://codemirror.net/)
 - [ ] [text](https://react-split-pane-v2.surge.sh/)
 - [ ] [text](https://github.com/tomkp/react-split-pane)
 - [ ] [text](https://github.com/libuv/libuv)

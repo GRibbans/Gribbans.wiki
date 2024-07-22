@@ -162,14 +162,17 @@ _Scope: File / Information / Reference / Project Management_
 | :-----------------------------------------------------------| :------------------------------------------------------------------------- |
 | [Argo CD](https://github.com/argoproj/argo-cd)              | Kubernetes hosted Continuous Deployment                                    |
 | [Buddy](https://buddy.works)                                | CI/CD, claiming 'minimal-friction' automation platform                     |
+| [Buildbot](https://buildbot.net/) | |
 | [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                           |
 | [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                         |
 | [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                         |
 | [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge'                               |
 | [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.   |
 | [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                                               |
+| [GoCD](https://www.gocd.org/) | |
 | [Gogs](https://gogs.io)                                     | OSS self-hostable SVC, CI/CD                                               |
 | [Harness](https://www.harness.io)                           | Git repo host, CI/CD, Feature Flags, IaC Management                        |
+| [Semaphore](https://semaphoreci.com/)                       | Aims to streamline developer workflows. Considered very fast. Free 7k cloud min/pm |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server                                    |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                        |
 | [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS) |
