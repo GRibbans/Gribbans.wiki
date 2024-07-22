@@ -288,8 +288,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ***
 
 ## Note Todo
-
+- [ ] [text](https://github.com/libuv/libuv)
 - [ ] [text](https://qfluentwidgets.com/)
+- [ ] [text](https://plotly.com/python/)
+- [ ] [text](https://asciinema.org/)
 - [ ] [text](https://alexjs.com/)
 - [ ] [text](https://snyk.io/)
 - [ ] [text](https://github.com/btford/write-good)
