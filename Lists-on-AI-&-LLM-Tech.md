@@ -226,18 +226,19 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
-[text](https://github.com/Lightning-AI/litserve)
-[text](https://replicate.com/)
-[LitServe](https://github.com/Lightning-AI/LitServe) by Lightning.ai
-[LitGPT](https://github.com/Lightning-AI/litgpt) by Lightning.ai
-[text](https://github.com/Softcatala/whisper-ctranslate2)
-[text](https://github.com/m-bain/whisperX)
-[text](https://github.com/Purfview/whisper-standalone-win)
-- [ ] Add [Marker](https://github.com/VikParuchuri/marker)
-- [ ] Add [Skyvern](https://github.com/Skyvern-AI/Skyvern) - 
+- [ ][Haystack](https://haystack.deepset.ai/) end-to-end LLM framework (OSS)
+- [ ][Traceloop](https://www.traceloop.com/) - LLM APM
+- [ ][LitServe](https://github.com/Lightning-AI/litserve)
+- [ ][Replicate](https://replicate.com/)
+- [ ][LitGPT](https://github.com/Lightning-AI/litgpt) by Lightning.ai
+- [ ][Whisper Ctranslate](https://github.com/Softcatala/whisper-ctranslate2)
+- [ ][WhisperX](https://github.com/m-bain/whisperX)
+- [ ][Whisper Standalone](https://github.com/Purfview/whisper-standalone-win)
+- [ ][Marker](https://github.com/VikParuchuri/marker)
+- [ ][Skyvern](https://github.com/Skyvern-AI/Skyvern) - 
 - [ ] Look into tech for: [Word2Vec] / [Glove] / [BERT]
 - [ ] Option: add table on local hosting backend: llama.cpp, gpt4all.cpp
-- [ ] Add [CodeAct](https://github.com/xingyaoww/code-act) - ?
+- [ ][CodeAct](https://github.com/xingyaoww/code-act) - ?
 - [ ] Add [Gemini UI to Code](https://github.com/Doriandarko/gemini-ui-to-code) - ?
 - [ ] Add [RAG App](https://github.com/ragapp/ragapp) - OSS self-hosted AI Agents over a RAG embedded vector database
 - [ ] Add [Llama Parse](https://github.com/run-llama/llama_parse) - Chunking of documents ahead of embedding in RAG database.
