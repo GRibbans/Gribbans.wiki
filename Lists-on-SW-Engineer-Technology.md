@@ -49,6 +49,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Comprehensive framework for complex web apps, especially if req. visualisations / models |
 | - | - | - | - |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
+| [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, high performance and reliability |
 | [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
 | [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
@@ -57,7 +58,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PyFire](https://pyfyre.netlify.app)                         | Python   | Web           | Python UI framework for reactive web user interfaces |
 | [PyScript](https://github.com/pyscript/pyscript)             | Python   | Web           | Enables Python apps/tools made to work in web browsers |
 | [PyWebIO](https://github.com/pywebio/PyWebIO)                | Python   | Web           | Low code web framework |
-| [Quart](https://github.com/pallets/quart)                    | Python   | Web           | async micro framework for web appl, related to Flask |
+| [Quart](https://github.com/pallets/quart)                    | Python   | Web           | Async micro framework for web apps, related to Flask |
 | [ReactPy](https://reactpy.dev)                               | Python   | Web           | Package for making user interfaces (UI) |
 | [Reflex](https://reflex.dev)                                 | Python   | Web           | Framework including ready-made components for web apps  |
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |
