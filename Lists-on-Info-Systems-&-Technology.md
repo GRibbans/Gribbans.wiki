@@ -178,19 +178,19 @@ _Scope: File / Information / Reference / Project Management_
 
 <!-- FIXME - AIRTABLE ENTRY -->
 
-| SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                  |
-| ------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------ |
+| SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                            |
+| ------------------------------------------------------------------------- | ----------- | ---------------------------------------------------------------------- |
 | [DuckDB](https://duckdb.org/)                                             | Local       | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
-| [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                                  |
-| [Pocketbase](https://pocketbase.io)                                       | Local       | Embedded database, REST API, authentication (OSS)            |
-| [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                    |
+| [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                                            |
+| [Pocketbase](https://pocketbase.io)                                       | Local       | Embedded database, REST API, authentication (OSS)                      |
+| [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                              |
 | - | - | - | - |
-| [Airtable](https://www.airtable.com)                                      | Spreadsheet | - |
-| [Baserow](https://baserow.io/)                                            | Spreadsheet | Generate internal apps from data structures, OSS Airtable alt | 
-| [NoCoDB](https://github.com/nocodb/nocodb)                                | Spreadsheet | Turn databases into spreadsheets, similar to Airtable (OSS)  |
+| [Airtable](https://www.airtable.com)                                      | Spreadsheet | Excel in cyberspace                                                    |
+| [Baserow](https://baserow.io/)                                            | Spreadsheet | Generate internal apps from data structures, OSS Airtable alt          | 
+| [NoCoDB](https://github.com/nocodb/nocodb)                                | Spreadsheet | Free open source Excel in cyber space Airtable (OSS)                   |
 | - | - | - | - |
-| [Dragonflydb.io](https://www.dragonflydb.io)                              | Key Value   | Key-value store, drop in replacement for Redis               |
-| Redis with [mimalloc](https://github.com/microsoft/mimalloc) | | |
+| [Dragonflydb.io](https://www.dragonflydb.io)                              | Key Value   | Key-value store, drop in replacement for Redis                         |
+| [Redis](https://redis.io) & [mimalloc](https://github.com/microsoft/mimalloc) |  Key Value  | THe former OSS now not, 'big kahuna'                               |
 | [Memcached](https://memcached.org) | | |
 | [Nats](http://nats.io) | | |
 | [RockDb](https://rocksdb.org) | | |
@@ -221,6 +221,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                                                                         | DESCRIPTION                                                        |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Codesandbox](https://codesandbox.io)                                               | - |
 | [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform (OSS)                |
 | [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
 | [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
