@@ -123,6 +123,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Tailwind UI](https://tailwindui.com)                     | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | Vue focused library                                 |
 | + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components  | Paid, UI collection built with Vuetify              |
+| [Vuestic](https://ui.vuestic.dev)                           | JS CSS   | Components  | - |
 | [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components  | - |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
@@ -286,7 +287,33 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- [ ] [text](https://alexjs.com/)
+- [ ] d
+- [ ] d
+- [ ] d
+- [ ] d
+- [ ] d
+- [ ] d
+- [ ] d
+
 - [ ] [Streamlit ShadCN](https://github.com/ObservedObserver/streamlit-shadcn-ui)
+- [ ] [text](https://flowbite-vue.com/)
+- [ ] [text](https://www.radix-vue.com/)
+- [ ] [text](https://www.shadcn-vue.com/)
+- [ ] [text](https://ui-thing.behonbaker.com/getting-started/introduction)
+- [ ] [text](https://floatui.com/)
+- [ ] [text](https://www.vue0.dev/)
+- [ ] [text](https://www.naiveui.com/)
+- [ ] [text](https://daisyui.com/)
+- [ ] [text](https://tailwindui.com/)
+- [ ] [text](https://headlessui.com/)
+- [ ] [text](https://quasar.dev/)
+- [ ] [text](https://ui.nuxt.com/)
+- [ ] [text](https://primevue.org/)
+- [ ] [text](https://www.sonarsource.com/resources/white-papers/)
+- [ ] [text](https://www.sonarsource.com/products/sonarlint/)
+- [ ] [text](https://github.com/SonarSource/sonarlint-vscode)
+- [ ] [text](https://www.sonarsource.com/products/sonarqube/)
 - [ ] [Konveyor AI](https://github.com/konveyor/kai)| 
 - [ ] [Storybook JS](https://github.com/storybookjs/storybook)
 - [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html) - Python ASGI & WSGI web server 
