@@ -231,7 +231,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
 | [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [Qovery](https://www.qovery.com)                                                    | -Internal developer platform for ephemeral dev / test environments |               
+| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |                
 
 ## Server Management Dashboard
 
