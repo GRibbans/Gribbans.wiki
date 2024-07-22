@@ -27,6 +27,7 @@ Covering JavaScript and CSS3 tools.
 | [GSAP.js](https://gsap.com)                      | Premier web animation library.                                     |
 | [Kute.js](https://thednp.github.io/kute.js)      | Javascript animation engine.                                       |
 | [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects. |
+| [Lottiefiles](https://lottiefiles.com/free-animations) | AAE animations |
 | [Popmotion.js](https://popmotion.io)             | Javascript animation toolbox.                                      |
 | [Preload.js](https://createjs.com/preloadjs)     | A JS library to manage and co-ordinate loading of assets and data. |
 | [Raphael.js](http://raphaeljs.com)               | JS library to simplify using vector graphics on the web.           |
