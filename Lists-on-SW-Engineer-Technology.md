@@ -64,7 +64,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder |
 | [Sanic](https://sanic.dev/en/)                               | Python   | Web           | Asynchronous web framework |
 | [Solara](https://solara.dev)                                 | Python   | Web           | Jupyter and web application framework |
-| [Skulpt](https://github.com/skulpt/skulpt)                   | Python   | Web           | Run Python in a browser, BUT Python v2, I cannot see v3 |
+| [Skulpt](https://github.com/skulpt/skulpt)                   | Python   | Web           | Run full Python in a browser (Brython is a subset) |
 | [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
 | [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
@@ -288,13 +288,18 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ## Note Todo
 
 - [ ] [text](https://alexjs.com/)
-- [ ] d
-- [ ] d
-- [ ] d
-- [ ] d
-- [ ] d
-- [ ] d
-- [ ] d
+- [ ] [text](https://snyk.io/)
+- [ ] [text](https://github.com/btford/write-good)
+- [ ] [text](https://vale.sh/)
+- [ ] [text](https://github.com/amperser/proselint)
+- [ ] [text](https://jwilk.net/software/mwic)
+- [ ] [text](https://github.com/vlajos/misspell-fixer)
+- [ ] [text](https://languagetool.org/)
+- [ ] [text](https://github.com/analysis-tools-dev/static-analysis)
+- [ ] [text](https://owasp.org/www-community/Source_Code_Analysis_Tools)
+- [ ] [text](https://holoviz.org/index.html)
+- [ ] [text](https://github.com/stefanhoelzl/vue.py)
+- [ ] [text](https://skulpt.org/)
 
 - [ ] [Streamlit ShadCN](https://github.com/ObservedObserver/streamlit-shadcn-ui)
 - [ ] [text](https://flowbite-vue.com/)

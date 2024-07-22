@@ -36,6 +36,7 @@ Covering JavaScript and CSS3 tools.
 | [Theatre](https://www.theatrejs.com)             | JS animation library, interacts with THREE.js.                     |
 | [Tween.js](http://createjs.com/tweenjs)          | Library for tweening, animating HTML5 and JS properties.           |
 | [Velocity.js](http://velocityjs.org)             | Animation engine with the same API as jQuery's $.animate().        |
+| [VFX JS](https://amagi.dev/vfx-js)               | Apply WebGL shaders to HTML canvas elements                        |
 | [Vivus.js](https://github.com/maxwellito/vivus)  | Lightweight JavaScript class to animate SVGs.                      |
 
 ## Diagramming & Data Visualisation Tools
@@ -45,6 +46,7 @@ Covering JavaScript and CSS3 tools.
 | [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                                        |
 | [Bokeh](https://github.com/bokeh/bokeh)                          | Python Data visualisation / charting tool                     |
 | [D3](https://d3js.org/)                                          | JS based library to assist with custom dynamic visualizations |
+| [Dash](https://plotly.com/dash/)                                 | = |
 | [DrawIO](https://app.diagrams.net)                               | Free desktop / online diagram software                        |
 | [Eraser](https://www.eraser.io)                                  | Markdown editor, collaboration, and diagram-as-code builder   |
 | [Go.JS](https://gojs.net)                                        | Diagramming framework for interactive data visualisation      |

@@ -219,6 +219,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
+[text](https://replicate.com/)
 [LitServe](https://github.com/Lightning-AI/LitServe) by Lightning.ai
 [LitGPT](https://github.com/Lightning-AI/litgpt) by Lightning.ai
 [text](https://github.com/Softcatala/whisper-ctranslate2)
