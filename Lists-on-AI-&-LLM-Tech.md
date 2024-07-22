@@ -22,8 +22,9 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
   - [3rd Party Hosted](#3rd-party-hosted)
 - [LLM Training and Fine-tuning](#llm-training-and-fine-tuning)
 - [LLM Infrastructure](#llm-infrastructure)
-  - [Locally Hosted System Development and Management](#locally-hosted-system-development-and-management)
-  - [Local Hosting LLM Servers](#local-hosting-llm-servers)
+  - [System Development (Local Host)](#system-development-local-host)
+  - [Systems Development (Remote Host)](#systems-development-remote-host)
+  - [Local LLM Server Hosting](#local-llm-server-hosting)
   - [Vector Databases (for RAG)](#vector-databases-for-rag)
 - [To-do List](#to-do-list)
   - [Completed To-do](#completed-to-do)
@@ -174,7 +175,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 ## LLM Infrastructure
 
-### Locally Hosted System Development and Management
+### System Development (Local Host)
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -188,7 +189,13 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Vector Admin](https://github.com/Mintplex-Labs/vector-admin) * | Manage datasets within LLM RAG db instances |
 | [vLLM](https://github.com/vllm-project/vllm) | High-throughput, memory-efficient inference engine. [Journal Paper](https://arxiv.org/abs/2309.06180) |
 
-### Local Hosting LLM Servers
+### Systems Development (Remote Host)
+
+| SYSTEM NAME                          | DESCRIPTION                                                                           |
+| ------------------------------------ | ------------------------------------------------------------------------------------- |
+| [Embedchain](https://embedchain.ai/) | Supports creation of RAG LLMApp. Create embedded data 'chunking', stores in vector db |
+
+### Local LLM Server Hosting
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
