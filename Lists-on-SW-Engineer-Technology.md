@@ -15,7 +15,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
   - [UI Components - Python TKinter \& CustomTKinter](#ui-components---python-tkinter--customtkinter)
   - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
-  - [Utilities](#utilities)
+  - [Utility Applications](#utility-applications)
 - [Back-end](#back-end)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
@@ -51,6 +51,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, high performance and reliability |
 | [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
+| [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           |   |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
 | [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
 | [Mesop](https://github.com/google/mesop)                     | Python   | Web           | Build with AI, web apps powered by Flask |
@@ -68,7 +69,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
 | [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
-
 
 ### CSS & JavaScript UI Frameworks & Component Libraries
 
@@ -170,10 +170,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                            |
 
-### Utilities
+### Utility Applications
 
 | SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
 |:------------------------------------------------------ |:-------- |:----------- |
+| [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
+| + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
 | [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Automatic documentation TOC within Git Readme.md (GitLab, GitHub, BitBucket, Ghost, Node) |
 | [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
@@ -185,8 +187,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                       |
 |:--------------------------------------------------------------- |:-------- |:----------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
-| [HTTPIE](https://httpie.io)                                     | Python   | A desktop API testing client, handles JSON.                       |
-| + [HTTPIE](https://github.com/httpie/cli)                       | Python   | Also available CLI for `http` requests                            |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Ice cream](https://github.com/gruns/icecream)                  | Python   | Enhanced clarity while debugging                                  |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
@@ -194,7 +194,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
 | [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                           |
-| [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | PDF viewer |
+| [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | PDF viewer                                                        |
 | [PyOxidizer](https://github.com/indygreg/PyOxidizer)            | Python   | Packing tool utility for producing binaries that embed Python     |
 | [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python   | An alternative Python runner                                      |
 | [React Markdown](https://github.com/remarkjs/react-markdown)    | JS       | Markdown component for React                                      |
@@ -203,6 +203,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
+
 
 ## Miscellaneous
 
@@ -287,6 +288,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- [ ] [text](https://qfluentwidgets.com/)
 - [ ] [text](https://alexjs.com/)
 - [ ] [text](https://snyk.io/)
 - [ ] [text](https://github.com/btford/write-good)
@@ -300,7 +302,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 - [ ] [text](https://holoviz.org/index.html)
 - [ ] [text](https://github.com/stefanhoelzl/vue.py)
 - [ ] [text](https://skulpt.org/)
-
 - [ ] [Streamlit ShadCN](https://github.com/ObservedObserver/streamlit-shadcn-ui)
 - [ ] [text](https://flowbite-vue.com/)
 - [ ] [text](https://www.radix-vue.com/)

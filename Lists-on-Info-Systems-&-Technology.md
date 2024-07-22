@@ -78,13 +78,13 @@ _Scope: File / Information / Reference / Project Management_
 | [Mendeley](https://www.mendeley.com/reference-management)  | References management  | Source reference manager. |
 | [Zotero](https://www.zotero.org)                           | Reference management   | Source reference manager, for use during academic research. Cloud backup |
 
-
 ## IDE & Code Editors
 
 | SYSTEM NAME                                                                   | DESCRIPTION                                     |
 | :---------------------------------------------------------------------------- | :---------------------------------------------- |
 | [Aqua](https://www.jetbrains.com/aqua/)                                       | By JetBrains, test automation IDE, various test frameworks built-in |
 | [Cursor](https://www.cursor.com)                                              | Paid (with free tier) IDE with built in AI      |
+| [IDX](https://idx.google.com)                                                 | Google AI-assisted cloud-hosted IDE, load tools such as LangChain |
 | [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)     |
 | [VSCodium](https://github.com/VSCodium/vscodium)                              | Underlying IDE which VSCode is built from (OSS) |
 
@@ -113,7 +113,6 @@ _Scope: File / Information / Reference / Project Management_
 | [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
-
 
 ## SAAS Cloud and Locally Hosted Platforms
 
@@ -145,18 +144,17 @@ _Scope: File / Information / Reference / Project Management_
 
 ## APM (Application Performance Monitoring) & Observability
 
-| SYSTEM NAME                                                 | DESCRIPTION                                                    |
-| :-----------------------------------------------------------| :------------------------------------------------------------- |
-| [SigNoz](https://github.com/SigNoz/signoz)                  | View Logs, metrics, exceptions etc, OSS ver. of New Relic etc. |
-| [Sentry](https://sentry.io/welcome) | -Monitoring with Docker self-host option (OSS) |
-| [Highlight](https://www.highlight.io/) | - |
-| [Rollbar](https://rollbar.com/) | - |
-| [Airbrake](https://www.airbrake.io/) | - |
-| [OpenLLMetry](https://github.com/traceloop/openllmetry) | - |
-| [Bugsnag](https://www.bugsnag.com/) | - |
-| [Open Telemetry](https://opentelemetry.io) | - |
-
-
+| SYSTEM NAME                                             | DESCRIPTION                                                                          |
+| :------------------------------------------------------ | :----------------------------------------------------------------------------------- |
+| [SigNoz](https://github.com/SigNoz/signoz)              | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
+| [Sentry](https://sentry.io/welcome)                     | Most used, Monitoring with Docker self-host option (OSS)                             |
+| [Highlight](https://www.highlight.io/)                  | Many other apps integrated. Full stack monitoring platform (OSS)                     |
+| [Rollbar](https://rollbar.com/)                         | Realtime error detection, and prediction. Free tier 5k error events pm               |
+| [Airbrake](https://www.airbrake.io/)                    | Error monitoring and performance analysis. No free tier                              |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry) | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
+| [Bugsnag](https://www.bugsnag.com/)                     | diagnostics, debug workflow, 247 monitoring Free tier is 7.5K events/1M spans pm     |
+| [Open Telemetry](https://opentelemetry.io)              | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
+| [Logfire](https://pydantic.dev/logfire)                 | Python oriented observability platform (OSS)                                         |
 
 ## SCM, VCS & CI/CD
 
@@ -182,17 +180,23 @@ _Scope: File / Information / Reference / Project Management_
 
 | SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                  |
 | ------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------ |
-| **Airtable** |   | |
-| [Baserow](https://baserow.io/)                                            | -           | Generate internal apps from data structures, OSS Airtable alt | 
-| [Dragonflydb.io](https://www.dragonflydb.io)                              | -           | Key-value store, drop in replacement for Redis               |
-| [DuckDB](https://duckdb.org/)                                             | -           | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
-| [InfluxDB](https://github.com/influxdata/influxdb)                        | -           | - |
+| [DuckDB](https://duckdb.org/)                                             | Local       | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
 | [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                                  |
-| [MongoDB Atlas](https://www.mongodb.com/products/platform/atlas-database) | Cloud       | Multi-region cloud database                                  |
-| [NoCoDB](https://github.com/nocodb/nocodb)                                | Local       | Turn databases into spreadsheets, similar to Airtable (OSS)  |
 | [Pocketbase](https://pocketbase.io)                                       | Local       | Embedded database, REST API, authentication (OSS)            |
-| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud | Serverless Postgres database                                 |
 | [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                    |
+| - | - | - | - |
+| [Airtable](https://www.airtable.com)                                      | Spreadsheet | - |
+| [Baserow](https://baserow.io/)                                            | Spreadsheet | Generate internal apps from data structures, OSS Airtable alt | 
+| [NoCoDB](https://github.com/nocodb/nocodb)                                | Spreadsheet | Turn databases into spreadsheets, similar to Airtable (OSS)  |
+| - | - | - | - |
+| [Dragonflydb.io](https://www.dragonflydb.io)                              | Key Value   | Key-value store, drop in replacement for Redis               |
+| Redis with [mimalloc](https://github.com/microsoft/mimalloc) | | |
+| [Memcached](https://memcached.org) | | |
+| [Nats](http://nats.io) | | |
+| [RockDb](https://rocksdb.org) | | |
+| - | - | - | - |
+| [InfluxDB](https://github.com/influxdata/influxdb)                        | -           | - |
+| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud | Serverless Postgres database                                 |
 | [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                                  |
 
 ## PAAS
