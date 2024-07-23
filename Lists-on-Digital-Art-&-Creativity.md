@@ -41,6 +41,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 ### Web Frameworks
 
 - [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
+- [Love2d](https://github.com/love2d/love) - Lua based 2D game engine
 - [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [Pixi.js](https://pixijs.com) - 2D WebGL engine.
 - [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models in browser.
@@ -198,6 +199,8 @@ A collection of useful or interesting learning resources.
 
 ## Note Todo List
 
+- [ ] [TopHat](https://kaasiand.cool/tophat/) bitmap font creator
+- [ ] [TImeline](https://github.com/mierau/playdate-timeline)
 - [ ] Pixi.js  open-source, cross-platform 2D engine
 - [ ] Add QTGMC
 - [ ] Add plugins: Stitch_n_Glitch_3 / GmicPlugin_x64 / PixelDrifter

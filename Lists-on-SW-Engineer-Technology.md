@@ -41,6 +41,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
 | [FlaskWebGUI](https://github.com/ClimenteA/flaskwebgui)      | Python   | Desktop       | (_despite the name_) Create desktop applications with Flask, FastAPI, or Django |
 | [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
+| [PyGObject](https://gnome.pages.gitlab.gnome.org/pygobject)  | Python   | Desktop       | Python and Linux apps |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
 | - | - | - | - |
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
@@ -55,6 +56,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           |   |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
 | [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
+| [Lona Web](https://lona-web.org/)                            | Python   | Web           | Wev app framework |
 | [Mesop](https://github.com/google/mesop)                     | Python   | Web           | Build with AI, web apps powered by Flask |
 | [Pyramid](https://trypyramid.com)                            | Python   | Web           | Lighter than Django, more than Flask |
 | [PyFire](https://pyfyre.netlify.app)                         | Python   | Web           | Python UI framework for reactive web user interfaces |
@@ -94,6 +96,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components     |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                            |
 | - | - | - | - |
+| [Catalyst](https://tailwindui.com/templates/catalyst)       | JS CSS   | Components  | Components library pack |
 | [Chakra v2](https://v2.chakra-ui.com)                       | JS CSS   | Components  | Modular, accessible library for React               |
 | [Daisy UI](https://grid.glideapps.com)                      | JS CSS   | Components  | Component library for Tailwind CSS                  |
 | [Fancyapps UI](https://fancyapps.com)                       | JS CSS   | Components  | Library of JavaScript UI components                 |
@@ -107,7 +110,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Radix](https://radix-ui.com)                               | JS CSS   | Components  | Component library optimized for fast development    |
 | + [Radix-Vue](https://radix-vue.com)                        | JS CSS   | Components  | Vue aligned component collection                    |
 | [React-Admin](https://marmelab.com/react-admin)             | JS CSS   | Components  | React Framework for B2B Apps                        |
-| [Remix](https://remix.run/)                                 | JS CSS   | Components  | Progressive enhancement and accessibility focused
+| [Remix](https://remix.run/)                                 | JS CSS   | Components  | Progressive enhancement and accessibility focused   |
 | [Sailboat](https://sailboatui.com)                          | JS CSS   | Components  | UI component library for Tailwind CSS               |
 | [Semantic UI](http://www.semantic-ui.com)                   | JS CSS   | Components  | CSS components                                      |
 | + [SemanticUI React](https://react.semantic-ui.com)         | JS CSS   | Components  | Official React integration for Semantic UI          |
@@ -290,7 +293,27 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+[text](https://unpoly.com/)
+[text](https://github.com/harshkaso/YaChiPy)
+[text](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets)
+[text](https://github.com/mrtnRitter/DearPyGui_Animate)
+  [text](https://github.com/awcook97/DearPyGui_EditThemePlugin)
+  [text](https://github.com/totallynotdrait/file_dialog)
+  [text](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
+  [text](https://github.com/IvanNazaruk/DearPyGui-Markdown)
+  [text](https://github.com/DataExplorerUser/wrap)
+  [text](https://github.com/Atlamillias/dearpygui-grid)
+  [text](https://github.com/xrcyz/dpg-swisscontrols/tree/main)
+  [text](https://github.com/DataExplorerUser/autoscroll)
+  [text](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
+  [text](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
+  [text](https://github.com/Cresliant/Cresliant)
+  [text](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
+  [text](https://github.com/Lorg0n/im-calculator)
+  [text](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop) WIndows only file drag and drop
+  [text](https://github.com/DataExplorerUser/drag_drop_node_editor/tree/main) drag and drop node
 
+[text](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 [Halfmoon CSS](https://www.gethalfmoon.com/)
 [text](https://github.com/avalon60/ctk_theme_builder/tree/develop/user_themes)
 [Interact JS](https://interactjs.io) - drag and drop

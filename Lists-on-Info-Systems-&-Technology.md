@@ -134,32 +134,33 @@ _Scope: File / Information / Reference / Project Management_
 
 ## SAAS Cloud and Locally Hosted Platforms
 
-| SYSTEM NAME                           | HOST         | DESCRIPTION                                         |
-| ------------------------------------- | ------------ | --------------------------------------------------- |
-| [AirTable](https://www.airtable.com)  | Cloud        | - |
-| [AppSmith](https://appsmith.com)      | Local        | App-dev for internal tools                          |
-| [AppWrite](https://appwrite.io)       | Cloud        | Dev platform                                        |
-| [Bildr](https://www.bildr.com)        | Cloud        | B2C web app developer platform                      |
-| [Bubble](https://bubble.io)           | Cloud        | B2C web app developer platform                      |
-| [DronaHQ](https://www.dronahq.com)    | Cloud        | Low code app development platform for internal apps |
-| [Flutterflow](https://flutterflow.io) | Cloud        | Developer platform for cross platform B2C apps      |
-| [Glide](https://www.glideapps.com)    | Cloud        | Developer platform for internal apps, generous free |
-| [Kestra](https://kestra.io) *         | Local/Cloud  | Workflow and data pipeline automation               |
-| [n8n](https://n8n.io)                 | Local        | AI-enabled workflow and data automation (OSS)       |
-| [Noodl](https://noodl.net)            | Local        | Free local AI assisted app development (OSS)        |
-| [Pipedream](https://pipedream.com)    | Cloud        | Workflow middleware (like Zapier), generous free    |
-| [Plasmic](https://www.plasmic.app)    | Local/Cloud  | React focused B2C app dev                           |
-| [Prisma](https://www.prisma.io)       | Local/Cloud  | ORM for NodeJS, database tool                       |
-| [Refine](https://refine.dev)          | Local        | React-based meta framework for data-heavy CRUD apps |
-| [Relume](https://www.relume.io)       | Cloud        | AI assisted 'NoLoCo' developer platform             |
-| [Retool](https://retool.com)          | Cloud        | Internal developer platform                         |
-| [RunMe](https://runme.dev)            | Local/Cloud  | Run code snippets directly from documentation       |
-| [Rundeck](https://rundeck.com)        | Local        | Task & workflow automation                          |
-| [Tooljet](https://tooljet.com)        | Cloud        | Internal developer platform                         |
-| [Trigger](https://trigger.dev)        | Cloud        | Task management, handle long running jobs           |
-| [Thunkable](https://thunkable.com)    | Cloud        | NoLoCode mobile app dev platform                    |
-| [Windmill](https://windmill.dev)      | Local/Cloud  | Developer platform for internal tools (OSS)         |
-
+| SYSTEM NAME                              | HOST         | DESCRIPTION                                         |
+| ---------------------------------------- | ------------ | --------------------------------------------------- |
+| [AirTable](https://www.airtable.com)     | Cloud        | - |
+| [AppSmith](https://appsmith.com)         | Local        | App-dev for internal tools                          |
+| [AppWrite](https://appwrite.io)          | Cloud        | Dev platform                                        |
+| [Bildr](https://www.bildr.com)           | Cloud        | B2C web app developer platform                      |
+| [Bubble](https://bubble.io)              | Cloud        | B2C web app developer platform                      |
+| [DronaHQ](https://www.dronahq.com)       | Cloud        | Low code app development platform for internal apps |
+| [Flutterflow](https://flutterflow.io)    | Cloud        | Developer platform for cross platform B2C apps      |
+| [Glide](https://www.glideapps.com)       | Cloud        | Developer platform for internal apps, generous free |
+| [Kestra](https://kestra.io) *            | Local/Cloud  | Workflow and data pipeline automation               |
+| [n8n](https://n8n.io)                    | Local        | AI-enabled workflow and data automation (OSS)       |
+| [Noodl](https://noodl.net)               | Local        | Free local AI assisted app development (OSS)        |
+| [Pipedream](https://pipedream.com)       | Cloud        | Workflow middleware (like Zapier), generous free    |
+| [Postman Flows](https://www.postman.com) | -            | Visual creation of API-driven workflows             |
+| [Plasmic](https://www.plasmic.app)       | Local/Cloud  | React focused B2C app dev                           |
+| [Prisma](https://www.prisma.io)          | Local/Cloud  | ORM for NodeJS, database tool                       |
+| [Refine](https://refine.dev)             | Local        | React-based meta framework for data-heavy CRUD apps |
+| [Relume](https://www.relume.io)          | Cloud        | AI assisted 'NoLoCo' developer platform             |
+| [Retool](https://retool.com)             | Cloud        | Internal developer platform                         |
+| [RunMe](https://runme.dev)               | Local/Cloud  | Run code snippets directly from documentation       |
+| [Rundeck](https://rundeck.com)           | Local        | Task & workflow automation                          |
+| [Tooljet](https://tooljet.com)           | Cloud        | Internal developer platform                         |
+| [Trigger](https://trigger.dev)           | Cloud        | Task management, handle long running jobs           |
+| [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                    |
+| [Windmill](https://windmill.dev)         | Local/Cloud  | Developer platform for internal tools (OSS)         |
+    
 ## APM (Application Performance Monitoring) & Observability
 
 | SYSTEM NAME                                             | DESCRIPTION                                                                          |
