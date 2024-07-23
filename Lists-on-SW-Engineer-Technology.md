@@ -291,7 +291,23 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ## Note Todo
 
 
-- [ ] 
+[Interact JS](https://interactjs.io) - drag and drop
+[text](https://bazel.build/start/cpp)
+Emvarcadero C++ build
+[text](https://saas-ui.dev/)
+ [text](https://bottlepy.org/docs/dev/) - lightweight WSGI micro web-framework
+[text](https://github.com/nagareproject/core) / [text](https://www.nagare.org/portal/)
+[text](https://github.com/Net-ng/kansha) // [text](https://www.kansha.org/)
+[text](https://ui.aceternity.com/templates)
+[text](https://www.nomnoml.com/)
+[text](https://github.com/dagrejs/dagre)
+[text](https://reactflow.dev/)
+[text](https://css-doodle.com/)
+[text](https://pixelartcss.com/)
+[text](https://www.blobmaker.app/)
+[text](https://getwaves.io/)
+[text](https://9elements.github.io/fancy-border-radius)
+- [ ] [Page JS](http://visionmedia.github.io/page.js/) micro page router
 - [ ] [text](https://github.com/rolldown/rolldown) - JS/TS bundler in Rust, for future use Vite.
 - [ ] [text](https://github.com/rollup/rollup) Vite bundler
 - [ ] [text](https://rollupjs.org) Vite bundler
