@@ -161,6 +161,7 @@ N.B. For derivatives of VS Code/Codium.
 | SYSTEM NAME                                 | DESCRIPTION         |
 |:------------------------------------------- |:------------------- |
 | [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins. |
+| [Bitmap font collection](https://github.com/masaeedu/bitmap-fonts) | Bitmap font collection. | 
 | [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
 | [Spector.js](https://spector.babylonjs.com) | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
 | [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |

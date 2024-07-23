@@ -30,11 +30,29 @@ Lists of IS and IT software worth investigating for use in future projects.
 
 ## Content Software
 
-_Scope: Content Generation / Manipulation / Analysis / Management_
+_Scope: Content Generation and Management_
+
+Details on Headless CMS.
 
 For visual creative technology, see page on _Digital Art & Creativity_, and Data Visualisation and Diagrams, see page on _Web Animation & Data Visualisation_.
 
-__TBC__
+
+
+[Strapi](https://strapi.io/) - Self hostable
+[Contentful](https://www.contentful.com/) - SAAS
+[Sanity](https://www.sanity.io/) - SAAS
+Prisma
+Ghost - self-host on Docker
+Stackbit
+[Webiny](https://www.webiny.com/)
+Craft.do
+[Wagtail](https://github.com/wagtail/wagtail) Python and Drupal headless CMS (OSS)
+[DeCap](https://decapcms.org/)
+[text](https://www.cockroachlabs.com/)
+Baserow
+Airtable
+Hygraph
+Nocodb
 
 ## Personal Workflow 
 
@@ -107,7 +125,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Gitui](https://github.com/extrawurst/gitui) *                | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
-| [Lazygit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
+| [LazyGit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
 | [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
 | [Midnight Commander](https://github.com/MidnightCommander/mc)*| CLI      | User shell with  text-mode full-screen interface |
 | [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
@@ -285,7 +303,24 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
-- [ ] 
+
+[Tauri](https://github.com/tauri-apps/tauri) - ntegrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
+[LauDesk](https://github.com/SnarkyClark/luadesk)
+[Proton](https://github.com/kusti8/proton-native)  React env for cross platform apps
+[text](https://github.com/revery-ui/revery)
+[text](https://reasonml.github.io/)
+Love2D Lua game dev
+NW.js
+- [ ] [Screen2Gif](https://github.com/NickeManarin/ScreenToGif)
+- [ ] [ASCII Cinema](https://asciinema.org/)
+- [ ] [Peek](https://github.com/phw/peek) record a section of a screen as a gif,
+- [ ] [text](https://www.postman.com/product/flows/)
+- [ ] pdoc3
+- [ ] swagger ui
+- [ ] flask-restplus
+- [ ] mkdocs / Doxygen / 
+- [ ] [Portray](https://timothycrosley.github.io/portray/)
+- [ ] [Pycco](https://pycco-docs.github.io/pycco/)
 - [ ] [Nagare Project](https://github.com/nagareproject) _INTERESTING_
 - [ ] [text](https://svelteflow.dev/)
 - [ ] aDD [Medium CLI](https://github.com/djadmin/medium-cli)
