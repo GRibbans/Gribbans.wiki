@@ -292,12 +292,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 
 - [ ] 
-- [ ] 
-- [ ] 
-- [ ] [text](https://rollupjs.org/)
-- [ ] [text](https://ace.c9.io/)
-- [ ] [text](https://codemirror.net/)
-- [ ] [text](https://react-split-pane-v2.surge.sh/)
+- [ ] [text](https://github.com/rolldown/rolldown) - JS/TS bundler in Rust, for future use Vite.
+- [ ] [text](https://github.com/rollup/rollup) Vite bundler
+- [ ] [text](https://rollupjs.org) Vite bundler
+- [ ] [text](https://ace.c9.io)
+- [ ] [text](https://codemirror.net)
+- [ ] [text](https://react-split-pane-v2.surge.sh)
 - [ ] [text](https://github.com/tomkp/react-split-pane)
 - [ ] [text](https://github.com/libuv/libuv)
 - [ ] [text](https://qfluentwidgets.com/)
