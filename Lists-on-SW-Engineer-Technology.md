@@ -321,52 +321,51 @@ Python standard libraries:
   re, 
   datetime, 
   pprint, 
-  [functools](https://docs.python.org/3/library/functools.html), 
+  [functools](https://docs.python.org/3/library/functools.html)
   operator, 
   sys, 
   copy, 
   argparse, 
   json, 
   urllib
-
-[MyPy](https://github.com/python/mypy) - Optional static typing for Python
-[Metaflow](https://github.com/Netflix/metaflow) - Open source machine learning infrastructure framework 
-[Prefect](https://github.com/PrefectHQ/prefect) - Workflow orchestration framework for data pipelines 
-[Itertools (Python Std Lib)](https://docs.python.org/3/library/itertools.html)
-[OS (Python Std Lib)](https://docs.python.org/3/library/os.html)
-[Collections (Python Std Lib)](https://docs.python.org/3/library/collections.html)
-[Pathlib (Python Std Lib)](https://docs.python.org/3/library/pathlib.html)
-[JSON (Python Std Lib)](https://docs.python.org/3/library/json.html)
-[Zustand (Python Std Lib)](https://github.com/pmndrs/zustand) - State management in React
-[Flake8 (Python Std Lib)](https://github.com/PyCQA/flake8) - checks style and quality of python code
-[Bugbear (Flake8)](https://github.com/PyCQA/flake8-bugbear) - expands on Flake8 
-[Unpoly](https://unpoly.com/)
-[YaChiPy for DearPyGUI](https://github.com/harshkaso/YaChiPy)
-[DearPyGUI 'Big List'](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets) - 
-[Markdown for DearPyGUI](https://github.com/IvanNazaruk/DearPyGui-Markdown)
-[Halfmoon CSS](https://www.gethalfmoon.com/)
-[CTK Theme Builder](https://github.com/avalon60/ctk_theme_builder/tree/develop/user_themes)
-[Interact JS](https://interactjs.io) - drag and drop
-[text](https://bazel.build/start/cpp)
 Emvarcadero C++ build
-[SAAS UI](https://saas-ui.dev/)
-[Bottle](https://bottlepy.org/docs/dev/) - lightweight WSGI micro web-framework
-[Nagare Project](https://github.com/nagareproject/core) / [text](https://www.nagare.org/portal/)
-[Kansha](https://github.com/Net-ng/kansha) // [text](https://www.kansha.org/)
-[Aceternity](https://ui.aceternity.com/templates)
-[Nomnoml](https://www.nomnoml.com/)
-[Dagre](https://github.com/dagrejs/dagre)
-[Reactflow](https://reactflow.dev/)
-[CSS Doodle](https://css-doodle.com/)
-[Pixelartcss](https://pixelartcss.com/)
-[Blobmaker](https://www.blobmaker.app/)
-[Getwaves](https://getwaves.io/)
-[Fancy Border Radius](https://9elements.github.io/fancy-border-radius)
+- [ ] [MyPy](https://github.com/python/mypy) - Optional static typing for Python
+- [ ] [Metaflow](https://github.com/Netflix/metaflow) - Open source machine learning infrastructure framework 
+- [ ] [Prefect](https://github.com/PrefectHQ/prefect) - Workflow orchestration framework for data pipelines 
+- [ ] [Itertools (Python Std Lib)](https://docs.python.org/3/library/itertools.html) - Python standard library 
+- [ ] [OS (Python Std Lib)](https://docs.python.org/3/library/os.html) - Python standard library 
+- [ ] [Collections (Python Std Lib)](https://docs.python.org/3/library/collections.html) - Python standard library 
+- [ ] [Pathlib (Python Std Lib)](https://docs.python.org/3/library/pathlib.html) - Python standard library 
+- [ ] [JSON (Python Std Lib)](https://docs.python.org/3/library/json.html) - Python standard library handling JSON.
+- [ ] [Zustand (Python Std Lib)](https://github.com/pmndrs/zustand) - State management in React
+- [ ] [Flake8 (Python Std Lib)](https://github.com/PyCQA/flake8) - Checks style and quality of python code
+- [ ] [Bugbear (Flake8)](https://github.com/PyCQA/flake8-bugbear) - Expands on Flake8 
+- [ ] [Unpoly](https://unpoly.com/) - 
+- [ ] [YaChiPy for DearPyGUI](https://github.com/harshkaso/YaChiPy)
+- [ ] [DearPyGUI 'Big List'](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets) - 
+- [ ] [Markdown for DearPyGUI](https://github.com/IvanNazaruk/DearPyGui-Markdown) - 
+- [ ] [Halfmoon CSS](https://www.gethalfmoon.com/)
+- [ ] [CTK Theme Builder](https://github.com/avalon60/ctk_theme_builder/tree/develop/user_themes)
+- [ ] [Interact JS](https://interactjs.io) - drag and drop
+- [ ] [text](https://bazel.build/start/cpp)
+- [ ] [SAAS UI](https://saas-ui.dev/)
+- [ ] [Bottle](https://bottlepy.org/docs/dev/) - lightweight WSGI micro web-framework
+- [ ] [Nagare Project](https://github.com/nagareproject/core) & [text](https://www.nagare.org/portal/)
+- [ ] [Kansha](https://github.com/Net-ng/kansha) & [text](https://www.kansha.org/)
+- [ ] [Aceternity](https://ui.aceternity.com/templates)
+- [ ] [Nomnoml](https://www.nomnoml.com/)
+- [ ] [Dagre](https://github.com/dagrejs/dagre)
+- [ ] [Reactflow](https://reactflow.dev/)
+- [ ] [CSS Doodle](https://css-doodle.com/)
+- [ ] [Pixelartcss](https://pixelartcss.com/)
+- [ ] [Blobmaker](https://www.blobmaker.app/)
+- [ ] [Getwaves](https://getwaves.io/)
+- [ ] [Fancy Border Radius](https://9elements.github.io/fancy-border-radius)
 - [ ] [Page JS](http://visionmedia.github.io/page.js/) micro page router
 - [ ] [Rolldown JS](https://github.com/rolldown/rolldown) - JS/TS bundler in Rust, for future use Vite.
 - [ ] [Rollup JS](https://github.com/rollup/rollup) Vite bundler
 - [ ] [Rollup JS](https://rollupjs.org) Vite bundler
-- [ ] [-](https://ace.c9.io)
+- [ ] [C9](https://ace.c9.io)
 - [ ] [Codemirror](https://codemirror.net)
 - [ ] [React Split-pane](https://react-split-pane-v2.surge.sh)
 - [ ] [React Split-pane](https://github.com/tomkp/react-split-pane)
@@ -378,12 +377,12 @@ Emvarcadero C++ build
 - [ ] [Snyk](https://snyk.io/)
 - [ ] [Write Good](https://github.com/btford/write-good)
 - [ ] [Vale](https://vale.sh/)
-- [ ] [Proselint](https://github.com/amperser/proselint)
-- [ ] [Mwic](https://jwilk.net/software/mwic)
+- [ ] [Prose Lint](https://github.com/amperser/proselint)
+- [ ] [MWIC](https://jwilk.net/software/mwic)
 - [ ] [Misspell Fixer](https://github.com/vlajos/misspell-fixer)
-- [ ] [-](https://languagetool.org/)
-- [ ] [-](https://github.com/analysis-tools-dev/static-analysis)
-- [ ] [-](https://owasp.org/www-community/Source_Code_Analysis_Tools)
+- [ ] [Language Tool](https://languagetool.org/)
+- [ ] [List of: Static Analysis](https://github.com/analysis-tools-dev/static-analysis)
+- [ ] [List of: Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools)
 - [ ] [Holoviz](https://holoviz.org/index.html)
 - [ ] [Vue.py](https://github.com/stefanhoelzl/vue.py)
 - [ ] [Skulpt](https://skulpt.org/)
@@ -445,63 +444,63 @@ Emvarcadero C++ build
 - [ ] [Prismic](https://prismic.io) 
 - [ ] [Preline](https://preline.co) 
 - [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) 
-- [ ] Add Parsley form validation
-- [ ] Add JavaScript InfoVis 
-- [ ] Add [Aurelia JS](https://aurelia.io/)
+- [ ] [Parsley](https://parsleyjs.org/) JS library for form validation
+- [ ] [InfoVis](https://philogb.github.io/jit/) - Tools for creating Interactive Data Visualizations for the Web
+- [ ] [Aurelia JS](https://aurelia.io/)
 - [ ] [Meteor JS](https://www.meteor.com/)
-- [ ] Add [Astro JS](https://astro.build/)
-- [ ] Add [Preact JS](https://preactjs.com/)
-- [ ] Add [Moment JS](https://momentjs.com/)
-- [ ] Add [Socket.io](https://socket.io/)
-- [ ] Add Polymer.?? - Web component framework? / library?
-- [ ] Add [Dexie](https://dexie.org)
-- [ ] Add [Monaco Editor](https://microsoft.github.io/monaco-editor/) - MicroSoft Text Editor component
-- [ ] Add [Prose Mirror](https://prosemirror.net)
-- [ ] Add [Octo](https://octo.app)
-- [ ] Add [Vue Stripe](https://vuestripe.com/)
-- [ ] Add [Vue Markdown It](https://freedomevenden.com/projects/vue-markdown-it)
-- [ ] Add [Vuetify Markdown It](https://github.com/f3ve/vue-markdown-it)
-- [ ] Add [Vuetify Tiptap](https://yikoyu.github.io/vuetify-pro-tiptap)
-- [ ] Add [Micro Python](https://micropython.org/)
-- [ ] Add [Pyodide](https://github.com/pyodide/pyodide)
-- [ ] Add [11ty](https://www.11ty.dev) - decent static site generator
-- [ ] Add [Docsify](https://docsify.js.org) - documentation site generator from markdown files
-- [ ] Add [shoelace](https://shoelace.style) - React-ready library of web components
-- [ ] Add [Bem](https://en.bem.info/methodology) - rules for design system
-- [ ] Add [Slanted Viewport](https://github.com/yacir/CollectionViewSlantedLayout)
-- [ ] Add [PrimeReact](https://github.com/primefaces/primereact) React UI Component
-- [ ] Add [Ant Pro Components](https://pro-components.antdigital.dev)
-- [ ] Add [Umi JS](https://d.umijs.org) - static site framework for component development
-- [ ] Add [Alita JS](https://alitajs.com) - React framework based on Umi.
-- [ ] Add [Nuxt UI](https://ui.nuxt.com) - Vue frameworks version of Next.JS (which is linked to React)
-- [ ] Add [Zeal]() - offline documentation browser for software developers (only recently found these type of apps exist!)
-- [ ] Add [Codeberg]() - Git hosting for OSS projects
-- [ ] Add [Tenacity]() on PyPi 
-- [ ] Add [Golden Layout](https://github.com/golden-layout/golden-layout)
-- [ ] Add [Alpine JS](https://alpinejs.dev) - lightweight JS library
-- [ ] Add [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
-- [ ] Add [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
-- [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
-- [ ] Add [Shards Vue](https://github.com/DesignRevision/shards-vue)
-- [ ] Add [Shards React](https://github.com/DesignRevision/shards-react)
-- [ ] Add [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
-- [ ] Add [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
-- [ ] Add [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
-- [ ] Add [Bun](https://github.com/oven-sh/bun/) | JS | JavaScript runtime, bundler, test runner, and package manager |
-- [ ] Add [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
-- [ ] Add [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites)), written in Rust
+- [ ] [Astro JS](https://astro.build/)
+- [ ] [Preact JS](https://preactjs.com/)
+- [ ] [Moment JS](https://momentjs.com/)
+- [ ] [Socket.io](https://socket.io/)
+- [ ] Polymer.?? - Web component framework? / library?
+- [ ] [Dexie](https://dexie.org)
+- [ ] [Monaco Editor](https://microsoft.github.io/monaco-editor/) - MicroSoft Text Editor component
+- [ ] [Prose Mirror](https://prosemirror.net)
+- [ ] [Octo](https://octo.app)
+- [ ] [Vue Stripe](https://vuestripe.com/)
+- [ ] [Vue Markdown It](https://freedomevenden.com/projects/vue-markdown-it)
+- [ ] [Vuetify Markdown It](https://github.com/f3ve/vue-markdown-it)
+- [ ] [Vuetify Tiptap](https://yikoyu.github.io/vuetify-pro-tiptap)
+- [ ] [Micro Python](https://micropython.org/)
+- [ ] [Pyodide](https://github.com/pyodide/pyodide)
+- [ ] [11ty](https://www.11ty.dev) - decent static site generator
+- [ ] [Docsify](https://docsify.js.org) - documentation site generator from markdown files
+- [ ] [shoelace](https://shoelace.style) - React-ready library of web components
+- [ ] [Bem](https://en.bem.info/methodology) - rules for design system
+- [ ] [Slanted Viewport](https://github.com/yacir/CollectionViewSlantedLayout)
+- [ ] [PrimeReact](https://github.com/primefaces/primereact) React UI Component
+- [ ] [Ant Pro Components](https://pro-components.antdigital.dev)
+- [ ] [Umi JS](https://d.umijs.org) - static site framework for component development
+- [ ] [Alita JS](https://alitajs.com) - React framework based on Umi.
+- [ ] [Nuxt UI](https://ui.nuxt.com) - Vue frameworks version of Next.JS (which is linked to React)
+- [ ] [Zeal]() - offline documentation browser for software developers (only recently found these type of apps exist!)
+- [ ] [Codeberg]() - Git hosting for OSS projects
+- [ ] [Tenacity]() on PyPi 
+- [ ] [Golden Layout](https://github.com/golden-layout/golden-layout)
+- [ ] [Alpine JS](https://alpinejs.dev) - lightweight JS library
+- [ ] [TUI Editor](https://github.com/nhn/tui.editor) & [TUI Calendar](https://github.com/nhn/tui.calendar)
+- [ ] [AnimaApp Figma Plugin](https://www.figma.com/community/plugin/857346721138427857)
+- [ ] [Shards React](https://github.com/DesignRevision/shards-react)
+- [ ] [Shards Vue](https://github.com/DesignRevision/shards-vue)
+- [ ] [Shards React](https://github.com/DesignRevision/shards-react)
+- [ ] [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
+- [ ] [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
+- [ ] [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
+- [ ] [Bun](https://github.com/oven-sh/bun/) | JS | JavaScript runtime, bundler, test runner, and package manager |
+- [ ] [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
+- [ ] [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites)), written in Rust
 
 ### Completed ToDo Items
 
 - [x] ~~[Python Rio](https://rio.dev)~~
-- [x] ~~Add [Snipp.in](https://github.com/haxzie/snipp.in)~~
+- [x] ~~[Snipp.in](https://github.com/haxzie/snipp.in)~~
 - [x] ~~[MarkDoc](https://markdoc.dev/) - Markdown authoring framework~~ 
-- [x] ~~Add [DivJoy](https://divjoy.com)~~
-- [x] ~~Add [AnimaApp](https://www.animaapp.com)~~
-- [x] ~~Add [GlideApps](https://grid.glideapps.com) - A React data grid~~
-- [X] ~~Add [Fancyapps UI](https://github.com/fancyapps/ui) | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |~~
-- [X] ~~Add [Docsify](https://github.com/docsifyjs/docsify)~~
-- [x] ~~Add [Taipy](https://taipy.io) - Web Application Development~~
-- [x] ~~Add [WindUI](https://wind-ui.com)~~
-- [x] ~~Add [Mesop](https://github.com/google/mesop)~~
-- [x] ~~Add [Mistune]() Markdown parser with renderers and plugins~~
+- [x] ~~[DivJoy](https://divjoy.com)~~
+- [x] ~~[AnimaApp](https://www.animaapp.com)~~
+- [x] ~~[GlideApps](https://grid.glideapps.com) - A React data grid~~
+- [X] ~~[Fancyapps UI](https://github.com/fancyapps/ui) | Library of JavaScript UI components, includes the best lightbox - Fancybox5 |~~
+- [X] ~~[Docsify](https://github.com/docsifyjs/docsify)~~
+- [x] ~~[Taipy](https://taipy.io) - Web Application Development~~
+- [x] ~~[WindUI](https://wind-ui.com)~~
+- [x] ~~[Mesop](https://github.com/google/mesop)~~
+- [x] ~~[Mistune]() Markdown parser with renderers and plugins~~
