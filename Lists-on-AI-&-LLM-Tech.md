@@ -218,11 +218,11 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Chroma Db](https://www.trychroma.com) | OSS local bare-metal or container  |
-| [Pinecone](https://www.pinecone.io) | OSS |
-| [LanceDb](https://lancedb.com) | OSS embeddable vector db |
+| [Chroma Db](https://www.trychroma.com) | Local bare-metal or container (OSS) |
+| [Pinecone](https://www.pinecone.io) |(OSS) |
+| [LanceDb](https://lancedb.com) | Embeddable vector db (OSS) |
 | [Milvus](https://milvus.io/) | Easily installed (via PIP) vector database (OSS) |
-| [OpenSearch](https://opensearch.org/platform/search/vector-database.html) | Combines  vector with traditional lexical, and hybrid search and analytic (OSS) |
+| [OpenSearch](https://opensearch.org/platform/search/vector-database.html) | Combines vector with traditional lexical, and hybrid search and analytic (OSS) |
 | [PgVector](https://github.com/pgvector/pgvector) | Vector model addon to PostgreSQL |
 | [Vespa](https://github.com/vespa-engine/vespa) | Db allows distributed inference, plus organize vectors, tensors, text, and structured data. |
 
