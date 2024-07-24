@@ -310,81 +310,100 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
 | [TextImage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
 | [VectorMaker](https://vectormaker.co/)                                                | Convert images into vector SVG |
-| [Vite.JS](https://vitejs.dev)                                                         | Fast build dev server, pre-bundles dependencies via esbuild       |
+| [Vite JS](https://vitejs.dev)                                                         | Fast build dev server, pre-bundles dependencies via esbuild       |
 
 ***
 
 ## Note Todo
 
-Zustand
-[Flake8](https://github.com/PyCQA/flake8) - checks style and quality of python code
+Python standard libraries: 
+  string, 
+  re, 
+  datetime, 
+  pprint, 
+  [functools](https://docs.python.org/3/library/functools.html), 
+  operator, 
+  sys, 
+  copy, 
+  argparse, 
+  json, 
+  urllib
+
+[MyPy](https://github.com/python/mypy) - Optional static typing for Python
+[Metaflow](https://github.com/Netflix/metaflow) - Open source machine learning infrastructure framework 
+[Prefect](https://github.com/PrefectHQ/prefect) - Workflow orchestration framework for data pipelines 
+[Itertools (Python Std Lib)](https://docs.python.org/3/library/itertools.html)
+[OS (Python Std Lib)](https://docs.python.org/3/library/os.html)
+[Collections (Python Std Lib)](https://docs.python.org/3/library/collections.html)
+[Pathlib (Python Std Lib)](https://docs.python.org/3/library/pathlib.html)
+[JSON (Python Std Lib)](https://docs.python.org/3/library/json.html)
+[Zustand (Python Std Lib)](https://github.com/pmndrs/zustand) - State management in React
+[Flake8 (Python Std Lib)](https://github.com/PyCQA/flake8) - checks style and quality of python code
 [Bugbear (Flake8)](https://github.com/PyCQA/flake8-bugbear) - expands on Flake8 
 [Unpoly](https://unpoly.com/)
-[text](https://github.com/harshkaso/YaChiPy)
+[YaChiPy for DearPyGUI](https://github.com/harshkaso/YaChiPy)
 [DearPyGUI 'Big List'](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets) - 
-
-[text](https://github.com/IvanNazaruk/DearPyGui-Markdown)
+[Markdown for DearPyGUI](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 [Halfmoon CSS](https://www.gethalfmoon.com/)
-[text](https://github.com/avalon60/ctk_theme_builder/tree/develop/user_themes)
+[CTK Theme Builder](https://github.com/avalon60/ctk_theme_builder/tree/develop/user_themes)
 [Interact JS](https://interactjs.io) - drag and drop
 [text](https://bazel.build/start/cpp)
 Emvarcadero C++ build
-[text](https://saas-ui.dev/)
- [text](https://bottlepy.org/docs/dev/) - lightweight WSGI micro web-framework
-[text](https://github.com/nagareproject/core) / [text](https://www.nagare.org/portal/)
-[text](https://github.com/Net-ng/kansha) // [text](https://www.kansha.org/)
-[text](https://ui.aceternity.com/templates)
-[text](https://www.nomnoml.com/)
-[text](https://github.com/dagrejs/dagre)
-[text](https://reactflow.dev/)
-[text](https://css-doodle.com/)
-[text](https://pixelartcss.com/)
-[text](https://www.blobmaker.app/)
-[text](https://getwaves.io/)
-[text](https://9elements.github.io/fancy-border-radius)
+[SAAS UI](https://saas-ui.dev/)
+[Bottle](https://bottlepy.org/docs/dev/) - lightweight WSGI micro web-framework
+[Nagare Project](https://github.com/nagareproject/core) / [text](https://www.nagare.org/portal/)
+[Kansha](https://github.com/Net-ng/kansha) // [text](https://www.kansha.org/)
+[Aceternity](https://ui.aceternity.com/templates)
+[Nomnoml](https://www.nomnoml.com/)
+[Dagre](https://github.com/dagrejs/dagre)
+[Reactflow](https://reactflow.dev/)
+[CSS Doodle](https://css-doodle.com/)
+[Pixelartcss](https://pixelartcss.com/)
+[Blobmaker](https://www.blobmaker.app/)
+[Getwaves](https://getwaves.io/)
+[Fancy Border Radius](https://9elements.github.io/fancy-border-radius)
 - [ ] [Page JS](http://visionmedia.github.io/page.js/) micro page router
-- [ ] [text](https://github.com/rolldown/rolldown) - JS/TS bundler in Rust, for future use Vite.
-- [ ] [text](https://github.com/rollup/rollup) Vite bundler
-- [ ] [text](https://rollupjs.org) Vite bundler
-- [ ] [text](https://ace.c9.io)
-- [ ] [text](https://codemirror.net)
-- [ ] [text](https://react-split-pane-v2.surge.sh)
-- [ ] [text](https://github.com/tomkp/react-split-pane)
-- [ ] [text](https://github.com/libuv/libuv)
-- [ ] [text](https://qfluentwidgets.com/)
-- [ ] [text](https://plotly.com/python/)
-- [ ] [text](https://asciinema.org/)
-- [ ] [text](https://alexjs.com/)
-- [ ] [text](https://snyk.io/)
-- [ ] [text](https://github.com/btford/write-good)
-- [ ] [text](https://vale.sh/)
-- [ ] [text](https://github.com/amperser/proselint)
-- [ ] [text](https://jwilk.net/software/mwic)
-- [ ] [text](https://github.com/vlajos/misspell-fixer)
-- [ ] [text](https://languagetool.org/)
-- [ ] [text](https://github.com/analysis-tools-dev/static-analysis)
-- [ ] [text](https://owasp.org/www-community/Source_Code_Analysis_Tools)
-- [ ] [text](https://holoviz.org/index.html)
-- [ ] [text](https://github.com/stefanhoelzl/vue.py)
-- [ ] [text](https://skulpt.org/)
+- [ ] [Rolldown JS](https://github.com/rolldown/rolldown) - JS/TS bundler in Rust, for future use Vite.
+- [ ] [Rollup JS](https://github.com/rollup/rollup) Vite bundler
+- [ ] [Rollup JS](https://rollupjs.org) Vite bundler
+- [ ] [-](https://ace.c9.io)
+- [ ] [Codemirror](https://codemirror.net)
+- [ ] [React Split-pane](https://react-split-pane-v2.surge.sh)
+- [ ] [React Split-pane](https://github.com/tomkp/react-split-pane)
+- [ ] [Libuv](https://github.com/libuv/libuv)
+- [ ] [Qfluentwidget](https://qfluentwidgets.com/)
+- [ ] [Plotly](https://plotly.com/python/)
+- [ ] [ASCIInema](https://asciinema.org/)
+- [ ] [Alex JS](https://alexjs.com/)
+- [ ] [Snyk](https://snyk.io/)
+- [ ] [Write Good](https://github.com/btford/write-good)
+- [ ] [Vale](https://vale.sh/)
+- [ ] [Proselint](https://github.com/amperser/proselint)
+- [ ] [Mwic](https://jwilk.net/software/mwic)
+- [ ] [Misspell Fixer](https://github.com/vlajos/misspell-fixer)
+- [ ] [-](https://languagetool.org/)
+- [ ] [-](https://github.com/analysis-tools-dev/static-analysis)
+- [ ] [-](https://owasp.org/www-community/Source_Code_Analysis_Tools)
+- [ ] [Holoviz](https://holoviz.org/index.html)
+- [ ] [Vue.py](https://github.com/stefanhoelzl/vue.py)
+- [ ] [Skulpt](https://skulpt.org/)
 - [ ] [Streamlit ShadCN](https://github.com/ObservedObserver/streamlit-shadcn-ui)
-- [ ] [text](https://flowbite-vue.com/)
-- [ ] [text](https://www.radix-vue.com/)
-- [ ] [text](https://www.shadcn-vue.com/)
-- [ ] [text](https://ui-thing.behonbaker.com/getting-started/introduction)
-- [ ] [text](https://floatui.com/)
-- [ ] [text](https://www.vue0.dev/)
-- [ ] [text](https://www.naiveui.com/)
-- [ ] [text](https://daisyui.com/)
-- [ ] [text](https://tailwindui.com/)
-- [ ] [text](https://headlessui.com/)
-- [ ] [text](https://quasar.dev/)
-- [ ] [text](https://ui.nuxt.com/)
-- [ ] [text](https://primevue.org/)
-- [ ] [text](https://www.sonarsource.com/resources/white-papers/)
-- [ ] [text](https://www.sonarsource.com/products/sonarlint/)
-- [ ] [text](https://github.com/SonarSource/sonarlint-vscode)
-- [ ] [text](https://www.sonarsource.com/products/sonarqube/)
+- [ ] [Flowbite-vue](https://flowbite-vue.com/)
+- [ ] [Radix-Vue](https://www.radix-vue.com/)
+- [ ] [Shadcn-Vue](https://www.shadcn-vue.com/)
+- [ ] [-](https://ui-thing.behonbaker.com/getting-started/introduction)
+- [ ] [Floatui](https://floatui.com/)
+- [ ] [Vue0](https://www.vue0.dev/)
+- [ ] [Naiveui](https://www.naiveui.com/)
+- [ ] [Daisyui](https://daisyui.com/)
+- [ ] [Tailwindui](https://tailwindui.com/)
+- [ ] [Headlessui](https://headlessui.com/)
+- [ ] [Quasar](https://quasar.dev/)
+- [ ] [Nuxt](https://ui.nuxt.com/)
+- [ ] [Primevue](https://primevue.org/)
+- [ ] [-](https://www.sonarsource.com/resources/white-papers/)
+- [ ] [Sonarlint-vscode](https://github.com/SonarSource/sonarlint-vscode)
+- [ ] [Sonarqube](https://www.sonarsource.com/products/sonarqube/)
 - [ ] [Konveyor AI](https://github.com/konveyor/kai)| 
 - [ ] [Storybook JS](https://github.com/storybookjs/storybook)
 - [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html) - Python ASGI & WSGI web server 
@@ -392,14 +411,14 @@ Emvarcadero C++ build
 - [ ] [Aioquic](https://github.com/aiortc/aioquic) HTTP/3 support
 - [ ] [Mistune](https://mistune.lepture.com/en/latest/) - Python Markdown parser with renderer
 - [ ] [Alpine JS](https://github.com/alpinejs/alpine/tree/main)
-- [ ] [Hono](https://hono.dev/)
+- [x] [Hono](https://hono.dev/)
 - [ ] [Lit](https://github.com/lit/lit)
 - [ ] [ReactPy](https://github.com/reactive-python/reactpy)
 - [ ] [Lume](https://lume.land/)
-- [ ] [Wired elements](https://github.com/rough-stuff/wired-elements) - hand-drawn / wireframe styled components
+- [ ] [Wired Elements](https://github.com/rough-stuff/wired-elements) - hand-drawn / wireframe styled components
 - [ ] [TTKbootstrap @readthedocs](https://ttkbootstrap.readthedocs.io/en/latest/)
 - [ ] [TTKbootstrap](https://github.com/israel-dryer/ttkbootstrap/)
-- [ ] [Sentiment analysis](https://github.com/cdipaolo/sentiment) Go library for text analysis
+- [ ] [Sentiment Analysis](https://github.com/cdipaolo/sentiment) Go library for text analysis
 - [ ] [Fyne](https://fyne.io/)
 - [ ] [Toolong](https://github.com/Textualize/toolong) view, tail, merge, and search log files 
 - [ ] [Memray](https://github.com/bloomberg/memray) -  memory profiler for Python
@@ -422,7 +441,7 @@ Emvarcadero C++ build
 - [ ] [Toast Terminal UI Editor](https://ui.toast.com/tui-editor) 
 - [ ] [Tinymce](https://github.com/tinymce/tinymce) 
 - [ ] [Serenity BDD](https://serenity-bdd.info/) - (OSS) testing library, acceptance tests as executable specification. Behave
-- [ ] [Allure framework](https://github.com/allure-framework) - Test reporting 
+- [ ] [Allure Framework](https://github.com/allure-framework) - Test reporting 
 - [ ] [Prismic](https://prismic.io) 
 - [ ] [Preline](https://preline.co) 
 - [ ] [Workik CodeGen](https://workik.com/vue-js-code-generator) 
