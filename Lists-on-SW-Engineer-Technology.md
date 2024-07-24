@@ -181,9 +181,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:------------------------------------------------------ |:-------- |:----------- |
 | [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
 | + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
-| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Automatic documentation TOC within Git Readme.md (GitLab, GitHub, BitBucket, Ghost, Node) |
+| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
 | [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
+| [AG Grid](https://www.ag-grid.com/)                    | JS       | = |
 
 ## Back-end
 
