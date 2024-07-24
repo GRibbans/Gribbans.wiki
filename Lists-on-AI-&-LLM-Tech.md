@@ -87,6 +87,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | ----------- | ----------- |
 | [ChatGPT (OpenAI)](https://chat.openai.com) | No.2  |
 | [Claude (Anthropic)](https://claude.ai/chats) * | v3.5 is the new leader, especially for code gen. |
+| [Codestral Mamba](https://mistral.ai/news/codestral-mamba) | Model is using a different technique to current, much smaller size |
 | [Google AI Studio](https://aistudio.google.com) * | Prototype text-based prompts, access v.2.0 Gemma |
 | [Gemma (Google)](https://gemini.google.com/app) | v1.5 models, ability to analyse / create images. |
 | [GroqAI](https://console.groq.com/playground) * | AI Playground with fast inferrence. |
@@ -95,7 +96,6 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
 | [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
 | [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |
-| COdestral Mamba
 
 ### Coding Assistants
 
