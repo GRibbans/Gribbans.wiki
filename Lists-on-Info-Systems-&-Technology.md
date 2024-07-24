@@ -8,7 +8,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Content Software](#content-software)
+- [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [Personal Workflow](#personal-workflow)
 - [IDE \& Code Editors](#ide--code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
@@ -29,15 +29,13 @@ Lists of IS and IT software worth investigating for use in future projects.
 
 ***
 
-## Content Software
+## Headless Content Management Software (CMS)
 
 _Scope: Content Generation and Management_
 
 Details on Headless CMS.
 
 For visual creative technology, see page on _Digital Art & Creativity_, and Data Visualisation and Diagrams, see page on _Web Animation & Data Visualisation_.
-
-
 
 [Strapi](https://strapi.io/) - Self hostable
 [Contentful](https://www.contentful.com/) - SAAS
