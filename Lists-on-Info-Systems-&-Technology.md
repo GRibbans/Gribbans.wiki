@@ -37,21 +37,23 @@ Details on Headless CMS.
 
 For visual creative technology, see page on _Digital Art & Creativity_, and Data Visualisation and Diagrams, see page on _Web Animation & Data Visualisation_.
 
-[Strapi](https://strapi.io/) - Self hostable
-[Contentful](https://www.contentful.com/) - SAAS
-[Sanity](https://www.sanity.io/) - SAAS
-Prisma
-Ghost - self-host on Docker
-Stackbit
-[Webiny](https://www.webiny.com/)
-Craft.do
-[Wagtail](https://github.com/wagtail/wagtail) Python and Drupal headless CMS (OSS)
-[DeCap](https://decapcms.org/)
-[text](https://www.cockroachlabs.com/)
-Baserow
-Airtable
-Hygraph
-Nocodb
+| SYSTEM NAME                                                | DESCRIPTION                                       |
+| :--------------------------------------------------------- | :------------------------------------------------ |
+| [Airtable](https://www.airtable.com) |
+| [Baserow](https://baserow.io) |
+| [Contentful](https://www.contentful.com) | - SAAS
+| [Craft.do](https://www.craft.do) |
+| [DeCap](https://decapcms.org) | 
+| [Ghost](https://ghost.org/) | - self-host on Docker
+| [Hygraph](https://hygraph.com/) |
+| [Nocodb](https://nocodb.com/) |
+| Prisma |
+| [Sanity](https://www.sanity.io/) | - SAAS
+| Stackbit | 
+| [Strapi](https://strapi.io/) | - Self hostable
+| [text](https://www.cockroachlabs.com/) |
+| [Wagtail](https://github.com/wagtail/wagtail) | Python and Drupal headless CMS (OSS)
+| [Webiny](https://www.webiny.com/) |
 
 ## Personal Workflow 
 
@@ -200,26 +202,29 @@ _Scope: File / Information / Reference / Project Management_
 
 <!-- FIXME - AIRTABLE ENTRY -->
 
-| SYSTEM NAME                                                               | HOST        | DESCRIPTION                                                            |
-| ------------------------------------------------------------------------- | ----------- | ---------------------------------------------------------------------- |
-| [DuckDB](https://duckdb.org/)                                             | Local       | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
-| [LibSQL](https://turso.tech/libsql)                                       | Local       | SQLite fork                                                            |
-| [Pocketbase](https://pocketbase.io)                                       | Local       | Embedded database, REST API, authentication (OSS)                      |
-| [SQLite](https://github.com/sqlite/sqlite)                                | Local       | SQLite database, REST API, authentication                              |
+| SYSTEM NAME                                          | HOST         | DESCRIPTION                                                            |
+| ---------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [DuckDB](https://duckdb.org/)                        | Local        | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
+| [LibSQL](https://turso.tech/libsql)                  | Local        | SQLite fork                                                            |
+| [Pocketbase](https://pocketbase.io)                  | Local        | Embedded database, REST API, authentication (OSS)                      |
+| [SQLite](https://github.com/sqlite/sqlite)           | Local        | SQLite database, REST API, authentication                              |
 | - | - | - | - |
-| [Airtable](https://www.airtable.com)                                      | Spreadsheet | Excel in cyberspace                                                    |
-| [Baserow](https://baserow.io/)                                            | Spreadsheet | Generate internal apps from data structures, OSS Airtable alt          | 
-| [NoCoDB](https://github.com/nocodb/nocodb)                                | Spreadsheet | Free open source Excel in cyber space Airtable (OSS)                   |
+| [Airtable](https://www.airtable.com)                 | Spreadsheet  | Excel in cyberspace                                                    |
+| [Baserow](https://baserow.io/)                       | Spreadsheet  | Generate internal apps from data structures, OSS Airtable alt          | 
+| [NoCoDB](https://github.com/nocodb/nocodb)           | Spreadsheet  | Free open source Excel in cyber space Airtable (OSS)                   |
 | - | - | - | - |
-| [Dragonflydb.io](https://www.dragonflydb.io)                              | Key Value   | Key-value store, drop in replacement for Redis                         |
-| [Redis](https://redis.io) & [mimalloc](https://github.com/microsoft/mimalloc) |  Key Value  | THe former OSS now not, 'big kahuna'                               |
-| [Memcached](https://memcached.org) | | |
-| [Nats](http://nats.io) | | |
-| [RockDb](https://rocksdb.org) | | |
+| [Dragonflydb.io](https://www.dragonflydb.io)         | Key Value    | Key-value store, drop in replacement for Redis                         |
+| [Redis](https://redis.io)                            | Key Value    | THe former OSS now not, 'big kahuna'                                   |
+| [Memcached](https://memcached.org)                   | Key Value    | - |
+| [Nats](http://nats.io)                               | Key Value    | - |
+| [RockDb](https://rocksdb.org)                        | Key Value    | - |
 | - | - | - | - |
-| [InfluxDB](https://github.com/influxdata/influxdb)                        | -           | - |
-| [PostgreSQL Neon](https://neon.tech)                                      | Local/Cloud | Serverless Postgres database                                 |
-| [Supabase](https://supabase.com)                                          | Local/Cloud | Database, local host option                                  |
+| [InfluxDB](https://github.com/influxdata/influxdb)   | Local, Cloud | - |
+| [PostgreSQL Neon](https://neon.tech)                 | Local, Cloud | Serverless Postgres database                                           |
+| [Supabase](https://supabase.com)                     | Local, Cloud | Database, local host option                                            |
+| - | - | - | - |
+| [Prisma](https://www.prisma.io/)                     | Db Tools     | - |
+| [mimalloc](https://github.com/microsoft/mimalloc)    | Db Tools     | - |
 
 ## PAAS
 
@@ -253,7 +258,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
 | [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |                
+| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |              
 
 ## Server Management Dashboard
 
