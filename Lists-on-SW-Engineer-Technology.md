@@ -138,30 +138,45 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Desktop GUI Components
 
-| SYSTEM NAME                                                        | GROUPING      | DESCRIPTION                        |
-| :----------------------------------------------------------------- |:------------- |----------------------------------- |
-| [PY Window Styles](https://github.com/Akascape/py-window-styles)   | Toolkit       | Standalone Windows theme selector element |
-| [Toolkit](https://github.com/Akascape/tkinter-toolkit)             | Toolkit       | Standalone toolkit app |
-| [Theme Maker](https://github.com/Akascape/CTkThemeMaker)           | Toolkit       | Standalone CustomTKinter theme toolkit app |
+| SYSTEM NAME                                                                                  | GROUPING      | DESCRIPTION                        |
+| :------------------------------------------------------------------------------------------- |:------------- |----------------------------------- |
+| [PY Window Styles](https://github.com/Akascape/py-window-styles)                             | Toolkit       | Standalone Windows theme selector element |
+| [Toolkit](https://github.com/Akascape/tkinter-toolkit)                                       | Toolkit       | Standalone toolkit app |
+| [Theme Maker](https://github.com/Akascape/CTkThemeMaker)                                     | Toolkit       | Standalone CustomTKinter theme toolkit app |
 | - | - | - |
-| ADD DEARPYGUI ELEMENTS HERE - TAKE STARTING LIST FROM TODO SECTION
+| [Animate](https://github.com/mrtnRitter/DearPyGui_Animate)                                   | DearPyGUI     | - |
+| [Theme Plugin Editor](https://github.com/awcook97/DearPyGui_EditThemePlugin)                 | DearPyGUI     | - |
+| [File Dialog](https://github.com/totallynotdrait/file_dialog)                                | DearPyGUI     | - |
+| [File Browser](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)              | DearPyGUI     | - |
+| [Markdown](https://github.com/IvanNazaruk/DearPyGui-Markdown)                                | DearPyGUI     | - |
+| [Wrap](https://github.com/DataExplorerUser/wrap)                                             | DearPyGUI     | - |
+| [Grid](https://github.com/Atlamillias/dearpygui-grid)                                        | DearPyGUI     | - |
+| ['Swiss Controls'](https://github.com/xrcyz/dpg-swisscontrols/tree/main)                     | DearPyGUI     | - |
+| [Autoscroll](https://github.com/DataExplorerUser/autoscroll)                                 | DearPyGUI     | - |
+| [Layout](https://github.com/fabriciochamon/DearPyGui_Extend#layout)                          | DearPyGUI     | - |
+| [Movable Groups](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)          | DearPyGUI     | - |
+| [Cresliant](https://github.com/Cresliant/Cresliant)                                          | DearPyGUI     | - |
+| [Progress Bar](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)    | DearPyGUI     | - |
+| [Calculator](https://github.com/Lorg0n/im-calculator)                                        | DearPyGUI     | - |
+| [Drag and Drop](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)                        | DearPyGUI     | Windows only file drag and drop |
+| [Draggable Node Editor](https://github.com/DataExplorerUser/drag_drop_node_editor/tree/main) | DearPyGUI     | drag and drop node  |
 | - | - | - |
-| [Colour picker](https://github.com/Akascape/CTkColorPicker)        | Customtkinter | Standard colour picker element |
-| [Custom tooltips](https://github.com/Akascape/CTkToolTip)          | Customtkinter | Custom pointer icon element |
-| [Dropdown menu](https://github.com/Akascape/CTkScrollableDropdown) | CustomTKinter | Drop down nav-style element |
-| [Listbox](https://github.com/Akascape/CTkListbox)                  | Customtkinter | Selection from list box element |
-| [Menu bar ](https://github.com/Akascape/CTkMenuBar)                | Customtkinter | Drop in menu bar element |
-| [Message box](https://github.com/Akascape/CTkMessagebox)           | Customtkinter | Display popup message box element |
-| [PDF viewer](https://github.com/Akascape/CTkPDFViewer)             | Customtkinter | Element to easily load and view PDF files |
-| [Pie chart](https://github.com/Akascape/CTkPieChart)               | Customtkinter | Pie chart element |
-| [Radar chart](https://github.com/Akascape/CTkRadarChart)           | Customtkinter | Radar chart element |
-| [Range selection](https://github.com/Akascape/CTkRangeSlider)      | Customtkinter | Slider for ranges element |
-| [Table](https://github.com/Akascape/CTkTable)                      | Customtkinter | Data table element |
-| [XY scrollable frame](https://github.com/Akascape/CTkXYFrame)      | Customtkinter | Scrollable window frame  |
+| [Colour picker](https://github.com/Akascape/CTkColorPicker)                                  | Customtkinter | Standard colour picker element |
+| [Custom tooltips](https://github.com/Akascape/CTkToolTip)                                    | Customtkinter | Custom pointer icon element |
+| [Dropdown menu](https://github.com/Akascape/CTkScrollableDropdown)                           | CustomTKinter | Drop down nav-style element |
+| [Listbox](https://github.com/Akascape/CTkListbox)                                            | Customtkinter | Selection from list box element |
+| [Menu bar ](https://github.com/Akascape/CTkMenuBar)                                          | Customtkinter | Drop in menu bar element |
+| [Message box](https://github.com/Akascape/CTkMessagebox)                                     | Customtkinter | Display popup message box element |
+| [PDF viewer](https://github.com/Akascape/CTkPDFViewer)                                       | Customtkinter | Element to easily load and view PDF files |
+| [Pie chart](https://github.com/Akascape/CTkPieChart)                                         | Customtkinter | Pie chart element |
+| [Radar chart](https://github.com/Akascape/CTkRadarChart)                                     | Customtkinter | Radar chart element |
+| [Range selection](https://github.com/Akascape/CTkRangeSlider)                                | Customtkinter | Slider for ranges element |
+| [Table](https://github.com/Akascape/CTkTable)                                                | Customtkinter | Data table element |
+| [XY scrollable frame](https://github.com/Akascape/CTkXYFrame)                                | Customtkinter | Scrollable window frame  |
 | - | - | - |
-| [Node system](https://github.com/Akascape/TkNodeSystem)            | TKinter       | <expand> element |
-| [Video player](https://github.com/Akascape/tkVideoPlayer)          | TKinter       | Drop in video player element, style how you wish |
-| [Visualiser](https://github.com/Akascape/TkVisualizer)             | TKinter       | <expand> element |
+| [Node system](https://github.com/Akascape/TkNodeSystem)                                      | TKinter       | <expand> element |
+| [Video player](https://github.com/Akascape/tkVideoPlayer)                                    | TKinter       | Drop in video player element, style how you wish |
+| [Visualiser](https://github.com/Akascape/TkVisualizer)                                       | TKinter       | <expand> element |
 
 ### UI Generators & App Scaffolding
 
@@ -302,26 +317,11 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ## Note Todo
 
 Zustand
-
-[text](https://unpoly.com/)
+[Flake8](https://github.com/PyCQA/flake8) - checks style and quality of python code
+[Bugbear (Flake8)](https://github.com/PyCQA/flake8-bugbear) - expands on Flake8 
+[Unpoly](https://unpoly.com/)
 [text](https://github.com/harshkaso/YaChiPy)
-[text](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets)
-[text](https://github.com/mrtnRitter/DearPyGui_Animate)
-  [text](https://github.com/awcook97/DearPyGui_EditThemePlugin)
-  [text](https://github.com/totallynotdrait/file_dialog)
-  [text](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
-  [text](https://github.com/IvanNazaruk/DearPyGui-Markdown)
-  [text](https://github.com/DataExplorerUser/wrap)
-  [text](https://github.com/Atlamillias/dearpygui-grid)
-  [text](https://github.com/xrcyz/dpg-swisscontrols/tree/main)
-  [text](https://github.com/DataExplorerUser/autoscroll)
-  [text](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
-  [text](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
-  [text](https://github.com/Cresliant/Cresliant)
-  [text](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
-  [text](https://github.com/Lorg0n/im-calculator)
-  [text](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop) WIndows only file drag and drop
-  [text](https://github.com/DataExplorerUser/drag_drop_node_editor/tree/main) drag and drop node
+[DearPyGUI 'Big List'](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets) - 
 
 [text](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 [Halfmoon CSS](https://www.gethalfmoon.com/)
