@@ -23,6 +23,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Container Host Infrastructure](#container-host-infrastructure)
 - [Operating Systems](#operating-systems)
 - [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
+- [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
 - [To-do Task List](#to-do-task-list)
   - [Completed To-do](#completed-to-do)
 
@@ -115,51 +116,52 @@ _Scope: File / Information / Reference / Project Management_
 | [Tabby](https://github.com/Eugeny/tabby)                      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
 | [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
 | [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
-| [Wishlight](https://github.com/charmbracelet/wishlist) *      | Terminal | Terminal, SSH with TailScale (VPN), run as SSH client or server |
+| [Wishlight](https://github.com/charmbracelet/wishlist)        | Terminal | Terminal, SSH with TailScale (VPN), run as SSH client or server |
 | - | - | - |
 | [BAT](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
 | [CTOP](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
 | [CURL](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
 | [FD](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
-| [GH (GitHub CLI)](https://cli.github.com/) *                  | CLI      | GitHubs CLI |
-| [Gitui](https://github.com/extrawurst/gitui) *                | CLI      | CLI for managing Git |
+| [GH (GitHub CLI)](https://cli.github.com/)                    | CLI      | GitHubs CLI |
+| [Gitui](https://github.com/extrawurst/gitui)                  | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
-| [LazyGit](https://github.com/jesseduffield/lazygit) *         | CLI      | Simple terminal UI for git commands |
+| [LazyGit](https://github.com/jesseduffield/lazygit)           | CLI      | Simple terminal UI for git commands |
 | [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
-| [Midnight Commander](https://github.com/MidnightCommander/mc)*| CLI      | User shell with  text-mode full-screen interface |
+| [Midnight Commander](https://github.com/MidnightCommander/mc) | CLI      | User shell with  text-mode full-screen interface |
 | [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
 
 ## SAAS Cloud and Locally Hosted Platforms
 
-| SYSTEM NAME                              | HOST         | DESCRIPTION                                         |
-| ---------------------------------------- | ------------ | --------------------------------------------------- |
-| [AirTable](https://www.airtable.com)     | Cloud        | - |
-| [AppSmith](https://appsmith.com)         | Local        | App-dev for internal tools                          |
-| [AppWrite](https://appwrite.io)          | Cloud        | Dev platform                                        |
-| [Bildr](https://www.bildr.com)           | Cloud        | B2C web app developer platform                      |
-| [Bubble](https://bubble.io)              | Cloud        | B2C web app developer platform                      |
-| [DronaHQ](https://www.dronahq.com)       | Cloud        | Low code app development platform for internal apps |
-| [Flutterflow](https://flutterflow.io)    | Cloud        | Developer platform for cross platform B2C apps      |
-| [Glide](https://www.glideapps.com)       | Cloud        | Developer platform for internal apps, generous free |
-| [Kestra](https://kestra.io) *            | Local/Cloud  | Workflow and data pipeline automation               |
-| [n8n](https://n8n.io)                    | Local        | AI-enabled workflow and data automation (OSS)       |
-| [Noodl](https://noodl.net)               | Local        | Free local AI assisted app development (OSS)        |
-| [Pipedream](https://pipedream.com)       | Cloud        | Workflow middleware (like Zapier), generous free    |
-| [Postman Flows](https://www.postman.com) | -            | Visual creation of API-driven workflows             |
-| [Plasmic](https://www.plasmic.app)       | Local/Cloud  | React focused B2C app dev                           |
-| [Prisma](https://www.prisma.io)          | Local/Cloud  | ORM for NodeJS, database tool                       |
-| [Refine](https://refine.dev)             | Local        | React-based meta framework for data-heavy CRUD apps |
-| [Relume](https://www.relume.io)          | Cloud        | AI assisted 'NoLoCo' developer platform             |
-| [Retool](https://retool.com)             | Cloud        | Internal developer platform                         |
-| [RunMe](https://runme.dev)               | Local/Cloud  | Run code snippets directly from documentation       |
-| [Rundeck](https://rundeck.com)           | Local        | Task & workflow automation                          |
-| [Tooljet](https://tooljet.com)           | Cloud        | Internal developer platform                         |
-| [Trigger](https://trigger.dev)           | Cloud        | Task management, handle long running jobs           |
-| [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                    |
-| [Windmill](https://windmill.dev)         | Local/Cloud  | Developer platform for internal tools (OSS)         |
+| SYSTEM NAME                              | HOST         | DESCRIPTION                                                          |
+| ---------------------------------------- | ------------ | -------------------------------------------------------------------- |
+| [AirTable](https://www.airtable.com)     | Cloud        |                                                                      |
+| [AppSmith](https://appsmith.com)         | Local        | App-dev for internal tools                                           |
+| [AppWrite](https://appwrite.io)          | Cloud        | Dev platform                                                         |
+| [Bildr](https://www.bildr.com)           | Cloud        | B2C web app developer platform                                       |
+| [Bubble](https://bubble.io)              | Cloud        | B2C web app developer platform                                       |
+| [DronaHQ](https://www.dronahq.com)       | Cloud        | Low code app development platform for internal apps                  |
+| [Flutterflow](https://flutterflow.io)    | Cloud        | Developer platform for cross platform B2C apps                       |
+| [Glide](https://www.glideapps.com)       | Cloud        | Developer platform for internal apps, generous free tier             |
+| [Kestra](https://kestra.io)              | Local/Cloud  | Workflow and data pipeline automation                                |
+| [n8n](https://n8n.io)                    | Local        | AI-enabled workflow and data automation (OSS)                        |
+| [Noodl](https://noodl.net)               | Local        | Free local AI assisted app development (OSS)                         |
+| [Pipedream](https://pipedream.com)       | Cloud        | Workflow middleware (like Zapier), generous free                     |
+| [Postman Flows](https://www.postman.com) | -            | Visual creation of API-driven workflows                              |
+| [Plasmic](https://www.plasmic.app)       | Local/Cloud  | React focused B2C app dev                                            |
+| [Prisma](https://www.prisma.io)          | Local/Cloud  | ORM for NodeJS, database tool                                        |
+| [Refine](https://refine.dev)             | Local        | React-based meta framework for data-heavy CRUD apps                  |
+| [Relume](https://www.relume.io)          | Cloud        | AI assisted 'NoLoCo' developer platform                              |
+| [Retool](https://retool.com)             | Cloud        | Internal developer platform                                          |
+| [RunMe](https://runme.dev)               | Local/Cloud  | Run code snippets directly from documentation                        |
+| [Rundeck](https://rundeck.com)           | Local        | Task & workflow automation                                           |
+| [Saltcorn](https://saltcorn.com)         | Local        | Self-hostable internal dev platform for building db'd web apps (OSS) |
+| [Tooljet](https://tooljet.com)           | Cloud        | Internal developer platform                                          |
+| [Trigger](https://trigger.dev)           | Cloud        | Task management, handle long running jobs                            |
+| [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                                     |
+| [Windmill](https://windmill.dev)         | Local/Cloud  | Developer platform for internal tools (OSS)                          |
     
 ## APM (Application Performance Monitoring) & Observability
 
@@ -300,10 +302,17 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | ----------------------------------------- | --------------------------- |
 | [Prettier](https://github.com/prettier/prettier) | Auto code formatting |
 
+## Cloud, Compute & Web Hosting
+
+| SYSTEM NAME                                           | DESCRIPTION                 |
+| ----------------------------------------------------- | --------------------------- |
+| [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
+| [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
+
+
 ---
 
 ## To-do Task List
-
 
 [Tauri](https://github.com/tauri-apps/tauri) - ntegrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
 [LauDesk](https://github.com/SnarkyClark/luadesk)
