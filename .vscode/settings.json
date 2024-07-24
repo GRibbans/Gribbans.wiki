@@ -76,6 +76,7 @@
         "Drona",
         "EAAS",
         "embeddable",
+        "Emvarcadero",
         "Etra",
         "Fancyapps",
         "Fancybox",
@@ -142,6 +143,7 @@
         "Lightroom",
         "LLMOPS",
         "Logfire",
+        "Lona",
         "LTSC",
         "Lume",
         "Madmapper",
@@ -278,6 +280,8 @@
         "Verba",
         "Visualisation",
         "Vivus",
+        "Vuesax",
+        "Vuestic",
         "Vuetify",
         "Webmin",
         "Websim",
@@ -290,6 +294,7 @@
         "Youtube",
         "Zettlekasten",
         "Zettlr",
-        "Zotero"
+        "Zotero",
+        "Zustand"
     ]
 }
