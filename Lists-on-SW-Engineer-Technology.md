@@ -135,6 +135,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components  | - |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
+| - | - | - | - |
+| [Pragmatic](https://github.com/atlassian/pragmatic-drag-and-drop) | JS | UI library  | By Atlassian. A low level drag and drop toolchain   |
 
 ### Desktop GUI Components
 
