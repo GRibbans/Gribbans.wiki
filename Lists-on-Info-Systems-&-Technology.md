@@ -8,10 +8,10 @@ Lists of IS and IT software worth investigating for use in future projects.
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [Personal Workflow](#personal-workflow)
 - [IDE \& Code Editors](#ide--code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
+- [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [SAAS Cloud and Locally Hosted Platforms](#saas-cloud-and-locally-hosted-platforms)
 - [APM (Application Performance Monitoring) \& Observability](#apm-application-performance-monitoring--observability)
 - [SCM, VCS \& CI/CD](#scm-vcs--cicd)
@@ -28,32 +28,6 @@ Lists of IS and IT software worth investigating for use in future projects.
   - [Completed To-do](#completed-to-do)
 
 ***
-
-## Headless Content Management Software (CMS)
-
-_Scope: Content Generation and Management_
-
-Details on Headless CMS.
-
-For visual creative technology, see page on _Digital Art & Creativity_, and Data Visualisation and Diagrams, see page on _Web Animation & Data Visualisation_.
-
-| SYSTEM NAME                                                | DESCRIPTION                                       |
-| :--------------------------------------------------------- | :------------------------------------------------ |
-| [Airtable](https://www.airtable.com) |
-| [Baserow](https://baserow.io) |
-| [Contentful](https://www.contentful.com) | - SAAS
-| [Craft.do](https://www.craft.do) |
-| [DeCap](https://decapcms.org) | 
-| [Ghost](https://ghost.org/) | - self-host on Docker
-| [Hygraph](https://hygraph.com/) |
-| [Nocodb](https://nocodb.com/) |
-| Prisma |
-| [Sanity](https://www.sanity.io/) | - SAAS
-| Stackbit | 
-| [Strapi](https://strapi.io/) | - Self hostable
-| [text](https://www.cockroachlabs.com/) |
-| [Wagtail](https://github.com/wagtail/wagtail) | Python and Drupal headless CMS (OSS)
-| [Webiny](https://www.webiny.com/) |
 
 ## Personal Workflow 
 
@@ -99,13 +73,13 @@ _Scope: File / Information / Reference / Project Management_
 
 ## IDE & Code Editors
 
-| SYSTEM NAME                                                                   | DESCRIPTION                                     |
-| :---------------------------------------------------------------------------- | :---------------------------------------------- |
+| SYSTEM NAME                                                                   | DESCRIPTION                                                         |
+| :---------------------------------------------------------------------------- | :------------------------------------------------------------------ |
 | [Aqua](https://www.jetbrains.com/aqua/)                                       | By JetBrains, test automation IDE, various test frameworks built-in |
-| [Cursor](https://www.cursor.com)                                              | Paid (with free tier) IDE with built in AI      |
-| [IDX](https://idx.google.com)                                                 | Google AI-assisted cloud-hosted IDE, load tools such as LangChain |
-| [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)     |
-| [VSCodium](https://github.com/VSCodium/vscodium)                              | Underlying IDE which VSCode is built from (OSS) |
+| [Cursor](https://www.cursor.com)                                              | Paid (with free tier) IDE with built in AI                          |
+| [IDX](https://idx.google.com)                                                 | Google AI-assisted _cloud-hosted_ IDE, use tools like LangChain     |
+| [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)                         |
+| [VSCodium](https://github.com/VSCodium/vscodium)                              | Underlying IDE which VSCode is built from (OSS)                     |
 
 ## Terminal and CLIs
 
@@ -132,6 +106,30 @@ _Scope: File / Information / Reference / Project Management_
 | [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
+
+
+## Headless Content Management Software (CMS)
+
+_Scope: Content Generation and Management_
+
+Details on Headless CMS and tools on content until there is enough for another table. 
+
+| SYSTEM NAME                                      | DESCRIPTION                                         |
+| :----------------------------------------------- | :-------------------------------------------------- |
+| [Airtable](https://www.airtable.com)             | -                                                   |
+| [Baserow](https://baserow.io)                    | -                                                   |
+| [Contentful](https://www.contentful.com)         | SAAS                                                |
+| [Craft.do](https://www.craft.do)                 | -                                                   |
+| [DeCap](https://decapcms.org)                    |  -                                                  |
+| [Ghost](https://ghost.org)                       | Self-host on Docker                                 |
+| [Hygraph](https://hygraph.com)                   | -                                                   |
+| [Nocodb](https://nocodb.com)                     | -                                                   |
+| [Sanity](https://www.sanity.io)                  | SAAS                                                |
+| [Stackbit](https://www.stackbit.com)             |  -                                                  |
+| [Strapi](https://strapi.io)                      | Self hostable                                       |
+| [Cockroach Labs](https://www.cockroachlabs.com)  | _Web content editor_ Editor for composable websites |
+| [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                |
+| [Webiny](https://www.webiny.com)                 | -                                                   |
 
 ## SAAS Cloud and Locally Hosted Platforms
 
@@ -224,7 +222,8 @@ _Scope: File / Information / Reference / Project Management_
 | [Supabase](https://supabase.com)                     | Local, Cloud | Database, local host option                                            |
 | - | - | - | - |
 | [Prisma](https://www.prisma.io/)                     | Db Tools     | - |
-| [mimalloc](https://github.com/microsoft/mimalloc)    | Db Tools     | - |
+| [Mimalloc](https://github.com/microsoft/mimalloc)    | Db Tools     | - |
+| [Memcache](https://memcached.org/)                   | Db Tools     | Free high-performance, distributed memory object caching system (OSS)  |
 
 ## PAAS
 
