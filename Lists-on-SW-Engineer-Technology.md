@@ -317,17 +317,18 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ## Note Todo
 
 Python standard libraries: 
-  string, 
-  re, 
-  datetime, 
-  pprint, 
+  string
+  re
+  datetime
+  pprint
   [functools](https://docs.python.org/3/library/functools.html)
-  operator, 
-  sys, 
-  copy, 
-  argparse, 
-  json, 
+  operator
+  sys 
+  copy 
+  argparse
+  json
   urllib
+[Vector](https://pypi.org/project/vector/)
 Emvarcadero C++ build
 - [ ] [MyPy](https://github.com/python/mypy) - Optional static typing for Python
 - [ ] [Metaflow](https://github.com/Netflix/metaflow) - Open source machine learning infrastructure framework 

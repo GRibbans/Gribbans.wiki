@@ -42,6 +42,7 @@ This is just a list of model I have tried or made note of due to exceptional sco
 | [IBM Granite](https://github.com/ibm-granite/granite-code-models) | 8B | 4.6GB | For code generation, code explanation, code fixing etc. | 
 | [Llama3 Instruct](https://ollama.com/library/llama3) | 8B | 4.7GB | By Meta, 8B is the budget mode from its latest release |
 | [Mistral](https://ollama.com/library/mistral) | 7B | 4.1GB | General purpose AI |
+| [Mistral NeMo](https://ollama.com/library/mistral-nemo) | 12B | 7.1GB | __NEW 24-July__ General purpose AI |
 | [Openhermes v2.5](https://ollama.com/library/openhermes) | 7.24B | 4.1GB | fine-tuned by Teknium on Mistral with fully open datasets |
 | [Phi 3 Small](https://ollama.com/library/phi3) | 3.8B | 2.3GB | Microsofts new small, but powerful (equiv. GPT 3.5) |
 | [Qwen v2](https://github.com/QwenLM/Qwen2) | 7B & 1.5B | 4.4GB & 0.9GB | 1.5B model, good for IDE code completion |
