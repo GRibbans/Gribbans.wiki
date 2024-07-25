@@ -12,6 +12,11 @@
 
 Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephemera.
 
+[![Foo](http://www.google.com.au/images/nav_logo7.png)](http://google.com.au/)
+
+<a href="http://google.com.au/" rel="some text">![Foo](http://www.google.com.au/images/nav_logo7.png)</a>
+
+
 <table border="0" cell-padding="4" align="center" width="100%">
 	<tr>
 		<td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]](https://github.com/GRibbans/Gribbans/wiki/Lists-on-AI-&-LLM-Tech)<i>AI & LLM Technology </i></td>
