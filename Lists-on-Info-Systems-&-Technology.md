@@ -212,10 +212,10 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 | SYSTEM NAME                                          | HOST         | DESCRIPTION                                                            |
 | ---------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
-| [DuckDB](https://duckdb.org/)                        | Local        | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
-| [LibSQL](https://turso.tech/libsql)                  | Local        | SQLite fork                                                            |
-| [Pocketbase](https://pocketbase.io)                  | Local        | Embedded database, REST API, authentication (OSS)                      |
-| [SQLite](https://github.com/sqlite/sqlite)           | Local        | SQLite database, REST API, authentication                              |
+| [DuckDB](https://duckdb.org/)                        | Local/Embed  | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
+| [LibSQL](https://turso.tech/libsql)                  | Local/Embed  | SQLite fork                                                            |
+| [Pocketbase](https://pocketbase.io)                  | Local/Embed  | Embedded database, REST API, authentication (OSS)                      |
+| [SQLite](https://github.com/sqlite/sqlite)           | Local/Embed  | SQLite database, REST API, authentication                              |
 | - | - | - | - |
 | [Airtable](https://www.airtable.com)                 | Spreadsheet  | Excel in cyberspace                                                    |
 | [Baserow](https://baserow.io/)                       | Spreadsheet  | Generate internal apps from data structures, OSS Airtable alt          | 
