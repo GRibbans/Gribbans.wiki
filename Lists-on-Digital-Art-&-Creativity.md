@@ -195,6 +195,7 @@ A collection of useful or interesting learning resources.
 - [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
 - [Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
 - [GLSL & Shaders Tutorial - Understanding Syntax & Ideas Behind Vertex & Fragment Shaders](https://www.youtube.com/watch?v=xZM8UJqN1eY)
+- [Introduction to Signed Distance Fields](https://www.youtube.com/watch?v=pEdlZ9W2Xs0)
 
 ***
 
@@ -205,8 +206,12 @@ A collection of useful or interesting learning resources.
 - [ ] Pixi.js  open-source, cross-platform 2D engine
 - [ ] Add QTGMC
 - [ ] Add plugins: Stitch_n_Glitch_3 / GmicPlugin_x64 / PixelDrifter
-- [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse
-- [ ] Add shadertoy-unofficial-plugin browser extension: 
+- [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse]
+- [ ] Add shadertoy-unofficial-plugin browser extension 
+- [ ] [OpenGL ES Shading Language (GLSL)](https://shaderific.com/glsl.html)
+- [ ] [Shaderific for OpenGL ES](https://www.shaderific.com/)
+
+***
 
 ## WIP Area
 
