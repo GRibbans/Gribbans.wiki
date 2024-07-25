@@ -19,11 +19,11 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [PAAS](#paas)
 - [Remote Access \& Security](#remote-access--security)
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
-- [Servers](#servers)
 - [Server Management Dashboard](#server-management-dashboard)
+- [Servers](#servers)
+- [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
 - [Container Host Infrastructure](#container-host-infrastructure)
 - [Operating Systems](#operating-systems)
-- [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
 - [To-do Task List](#to-do-task-list)
   - [Completed To-do](#completed-to-do)
 
@@ -119,7 +119,6 @@ _Scope: File / Information / Reference / Project Management_
 | [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
-
 
 ## Headless Content Management Software (CMS)
 
@@ -276,6 +275,15 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |              
 
+## Server Management Dashboard
+
+| SYSTEM NAME                              | DESCRIPTION                                        |
+| :--------------------------------------- | :------------------------------------------------- |
+| [Webmin](https://webmin.com)             | UNIX server system administration                  |
+| [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
+| [Heimdall](https://heimdall.site)        | Server application management dashboard            |
+| [Homearr](https://homarr.dev)            | Server management dashboard                        |
+
 ## Servers
 
 | SYSTEM NAME                              | DESCRIPTION                                        |
@@ -290,47 +298,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | LetsEncrypt | |
 | ZeroSSL | |
 
-
-
-## Server Management Dashboard
-
-| SYSTEM NAME                              | DESCRIPTION                                        |
-| :--------------------------------------- | :------------------------------------------------- |
-| [Webmin](https://webmin.com)             | UNIX server system administration                  |
-| [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
-| [Heimdall](https://heimdall.site)        | Server application management dashboard            |
-| [Homearr](https://homarr.dev)            | Server management dashboard                        |
-
-## Container Host Infrastructure
-
-| SYSTEM NAME                                                            | DESCRIPTION                                   |
-| ---------------------------------------------------------------------- | --------------------------------------------- |
-| [Codes and Box](https://codesandbox.io)                                | -                                             |
-| [DevPod](https://devpod.sh) *                                          | -                                             |
-| [Docker](https://docker.io) *                                          | The original containers                       |
-| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes, Docker                       |
-| [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers                    |
-| [Podman](https://podman.io) *                                          | Run Kubernetes pods, Docker/Kuber containers  |
-| [Portainer](https://www.portainer.io)                                  | Container manager                             |
-| [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
-| [VirtualBox](https://virtualbox.org) *                                 | Run Virtual Machines                          |
-
-## Operating Systems
-
-| SYSTEM NAME                                                                                  | DESCRIPTION                                                       |
-| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [Alpine Linux](https://alpinelinux.org) *                                                    | Tiny container OS                                                 |
-| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine) *                                  | Sub 5MB container image                                           |
-| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine)                            | Sub 5MB container image                                           |
-| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway)                        | Immutable atomic OS                                               |
-| [Micro OS](https://microos.opensuse.org)                                                     | By OpenSUSE, atomic, 1GB RAM, designed for containers             |
-| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)                      | Linux OS from VMWare, enterprise grade container OS build         |
-| [Proxmox](https://www.proxmox.com/en)                                                        | Support for running VM and Containers                             |
-| [TrueNAS Scale](https://www.truenas.com/truenas-scale)                                       | Host OS, support for running VM and Containers                    |
-| [UnRaid](https://unraid.net)                                                                 | Container-ready O/S focused on self-hosted servers and NAS        |
-| [Umbrel OS](http://www.umbrel.com)                                                           | Homelab server focused OS, supports docker containers             |
-| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
-
 ## Cloud, Compute & Web Hosting
 
 | SYSTEM NAME                                           | DESCRIPTION                 |
@@ -338,11 +305,43 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
 | [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
 
+## Container Host Infrastructure
+
+| SYSTEM NAME                                                            | DESCRIPTION                                   |
+| ---------------------------------------------------------------------- | --------------------------------------------- |
+| [Codes and Box](https://codesandbox.io)                                | -                                             |
+| [DevPod](https://devpod.sh)                                            | -                                             |
+| [Docker](https://docker.io)                                            | The original containers                       |
+| [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes, Docker                       |
+| [NVIDIA Container](https://github.com/NVIDIA/nvidia-container-toolkit) | GPU accelerated containers                    |
+| [Podman](https://podman.io)                                            | Run Kubernetes pods, Docker/Kuber containers  |
+| [Portainer](https://www.portainer.io)                                  | Container manager                             |
+| [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
+| [VirtualBox](https://virtualbox.org)                                   | Run Virtual Machines                          |
+
+## Operating Systems
+
+| SYSTEM NAME                                                                                  | DESCRIPTION                                                       |
+| -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| [Alpine Linux](https://alpinelinux.org)                                                      | Tiny container OS                                                 |
+| + [Alpine at Docker Hub](https://hub.docker.com/_/alpine)                                    | Sub 5MB container image                                           |
+| + [Alpine at GitHub](https://github.com/gliderlabs/docker-alpine)                            | Sub 5MB container image                                           |
+| [Fedora Atomic, Sway](https://fedoraproject.org/atomic-desktops/sway)                        | Immutable atomic OS                                               |
+| [Micro OS](https://microos.opensuse.org)                                                     | By OpenSUSE, atomic, 1GB RAM, designed for containers             |
+| [PhotonOS](https://github.com/vmware/photon/wiki/Downloading-Photon-OS)                      | Linux OS from VMWare, enterprise grade container OS build         |
+| [Proxmox](https://www.proxmox.com/en)                                                        | NAS OS with support for running VM and Containers                 |
+| [TrueNAS Scale](https://www.truenas.com/truenas-scale)                                       | Host OS, support for running VM and Containers                    |
+| [UnRaid](https://unraid.net)                                                                 | Container-ready O/S focused on self-hosted servers and NAS        |
+| [Umbrel OS](http://www.umbrel.com)                                                           | Homelab server focused OS, supports docker containers             |
+| [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
+
 ---
 
 ## To-do Task List
 
-- [ ] Expand the Cloud / Web hosting table
+- [ ] Work on 'Servers' table
+- [ ] Work on 'Headless CMS' section. Add description for entries within.
+- [ ] Expand the 'Cloud / Web hosting' table
 - [ ] [Zima Blade mini server](https://www.zimaspace.com/products/blade-personal-nas)
 - [ ] Add section on PKMS plugins such as for Obsidian ExcaliDraw plugin etc.
 - [ ] [List of Obsidian templates on GitHub](https://github.com/topics/obsidian-template)
@@ -354,7 +353,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 - [ ] [Love2D](https://love2d.org) Lua game dev
 - [ ] [NW JS](https://nwjs.io) Formerly Node-Webkit, lets you call all Node.js modules directly from DOM 
 - [ ] [Screen2Gif](https://github.com/NickeManarin/ScreenToGif)
-- [ ] [ASCII Cinema](https://asciinema.org)
+- [ ] [ASCII Cinema](https://asciinema.org) Record terminal activity as ASCII stream, instead of pixel/raster video. Extremely reduces file size.
 - [ ] [Peek](https://github.com/phw/peek) Record a section of a screen as a gif,
 - [ ] [Postman Flow](https://www.postman.com/product/flows)
 - [ ] PDoc3
