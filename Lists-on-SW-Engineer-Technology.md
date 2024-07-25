@@ -251,6 +251,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Allure](https://github.com/allure-framework) | - | - | - |
 | [Behave](https://github.com/behave/behave) | - | - | - |
 | [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                     |
+| [Bugasura](https://bugasura.io/)                        | N/A      | Testing        | AI-enabled bug reporting and issue tracking               |
 | [Concordion](https://concordion.org/index.html)         | Java     | Testing        | - |
 | [Cucumber](https://cucumber.io/) | - | - | - |
 | [Cypress](https://www.cypress.io/) | - | - | - |
