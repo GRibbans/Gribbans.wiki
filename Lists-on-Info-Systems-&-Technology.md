@@ -40,14 +40,16 @@ _Scope: File / Information / Reference / Project Management_
 | [DEVON](https://www.devontechnologies.com/apps/devonthink) | Information management | - |
 | [Docear](https://docear.org/)                              | Information management | Part information mapper and part reference manager |
 | [Freeplane](https://docs.freeplane.org)                    | Information management | Tool for concept mapping / information mapping |
-| [Joplin](https://joplinapp.org)                            | Information management | open source note-taking app. Uses a database, but export to .md available |
+| [Joplin](https://joplinapp.org)                            | Information management | Note-taking app. Uses a database, but export to .md available (OSS) |
 | [Laverna](https://laverna.cc)                              | Information management | Markdown notes with built in Dropbox support, and encryption |
 | [LogSeq](https://logseq.com)                               | Information management | - |
+| [Memos](https://github.com/usememos/memos)                 | Information management | - |
 | [Notable](https://notable.app)                             | Information management | Markdown editor |
 | [Notesnook](https://notesnook.com)                         | Information management | Encrypted markdown/text note taking app. |
 | [Obsidian](https://obsidian.md)                            | Information management | Information management app, using .md markdown files, no database. |
 | [QOwnNotes](https://www.qownnotes.org)                     | Information management | Text file and markdown Information management with Nextcloud / OwnCloud integration |
 | [Roam Research](https://roamresearch.com)                  | Information management | Cloud based note taking app |
+| [Slash](https://github.com/yourselfhosted/slash)           | Information management | Self-hosted bookmark collection / library, link sharing platform (OSS) |
 | [Snipp.in](https://github.com/haxzie/snipp.in)             | Information management | Browser based note taking app, uses the Web API IndexedDB |
 | [Trilium](https://github.com/zadam/trilium)                | Information management | - |
 | [Ulysses](https://ulysses.app)                             | Information management | - |
@@ -282,7 +284,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [SWAG Container Image](https://hub.docker.com/r/linuxserver/swag) | _Secure Web Application Gateway_(SWAG)  |
 | LetsEncrypt | |
 | ZeroSSL | |
-| [Slash](https://github.com/yourselfhosted/slash) | open source, self-hosted bookmark collection / library and link sharing platform |
+
 
 
 ## Server Management Dashboard
