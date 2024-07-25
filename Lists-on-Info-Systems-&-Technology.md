@@ -9,7 +9,6 @@ Lists of IS and IT software worth investigating for use in future projects.
 
 - [Table of Contents](#table-of-contents)
 - [Personal Workflow](#personal-workflow)
-- [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
 - [IDE \& Text (Code) Editors](#ide--text-code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
@@ -74,12 +73,6 @@ _Scope: File / Information / Reference / Project Management_
 | [JabRef](https://www.jabref.org)                           | Reference management   | Source reference manager. Search academic journals. |
 | [Mendeley](https://www.mendeley.com/reference-management)  | References management  | Source reference manager. |
 | [Zotero](https://www.zotero.org)                           | Reference management   | Source reference manager, for use during academic research. Cloud backup |
-
-## Utilities inc. IDE Extensions
-
-| SYSTEM NAME                               | DESCRIPTION                 |
-| ----------------------------------------- | --------------------------- |
-| [Prettier](https://github.com/prettier/prettier) | Auto code formatting |
 
 ## IDE & Text (Code) Editors
 
