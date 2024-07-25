@@ -9,6 +9,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 
 - [Table of Contents](#table-of-contents)
 - [Personal Workflow](#personal-workflow)
+- [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
 - [IDE \& Code Editors](#ide--code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
@@ -22,7 +23,6 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Server Management Dashboard](#server-management-dashboard)
 - [Container Host Infrastructure](#container-host-infrastructure)
 - [Operating Systems](#operating-systems)
-- [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
 - [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
 - [To-do Task List](#to-do-task-list)
   - [Completed To-do](#completed-to-do)
@@ -70,6 +70,12 @@ _Scope: File / Information / Reference / Project Management_
 | [JabRef](https://www.jabref.org)                           | Reference management   | Source reference manager. Search academic journals. |
 | [Mendeley](https://www.mendeley.com/reference-management)  | References management  | Source reference manager. |
 | [Zotero](https://www.zotero.org)                           | Reference management   | Source reference manager, for use during academic research. Cloud backup |
+
+## Utilities inc. IDE Extensions
+
+| SYSTEM NAME                               | DESCRIPTION                 |
+| ----------------------------------------- | --------------------------- |
+| [Prettier](https://github.com/prettier/prettier) | Auto code formatting |
 
 ## IDE & Code Editors
 
@@ -298,11 +304,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Umbrel OS](http://www.umbrel.com)                                                           | Homelab server focused OS, supports docker containers             |
 | [Windows 10 LTSC](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-10-enterprise) | Long-Term Servicing Channel barebones ver., support ends Jan 2027 |
 
-## Utilities inc. IDE Extensions
-
-| SYSTEM NAME                               | DESCRIPTION                 |
-| ----------------------------------------- | --------------------------- |
-| [Prettier](https://github.com/prettier/prettier) | Auto code formatting |
 
 ## Cloud, Compute & Web Hosting
 
