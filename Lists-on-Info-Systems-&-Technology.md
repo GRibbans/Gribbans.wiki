@@ -344,16 +344,16 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 - [ ] [Zima Blade mini server](https://www.zimaspace.com/products/blade-personal-nas)
 - [ ] Obsidian ExcaliDraw plugin
 - [ ] [List of Obsidian templates on GitHub](https://github.com/topics/obsidian-template)
-- [ ] [Tauri](https://github.com/tauri-apps/tauri) - ntegrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
+- [ ] [Tauri](https://github.com/tauri-apps/tauri) - Integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
 - [ ] [LauDesk](https://github.com/SnarkyClark/luadesk)
 - [ ] [Proton](https://github.com/kusti8/proton-native)  React env for cross platform apps
 - [ ] [text](https://github.com/revery-ui/revery)
 - [ ] [text](https://reasonml.github.io)
-- [ ] Love2D Lua game dev
-- [ ] [NW JS](https://nwjs.io)
+- [ ] [Love2D](https://love2d.org) Lua game dev
+- [ ] [NW JS](https://nwjs.io) Formerly Node-Webkit, lets you call all Node.js modules directly from DOM 
 - [ ] [Screen2Gif](https://github.com/NickeManarin/ScreenToGif)
 - [ ] [ASCII Cinema](https://asciinema.org)
-- [ ] [Peek](https://github.com/phw/peek) record a section of a screen as a gif,
+- [ ] [Peek](https://github.com/phw/peek) Record a section of a screen as a gif,
 - [ ] [text](https://www.postman.com/product/flows)
 - [ ] pdoc3
 - [ ] swagger ui
