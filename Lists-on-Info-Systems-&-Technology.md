@@ -341,32 +341,35 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
-[Tauri](https://github.com/tauri-apps/tauri) - ntegrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
-[LauDesk](https://github.com/SnarkyClark/luadesk)
-[Proton](https://github.com/kusti8/proton-native)  React env for cross platform apps
-[text](https://github.com/revery-ui/revery)
-[text](https://reasonml.github.io/)
-Love2D Lua game dev
-NW.js
+- [ ] [Zima Blade mini server](https://www.zimaspace.com/products/blade-personal-nas)
+- [ ] Obsidian ExcaliDraw plugin
+- [ ] [List of Obsidian templates on GitHub](https://github.com/topics/obsidian-template)
+- [ ] [Tauri](https://github.com/tauri-apps/tauri) - ntegrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
+- [ ] [LauDesk](https://github.com/SnarkyClark/luadesk)
+- [ ] [Proton](https://github.com/kusti8/proton-native)  React env for cross platform apps
+- [ ] [text](https://github.com/revery-ui/revery)
+- [ ] [text](https://reasonml.github.io)
+- [ ] Love2D Lua game dev
+- [ ] [NW JS](https://nwjs.io)
 - [ ] [Screen2Gif](https://github.com/NickeManarin/ScreenToGif)
-- [ ] [ASCII Cinema](https://asciinema.org/)
+- [ ] [ASCII Cinema](https://asciinema.org)
 - [ ] [Peek](https://github.com/phw/peek) record a section of a screen as a gif,
-- [ ] [text](https://www.postman.com/product/flows/)
+- [ ] [text](https://www.postman.com/product/flows)
 - [ ] pdoc3
 - [ ] swagger ui
 - [ ] flask-restplus
 - [ ] mkdocs / Doxygen / 
-- [ ] [Portray](https://timothycrosley.github.io/portray/)
-- [ ] [Pycco](https://pycco-docs.github.io/pycco/)
+- [ ] [Portray](https://timothycrosley.github.io/portray)
+- [ ] [Pycco](https://pycco-docs.github.io/pycco)
 - [ ] [Nagare Project](https://github.com/nagareproject) _INTERESTING_
-- [ ] [text](https://svelteflow.dev/)
+- [ ] [text](https://svelteflow.dev)
 - [ ] aDD [Medium CLI](https://github.com/djadmin/medium-cli)
-- [ ] Add [Prefect](https://www.prefect.io/)
-- [ ] Add [DAPR](https://dapr.io/)
+- [ ] Add [Prefect](https://www.prefect.io)
+- [ ] Add [DAPR](https://dapr.io)
 - [ ] Add [DnDR](https://github.com/the-pythonist/tkinter_dndr)
-- [ ] Add [Gitjournal](https://gitjournal.io/), 
-- [ ] Add [Rundeck](https://www.rundeck.com/),
-- [ ] Add [Graphviz](https://graphviz.org/), 
+- [ ] Add [Gitjournal](https://gitjournal.io), 
+- [ ] Add [Rundeck](https://www.rundeck.com),
+- [ ] Add [Graphviz](https://graphviz.org), 
 - [ ] Add Okular
 - [ ] Sengi, 
 - [ ] Screaming Frog SEO, 
@@ -388,7 +391,7 @@ NW.js
 - [ ] Add Tropy, 
 - [ ] Rundeck, 
 - [ ] OpenMediaVault, 
-- [ ] [httpie](https://httpie.io/)
+- [ ] [httpie](https://httpie.io)
 - [ ] Add Create Cloud / Hosting table
 - [ ] Add Look into: Split SAAS into dev platforms and other??
 - [ ] Add [Superfile](https://github.com/yorukot/superfile) - terminal application
@@ -396,7 +399,7 @@ NW.js
 - [ ] Add [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
 - [ ] Add [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
 - [ ] Add [kDash](https://github.com/kdash-rs/kdash) - terminal application
-- [ ] Add [AutoHotKey](https://www.autohotkey.com/) 
+- [ ] Add [AutoHotKey](https://www.autohotkey.com) 
 - [ ] Add [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
 - [ ] Add [Notabug]() - Free code hosting for OSS projects
 - [ ] Add [Prefect](https://www.prefect.io/opensource)
