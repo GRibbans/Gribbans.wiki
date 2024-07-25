@@ -202,13 +202,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
 |:------------------------------------------------------ |:-------- |:----------- |
-| [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
-| + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
-| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
-| [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
-| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
 | [AG Grid](https://www.ag-grid.com/)                    | JS       | = |
 | [Atlassian Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | Draggable / Drag-and-Drop library |
+| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
+| [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
+| [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
+| + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
+| [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
+| [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
 
 ## Back-end
 
