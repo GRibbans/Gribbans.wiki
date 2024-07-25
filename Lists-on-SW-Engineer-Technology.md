@@ -208,6 +208,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
 | [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
 | + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
+| [MarkDoc](https://github.com/markdoc/markdoc)          | JS       | Markdown-based authoring framework |
 | [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
 | [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
 | [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
