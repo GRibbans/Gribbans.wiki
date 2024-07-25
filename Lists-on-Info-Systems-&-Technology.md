@@ -10,7 +10,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Table of Contents](#table-of-contents)
 - [Personal Workflow](#personal-workflow)
 - [Utilities inc. IDE Extensions](#utilities-inc-ide-extensions)
-- [IDE \& Code Editors](#ide--code-editors)
+- [IDE \& Text (Code) Editors](#ide--text-code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [SAAS Cloud and Locally Hosted Platforms](#saas-cloud-and-locally-hosted-platforms)
@@ -83,17 +83,21 @@ _Scope: File / Information / Reference / Project Management_
 
 ## IDE & Text (Code) Editors
 
-| SYSTEM NAME                                                                   | DESCRIPTION                                                         |
-| :---------------------------------------------------------------------------- | :------------------------------------------------------------------ |
-| [Aqua](https://www.jetbrains.com/aqua/)                                       | By JetBrains, test automation IDE, various test frameworks built-in |
-| [Eric IDE](https://eric-ide.python-projects.org/index.html)                   | Git, PIP integration, virtual env, task (TODO) management, debugging for multi-threaded applications |
-| [Cursor](https://www.cursor.com)                                              | Paid (with free tier) IDE with built in AI                          |
-| [IDX](https://idx.google.com)                                                 | By Google. AI-assisted _cloud-hosted_ IDE, use tools like LangChain |
-| Notepad++                                                                     | - |
-| [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)                         |
-| Sublime                                                                       | - |
-| [VSCode](https://code.visualstudio.com)                                       | Microsofts IDE based on VSCodium                                    |
-| [VSCodium](https://github.com/VSCodium/vscodium)                              | Underlying IDE which VSCode is built from (OSS)                     |
+| SYSTEM NAME                                                   | DESCRIPTION                                                                                          |
+| :------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------- |
+| [Aqua](https://www.jetbrains.com/aqua/)                       | By JetBrains, test automation IDE, various test frameworks built-in                                  |
+| [Android Studio](https://developer.android.com/studio)        | By Google. For Kotlin, C++ and Java. AI (Gemini) built in. View designs made in [Jetpack Compose](https://developer.android.com/develop/ui/compose)      |
+| [Eric IDE](https://eric-ide.python-projects.org/index.html)   | Git, PIP integration, virtual env, task (TODO) management, debugging for multi-threaded applications |
+| [Cursor](https://www.cursor.com)                              | Paid (with free tier) IDE with built in AI                                                           |
+| [IDX](https://idx.google.com)                                 | By Google. AI-assisted _cloud-hosted_ IDE, use tools like LangChain                                  |
+| [Intellij IDEA](https://www.jetbrains.com/idea/)              | By Jetbrains. Focused on Java and Kotlin development                                                 |
+| [Notepad++](https://notepad-plus-plus.org/)                   | Free source code editor (OSS), low CPU (and therefore lower power consumption aka 'greener')         |
+| [PyCharm](https://www.jetbrains.com/pycharm/)                 | By Jetbrains. Focused on Python development                                                          |
+| [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)                                          |
+| [Spyder](https://www.spyder-ide.org/)                         | Free scientific environment written in Python (OSS)                                                  |
+| [SublimeText](https://www.sublimetext.com/)                   | Text editor for code, markup and prose. Smart completions based on existing code in a project.       |
+| [VSCode](https://code.visualstudio.com)                       | Microsofts IDE based on VSCodium                                                                     |
+| [VSCodium](https://github.com/VSCodium/vscodium)              | Underlying IDE which VSCode is built from (OSS)                                                      |
 
 ## Terminal and CLIs
 

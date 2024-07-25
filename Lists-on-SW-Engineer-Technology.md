@@ -15,14 +15,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
   - [Desktop GUI Components](#desktop-gui-components)
   - [UI Libraries \& Tools](#ui-libraries--tools)
-  - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
+  - [UI/Code Generators \& App Scaffolding](#uicode-generators--app-scaffolding)
 - [Back-end](#back-end)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
   - [Documentation Platforms](#documentation-platforms)
   - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
-  - [Standalone Tech](#standalone-tech)
+  - [Standalone Technology](#standalone-technology)
 - [Note Todo](#note-todo)
   - [Completed ToDo Items](#completed-todo-items)
 
@@ -198,7 +198,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
 
-### UI Generators & App Scaffolding
+### UI/Code Generators & App Scaffolding
 
 | SYSTEM NAME                                                                    | DESCRIPTION                                                  |
 | :----------------------------------------------------------------------------- | :----------------------------------------------------------- |
@@ -206,13 +206,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [DivJoy](https://divjoy.com)                                                   | -                                                            |
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites     |
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                               |
-| [OpenUI](https://github.com/wandb/openui) *                                    | Locally-hosted AI UI generator                               |
+| [OpenUI](https://github.com/wandb/openui)                                      | Locally-hosted AI UI generator                               |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                               |
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                            |
 | [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS       |
 | [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                |
 | [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                   |
-| [V0](https://v0.dev) *                                                         | Created by Vercel, it is a React UI generator (limited free) |
+| [V0](https://v0.dev)                                                           | Created by Vercel, it is a React UI generator (limited free) |
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                            |
 
@@ -315,7 +315,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments |
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
 
-### Standalone Tech
+### Standalone Technology
 
 > [!IMPORTANT]  
 > Review, and decide if the best place might be the note on IS Technology.
