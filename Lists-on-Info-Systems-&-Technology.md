@@ -14,7 +14,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Terminal and CLIs](#terminal-and-clis)
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [SAAS Cloud and Locally Hosted Platforms](#saas-cloud-and-locally-hosted-platforms)
-- [APM (Application Performance Monitoring) \& Observability](#apm-application-performance-monitoring--observability)
+- [APM (Application Performance Monitoring), Quality \& Security](#apm-application-performance-monitoring-quality--security)
 - [SCM, VCS \& CI/CD](#scm-vcs--cicd)
 - [Database System](#database-system)
 - [PAAS](#paas)
@@ -168,7 +168,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                                     |
 | [Windmill](https://windmill.dev)         | Local/Cloud  | Developer platform for internal tools (OSS)                          |
     
-## APM (Application Performance Monitoring) & Observability
+## APM (Application Performance Monitoring), Quality & Security
 
 | SYSTEM NAME                                                  | DESCRIPTION                                                                          |
 | :----------------------------------------------------------- | :----------------------------------------------------------------------------------- |
@@ -187,24 +187,24 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 ## SCM, VCS & CI/CD
 
-| SYSTEM NAME                                                 | DESCRIPTION                                                                |
-| :-----------------------------------------------------------| :------------------------------------------------------------------------- |
-| [Argo CD](https://github.com/argoproj/argo-cd)              | Kubernetes hosted Continuous Deployment                                    |
-| [Buddy](https://buddy.works)                                | CI/CD, claiming 'minimal-friction' automation platform                     |
-| [Buildbot](https://buildbot.net/) | |
-| [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                           |
-| [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                         |
-| [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                         |
-| [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge'                               |
-| [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.   |
-| [Gitness](https://gitness.com)                              | OSS self-hostable SVC, CI/CD                                               |
-| [GoCD](https://www.gocd.org/) | Free and open source CICD from THoughtWorks |
-| [Gogs](https://gogs.io)                                     | OSS self-hostable SVC, CI/CD                                               |
-| [Harness](https://www.harness.io)                           | Git repo host, CI/CD, Feature Flags, IaC Management                        |
+| SYSTEM NAME                                                 | DESCRIPTION                                                                        |
+| :-----------------------------------------------------------| :--------------------------------------------------------------------------------- |
+| [Argo CD](https://github.com/argoproj/argo-cd)              | Kubernetes hosted Continuous Deployment                                            |
+| [Buddy](https://buddy.works)                                | CI/CD, claiming 'minimal-friction' automation platform                             |
+| [Buildbot](https://buildbot.net/)                           | -                                                                                  |
+| [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                                   |
+| [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                                 |
+| [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                                 |
+| [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge' (OSS)                                 |
+| [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.           |
+| [Gitness](https://gitness.com)                              | Self-hostable SVC, CI/CD (OSS)                                                     |
+| [GoCD](https://www.gocd.org/)                               | Free and open source CICD from ThoughtWork (OSS)                                   |
+| [Gogs](https://gogs.io)                                     | Self-hostable SVC, CI/CD (OSS)                                                     |
+| [Harness](https://www.harness.io)                           | Git repo host, CI/CD, Feature Flags, IaC Management                                |
 | [Semaphore](https://semaphoreci.com/)                       | Aims to streamline developer workflows. Considered very fast. Free 7k cloud min/pm |
-| [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server                                    |
-| [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                        |
-| [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS) |
+| [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server                                            |
+| [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                                |
+| [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)         |
 
 ## Database System
 
