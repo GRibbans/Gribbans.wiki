@@ -319,6 +319,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+[CodeCov](https://about.codecov.io/) By Sentry.io, code coverage analysis platform
+[GoMark](https://github.com/usememos/gomark-wasm) Markdown parser written in Web Assembly
 Python standard libraries: 
   string
   re
@@ -331,8 +333,8 @@ Python standard libraries:
   argparse
   json
   urllib
-[Vector](https://pypi.org/project/vector/)
-Emvarcadero C++ build
+[Vector](https://pypi.org/project/vector/) Python library for 2D, 3D, and Lorentz vectors, especially arrays of vectors.
+[C-Builder](https://www.embarcadero.com/products/cbuilder) Embarcadero C++ build tool
 - [ ] [MyPy](https://github.com/python/mypy) - Optional static typing for Python
 - [ ] [Metaflow](https://github.com/Netflix/metaflow) - Open source machine learning infrastructure framework 
 - [ ] [Prefect](https://github.com/PrefectHQ/prefect) - Workflow orchestration framework for data pipelines 
@@ -405,8 +407,6 @@ Emvarcadero C++ build
 - [ ] [Nuxt](https://ui.nuxt.com/)
 - [ ] [Primevue](https://primevue.org/)
 - [ ] [-](https://www.sonarsource.com/resources/white-papers/)
-- [ ] [Sonarlint-vscode](https://github.com/SonarSource/sonarlint-vscode)
-- [ ] [Sonarqube](https://www.sonarsource.com/products/sonarqube/)
 - [ ] [Konveyor AI](https://github.com/konveyor/kai)| 
 - [ ] [Storybook JS](https://github.com/storybookjs/storybook)
 - [ ] [Hypercorn](https://pgjones.gitlab.io/hypercorn/index.html) - Python ASGI & WSGI web server 

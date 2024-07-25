@@ -20,6 +20,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [PAAS](#paas)
 - [Remote Access \& Security](#remote-access--security)
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
+- [Servers](#servers)
 - [Server Management Dashboard](#server-management-dashboard)
 - [Container Host Infrastructure](#container-host-infrastructure)
 - [Operating Systems](#operating-systems)
@@ -169,17 +170,20 @@ Details on Headless CMS and tools on content until there is enough for another t
     
 ## APM (Application Performance Monitoring) & Observability
 
-| SYSTEM NAME                                             | DESCRIPTION                                                                          |
-| :------------------------------------------------------ | :----------------------------------------------------------------------------------- |
-| [SigNoz](https://github.com/SigNoz/signoz)              | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
-| [Sentry](https://sentry.io/welcome)                     | Most used, Monitoring with Docker self-host option (OSS)                             |
-| [Highlight](https://www.highlight.io/)                  | Many other apps integrated. Full stack monitoring platform (OSS)                     |
-| [Rollbar](https://rollbar.com/)                         | Realtime error detection, and prediction. Free tier 5k error events pm               |
-| [Airbrake](https://www.airbrake.io/)                    | Error monitoring and performance analysis. No free tier                              |
-| [OpenLLMetry](https://github.com/traceloop/openllmetry) | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
-| [Bugsnag](https://www.bugsnag.com/)                     | diagnostics, debug workflow, 247 monitoring Free tier is 7.5K events/1M spans pm     |
-| [Open Telemetry](https://opentelemetry.io)              | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
-| [Logfire](https://pydantic.dev/logfire)                 | Python oriented observability platform (OSS)                                         |
+| SYSTEM NAME                                                  | DESCRIPTION                                                                          |
+| :----------------------------------------------------------- | :----------------------------------------------------------------------------------- |
+| [Airbrake](https://www.airbrake.io/)                         | Error monitoring and performance analysis. No free tier                              |
+| [Bugsnag](https://www.bugsnag.com/)                          | diagnostics, debug workflow, 247 monitoring Free tier is 7.5K events/1M spans pm     |
+| [CodeCov](https://about.codecov.io)                          | By Sentry.io, code coverage analysis platform                                        |
+| [Highlight](https://www.highlight.io/)                       | Many other apps integrated. Full stack monitoring platform (OSS)                     |
+| [Logfire](https://pydantic.dev/logfire)                      | Python oriented observability platform (OSS)                                         |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry)      | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
+| [Open Telemetry](https://opentelemetry.io)                   | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
+| [Rollbar](https://rollbar.com/)                              | Realtime error detection, and prediction. Free tier 5k error events pm               |
+| [Sentry](https://sentry.io/welcome)                          | Most used, Monitoring with Docker self-host option (OSS)                             |
+| [SigNoz](https://github.com/SigNoz/signoz)                   | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
+| [SonarLint](https://github.com/SonarSource/sonarlint-vscode) | - |
+| [SonarQube](https://www.sonarsource.com/products/sonarqube)  | - |
 
 ## SCM, VCS & CI/CD
 
@@ -264,6 +268,22 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |              
+
+## Servers
+
+| SYSTEM NAME                              | DESCRIPTION                                        |
+| :--------------------------------------- | :------------------------------------------------- |
+| Caddy ||
+| Traefik ||
+| NGINX ||
+| nGrok ||
+| Universal Media Server ||
+| Emby | |
+| [SWAG Container Image](https://hub.docker.com/r/linuxserver/swag) | _Secure Web Application Gateway_(SWAG)  |
+| LetsEncrypt | |
+| ZeroSSL | |
+| [Slash](https://github.com/yourselfhosted/slash) | open source, self-hosted bookmark collection / library and link sharing platform |
+
 
 ## Server Management Dashboard
 
