@@ -68,7 +68,6 @@ _Scope: File / Information / Reference / Project Management_
 | [Markflowy](https://github.com/drl990114/MarkFlowy)        | Text editor            | Markdown editor with built in AI support. |
 | [Typora](https://typora.io)                                | Text editor            | - |
 | [Typst](https://typst.app)                                 | Text editor            | - |
-| [WriterSide](https://www.jetbrains.com/writerside/)        | Text editor            | - |
 | - | - | - |
 | [JabRef](https://www.jabref.org)                           | Reference management   | Source reference manager. Search academic journals. |
 | [Mendeley](https://www.mendeley.com/reference-management)  | References management  | Source reference manager. |
@@ -82,8 +81,10 @@ _Scope: File / Information / Reference / Project Management_
 | [Android Studio](https://developer.android.com/studio)        | By Google. For Kotlin, C++ and Java. AI (Gemini) built in. View designs made in [Jetpack Compose](https://developer.android.com/develop/ui/compose)      |
 | [Eric IDE](https://eric-ide.python-projects.org/index.html)   | Git, PIP integration, virtual env, task (TODO) management, debugging for multi-threaded applications |
 | [Cursor](https://www.cursor.com)                              | Paid (with free tier) IDE with built in AI                                                           |
+| [IDLE](https://docs.python.org/3/library/idle.html)           | 'Integrated Development and Learning Environment'.                                                   |
 | [IDX](https://idx.google.com)                                 | By Google. AI-assisted _cloud-hosted_ IDE, use tools like LangChain                                  |
 | [Intellij IDEA](https://www.jetbrains.com/idea/)              | By Jetbrains. Focused on Java and Kotlin development                                                 |
+| [Komodo](https://www.activestate.com/products/komodo-ide)     | Supports pair programming. Strong contextual autocomplete. [Devdocs.io](https://github.com/freeCodeCamp/devdocs) integration    |
 | [Notepad++](https://notepad-plus-plus.org/)                   | Free source code editor (OSS), low CPU (and therefore lower power consumption aka 'greener')         |
 | [PyCharm](https://www.jetbrains.com/pycharm/)                 | By Jetbrains. Focused on Python development                                                          |
 | [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)                                          |
@@ -91,6 +92,7 @@ _Scope: File / Information / Reference / Project Management_
 | [SublimeText](https://www.sublimetext.com/)                   | Text editor for code, markup and prose. Smart completions based on existing code in a project.       |
 | [VSCode](https://code.visualstudio.com)                       | Microsofts IDE based on VSCodium                                                                     |
 | [VSCodium](https://github.com/VSCodium/vscodium)              | Underlying IDE which VSCode is built from (OSS)                                                      |
+| [WriterSide](https://www.jetbrains.com/writerside/)           | By Jetbrains. Text editor focused on writing documentation. Can export as a self contained website   |
 
 ## Terminal and CLIs
 
