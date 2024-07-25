@@ -182,6 +182,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Logfire](https://pydantic.dev/logfire)                      | Python oriented observability platform (OSS)                                         |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry)      | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
 | [Open Telemetry](https://opentelemetry.io)                   | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
+| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools |
 | [Rollbar](https://rollbar.com/)                              | Realtime error detection, and prediction. Free tier 5k error events pm               |
 | [Sentry](https://sentry.io/welcome)                          | Most used, Monitoring with Docker self-host option (OSS)                             |
 | [SigNoz](https://github.com/SigNoz/signoz)                   | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
