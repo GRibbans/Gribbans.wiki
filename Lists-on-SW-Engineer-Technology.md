@@ -207,7 +207,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library |
 | [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
 | [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
-
 | [MarkDoc](https://github.com/markdoc/markdoc)          | JS       | Markdown-based authoring framework |
 | [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
 | [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
@@ -340,6 +339,33 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+aiofiles
+certifi
+debugpy
+docutils 
+docutils 
+docutils 
+isort
+itsdangerous
+jinja2 
+libsass
+markdown2 
+matplotlib 
+orjson
+plotly
+pyecharts
+Pygments 
+pytest-asyncio
+pytest-selenium
+python-multipart
+python-socketio 
+pywebview 
+requests
+typing-extensions
+urllib3
+vbuild
+watchfiles
+webdriver-manager 
 [CodeCov](https://about.codecov.io/) By Sentry.io, code coverage analysis platform
 [GoMark](https://github.com/usememos/gomark-wasm) Markdown parser written in Web Assembly
 Python standard libraries: 
