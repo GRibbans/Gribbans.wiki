@@ -45,7 +45,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
 | - | - | - | - |
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
-| [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Web-based user interface |
+| [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
 | [Slint](https://slint.dev)                                   | Python?  | Desktop & Web | 
 | [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Comprehensive framework for complex web apps, especially if req. visualisations / models |
