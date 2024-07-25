@@ -253,6 +253,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                     |
 | [Concordion](https://concordion.org/index.html)         | Java     | Testing        | - |
 | [Cucumber](https://cucumber.io/) | - | - | - |
+| [Cypress](https://www.cypress.io/) | - | - | - |
 | [DevPi](https://www.devpi.net/)                         | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
 | [Eggplant](https://www.keysight.com/us/en/products/software/software-testing/eggplant-test.html) | - | - | - |
 | [Gatling](https://gatling.io)                           | JS       | Performance    | Performance testing (OSS)                                 |
@@ -339,45 +340,46 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-[aiofiles](https://github.com/mosquito/aiofile) asynchronous file operations with asyncio support.
-[certifi](https://github.com/certifi/python-certifi) carefully curated collection of Root Certificates: validate SSL cert trustworthiness, verifying TLS host identity
-[debugpy](https://github.com/microsoft/debugpy) implementation of the [Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol/) for Python
-[docutils](https://github.com/docutils/docutils) Utilities for general- and special-purpose documentation. Includes reStructuredText
-[isort](https://github.com/PyCQA/isort) A Python utility / library to sort imports.
-[itsdangerous](https://pypi.org/project/itsdangerous/) Safely pass data to untrusted environments and back
-[jinja2](https://pypi.org/project/Jinja2/) Fast, expressive, extensible templating engine. 
-[libsass](https://github.com/sass/libsass) A C/C++ implementation of a Sass compiler
-[markdown2](https://github.com/trentm/python-markdown2)  fast and complete implementation of Markdown in Python
-[matplotlib](https://matplotlib.org/) comprehensive library for creating static, animated, and interactive visualizations in Python.
-[orjson](https://github.com/ijl/orjson) Fast, correct Python JSON library supporting `dataclasses`, `datetimes`, and `numpy`
-[plotly](https://plotly.com/) scalable, interactive data apps in Python
-[pyecharts](https://github.com/pyecharts/pyecharts) Apache-based Echarts Plotting Library
-[Pygments](https://pygments.org/) Generic syntax highlighter (OSS)
-[pytest-asyncio](https://pypi.org/project/pytest-asyncio/) Provides support for coroutines as test functions. This allows users to await code inside their tests. 
-[pytest-selenium](https://pypi.org/project/pytest-selenium/) Provides support for running Selenium based tests.
-[python-multipart](https://pypi.org/project/python-multipart/) streaming multipart parser for Python
-[python-socketio](https://python-socketio.readthedocs.io/en/stable/) Python Socket.IO server and client
-[pywebview ](https://github.com/r0x0r/pywebview) Build GUI for your Python program with JavaScript, HTML, and CSS
-[requests](https://pypi.org/project/requests/) simple, yet elegant, HTTP library.
-[typing-extensions](https://github.com/python/typing_extensions/) Type hints for Python
-[urllib3](https://github.com/urllib3/urllib3) user-friendly HTTP client library for Python
-[vbuild](https://github.com/manatlan/vbuild) "Compile" VueJS components (sfc/*.vue) to standalone html/js/css. Python only (no need of NodeJS)
-[watchfiles](https://github.com/samuelcolvin/watchfiles) fast file watching and code reload in python.
-[webdriver-manager ](https://github.com/bonigarcia/webdrivermanager) Java automated driver management and other helper features for Selenium WebDriver
-[CodeCov](https://about.codecov.io/) By Sentry.io, code coverage analysis platform
+[Aiofiles](https://github.com/mosquito/aiofile) Asynchronous file operations with asyncio support.
+[Certifi](https://github.com/certifi/python-certifi) Carefully curated collection of Root Certificates: validate SSL cert trustworthiness, verifying TLS host identity
+[Dataclasses](https://docs.python.org/3/library/dataclasses.html) 
+[Debugpy](https://github.com/microsoft/debugpy) Implementation of the [Debug Adapter Protocol](https://microsoft.github.io/debug-adapter-protocol/) for Python
+[Docutils](https://github.com/docutils/docutils) Utilities for general- and special-purpose documentation. Includes reStructuredText
+[iSort](https://github.com/PyCQA/isort) A Python utility / library to sort imports.
+[Itsdangerous](https://pypi.org/project/itsdangerous) Safely pass data to untrusted environments and back
+[Jinja2](https://pypi.org/project/Jinja2) Fast, expressive, extensible templating engine. 
+[Libsass](https://github.com/sass/libsass) A C/C++ implementation of a Sass compiler
+[Markdown2](https://github.com/trentm/python-markdown2) Fast and complete implementation of Markdown in Python
+[Matplotlib](https://matplotlib.org) Comprehensive library for creating static, animated, and interactive visualizations in Python.
+[Orjson](https://github.com/ijl/orjson) Fast, correct Python JSON library supporting `dataclasses`, `datetimes`, and `numpy`
+[Plotly](https://plotly.com) Scalable, interactive data apps in Python
+[Pyecharts](https://github.com/pyecharts/pyecharts) Apache-based Echarts Plotting Library
+[Pygments](https://pygments.org) Generic syntax highlighter (OSS)
+[Pytest-asyncio](https://pypi.org/project/pytest-asyncio) Provides support for coroutines as test functions. This allows users to await code inside their tests. 
+[Pytest-selenium](https://pypi.org/project/pytest-selenium) Provides support for running Selenium based tests.
+[Python-multipart](https://pypi.org/project/python-multipart) Streaming multipart parser for Python
+[Python-socketio](https://python-socketio.readthedocs.io/en/stable) Python Socket.IO server and client
+[Pywebview ](https://github.com/r0x0r/pywebview) Build GUI for your Python program with JavaScript, HTML, and CSS
+[Requests](https://pypi.org/project/requests) Simple, yet elegant, HTTP library.
+[Typing-extensions](https://github.com/python/typing_extensions) Type hints for Python
+[Urllib3](https://github.com/urllib3/urllib3) User-friendly HTTP client library for Python
+[vBuild](https://github.com/manatlan/vbuild) "Compile" VueJS components (sfc/*.vue) to standalone html/js/css. Python only (no need of NodeJS)
+[Watchfiles](https://github.com/samuelcolvin/watchfiles) Fast file watching and code reload in python.
+[Webdriver-manager ](https://github.com/bonigarcia/webdrivermanager) Java automated driver management and other helper features for Selenium WebDriver
+[CodeCov](https://about.codecov.io) By Sentry.io, code coverage analysis platform
 [GoMark](https://github.com/usememos/gomark-wasm) Markdown parser written in Web Assembly
 Python standard libraries: 
-  string
-  re
-  datetime
-  pprint
+  [string](https://github.com/python/cpython/blob/3.12/Lib/string.py)
+  [re](https://github.com/python/cpython/tree/3.12/Lib/re)
+  [datetime](https://docs.python.org/3/library/datetime.html)
+  [pprint](https://docs.python.org/3/library/pprint.html)
   [functools](https://docs.python.org/3/library/functools.html)
-  operator
-  sys 
-  copy 
-  argparse
-  json
-  urllib
+  [operator](https://docs.python.org/3/library/operator.html)
+  [sys](https://docs.python.org/3/library/sys.html) 
+  [copy](https://docs.python.org/3/library/copy.html) 
+  [argparse](https://docs.python.org/3/library/argparse.html)
+  [json](https://docs.python.org/3/library/json.html)
+  [urllib](https://docs.python.org/3/library/urllib.html)
 [Vector](https://pypi.org/project/vector/) Python library for 2D, 3D, and Lorentz vectors, especially arrays of vectors.
 [C-Builder](https://www.embarcadero.com/products/cbuilder) Embarcadero C++ build tool
 - [ ] [MyPy](https://github.com/python/mypy) - Optional static typing for Python
