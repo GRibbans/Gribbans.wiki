@@ -208,9 +208,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
 | [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
 | + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
+| [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
 | [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
 | [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
+| [ReMark](https://github.com/remarkjs)                  | JS       | markdown processor powered by plugins (OSS) |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)    | JS       | WYSIWYG html editor, with no dependencies |
+| [Tiny MCE editor](https://github.com/tinymce/tinymce)  | JS       | #1 JS library for rich text editing. Available for React, Vue and Angular |
+| [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
 
 ## Back-end
