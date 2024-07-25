@@ -202,17 +202,16 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
 |:------------------------------------------------------ |:-------- |:----------- |
-| [AG Grid](https://www.ag-grid.com/)                    | JS       | = |
-| [Atlassian Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | Draggable / Drag-and-Drop library |
+| [AG Grid](https://www.ag-grid.com/)                    | JS       | - |
+| [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library |
 | [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
 | [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
-| [HTTPIE](https://httpie.io)                            | Python   | A desktop API testing client, handles JSON.                       |
-| + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
+
 | [MarkDoc](https://github.com/markdoc/markdoc)          | JS       | Markdown-based authoring framework |
 | [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
 | [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
 | [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
-| [ReMark](https://github.com/remarkjs)                  | JS       | markdown processor powered by plugins (OSS) |
+| [ReMark](https://github.com/remarkjs)                  | JS       | Markdown processor powered by plugins (OSS) |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)    | JS       | WYSIWYG html editor, with no dependencies |
 | [Tiny MCE editor](https://github.com/tinymce/tinymce)  | JS       | #1 JS library for rich text editing. Available for React, Vue and Angular |
 | [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
@@ -251,6 +250,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                   |
 | [DevPi](https://www.devpi.net/)                         | Python   | Testing        | PyPi staging server, packaging, testing, release tool   |
 | [Gatling](https://gatling.io)                           | JS       | Testing        | OSS performance testing                                 |
+| [HTTPIE](https://httpie.io)                             | Python   | API            | A desktop API testing client, handles JSON.             |
+| + [HTTPIE](https://github.com/httpie/cli)               | Python   | API            | Also available CLI for `http` requests                  |
 | [K6](https://k6.io/open-source)                         | JS       | Testing        | OSS load testing                                        |
 | [Katalon](https://katalon.com)                          | VARIOUS  | Testing        | UI and API testing, CI runnable                         |
 | [LambdaTest](https://www.lambdatest.com)                | VARIOUS  | Testing        | Cloud testing platform                                  |
