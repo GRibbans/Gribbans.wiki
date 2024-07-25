@@ -245,31 +245,31 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Testing
 
-| SYSTEM NAME                                             | LANGUAGE | GROUPING       | DESCRIPTION                                             |
-|:------------------------------------------------------- |:-------- |:-------------- |:------------------------------------------------------- |
-| [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                   |
-| [DevPi](https://www.devpi.net/)                         | Python   | Testing        | PyPi staging server, packaging, testing, release tool   |
-| [Gatling](https://gatling.io)                           | JS       | Testing        | OSS performance testing                                 |
-| [HTTPIE](https://httpie.io)                             | Python   | API            | A desktop API testing client, handles JSON.             |
-| + [HTTPIE](https://github.com/httpie/cli)               | Python   | API            | Also available CLI for `http` requests                  |
-| [K6](https://k6.io/open-source)                         | JS       | Testing        | OSS load testing                                        |
-| [Katalon](https://katalon.com)                          | VARIOUS  | Testing        | UI and API testing, CI runnable                         |
-| [LambdaTest](https://www.lambdatest.com)                | VARIOUS  | Testing        | Cloud testing platform                                  |
-| [Locust](https://locust.io)                             | Python   | Testing        | Python load testing                                     |
-| [Nose2](https://nose2.io)                               | Python   | Testing        | Improved Python `unittest`                              |
-| [Nox](https://nox.thea.codes/en/stable/)                | Python   | Testing        | virtual environment management and test CLI (see Tox)   |
-| [Playwright](https://playwright.dev)                    | VARIOUS  | Testing        | E2E / functional testing                                |
-| [Pre-Commit](https://github.com/pre-commit/pre-commit)  | Git      | Testing        | - |
-| [Puppetry](https://puppetry.app)                        | DSL      | Testing        | No code automation E2E                                  |
-| [Puppeteer](https://pptr.dev/)                          | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox) |
-| [PyTest](https://docs.pytest.org/en/latest/)            | Python   | Testing        | Python testing                                          |
-|>> [pytest-env](https://pypi.org/project/pytest-env/)    | Python   | Testing        | set test env variables in `pytest.ini`/`pyproject.toml` |
-|>> [PyTest Mock](https://pypi.org/project/pytest-mock/)  | Python   | Testing        | mocker fixture wraps the `mock` package `patching API`  |
-| [Reqable](https://reqable.com)                          | N/A      | API            | API debugging and testing. Free community version       |
-| [Visual Test](https://smartbear.com/product/visualtest) | N/A      | Testing        | By SMartBear. Automated regression comparative testing  |
-| [Squash Test](https://www.squashtest.com)               | N/A      | Functional     | Self-hostable test management (OSS)                     |
-| [Swagger](https://swagger.io)                           | N/A      | API            | API testing tool by SmartBear                           |
-| [Tox](https://tox.wiki/en/4.16.0/)                      | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)          |
+| SYSTEM NAME                                             | LANGUAGE | GROUPING       | DESCRIPTION                                               |
+|:------------------------------------------------------- |:-------- |:-------------- |:--------------------------------------------------------- |
+| [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                     |
+| [DevPi](https://www.devpi.net/)                         | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
+| [Gatling](https://gatling.io)                           | JS       | Performance    | Performance testing (OSS)                                 |
+| [HTTPIE](https://httpie.io)                             | Python   | API            | A desktop API testing client, handles JSON.               |
+| + [HTTPIE](https://github.com/httpie/cli)               | Python   | API            | Also available CLI for `http` requests                    |
+| [K6](https://k6.io/open-source)                         | JS       | Performance    | Load testing (OSS)                                        |
+| [Katalon](https://katalon.com)                          | VARIOUS  | Testing        | UI and API testing, CI runnable                           |
+| [LambdaTest](https://www.lambdatest.com)                | VARIOUS  | Testing        | Cloud testing platform                                    |
+| [Locust](https://locust.io)                             | Python   | Performance    | Python load testing                                       |
+| [Nose2](https://nose2.io)                               | Python   | Testing        | Improved Python `unittest`                                |
+| [Nox](https://nox.thea.codes/en/stable/)                | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)     |
+| [Playwright](https://playwright.dev)                    | VARIOUS  | Testing        | E2E / functional testing                                  |
+| [Pre-Commit](https://github.com/pre-commit/pre-commit)  | Git      | Infrastructure | Framework for managing multi-language pre-commit hooks    |
+| [Puppetry](https://puppetry.app)                        | DSL      | Testing        | No code automation E2E                                    |
+| [Puppeteer](https://pptr.dev/)                          | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox)   |
+| [PyTest](https://docs.pytest.org/en/latest/)            | Python   | Testing        | Python testing                                            |
+|>> [pytest-env](https://pypi.org/project/pytest-env/)    | Python   | Testing        | Aet test env variables in `pytest.ini`/`pyproject.toml`   |
+|>> [PyTest Mock](https://pypi.org/project/pytest-mock/)  | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`    |
+| [Reqable](https://reqable.com)                          | N/A      | API            | Desktop API debugging and testing. Free community version |
+| [Visual Test](https://smartbear.com/product/visualtest) | N/A      | Testing        | By SMartBear. Automated regression comparative testing    |
+| [Squash Test](https://www.squashtest.com)               | N/A      | Management     | Self-hostable test management platform (OSS)              |
+| [Swagger](https://swagger.io)                           | N/A      | API            | API testing tool by SmartBear                             |
+| [Tox](https://tox.wiki/en/4.16.0/)                      | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)            |
 
 ### Documentation Platforms
 
