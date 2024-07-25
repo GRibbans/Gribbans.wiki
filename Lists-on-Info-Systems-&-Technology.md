@@ -342,6 +342,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 ## To-do Task List
 
 - [ ] Work on 'Servers' table
+- [ ] [Devdocs.io](https://devdocs.io) API documentation browser, view docs for many frameworks and technologies
 - [ ] Work on 'Headless CMS' section. Add description for entries within.
 - [ ] Expand the 'Cloud / Web hosting' table
 - [ ] [Zima Blade mini server](https://www.zimaspace.com/products/blade-personal-nas)
@@ -359,42 +360,41 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 - [ ] [Peek](https://github.com/phw/peek) Record a section of a screen as a gif,
 - [ ] [Postman Flow](https://www.postman.com/product/flows)
 - [ ] PDoc3
-- [ ] Swagger ui
+- [ ] Swagger UI
 - [ ] Flask-restplus
-- [ ] MKDocs 
-- [ ] Doxygen
+- [ ] [MKDocs](https://www.mkdocs.org) Static site generator to create project documentation from Markdown.
+- [ ] [Doxygen](https://www.doxygen.nl) Free, cross-platform automated documentation (OSS)
 - [ ] [Portray](https://timothycrosley.github.io/portray)
 - [ ] [Pycco](https://pycco-docs.github.io/pycco)
 - [ ] [Nagare Project](https://github.com/nagareproject) _INTERESTING_
-- [ ] [text](https://svelteflow.dev)
+- [ ] [Svelte Flow](https://svelteflow.dev)
 - [ ] [Medium CLI](https://github.com/djadmin/medium-cli)
-- [ ] [Prefect](https://www.prefect.io)
 - [ ] [DAPR](https://dapr.io)
-- [ ] [DnDR](https://github.com/the-pythonist/tkinter_dndr)
+- [ ] [TKinter DnDR](https://github.com/the-pythonist/tkinter_dndr)
 - [ ] [Gitjournal](https://gitjournal.io), 
 - [ ] [Rundeck](https://www.rundeck.com),
 - [ ] [Graphviz](https://graphviz.org), 
-- [ ] Okular
-- [ ] Sengi
-- [ ] Screaming Frog SEO
-- [ ] Sigil
-- [ ] Scrivener
+- [ ] [Okular](https://okular.kde.org/en-gb) Universal document viewer: PDF, EPub, DjVU, MD / JPEG, PNG, GIF, Tiff, WebP / CBR and CBZ 
+- [ ] [Sengi](https://nicolasconstant.github.io/sengi) 
+- [ ] [Screaming Frog SEO](https://www.screamingfrog.co.uk/seo-spider) Website crawler for technical SEO site audits.
+- [ ] [Sigil](https://sigil-ebook.com) Text editor focused on ebook creation (and repair)
+- [ ] [Scrivener](https://www.literatureandlatte.com/scrivener) Word processor but more an idea / project management tool for writers
 - [ ] High-Logic MainType
 - [ ] HTTrack
 - [ ] Git Kraken
 - [ ] Double Commander
-- [ ] Jelly Fin
+- [x] Jelly Fin
 - [ ] HFSExplorer
 - [ ] Balena Etcher
-- [ ] SublimeMerge
-- [ ] Git BUtler
+- [ ] Sublime Merge
+- [ ] Git Butler
 - [ ] GitGraph 
 - [ ] Wireshark
 - [ ] ProcessExplorer
 - [ ] Rufus 
 - [ ] Tropy
 - [ ] Rundeck
-- [ ] OpenMediaVault, 
+- [x] OpenMediaVault, 
 - [ ] [httpie](https://httpie.io)
 - [x] Create Cloud / Hosting table
 - [ ] Look into: Split SAAS into dev platforms and other??
@@ -412,7 +412,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
-- [ ] [LetsEncrypt]
+- [x] [LetsEncrypt]
 - [ ] [Tigerbeetle] - what should the section title be?
 - [ ] [MiniKube]
 - [ ] [K3D]
