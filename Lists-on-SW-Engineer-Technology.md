@@ -80,10 +80,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Atomizer](https://github.com/acss-io/atomizer)             | CSS      | Framework     | Interesting tool for CSS styling and files builds |
 | [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)        | CSS      | Framework     | Utility complete framework < 45kb                 |
 | [Bulma](https://bulma.io)                                   | CSS      | Framework     | Useful for SvelteKit, until ecosystem matures     |
-| [Halfmoon](https://www.gethalfmoon.com/)                    | CSS      | Framework     | - |
+| [Halfmoon](https://www.gethalfmoon.com/)                    | CSS      | Framework     | -                                                 |
 | [Pico CSS](https://github.com/picocss/pico)                 | CSS      | Framework     | Minimal CSS Framework for semantic HTML           |
 | [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass                   |
-| [Wails](https://github.com/wailsapp/wails)                  | Go       | UI framework  | - |
+| [Wails](https://github.com/wailsapp/wails)                  | Go       | UI framework  | -                                                 |
 | - | - | - | - |
 | [AlpineJS](https://alpinejs.dev)                            | JS CSS   | Web framework | Lightweight, JavaScript framework                 |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                     |
@@ -97,14 +97,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components     |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                            |
 | - | - | - | - |
-| [Catalyst](https://tailwindui.com/templates/catalyst)       | JS CSS   | Components  | Components library pack |
+| [Catalyst](https://tailwindui.com/templates/catalyst)       | JS CSS   | Components  | Components library pack                             |
 | [Chakra v2](https://v2.chakra-ui.com)                       | JS CSS   | Components  | Modular, accessible library for React               |
 | [Daisy UI](https://grid.glideapps.com)                      | JS CSS   | Components  | Component library for Tailwind CSS                  |
 | [Fancyapps UI](https://fancyapps.com)                       | JS CSS   | Components  | Library of JavaScript UI components                 |
 | [Flowbite](https://flowbite.com/)                           | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                |
-| [Fresh](https://fresh.deno.dev)                             | JS CSS   | Components  | - |
-| [Hover](https://www.hover.dev)                              | JS CSS   | Components  | Animated UI component set |
-| [Hono](https://hono.dev)                                    | JS CSS   | Components  | = |
+| [Fresh](https://fresh.deno.dev)                             | JS CSS   | Components  | -                                                   |
+| [Hover](https://www.hover.dev)                              | JS CSS   | Components  | Animated UI component set                           |
+| [Hono](https://hono.dev)                                    | JS CSS   | Components  | =                                                   |
 | [Marko](https://markojs.com)                                | JS CSS   | Components  | Extends HTML for dynamic sites                      |
 | [Nuxt UI](https://ui.nuxt.com)                              | JS CSS   | Components  | Collection of styled, customizable UI components    |
 | [Plain Admin](https://plainadmin.com)                       | JS CSS   | Components  | Component library                                   |
@@ -112,7 +112,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Radix](https://radix-ui.com)                               | JS CSS   | Components  | Component library optimized for fast development    |
 | + [Radix-Vue](https://radix-vue.com)                        | JS CSS   | Components  | Vue aligned component collection                    |
 | [React-Admin](https://marmelab.com/react-admin)             | JS CSS   | Components  | React Framework for B2B Apps                        |
-| [React ARIA](https://react-spectrum.adobe.com/react-aria)   | JS CSS   | Components  | ARIA aligned component collection |
+| [React ARIA](https://react-spectrum.adobe.com/react-aria)   | JS CSS   | Components  | ARIA aligned component collection                   |
 | [Remix](https://remix.run/)                                 | JS CSS   | Components  | Progressive enhancement and accessibility focused   |
 | [Sailboat](https://sailboatui.com)                          | JS CSS   | Components  | UI component library for Tailwind CSS               |
 | [Semantic UI](http://www.semantic-ui.com)                   | JS CSS   | Components  | CSS components                                      |
@@ -131,8 +131,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Tailwind UI](https://tailwindui.com)                     | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS          |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | Vue focused library                                 |
 | + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components  | Paid, UI collection built with Vuetify              |
-| [Vuestic](https://ui.vuestic.dev)                           | JS CSS   | Components  | - |
-| [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components  | - |
+| [Vuestic](https://ui.vuestic.dev)                           | JS CSS   | Components  | -                                                   |
+| [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components  | -                                                   |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
 | - | - | - | - |
