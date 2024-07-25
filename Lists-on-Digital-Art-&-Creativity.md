@@ -194,6 +194,7 @@ A collection of useful or interesting learning resources.
 - [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY)
 - [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
 - [Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
+- [GLSL & Shaders Tutorial - Understanding Syntax & Ideas Behind Vertex & Fragment Shaders](https://www.youtube.com/watch?v=xZM8UJqN1eY)
 
 ***
 
