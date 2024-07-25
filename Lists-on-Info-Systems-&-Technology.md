@@ -81,14 +81,18 @@ _Scope: File / Information / Reference / Project Management_
 | ----------------------------------------- | --------------------------- |
 | [Prettier](https://github.com/prettier/prettier) | Auto code formatting |
 
-## IDE & Code Editors
+## IDE & Text (Code) Editors
 
 | SYSTEM NAME                                                                   | DESCRIPTION                                                         |
 | :---------------------------------------------------------------------------- | :------------------------------------------------------------------ |
 | [Aqua](https://www.jetbrains.com/aqua/)                                       | By JetBrains, test automation IDE, various test frameworks built-in |
+| [Eric IDE](https://eric-ide.python-projects.org/index.html)                   | Git, PIP integration, virtual env, task (TODO) management, debugging for multi-threaded applications |
 | [Cursor](https://www.cursor.com)                                              | Paid (with free tier) IDE with built in AI                          |
-| [IDX](https://idx.google.com)                                                 | Google AI-assisted _cloud-hosted_ IDE, use tools like LangChain     |
+| [IDX](https://idx.google.com)                                                 | By Google. AI-assisted _cloud-hosted_ IDE, use tools like LangChain |
+| Notepad++                                                                     | - |
 | [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)                         |
+| Sublime                                                                       | - |
+| [VSCode](https://code.visualstudio.com)                                       | Microsofts IDE based on VSCodium                                    |
 | [VSCodium](https://github.com/VSCodium/vscodium)                              | Underlying IDE which VSCode is built from (OSS)                     |
 
 ## Terminal and CLIs

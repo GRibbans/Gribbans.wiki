@@ -14,8 +14,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [Python UI (Desktop \& Web) Frameworks](#python-ui-desktop--web-frameworks)
   - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
   - [Desktop GUI Components](#desktop-gui-components)
+  - [UI Libraries \& Tools](#ui-libraries--tools)
   - [UI Generators \& App Scaffolding](#ui-generators--app-scaffolding)
-  - [Utilities and Functional Libraries](#utilities-and-functional-libraries)
 - [Back-end](#back-end)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
@@ -181,6 +181,23 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Video player](https://github.com/Akascape/tkVideoPlayer)                                    | TKinter       | Drop in video player element, style how you wish |
 | [Visualiser](https://github.com/Akascape/TkVisualizer)                                       | TKinter       | <expand> element |
 
+### UI Libraries & Tools
+
+| SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
+|:------------------------------------------------------ |:-------- |:----------- |
+| [AG Grid](https://www.ag-grid.com/)                    | JS       | - |
+| [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library |
+| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
+| [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
+| [MarkDoc](https://github.com/markdoc/markdoc)          | JS       | Markdown-based authoring framework |
+| [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
+| [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
+| [ReMark](https://github.com/remarkjs)                  | JS       | Markdown processor powered by plugins (OSS) |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)    | JS       | WYSIWYG html editor, with no dependencies |
+| [Tiny MCE editor](https://github.com/tinymce/tinymce)  | JS       | #1 JS library for rich text editing. Available for React, Vue and Angular |
+| [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
+
 ### UI Generators & App Scaffolding
 
 | SYSTEM NAME                                                                    | DESCRIPTION                                                  |
@@ -199,24 +216,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                            |
 
-### Utilities and Functional Libraries
-
-| SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
-|:------------------------------------------------------ |:-------- |:----------- |
-| [AG Grid](https://www.ag-grid.com/)                    | JS       | - |
-| [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library |
-| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
-| [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
-| [MarkDoc](https://github.com/markdoc/markdoc)          | JS       | Markdown-based authoring framework |
-| [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
-| [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
-| [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
-| [ReMark](https://github.com/remarkjs)                  | JS       | Markdown processor powered by plugins (OSS) |
-| [Sun Editor](https://github.com/JiHong88/SunEditor)    | JS       | WYSIWYG html editor, with no dependencies |
-| [Tiny MCE editor](https://github.com/tinymce/tinymce)  | JS       | #1 JS library for rich text editing. Available for React, Vue and Angular |
-| [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
-| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
-
 ## Back-end
 
 ### Libraries & Tools
@@ -229,12 +228,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                              |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
-| [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
+| [Prettier](https://github.com/prettier/prettier)                | Various  | Auto code formatting                                              |
 | [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                           |
 | [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | PDF viewer                                                        |
 | [PyOxidizer](https://github.com/indygreg/PyOxidizer)            | Python   | Packing tool utility for producing binaries that embed Python     |
 | [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python   | An alternative Python runner                                      |
 | [React Markdown](https://github.com/remarkjs/react-markdown)    | JS       | Markdown component for React                                      |
+| [Reloadium](https://github.com/reloadware/reloadium)            | Python   | Python hot reloading and profiling                                |
+| [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
 | [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                 |
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
