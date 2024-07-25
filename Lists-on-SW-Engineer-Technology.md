@@ -210,6 +210,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [HTTPIE](https://github.com/httpie/cli)              | Python   | Also available CLI for `http` requests                            |
 | [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
 | [Reloadium](https://github.com/reloadware/reloadium)   | Python   | Python hot reloading and profiling |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)    | JS       | WYSIWYG html editor, with no dependencies |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
 
 ## Back-end
