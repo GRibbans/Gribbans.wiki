@@ -247,12 +247,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                             | LANGUAGE | GROUPING       | DESCRIPTION                                               |
 |:------------------------------------------------------- |:-------- |:-------------- |:--------------------------------------------------------- |
+| [Artillery](https://github.com/artilleryio/artillery)   | JS       | Performance    | - |
+| [Allure](https://github.com/allure-framework) | - | - | - |
+| [Behave](https://github.com/behave/behave) | - | - | - |
 | [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                     |
+| [Concordion](https://concordion.org/index.html)         | Java     | Testing        | - |
+| [Cucumber](https://cucumber.io/) | - | - | - |
 | [DevPi](https://www.devpi.net/)                         | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
+| [Eggplant](https://www.keysight.com/us/en/products/software/software-testing/eggplant-test.html) | - | - | - |
 | [Gatling](https://gatling.io)                           | JS       | Performance    | Performance testing (OSS)                                 |
 | [HTTPIE](https://httpie.io)                             | Python   | API            | A desktop API testing client, handles JSON.               |
 | + [HTTPIE](https://github.com/httpie/cli)               | Python   | API            | Also available CLI for `http` requests                    |
 | [K6](https://k6.io/open-source)                         | JS       | Performance    | Load testing (OSS)                                        |
+| [Karma Runner](https://karma-runner.github.io/latest/index.html) | - | - | - |
 | [Katalon](https://katalon.com)                          | VARIOUS  | Testing        | UI and API testing, CI runnable                           |
 | [LambdaTest](https://www.lambdatest.com)                | VARIOUS  | Testing        | Cloud testing platform                                    |
 | [Locust](https://locust.io)                             | Python   | Performance    | Python load testing                                       |
@@ -267,9 +274,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |>> [PyTest Mock](https://pypi.org/project/pytest-mock/)  | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`    |
 | [Reqable](https://reqable.com)                          | N/A      | API            | Desktop API debugging and testing. Free community version |
 | [Visual Test](https://smartbear.com/product/visualtest) | N/A      | Testing        | By SMartBear. Automated regression comparative testing    |
+| [Sahi Pro](https://www.sahipro.com/) | - | - | - |
+| [Sikuli](https://github.com/smysnk/sikuli-framework) | - | - | - |
 | [Squash Test](https://www.squashtest.com)               | N/A      | Management     | Self-hostable test management platform (OSS)              |
 | [Swagger](https://swagger.io)                           | N/A      | API            | API testing tool by SmartBear                             |
+| [Taiko](https://taiko.dev/) | - | - | - |
 | [Tox](https://tox.wiki/en/4.16.0/)                      | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)            |
+| [Watir](http://watir.com/) | - | - | - |
 
 ### Documentation Platforms
 
