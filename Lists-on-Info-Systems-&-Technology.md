@@ -20,7 +20,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Remote Access \& Security](#remote-access--security)
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
 - [Server Management Dashboard](#server-management-dashboard)
-- [Servers](#servers)
+- [Servers \& Server Utilities](#servers--server-utilities)
 - [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
 - [Container Host Infrastructure](#container-host-infrastructure)
 - [Operating Systems](#operating-systems)
@@ -284,19 +284,21 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Heimdall](https://heimdall.site)        | Server application management dashboard            |
 | [Homearr](https://homarr.dev)            | Server management dashboard                        |
 
-## Servers
+## Servers & Server Utilities
 
 | SYSTEM NAME                              | DESCRIPTION                                        |
 | :--------------------------------------- | :------------------------------------------------- |
-| Caddy ||
-| Traefik ||
-| NGINX ||
-| nGrok ||
-| Universal Media Server ||
-| Emby | |
-| [SWAG Container Image](https://hub.docker.com/r/linuxserver/swag) | _Secure Web Application Gateway_(SWAG)  |
-| LetsEncrypt | |
-| ZeroSSL | |
+| [Caddy](https://caddyserver.com) | Open-source web server written in Go. Automatic TLS (SSL) cert management (OSS) |
+| [Emby](https://emby.media) | Media streaming server, homelab oriented |
+| [Jellyfin](https://jellyfin.org) | Host and stream media, homelab oriented |
+| [LetsEncrypt](https://letsencrypt.org) | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS |
+| [NGINX](https://nginx.org/en) | HTTP/2+3, reverse proxy, supports memcached |
+| [nGrok](https://ngrok.com) | Secure ingress point: load balancing, reverse proxy, firewall, API gateway |
+| [Open Media Server](https://www.openmediavault.org) | Debian based NAS server, can also handling media streaming. Homelab oriented |
+| [SWAG](https://hub.docker.com/r/linuxserver/swag) | '_Secure Web Application Gateway_' (SWAG) Container Image |
+| [Traefik](https://traefik.io) | Application Proxy (auto discovery routing), API Gateway, Loading balancing. Authentication e.g. OAuth, Key Management e.g. HashiCorp |
+| [Universal Media Server](https://www.universalmediaserver.com) | DLNA-compliant UPnP media server. Homelab oriented |
+| [ZeroSSL](https://zerossl.com) | TLS (SSL) certificate authority |
 
 ## Cloud, Compute & Web Hosting
 
