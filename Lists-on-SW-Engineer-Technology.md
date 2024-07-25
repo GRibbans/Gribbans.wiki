@@ -53,7 +53,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, high performance and reliability |
 | [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
-| [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           |   |
+| [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           | Build React web app UI defined by declarative Python code  |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
 | [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
 | [Lona Web](https://lona-web.org/)                            | Python   | Web           | Wev app framework |
