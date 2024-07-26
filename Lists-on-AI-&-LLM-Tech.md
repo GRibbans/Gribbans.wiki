@@ -161,10 +161,12 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [LangSmith](https://www.langchain.com/langsmith) | Build LLM powered applications |
 | [Lightning AI Studio](https://lightning.ai) |  Run AI from external resource, zero setup, 22 Free GPU hours/month  |
 | [LLMOPS](https://www.comet.com/site/products/llmops) | Evaluate LLM output |
+| [Nebius](https://nebius.ai/) | - |
 | [Promptchainer](https://promptchainer.io) | Visual flow builder for AI flow creation, chain prompts |
 | [Promptmetheus.com](https://promptmetheus.com) | - |
 | [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
 | [Release.ai](https://release.ai) | AI Development and Deployment platform for private AI apps |
+| [Together AI](https://www.together.ai) | - |
 | [VectorShift](https://vectorshift.ai) | No-Low Code to build AI focused apps and workflows |
 
 ## LLM Training and Fine-tuning
