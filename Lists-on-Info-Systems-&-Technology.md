@@ -236,6 +236,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Nats](http://nats.io)                               | Key Value    | - |
 | [RockDb](https://rocksdb.org)                        | Key Value    | - |
 | - | - | - | - |
+| [Conduit](https://getconduit.dev/)                   | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
 | [InfluxDB](https://github.com/influxdata/influxdb)   | Local, Cloud | - |
 | [PostgreSQL Neon](https://neon.tech)                 | Local, Cloud | Serverless Postgres database                                           |
 | [Supabase](https://supabase.com)                     | Local, Cloud | Database, local host option                                            |
@@ -346,7 +347,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Portainer](https://www.portainer.io)                                  | Container manager                             |
 | [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
 | [VirtualBox](https://virtualbox.org)                                   | Run Virtual Machines                          |
-| [Yacht](https://yacht.sh/) | - |
+| [Yacht](https://yacht.sh/)                                             | Container management UI, focused on templates and 1-click deployments |
 
 ## Operating Systems
 
@@ -368,6 +369,14 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
+- [ ] [Devdocs.io](https://devdocs.io/)
+- [ ] [UnderPass](https://www.lambdatest.com/underpass/) - By LambdaTest
+- [ ] [Oxygen](https://oxygenhq.org/)
+- [ ] [KubeVirt](https://kubevirt.io/)
+- [ ] [Flux CD](https://fluxcd.io/)
+- [ ] [Flux 2](https://github.com/fluxcd/flux2)
+- [ ] [text](https://github.com/topics/gitops-toolkit)
+- [ ] [Open Tofu](https://opentofu.org/)
 - [ ] Work on 'Servers' table
 - [ ] [Devdocs.io](https://devdocs.io) API documentation browser, view docs for many frameworks and technologies
 - [ ] Work on 'Headless CMS' section. Add description for entries within.
