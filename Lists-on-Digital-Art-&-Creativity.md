@@ -196,6 +196,7 @@ A collection of useful or interesting learning resources.
 - [Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
 - [GLSL & Shaders Tutorial - Understanding Syntax & Ideas Behind Vertex & Fragment Shaders](https://www.youtube.com/watch?v=xZM8UJqN1eY)
 - [Introduction to Signed Distance Fields](https://www.youtube.com/watch?v=pEdlZ9W2Xs0)
+- [Three.js Shaders (GLSL) Crash Course For Absolute Beginners](https://www.youtube.com/watch?v=oKbCaj1J6EI)
 
 ***
 
