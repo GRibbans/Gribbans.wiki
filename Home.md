@@ -29,14 +29,6 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 	</tr>
 <tr>
 </tr>
-	<tr>
-		<td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-sw-eng.jpg]]<i>Engineering Technology</i></td>
-        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-web-animation.jpg]]<i>Animation & Diagrams</i></td>
-        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-ai-cognition.jpg]]<i>AI, LLM & Cognition</i></td>
-        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts.jpg]]<i>Keyboard Shortcuts</i></td>
-	</tr>
-<tr>
-</tr>
 </table>
 
 ## My Tech-stack
