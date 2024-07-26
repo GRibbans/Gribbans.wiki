@@ -22,7 +22,7 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 <tr>
 </tr>
 	<tr>
-		<td width="25%" align="center" ><a href="https://github.com/GRibbans/Gribbans/wiki/Lists-on-SW-Engineer-Technology" rel="Lists on SW Engineer Technology">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-sw-eng.jpg]</a><i>Engineering Technology</i></td>
+		<td width="25%" align="center" ><a href="https://github.com/GRibbans/Gribbans/wiki/Lists-on-SW-Engineer-Technology" rel="Lists on SW Engineer Technology">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-sw-eng.jpg]]</a><i>Engineering Technology</i></td>
         <td width="25%" align="center" ><a href="https://github.com/GRibbans/Gribbans/wiki/Lists-on-Web-Animation-&-Data-Visualisation" rel="Lists on Web Animation & Data Visualisation">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-web-animation.jpg]]</a><i>Animation & Diagrams</i></td>
         <td width="25%" align="center" ><a href="https://github.com/GRibbans/Gribbans/wiki/Notes-on-AI-LLM-&-Cognition" rel="Notes on AI LLM & Cognition">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-ai-cognition.jpg]]</a><i>AI, LLM & Cognition</i></td>
         <td width="25%" align="center" ><a href="https://github.com/GRibbans/Gribbans/wiki/Notes-on-Kyb-Shortcuts" rel="Notes on Kyb Shortcuts">[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts.jpg]]</a><i>Keyboard Shortcuts</i></td>
