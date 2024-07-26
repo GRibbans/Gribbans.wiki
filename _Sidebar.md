@@ -1,5 +1,5 @@
 - [My Codepen.io](https://codepen.io/GRibbans)
-- [My Gists](https://gist.github.com/GRibbans)
+- [My GitHub Gists](https://gist.github.com/GRibbans)
 
 
 
