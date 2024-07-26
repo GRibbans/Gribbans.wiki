@@ -19,21 +19,29 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 
 <table border="0" cell-padding="4" align="center" width="100%">
 	<tr>
+		<td width="25%" align="center" ><a href="https://github.com/GRibbans/Gribbans/wiki/Lists-on-AI-&-LLM-Tech" rel="some text">![Foo](https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg)</a><i>AI & LLM Technology </i></td>
+        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]]<i>Book List </i></td>
+        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg]]<i>Digital Art </i></td>
+        <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]]<i>I.S. Technology </i></td>
+	</tr>
+<tr>
+</tr>
+	<tr>
 		<td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-llm.jpg]]<i>AI & LLM Technology </i></td>
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-books.jpg]]<i>Book List </i></td>
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-digital-art.jpg]]<i>Digital Art </i></td>
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-is-technology.jpg]]<i>I.S. Technology </i></td>
 	</tr>
-    <tr>
-	</tr>
+<tr>
+</tr>
 	<tr>
 		<td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-sw-eng.jpg]]<i>Engineering Technology</i></td>
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-list-on-web-animation.jpg]]<i>Animation & Diagrams</i></td>
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-ai-cognition.jpg]]<i>AI, LLM & Cognition</i></td>
         <td width="25%" align="center" >[[https://raw.githubusercontent.com/wiki/GRibbans/Gribbans/images/home-hotlink-note-on-kyb-shortcuts.jpg]]<i>Keyboard Shortcuts</i></td>
 	</tr>
-    <tr>
- 	</tr>
+<tr>
+</tr>
 </table>
 
 ## My Tech-stack
