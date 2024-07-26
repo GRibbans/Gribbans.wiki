@@ -201,8 +201,11 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                                   |
 | [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                                 |
 | [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                                 |
+| [Flagger](https://github.com/fluxcd/flagger)                | Progressive delivery Kubernetes operator (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
+| [Flux CD](https://fluxcd.io)                                | Continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. (OSS) |
 | [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge' (OSS)                                 |
 | [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.           |
+| [Gitea](https://about.gitea.com)                            | Code hosting, CI/CD, project management tools, package management                  |
 | [Gitness](https://gitness.com)                              | Self-hostable SVC, CI/CD (OSS)                                                     |
 | [GoCD](https://www.gocd.org/)                               | Free and open source CICD from ThoughtWork (OSS)                                   |
 | [Gogs](https://gogs.io)                                     | Self-hostable SVC, CI/CD (OSS)                                                     |
@@ -306,21 +309,28 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                                           | DESCRIPTION                 |
 | ----------------------------------------------------- | --------------------------- |
+| Azure |
 | [Cloudflare](https://cloudflare.com/) | - |
 | [Cloudflare Pages](https://pages.cloudflare.com/) | - |
 | [Digital Ocean](https://www.digitalocean.com/) | - |
 | [Fly.io](https://fly.io) | - |
+| Google Cloud Platform (GCP) | - |
 | [Green for Geeks](https://www.greengeeks.com/cpanel-hosting) | - |
+|  Heroku | - |
 | [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
 | [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
+| IBM | - |
 | [LeaseWeb](https://www.leaseweb.com/en/products-services/dedicated-servers) | = |
 | [Linode](https://www.linode.com/) | Formerly Akamai |
 | [Netlify](https://www.netlify.com) | - |
 | [Open Stack (Managed)](https://ubuntu.com/openstack/managed) | - |
+| Oracle | - |
+| Oracle Free Tier | - |
 | [OVH Cloud](https://www.ovhcloud.com/en-gb/) | - |
 | [Redswitches](https://www.redswitches.com/) | - |
 | [Scaleway](https://www.scaleway.com/en) | - |
 | [Surge.sh](https://surge.sh/) | - |
+| Vercel | - |
 | [Vultr](https://www.vultr.com/) | - | 
 
 ## Container Host Infrastructure
