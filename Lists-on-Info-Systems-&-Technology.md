@@ -273,32 +273,34 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
 | [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
+| [OpenStack](https://www.openstack.org/) | - |
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |              
 
 ## Server Management Dashboard
 
-| SYSTEM NAME                              | DESCRIPTION                                        |
-| :--------------------------------------- | :------------------------------------------------- |
-| [Webmin](https://webmin.com)             | UNIX server system administration                  |
-| [Dashy](https://dashy.to)                | HomeLab server management dashboard (OSS)          |
-| [Heimdall](https://heimdall.site)        | Server application management dashboard            |
-| [Homearr](https://homarr.dev)            | Server management dashboard                        |
+| SYSTEM NAME                                  | DESCRIPTION                                        |
+| :------------------------------------------- | :------------------------------------------------- |
+| [Dashy](https://dashy.to)                    | HomeLab server management dashboard (OSS)          |
+| [Flame](https://github.com/pawelmalak/flame) | Self-hosted start-page for your server             |
+| [Heimdall](https://heimdall.site)            | Server application management dashboard            |
+| [Homearr](https://homarr.dev)                | Server management dashboard                        |
+| [Webmin](https://webmin.com)                 | UNIX server system administration                  |
 
 ## Servers & Server Utilities
 
-| SYSTEM NAME                              | DESCRIPTION                                        |
-| :--------------------------------------- | :------------------------------------------------- |
-| [Caddy](https://caddyserver.com) | Open-source web server written in Go. Automatic TLS (SSL) cert management (OSS) |
-| [Emby](https://emby.media) | Media streaming server, homelab oriented |
-| [Jellyfin](https://jellyfin.org) | Host and stream media, homelab oriented |
-| [LetsEncrypt](https://letsencrypt.org) | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS |
-| [NGINX](https://nginx.org/en) | HTTP/2+3, reverse proxy, supports memcached |
-| [nGrok](https://ngrok.com) | Secure ingress point: load balancing, reverse proxy, firewall, API gateway |
-| [Open Media Server](https://www.openmediavault.org) | Debian based NAS server, can also handling media streaming. Homelab oriented |
-| [SWAG](https://hub.docker.com/r/linuxserver/swag) | '_Secure Web Application Gateway_' (SWAG) Container Image |
-| [Traefik](https://traefik.io) | Application Proxy (auto discovery routing), API Gateway, Loading balancing. Authentication e.g. OAuth, Key Management e.g. HashiCorp |
-| [Universal Media Server](https://www.universalmediaserver.com) | DLNA-compliant UPnP media server. Homelab oriented |
-| [ZeroSSL](https://zerossl.com) | TLS (SSL) certificate authority |
+| SYSTEM NAME                                                    | DESCRIPTION                                                                                                |
+| :------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------- |
+| [Caddy](https://caddyserver.com)                               | Open-source web server written in Go. Automatic TLS (SSL) cert management (OSS)                            |
+| [Emby](https://emby.media)                                     | Media streaming server, homelab oriented                                                                   |
+| [Jellyfin](https://jellyfin.org)                               | Host and stream media, homelab oriented                                                                    |
+| [LetsEncrypt](https://letsencrypt.org)                         | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS                              |
+| [NGINX](https://nginx.org/en)                                  | HTTP/2+3, reverse proxy, supports memcached                                                                |
+| [nGrok](https://ngrok.com)                                     | Secure ingress point: load balancing, reverse proxy, firewall, API gateway                                 |
+| [Open Media Server](https://www.openmediavault.org)            | Debian based NAS server, can also handling media streaming. Homelab oriented                               |
+| [SWAG](https://hub.docker.com/r/linuxserver/swag)              | '_Secure Web Application Gateway_' (SWAG) Container Image                                                  |
+| [Traefik](https://traefik.io)                                  | App. Proxy (auto routing), API Gateway, Load balancing. Authentication e.g. OAuth, Key Mgmt e.g. HashiCorp |
+| [Universal Media Server](https://www.universalmediaserver.com) | DLNA-compliant UPnP media server. Homelab oriented                                                         |
+| [ZeroSSL](https://zerossl.com)                                 | TLS (SSL) certificate authority                                                                            |
 
 ## Cloud, Compute & Web Hosting
 
@@ -308,13 +310,18 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Cloudflare Pages](https://pages.cloudflare.com/) | - |
 | [Digital Ocean](https://www.digitalocean.com/) | - |
 | [Fly.io](https://fly.io) | - |
+| [Green for Geeks](https://www.greengeeks.com/cpanel-hosting) | - |
 | [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
 | [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
+| [LeaseWeb](https://www.leaseweb.com/en/products-services/dedicated-servers) | = |
 | [Linode](https://www.linode.com/) | Formerly Akamai |
 | [Netlify](https://www.netlify.com) | - |
+| [Open Stack (Managed)](https://ubuntu.com/openstack/managed) | - |
 | [OVH Cloud](https://www.ovhcloud.com/en-gb/) | - |
+| [Redswitches](https://www.redswitches.com/) | - |
 | [Scaleway](https://www.scaleway.com/en) | - |
 | [Surge.sh](https://surge.sh/) | - |
+| [Vultr](https://www.vultr.com/) | - | 
 
 ## Container Host Infrastructure
 
@@ -329,6 +336,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Portainer](https://www.portainer.io)                                  | Container manager                             |
 | [Rancher](https://rancherdesktop.io)                                   | Container runner, manager                     |
 | [VirtualBox](https://virtualbox.org)                                   | Run Virtual Machines                          |
+| [Yacht](https://yacht.sh/) | - |
 
 ## Operating Systems
 
