@@ -317,15 +317,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Standalone Technology
 
-> [!IMPORTANT]  
-> Review, and decide if the best place might be the note on IS Technology.
-
 | SYSTEM NAME                                                                           | DESCRIPTION |
 | :------------------------------------------------------------------------------------ | :---------- |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite databases access and management |
 | [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium/VSCode |
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)          | Specialist font panel, unique CSS handling, JS debugger | 
-| [Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                             | Creates `@font-face` to help self-host Google Fonts | 
+| [Self-host Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                   | Creates `@font-face` to help self-host Google Fonts | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Selection covers new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
