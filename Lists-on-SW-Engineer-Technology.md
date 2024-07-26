@@ -342,6 +342,11 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+
+[Neutralino](https://neutralino.js.org/)
+Tauri
+Electron
+NodeGui 
 [Aiofiles](https://github.com/mosquito/aiofile) Asynchronous file operations with asyncio support.
 [Certifi](https://github.com/certifi/python-certifi) Carefully curated collection of Root Certificates: validate SSL cert trustworthiness, verifying TLS host identity
 [Dataclasses](https://docs.python.org/3/library/dataclasses.html) 
