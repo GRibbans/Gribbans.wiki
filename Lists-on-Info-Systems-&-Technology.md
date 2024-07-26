@@ -304,8 +304,17 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                                           | DESCRIPTION                 |
 | ----------------------------------------------------- | --------------------------- |
+| [Cloudflare](https://cloudflare.com/) | - |
+| [Cloudflare Pages](https://pages.cloudflare.com/) | - |
+| [Digital Ocean](https://www.digitalocean.com/) | - |
+| [Fly.io](https://fly.io) | - |
 | [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
 | [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
+| [Linode](https://www.linode.com/) | Formerly Akamai |
+| [Netlify](https://www.netlify.com) | - |
+| [OVH Cloud](https://www.ovhcloud.com/en-gb/) | - |
+| [Scaleway](https://www.scaleway.com/en) | - |
+| [Surge.sh](https://surge.sh/) | - |
 
 ## Container Host Infrastructure
 
