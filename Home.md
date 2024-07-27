@@ -38,7 +38,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
 
 - Workflow: [Linear](https://linear.app), [Obsidian](https://obsidian.md), [Sengi for Mastodon](https://github.com/NicolasConstant/sengi-electron).
 - IDE: [VSCodium](https://vscodium.com), <s>[Cursor.sh](https://cursor.sh)</s>, [PyScripter](https://github.com/pyscripter/pyscripter)
-- Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit], [Midnight Commander](https://midnight-commander.org/)
+- Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit](https://github.com/jesseduffield/lazygit), [Midnight Commander](https://midnight-commander.org/)
 - Text: [IA Writer](https://ia.net/writer), [Typora](https://typora.io), [WriterSide](https://www.jetbrains.com/writerside)
 - Visual: [Affinity](https://affinity.serif.com/en-gb/), [Justinmind](https://www.justinmind.com),  [Figma](https://www.figma.com), [DrawIO](https://app.diagrams.net), [PenPot](https://www.penpot.app/), [ReCraft.ai](https://www.recraft.ai/), and [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve)
 - AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), [AnythingLLM](https://useanything.com), [Tabnine AI Code Completion](https://www.tabnine.com/ai-coding-assistant), <s>[Twinny (AI Code Assistant)](https://github.com/twinnydotdev/twinny)</s>
