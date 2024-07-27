@@ -212,7 +212,9 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [GoCD](https://www.gocd.org/)                               | Free and open source CICD from ThoughtWork (OSS)                                   |
 | [Gogs](https://gogs.io)                                     | Self-hostable SVC, CI/CD (OSS)                                                     |
 | [Harness](https://www.harness.io)                           | Git repo host, CI/CD, Feature Flags, IaC Management                                |
+| [Jenkins X](https://jenkins-x.io)                           | CI/CD with Kubernetes. GitOps, Tekton pipelines, Secrets management                |
 | [Semaphore](https://semaphoreci.com/)                       | Aims to streamline developer workflows. Considered very fast. Free 7k cloud min/pm |
+| [Skaffold](https://skaffold.dev)                            | building, pushing and deploying your app to Kubernetes |
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server                                            |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                                |
 | [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)         |

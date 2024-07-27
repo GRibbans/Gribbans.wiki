@@ -10,22 +10,23 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
   - [Table of Contents](#table-of-contents)
   - [2D and 3D Engines](#2d-and-3d-engines)
     - [Web Frameworks](#web-frameworks)
-    - [Desktop Applications](#desktop-applications)
+    - [Game Engines](#game-engines)
+    - [Desktop Platforms](#desktop-platforms)
     - [3rd Party Platforms](#3rd-party-platforms)
-  - [Shader (GLSL) Related](#shader-glsl-related)
-        - [Examples of shaders](#examples-of-shaders)
-    - [OpenGL and WebGL Playground](#opengl-and-webgl-playground)
+  - [Shaders (GLSL)](#shaders-glsl)
+    - [Introduction to Shaders](#introduction-to-shaders)
+    - [OpenGL and WebGL Playgrounds](#opengl-and-webgl-playgrounds)
     - [IDE Extensions](#ide-extensions)
-  - [Digital Image \& Video Tools](#digital-image--video-tools)
+  - [Digital Image \& Video](#digital-image--video)
     - [Live Visual Performance](#live-visual-performance)
     - [Audio Visualisation](#audio-visualisation)
-    - [Image Processing](#image-processing)
-    - [Digital Art \& Design Platforms](#digital-art--design-platforms)
-    - [AI Video Generation](#ai-video-generation)
+    - [Image Editing and Asset Management](#image-editing-and-asset-management)
+    - [Digital Image \& Design Applications](#digital-image--design-applications)
+    - [AI Image \& Video Generation](#ai-image--video-generation)
     - [Video Processing](#video-processing)
   - [Miscellaneous Tools](#miscellaneous-tools)
-  - [Plugins for Various Design Tools](#plugins-for-various-design-tools)
-    - [DaVinci Resolve: Fusion Reactor Addon Manager](#davinci-resolve-fusion-reactor-addon-manager)
+  - [Plugins \& Extensions](#plugins--extensions)
+    - [DaVinci Resolve Plugins](#davinci-resolve-plugins)
   - [Web Articles and Video Tutorials](#web-articles-and-video-tutorials)
   - [Note Todo List](#note-todo-list)
   - [WIP Area](#wip-area)
@@ -40,21 +41,26 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 
 ### Web Frameworks
 
-- [Babylon.JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
-- [Love2d](https://github.com/love2d/love) - Lua based 2D game engine
-- [P5.js](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
-- [Pixi.js](https://pixijs.com) - 2D WebGL engine.
+- [Babylon JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
+- [P5 JS](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
+- [P5py](https://github.com/p5py/p5) - p5py is a Python package based on the core ideas of Processing/P5 JS
+- [Pixi JS](https://pixijs.com) - 2D WebGL engine.
 - [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models in browser.
+- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity.
 - [Three.JS](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL.
 - [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web.
 
-### Desktop Applications
+### Game Engines
 
-- [Blender](https://www.blender.org/) - Full-size 3D creation suite: 3D modeling, animation, rendering to video editing +.
-- [Processing.org](https://processing.org) Generative art application, with runner/viewer.
-- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity.
+- [Love2D](https://github.com/love2d/love) - Lua based 2D game engine
+- [Phaser JS](https://phaser.io/) - HTML5 game framework (OSS)
 - [Godot](https://godotengine.org) - 2D/3D game engine.
 - [PyGame](https://www.pygame.org) - game and multimedia application engine.
+
+### Desktop Platforms
+
+- [Blender](https://www.blender.org/) - Full-size 3D creation suite: 3D modelling, animation, rendering to video editing +.
+- [Processing.org](https://processing.org) Generative art application, with runner/viewer.
 
 ### 3rd Party Platforms
 
@@ -62,17 +68,19 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 - [Hydra at ojack](https://hydra.ojack.xyz/) - web-based generative graphic platform.
 - [P5 Live](https://teddavis.org/p5live/) - web-based generative graphic platform.
 
-## Shader (GLSL) Related
+## Shaders (GLSL)
+
+### Introduction to Shaders
 
 Small programs running on the GPU to decide how the pixels will behave on the computer monitor.
 
-##### Examples of shaders
+**Examples of shaders**
 
 - https://www.shadertoy.com/view/XtS3DD
 - https://www.shadertoy.com/view/ddcGW8
 - https://www.shadertoy.com/view/XsBXWt
 
-### OpenGL and WebGL Playground
+### OpenGL and WebGL Playgrounds
 
 Gallery of ideas, for fragment and vertex shaders.
 
@@ -90,7 +98,7 @@ N.B. For derivatives of VS Code/Codium.
 - [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
 - [WebGL Shader Viewer](https://marketplace.visualstudio.com/items?itemName=mateuszmigas.webgl-shader-viewer)
 
-## Digital Image & Video Tools
+## Digital Image & Video
 
 ### Live Visual Performance
 
@@ -114,26 +122,29 @@ N.B. For derivatives of VS Code/Codium.
 - [ProjectM](https://github.com/projectM-visualizer/projectm) __update__
 - [WinAmp Advanced Visualisation Studio](https://getmusicbee.com/addons/visualizer/367/advanced-visualization-studio)
 
-### Image Processing
+### Image Editing and Asset Management
 
 - [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS).
 - [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS).
+- [Tropy](https://tropy.org/) - Free open-source software that allows you to organize and describe photographs. Originally designed to support research material management.
 - [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS).
 
-### Digital Art & Design Platforms
+### Digital Image & Design Applications
 
+- [Affinity Photo 2 / Designer 2](https://affinity.serif.com/en-gb/) - Rivals Adobe Photoshop, Illustrator, at a far more reasonable price point.
 - [DrawIO](https://app.diagrams.net) - Diagramming tool.
 - [Figma](https://www.figma.com)  - Design and prototyping tool.
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app.
-- [Khroma] - Colour palettes.
-- [Krita](https://krita.org/en) - Cross-platform E2E software for creating digital art (OSS).
-- [Penpot](https://penpot.app) - Open-source Figma, self-hosted option available (OSS).
-- [ReCraft] - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
+- [Khroma](https://www.khroma.co/) - Colour palettes.
+- [Krita](https://krita.org/en) - Cross-platform software for creating digital art (OSS).
+- [Penpot](https://penpot.app) - Design and prototyping tool, an open-source Figma, cloud and self-hosted option available (OSS).
+- [Web Studio](https://webstudio.is) - OSS alternative to Web Flow, Builder.io. Design tool but closer to an IDE than Figma. 
 
-### AI Video Generation
+### AI Image & Video Generation
 
+- [ReCraft](https://www.recraft.ai) - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
 - Replicate.com - (OSS)
-- Live-Portrait -- Selfhost option with >16GB RAM (OSS)
+- Live-Portrait - Self-host option with >16GB RAM (OSS)
 - ToonCrafter - Take a MidJourney and turn into animation
 
 ### Video Processing
@@ -159,31 +170,34 @@ N.B. For derivatives of VS Code/Codium.
 
 ## Miscellaneous Tools
 
-| SYSTEM NAME                                 | DESCRIPTION         |
-|:------------------------------------------- |:------------------- |
-| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins. |
-| [Bitmap font collection](https://github.com/masaeedu/bitmap-fonts) | Bitmap font collection. | 
-| [Pillow](https://pypi.org/project/pillow)   | Adjust images, tone, colour etc. |
-| [Spector.js](https://spector.babylonjs.com) | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
-| [SuperModulation](https://akascape.gumroad.com/l/supermodulation) | Interference pattern FX plugin for DaVinci Resolve. |
-| [Tone.js](https://tonejs.github.io)         | Web Audio framework for creating interactive music in the browser. |
-| [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs) | Open-source library for computational design in javascript. |
-| [Video.js](https://videojs.com/)            | HTML5 video player, handles adapative formats e.g. HLS as well as standard. |
-| [AMD Open SDK](https://gpuopen.com)         | AMD GPU rendering libraries (OSS). |
+| SYSTEM NAME                                                                    | DESCRIPTION                                                                      |
+|:------------------------------------------------------------------------------ |:-------------------------------------------------------------------------------- |
+| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins.                                                                 |
+| [Bitmap font collection](https://github.com/masaeedu/bitmap-fonts)             | Bitmap font collection.                                                          | 
+| [Pillow](https://pypi.org/project/pillow)                                      | Adjust images, tone, colour etc.                                                 |
+| [Spector.js](https://spector.babylonjs.com)                                    | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
+| [SuperModulation](https://akascape.gumroad.com/l/supermodulation)              | Interference pattern FX plugin for DaVinci Resolve.                              |
+| [Tone.js](https://tonejs.github.io)                                            | Web Audio framework for creating interactive music in the browser.               |
+| [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs)                       | Open-source library for computational design in javascript.                      |
+| [Video.js](https://videojs.com/)                                               | HTML5 video player, handles adapative formats e.g. HLS as well as standard.      |
+| [AMD Open SDK](https://gpuopen.com)                                            | AMD GPU rendering libraries (OSS).                                               |
 
-## Plugins for Various Design Tools
+## Plugins & Extensions
 
-### DaVinci Resolve: Fusion Reactor Addon Manager
+### DaVinci Resolve Plugins 
+
+Mostly for the Fusion Reactor Addon Manager.
 
 | SYSTEM NAME                                                                          | DESCRIPTION                                                   |
 |:------------------------------------------------------------------------------------ |:------------------------------------------------------------- |
-| [MT_GlitchTools]                                                                     | ColourRama, Ground Loop, Pixel Dance, Edge Stretch, VHS Strip |
-| [STX]                                                                                | StrangeLoop / HiPass / Temporal Filter                        |
-| [Various]                                                                            | XGlow / XF Chroma                                             |
-| ['Super Retro'](https://akascape.gumroad.com/l/super-retro-bundle)                   | By Akascape: SuperNTSC + SuperCRT + SuperVHS                  |
-| [Inference](https://akascape.gumroad.com/l/supermodulation)                          | By Akascape: HQ. Solo dev studio offering decent plugins      |
-| [Extreme Glitch](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | By Akascape: HQ. Solo dev studio offering decent plugins      |
-| [Rutt Etra](https://www.akascape.com/rutt-etra-davinci-resolve)                      | By Akascape: HQ. Solo dev studio offering decent plugins      |
+| [ColourRama, Ground Loop, Pixel Dance, Edge Stretch, VHS Strip]                      | By MT_GlitchTools.                                            |
+| [STX: StrangeLoop, HiPass, Temporal Filter]                                          | By STX.                                                       |
+| [XGlow, XF Chroma]                                                                   | By _**TBC**_                                                  |
+| ['Super Retro' pack](https://akascape.gumroad.com/l/super-retro-bundle)              | By Akascape. SuperNTSC + SuperCRT + SuperVHS                  |
+| [Inference](https://akascape.gumroad.com/l/supermodulation)                          | By Akascape. HQ. Solo dev studio offering decent plugins      |
+| [Extreme Glitch](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | By Akascape. HQ. Solo dev studio offering decent plugins      |
+| [Rutt Etra](https://www.akascape.com/rutt-etra-davinci-resolve)                      | By Akascape. HQ. Solo dev studio offering decent plugins      |
+| [Upscaler](https://www.akascape.com/upscaler-fuse-for-resolve)                       | By Akascape. Uses AMD FidelityFX Super Resolution (FSR), Contrast Adaptive Sharpening (CAS) algorithm. |
 
 ***
 
