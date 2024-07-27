@@ -185,7 +185,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
 |:------------------------------------------------------ |:-------- |:----------- |
-| [AG Grid](https://www.ag-grid.com/)                    | JS       | - |
+| [AG Grid](https://www.ag-grid.com/)                    | JS       | Advanced JS and CSS grid |
 | [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library |
 | [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
 | [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
@@ -197,6 +197,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tiny MCE editor](https://github.com/tinymce/tinymce)  | JS       | #1 JS library for rich text editing. Available for React, Vue and Angular |
 | [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
+| [Zeropc](https://www.zerorpc.io)                       | Python NodeJS | Light-weight, language-agnostic library for distributed comms between server-side processes e.g. link JS and Python |
 
 ### UI/Code Generators & App Scaffolding
 
@@ -290,18 +291,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Documentation Platforms
 
-| SYSTEM NAME                                                 | DESCRIPTION                                                      |
-| :---------------------------------------------------------- | :--------------------------------------------------------------- |
-| [Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management. Free for < 10 users |
-| [Docsify](https://docsify.js.org)                           | Generates HTML documents from .md files on-the-fly               | 
-| [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React    |
-| [Gitbook](https://www.gitbook.com)                          | Web host for documentation. Expensive, no OSS allowance          |
+| SYSTEM NAME                                                 | DESCRIPTION                                                                  |
+| :---------------------------------------------------------- | :--------------------------------------------------------------------------- |
+| [Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management. Free for < 10 users             |
+| [Docsify](https://docsify.js.org)                           | Generates HTML documents from .md files on-the-fly                           | 
+| [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React                |
+| [Doxygen](https://www.doxygen.nl)                           | Free, open source, cross-platform automated documentation generator          |
+| [Gitbook](https://www.gitbook.com)                          | Web host for documentation. Expensive, no OSS allowance                      |
 | [MarkDoc](https://markdoc.dev)                              | - |
-| [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                           |
-| [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                  |
-| [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects        |
+| [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                                       |
+| [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                              |
+| [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects                    |
 | [ReDoc](https://github.com/Redocly/redoc)                   | Generate API documentation from OpenAPI (formerly Swagger) definitions (OSS) |
-| [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents               |
+| [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents                           |
 
 ### Environments as a Service (EAAS), Container & Cloud Systems
 
