@@ -18,7 +18,6 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Backend-as-a-Service (BAAS) \& Database Systems](#backend-as-a-service-baas--database-systems)
 - [Platforms-as-a-Service (PAAS)](#platforms-as-a-service-paas)
 - [Remote Access \& Security](#remote-access--security)
-- [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
 - [Server Management Dashboard](#server-management-dashboard)
 - [Servers \& Server Utilities](#servers--server-utilities)
 - [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
@@ -268,24 +267,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | ----------------------------------------- | --------------------------------------------------- |
 | [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                 |
 | [Kasm](https://kasmweb.com)               | Access remote desktops via browser                  |
-| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network   |
-
-## Environments as a Service (EAAS), Container & Cloud Systems
-
-| SYSTEM NAME                                                                         | DESCRIPTION                                                        |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Codesandbox](https://codesandbox.io)                                               | - |
-| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform (OSS)                |
-| [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
-| [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
-| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                    |
-| [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                       |
-| [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
-| [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
-| [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
-| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [OpenStack](https://www.openstack.org/) | - |
-| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |              
+| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network   |      
 
 ## Server Management Dashboard
 
@@ -324,7 +306,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Fly.io](https://fly.io) | - |
 | Google Cloud Platform (GCP) | - |
 | [Green for Geeks](https://www.greengeeks.com/cpanel-hosting) | - |
-|  Heroku | - |
+| Heroku | - |
 | [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
 | [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
 | IBM | - |
@@ -335,6 +317,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | Oracle | - |
 | Oracle Free Tier | - |
 | [OVH Cloud](https://www.ovhcloud.com/en-gb/) | - |
+| [Paperspace](https://www.paperspace.com/) | - |
 | [Redswitches](https://www.redswitches.com/) | - |
 | [Scaleway](https://www.scaleway.com/en) | - |
 | [Surge.sh](https://surge.sh/) | - |
@@ -376,6 +359,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
+- [ ] Grafana
 - [ ] [Devdocs.io](https://devdocs.io/)
 - [ ] [UnderPass](https://www.lambdatest.com/underpass/) - By LambdaTest
 - [ ] [Oxygen](https://oxygenhq.org/)

@@ -259,6 +259,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [DevPi](https://www.devpi.net/)                         | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
 | [Eggplant](https://www.keysight.com/us/en/products/software/software-testing/eggplant-test.html) | - | - | - |
 | [Gatling](https://gatling.io)                           | JS       | Performance    | Performance testing (OSS)                                 |
+| [Gauge](https://gauge.org)                              | JS Python| Testing        | By Thoughtworks. Works with Taiko.                        |
+| [Helium](https://github.com/mherrmann/helium)           | Python   | Web App        | |
 | [HTTPIE](https://httpie.io)                             | Python   | API            | A desktop API testing client, handles JSON.               |
 | + [HTTPIE](https://github.com/httpie/cli)               | Python   | API            | Also available CLI for `http` requests                    |
 | [K6](https://k6.io/open-source)                         | JS       | Performance    | Load testing (OSS)                                        |
@@ -268,6 +270,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Locust](https://locust.io)                             | Python   | Performance    | Python load testing                                       |
 | [Nose2](https://nose2.io)                               | Python   | Testing        | Improved Python `unittest`                                |
 | [Nox](https://nox.thea.codes/en/stable/)                | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)     |
+| [Oxygen](https://oxygenhq.org)                          | -        | -              | - |
 | [Playwright](https://playwright.dev)                    | VARIOUS  | Testing        | E2E / functional testing                                  |
 | [Pre-Commit](https://github.com/pre-commit/pre-commit)  | Git      | Infrastructure | Framework for managing multi-language pre-commit hooks    |
 | [Puppetry](https://puppetry.app)                        | DSL      | Testing        | No code automation E2E                                    |
@@ -281,7 +284,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Sikuli](https://github.com/smysnk/sikuli-framework) | - | - | - |
 | [Squash Test](https://www.squashtest.com)               | N/A      | Management     | Self-hostable test management platform (OSS)              |
 | [Swagger](https://swagger.io)                           | N/A      | API            | API testing tool by SmartBear                             |
-| [Taiko](https://taiko.dev/) | - | - | - |
+| [Taiko](https://taiko.dev/) | - | - | Node.js library for testing modern web applications (OSS) |
 | [Tox](https://tox.wiki/en/4.16.0/)                      | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)            |
 | [Watir](http://watir.com/) | - | - | - |
 
@@ -304,6 +307,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                                         | DESCRIPTION                                                        |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| [Codesandbox](https://codesandbox.io)                                               | - |
 | [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                      |
 | [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
 | [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
@@ -311,8 +315,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                       |
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
+| [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments |
+| [OpenStack](https://www.openstack.org/)                                             | - |
+| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
 
 ### Standalone Technology
