@@ -11,12 +11,13 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 - [Table of Contents](#table-of-contents)
 - [Front-end](#front-end)
-  - [Python UI (Desktop \& Web) Frameworks](#python-ui-desktop--web-frameworks)
-  - [CSS \& JavaScript UI Frameworks \& Component Libraries](#css--javascript-ui-frameworks--component-libraries)
+  - [Desktop \& Web UI Frameworks (Python)](#desktop--web-ui-frameworks-python)
+  - [UI Frameworks \& Component Libraries](#ui-frameworks--component-libraries)
   - [Desktop GUI Components](#desktop-gui-components)
   - [UI Libraries \& Tools](#ui-libraries--tools)
   - [UI/Code Generators \& App Scaffolding](#uicode-generators--app-scaffolding)
 - [Back-end](#back-end)
+  - [Desktop Frameworks](#desktop-frameworks)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
@@ -30,7 +31,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Front-end
 
-### Python UI (Desktop & Web) Frameworks
+### Desktop & Web UI Frameworks (Python)
 
 | SYSTEM NAME                                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
@@ -74,7 +75,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
 
-### CSS & JavaScript UI Frameworks & Component Libraries
+### UI Frameworks & Component Libraries
 
 | SYSTEM NAME                                                 | LANGUAGE | GROUPING      | DESCRIPTION                                       |
 |:----------------------------------------------------------- |:-------- |:------------- |:------------------------------------------------- |
@@ -86,11 +87,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass                   |
 | [Wails](https://github.com/wailsapp/wails)                  | Go       | UI framework  | -                                                 |
 | - | - | - | - |
-| [AlpineJS](https://alpinejs.dev)                            | JS CSS   | Web framework | Lightweight, JavaScript framework                 |
+| [AlpineJS](https://alpinejs.dev)                            | JS       | Web framework | Lightweight, JavaScript framework                 |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                     |
-| [Preact](https://preactjs.com)                              | JS CSS   | Web framework | React derivation, focusing on speed               |
-| [Quasar](https://quasar.dev/)                               | JS CSS   | Web framework | Vue.JS based framework                            |
-| [SolidJS](https://www.solidjs.com)                          | JS CSS   | Web framework | Responsive, UI framework                          |
+| [Petite Vue](https://github.com/vuejs/petite-vue)           | JS       | Web framework | - |
+| [Preact](https://preactjs.com)                              | JS       | Web framework | React derivation, focusing on speed               |
+| [Quasar](https://quasar.dev/)                               | JS       | Web framework | Vue.JS based framework                            |
+| [SolidJS](https://www.solidjs.com)                          | JS       | Web framework | Responsive, UI framework                          |
 | [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web                   |
 | - | - | - | - |
 | [BitsUI](https://www.bits-ui.com)                           | JS CSS   | Primitive Lib | A collection of headless component primitives     |
@@ -137,7 +139,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components  | Elements & layouts using Tailwind CSS and Alpine.JS |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components  | Copy paste accessible for React and HTML            |
 | - | - | - | - |
-| [Pragmatic](https://github.com/atlassian/pragmatic-drag-and-drop) | JS | UI library  | By Atlassian. A low level drag and drop toolchain   |
 
 ### Desktop GUI Components
 
@@ -183,21 +184,22 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### UI Libraries & Tools
 
-| SYSTEM NAME                                            | LANGUAGE | DESCRIPTION |
-|:------------------------------------------------------ |:-------- |:----------- |
-| [AG Grid](https://www.ag-grid.com/)                    | JS       | Advanced JS and CSS grid |
-| [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library |
-| [DocTOC](https://github.com/thlorenz/doctoc)           | JS       | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node) |
-| [Editor JS](https://editorjs.io)                       | JS       | Block-style editor with a universal JSON output (OSS) |
-| [MarkDoc](https://github.com/markdoc/markdoc)          | JS       | Markdown-based authoring framework |
-| [Markdown It](https://github.com/markdown-it/markdown-it) | JS    | Markdown parser |
-| [Monaco](https://github.com/microsoft/monaco-editor)   | -        | By Microsoft. Code editor component |
-| [ReMark](https://github.com/remarkjs)                  | JS       | Markdown processor powered by plugins (OSS) |
-| [Sun Editor](https://github.com/JiHong88/SunEditor)    | JS       | WYSIWYG html editor, with no dependencies |
-| [Tiny MCE editor](https://github.com/tinymce/tinymce)  | JS       | #1 JS library for rich text editing. Available for React, Vue and Angular |
-| [TUI Editor](https://github.com/nhn/tui.editor)        | JS       | Markdown WYSIWYG Editor |
-| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app) | JS       | Vue 3 library supporting drag and drop in many configurations |
-| [Zeropc](https://www.zerorpc.io)                       | Python NodeJS | Light-weight, language-agnostic library for distributed comms between server-side processes e.g. link JS and Python |
+| SYSTEM NAME                                                       | LANGUAGE  | DESCRIPTION                                                                      |
+|:----------------------------------------------------------------- |:--------- |:-------------------------------------------------------------------------------- |
+| [AG Grid](https://www.ag-grid.com/)                               | JS        | Advanced JS and CSS grid                                                         |
+| [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library                           |
+| [DocTOC](https://github.com/thlorenz/doctoc)                      | JS        | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node)         |
+| [Editor JS](https://editorjs.io)                                  | JS        | Block-style editor with a universal JSON output (OSS)                            |
+| [MarkDoc](https://github.com/markdoc/markdoc)                     | JS        | Markdown-based authoring framework                                               |
+| [Markdown It](https://github.com/markdown-it/markdown-it)         | JS        | Markdown parser                                                                  |
+| [Monaco](https://github.com/microsoft/monaco-editor)              | ?         | By Microsoft. Code editor component                                              |
+| [Pragmatic](https://github.com/atlassian/pragmatic-drag-and-drop) | JS        | By Atlassian. A low level drag and drop toolchain UI library                     |
+| [ReMark](https://github.com/remarkjs)                             | JS        | Markdown processor powered by plugins (OSS)                                      |
+| [Sun Editor](https://github.com/JiHong88/SunEditor)               | JS        | WYSIWYG html editor, with no dependencies                                        |
+| [Tiny MCE editor](https://github.com/tinymce/tinymce)             | JS        | #1 JS library for rich text editing. Available for React, Vue and Angular        |
+| [TUI Editor](https://github.com/nhn/tui.editor)                   | JS        | Markdown WYSIWYG Editor                                                          |
+| [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)            | JS        | Vue 3 library supporting drag and drop in many configurations                    |
+| [Zeropc](https://www.zerorpc.io)                                  | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
 
 ### UI/Code Generators & App Scaffolding
 
@@ -218,6 +220,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                            |
 
 ## Back-end
+
+### Desktop Frameworks
+
+| SYSTEM NAME                                                                    | DESCRIPTION                                                  |
+| :----------------------------------------------------------------------------- | :----------------------------------------------------------- |
+| Electron | - |
+| Wails | - |
+| [Tauri](https://github.com/tauri-apps/tauri) | Integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
+| Neutralino? | - |
 
 ### Libraries & Tools
 
@@ -296,7 +307,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management. Free for < 10 users             |
 | [Docsify](https://docsify.js.org)                           | Generates HTML documents from .md files on-the-fly                           | 
 | [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React                |
-| [Doxygen](https://www.doxygen.nl)                           | Free, open source, cross-platform automated documentation generator          |
+| [Doxygen](https://www.doxygen.nl)                           | Automates the generation of documentation from source code comments (OSS)     |
 | [Gitbook](https://www.gitbook.com)                          | Web host for documentation. Expensive, no OSS allowance                      |
 | [MarkDoc](https://markdoc.dev)                              | - |
 | [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                                       |

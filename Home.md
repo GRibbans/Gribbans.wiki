@@ -40,7 +40,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
 - IDE: [VSCodium](https://vscodium.com), <s>[Cursor.sh](https://cursor.sh)</s>, [PyScripter](https://github.com/pyscripter/pyscripter)
 - Terminal: [GitUI](https://github.com/extrawurst/gitui), [LazyGit](https://github.com/jesseduffield/lazygit), [Midnight Commander](https://midnight-commander.org/)
 - Text: [IA Writer](https://ia.net/writer), [Typora](https://typora.io), [WriterSide](https://www.jetbrains.com/writerside)
-- Visual: [Affinity](https://affinity.serif.com/en-gb/), [Justinmind](https://www.justinmind.com),  [Figma](https://www.figma.com), [DrawIO](https://app.diagrams.net), [PenPot](https://www.penpot.app/), [ReCraft.ai](https://www.recraft.ai/), and [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve)
+- Visual: [Affinity](https://affinity.serif.com/en-gb/), [Figma](https://www.figma.com), [PenPot](https://www.penpot.app/), [Web Studio](https://webstudio.is/), [Justinmind](https://www.justinmind.com), [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve), and [DrawIO](https://app.diagrams.net)
 - AI Tools: [Ollama](https://ollama.com), [Msty](https://msty.app), [AnythingLLM](https://useanything.com), [Tabnine AI Code Completion](https://www.tabnine.com/ai-coding-assistant), <s>[Twinny (AI Code Assistant)](https://github.com/twinnydotdev/twinny)</s>
 - AI Models (top 3): [Phi-3 small](https://azure.microsoft.com/en-us/blog/introducing-phi-3-redefining-whats-possible-with-slms/), [Qwen2 1.5B](https://huggingface.co/Qwen/Qwen2-1.5B), [Gemma 2 9B](https://huggingface.co/blog/gemma2) 
 
@@ -56,7 +56,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
         </tr>
                   <tr></tr>
         <tr>
-            <td>✅ - Create list of useful practices for codepen.io; focus on CSS.</td>
+            <td>✅ - Create list of useful practices for codepen.io; focus on CSS. Refer to UIverse?</td>
         </tr>
                   <tr></tr>
         <tr>
@@ -68,7 +68,7 @@ _I use [Scoop](https://scoop.sh) as my Windows package manager._
         </tr>
                   <tr></tr>
         <tr>
-            <td>✅ - Combine the three technology lists into one page. Rework to be longer but simpler</td>
+            <td>✅ - Combine Web Animation, Data Viz, and 2/3D into once page. Have Image, Video and Audio as Digital Art.</td>
         </tr>
     </tbody>
 </table>
