@@ -12,11 +12,11 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [IDE \& Text (Code) Editors](#ide--text-code-editors)
 - [Terminal and CLIs](#terminal-and-clis)
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
-- [SAAS Cloud and Locally Hosted Platforms](#saas-cloud-and-locally-hosted-platforms)
+- [Software-as-a-Service (SAAS), \& Locally Hosted Platforms](#software-as-a-service-saas--locally-hosted-platforms)
 - [APM (Application Performance Monitoring), Quality \& Security](#apm-application-performance-monitoring-quality--security)
 - [SCM, VCS \& CI/CD](#scm-vcs--cicd)
-- [Database System](#database-system)
-- [PAAS](#paas)
+- [Backend-as-a-Service (BAAS) \& Database Systems](#backend-as-a-service-baas--database-systems)
+- [Platforms-as-a-Service (PAAS)](#platforms-as-a-service-paas)
 - [Remote Access \& Security](#remote-access--security)
 - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
 - [Server Management Dashboard](#server-management-dashboard)
@@ -136,6 +136,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Ghost](https://ghost.org)                       | Self-host on Docker                                 |
 | [Hygraph](https://hygraph.com)                   | -                                                   |
 | [Nocodb](https://nocodb.com)                     | -                                                   |
+| [Payload](https://payloadcms.com)                | - |
 | [Sanity](https://www.sanity.io)                  | SAAS                                                |
 | [Stackbit](https://www.stackbit.com)             |  -                                                  |
 | [Strapi](https://strapi.io)                      | Self hostable                                       |
@@ -143,7 +144,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                |
 | [Webiny](https://www.webiny.com)                 | -                                                   |
 
-## SAAS Cloud and Locally Hosted Platforms
+## Software-as-a-Service (SAAS), & Locally Hosted Platforms
 
 | SYSTEM NAME                              | HOST         | DESCRIPTION                                                          |
 | ---------------------------------------- | ------------ | -------------------------------------------------------------------- |
@@ -168,6 +169,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [RunMe](https://runme.dev)               | Local/Cloud  | Run code snippets directly from documentation                        |
 | [Rundeck](https://rundeck.com)           | Local        | Task & workflow automation                                           |
 | [Saltcorn](https://saltcorn.com)         | Local        | Self-hostable internal dev platform for building db'd web apps (OSS) |
+| [Temporal](https://temporal.io/)         | - | - |
 | [Tooljet](https://tooljet.com)           | Cloud        | Internal developer platform                                          |
 | [Trigger](https://trigger.dev)           | Cloud        | Task management, handle long running jobs                            |
 | [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                                     |
@@ -215,9 +217,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                                |
 | [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)         |
 
-## Database System
-
-<!-- FIXME - AIRTABLE ENTRY -->
+## Backend-as-a-Service (BAAS) & Database Systems
 
 | SYSTEM NAME                                          | HOST         | DESCRIPTION                                                            |
 | ---------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
@@ -232,20 +232,27 @@ Details on Headless CMS and tools on content until there is enough for another t
 | - | - | - | - |
 | [Dragonflydb.io](https://www.dragonflydb.io)         | Key Value    | Key-value store, drop in replacement for Redis                         |
 | [Redis](https://redis.io)                            | Key Value    | THe former OSS now not, 'big kahuna'                                   |
+| Rocks DB | - | - |
 | [Memcached](https://memcached.org)                   | Key Value    | - |
 | [Nats](http://nats.io)                               | Key Value    | - |
 | [RockDb](https://rocksdb.org)                        | Key Value    | - |
 | - | - | - | - |
+| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud | Low Latency Vector and NoSQL AI Database                               |
+| [Cloudflare D1](https://developers.cloudflare.com/d1)| Cloud        | Native serverless database. Available on Free and Paid plans           |
+| DyBase | - | - |
 | [Conduit](https://getconduit.dev/)                   | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
+| Hydraso | - | Postgres with scalable analytics./ Self hosted with Docker (OSS) |
 | [InfluxDB](https://github.com/influxdata/influxdb)   | Local, Cloud | - |
+| Maria DB | - | - |
 | [PostgreSQL Neon](https://neon.tech)                 | Local, Cloud | Serverless Postgres database                                           |
 | [Supabase](https://supabase.com)                     | Local, Cloud | Database, local host option                                            |
+| [Xata](https://xata.io)                              | Cloud        | Serverless data platform for PostgreSQL. Free tier 15GB data, 2GB file storage |
 | - | - | - | - |
 | [Prisma](https://www.prisma.io/)                     | Db Tools     | - |
 | [Mimalloc](https://github.com/microsoft/mimalloc)    | Db Tools     | - |
 | [Memcache](https://memcached.org/)                   | Db Tools     | Free high-performance, distributed memory object caching system (OSS)  |
 
-## PAAS
+## Platforms-as-a-Service (PAAS)
 
 _List of self hosted, OSS platform-as-a-source (PAAS)_
 
