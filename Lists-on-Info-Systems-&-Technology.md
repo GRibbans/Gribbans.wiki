@@ -14,7 +14,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [Software-as-a-Service (SAAS), \& Locally Hosted Platforms](#software-as-a-service-saas--locally-hosted-platforms)
 - [APM (Application Performance Monitoring), Quality \& Security](#apm-application-performance-monitoring-quality--security)
-- [SCM, VCS \& CI/CD](#scm-vcs--cicd)
+- [VCS \& CI/CD](#vcs--cicd)
 - [Backend-as-a-Service (BAAS) \& Database Systems](#backend-as-a-service-baas--database-systems)
 - [Platforms-as-a-Service (PAAS)](#platforms-as-a-service-paas)
 - [Remote Access \& Security](#remote-access--security)
@@ -192,16 +192,17 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [SonarLint](https://github.com/SonarSource/sonarlint-vscode) | - |
 | [SonarQube](https://www.sonarsource.com/products/sonarqube)  | - |
 
-## SCM, VCS & CI/CD
+## VCS & CI/CD
 
 | SYSTEM NAME                                                 | DESCRIPTION                                                                        |
 | :-----------------------------------------------------------| :--------------------------------------------------------------------------------- |
 | [Argo CD](https://github.com/argoproj/argo-cd)              | Kubernetes hosted Continuous Deployment                                            |
 | [Buddy](https://buddy.works)                                | CI/CD, claiming 'minimal-friction' automation platform                             |
-| [Buildbot](https://buildbot.net/)                           | -                                                                                  |
+| [Buildbot](https://buildbot.net/)                           | Python framework for automating software build, test, and release (OSS)            |
 | [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                                   |
 | [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                                 |
 | [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                                 |
+| Earthly                                                     | - |
 | [Flagger](https://github.com/fluxcd/flagger)                | Progressive delivery Kubernetes operator (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
 | [Flux CD](https://fluxcd.io)                                | Continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. (OSS) |
 | [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge' (OSS)                                 |
@@ -215,6 +216,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server                                            |
 | [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                                |
 | [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)         |
+| Travis CI                                                   | - |
 
 ## Backend-as-a-Service (BAAS) & Database Systems
 
@@ -359,83 +361,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
-- [ ] Grafana
-- [ ] [Devdocs.io](https://devdocs.io/)
-- [ ] [UnderPass](https://www.lambdatest.com/underpass/) - By LambdaTest
-- [ ] [Oxygen](https://oxygenhq.org/)
-- [ ] [KubeVirt](https://kubevirt.io/)
-- [ ] [Flux CD](https://fluxcd.io/)
-- [ ] [Flux 2](https://github.com/fluxcd/flux2)
-- [ ] [text](https://github.com/topics/gitops-toolkit)
-- [ ] [Open Tofu](https://opentofu.org/)
-- [ ] Work on 'Servers' table
-- [ ] [Devdocs.io](https://devdocs.io) API documentation browser, view docs for many frameworks and technologies
-- [ ] Work on 'Headless CMS' section. Add description for entries within.
-- [ ] Expand the 'Cloud / Web hosting' table
-- [ ] [Zima Blade mini server](https://www.zimaspace.com/products/blade-personal-nas)
-- [ ] Add section on PKMS plugins such as for Obsidian ExcaliDraw plugin etc.
-- [ ] [List of Obsidian templates on GitHub](https://github.com/topics/obsidian-template)
-- [ ] [Tauri](https://github.com/tauri-apps/tauri) - Integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
-- [ ] [LauDesk](https://github.com/SnarkyClark/luadesk)
-- [ ] [Proton](https://github.com/kusti8/proton-native)  React env for cross platform apps
-- [ ] [Revery](https://github.com/revery-ui/revery)
-- [ ] [ReasonML](https://reasonml.github.io)
-- [ ] [Love2D](https://love2d.org) Lua game dev
-- [ ] [NW JS](https://nwjs.io) Formerly Node-Webkit, lets you call all Node.js modules directly from DOM 
-- [ ] [Screen2Gif](https://github.com/NickeManarin/ScreenToGif)
-- [ ] [ASCII Cinema](https://asciinema.org) Record terminal activity as ASCII stream, instead of pixel/raster video. Extremely reduces file size.
-- [ ] [Peek](https://github.com/phw/peek) Record a section of a screen as a gif,
-- [ ] [Postman Flow](https://www.postman.com/product/flows)
-- [ ] PDoc3
-- [ ] Swagger UI
-- [ ] Flask-restplus
-- [ ] [MKDocs](https://www.mkdocs.org) Static site generator to create project documentation from Markdown.
-- [ ] [Doxygen](https://www.doxygen.nl) Free, cross-platform automated documentation (OSS)
-- [ ] [Portray](https://timothycrosley.github.io/portray)
-- [ ] [Pycco](https://pycco-docs.github.io/pycco)
-- [ ] [Nagare Project](https://github.com/nagareproject) _INTERESTING_
-- [ ] [Svelte Flow](https://svelteflow.dev)
-- [ ] [Medium CLI](https://github.com/djadmin/medium-cli)
-- [ ] [DAPR](https://dapr.io)
-- [ ] [TKinter DnDR](https://github.com/the-pythonist/tkinter_dndr)
-- [ ] [Gitjournal](https://gitjournal.io), 
-- [ ] [Rundeck](https://www.rundeck.com),
-- [ ] [Graphviz](https://graphviz.org), 
-- [ ] [Okular](https://okular.kde.org/en-gb) Universal document viewer: PDF, EPub, DjVU, MD / JPEG, PNG, GIF, Tiff, WebP / CBR and CBZ 
-- [ ] [Sengi](https://nicolasconstant.github.io/sengi) 
-- [ ] [Screaming Frog SEO](https://www.screamingfrog.co.uk/seo-spider) Website crawler for technical SEO site audits.
-- [ ] [Sigil](https://sigil-ebook.com) Text editor focused on ebook creation (and repair)
-- [ ] [Scrivener](https://www.literatureandlatte.com/scrivener) Word processor but more an idea / project management tool for writers
-- [ ] High-Logic MainType
-- [ ] HTTrack
-- [ ] Git Kraken
-- [ ] Double Commander
-- [x] Jelly Fin
-- [ ] HFSExplorer
-- [ ] Balena Etcher
-- [ ] Sublime Merge
-- [ ] Git Butler
-- [ ] GitGraph 
-- [ ] Wireshark
-- [ ] ProcessExplorer
-- [ ] Rufus 
-- [ ] Tropy
-- [ ] Rundeck
-- [x] OpenMediaVault, 
-- [ ] [httpie](https://httpie.io)
-- [x] Create Cloud / Hosting table
-- [ ] Look into: Split SAAS into dev platforms and other??
-- [ ] [Superfile](https://github.com/yorukot/superfile) - terminal application
-- [ ] [Podman-tui](https://github.com/containers/podman-tui) - terminal application
-- [ ] [Dry](https://github.com/moncho/dry) - terminal application to manage Docker and Docker Swarm.
-- [ ] [LazySQL](https://github.com/jorgerojas26/lazysql) - terminal application
-- [ ] [kDash](https://github.com/kdash-rs/kdash) - terminal application
-- [ ] [AutoHotKey](https://www.autohotkey.com) 
-- [ ] [Coder]() - set up your own dev env in your cloud infrastructure, with built-in WireGuard VPN
-- [ ] [Notabug]() - Free code hosting for OSS projects
-- [ ] [Prefect](https://www.prefect.io/opensource)
-- [ ] [Open Props](https://open-props.style)
-- [ ] [SourceHut](https://sourcehut.org)
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
