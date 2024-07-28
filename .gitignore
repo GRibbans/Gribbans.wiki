@@ -1,6 +1,8 @@
 # ---------------------- CUSTOM GITIGNORE CONFIG DETAILS ---------------------- #
 
 project-management/
+settings.json
+.markdownlint.json
 
 # ---------------------- BOILERPLATE GITIGNORE CONFIG DETAILS ---------------------- #
 

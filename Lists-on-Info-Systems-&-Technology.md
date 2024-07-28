@@ -87,6 +87,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Notepad++](https://notepad-plus-plus.org/)                   | Free source code editor (OSS), low CPU (and therefore lower power consumption aka 'greener')         |
 | [PyCharm](https://www.jetbrains.com/pycharm/)                 | By Jetbrains. Focused on Python development                                                          |
 | [PyScripter](https://www.embarcadero.com/free-tools/pyscripter/free-download) | Free IDE from Embarcadero (Delphi language)                                          |
+| [Puck](https://github.com/measuredco/puck)                    | Online React focused visual editor |
 | [Spyder](https://www.spyder-ide.org/)                         | Free scientific environment written in Python (OSS)                                                  |
 | [SublimeText](https://www.sublimetext.com/)                   | Text editor for code, markup and prose. Smart completions based on existing code in a project.       |
 | [VSCode](https://code.visualstudio.com)                       | Microsofts IDE based on VSCodium                                                                     |

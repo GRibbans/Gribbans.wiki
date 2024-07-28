@@ -17,7 +17,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [UI Libraries \& Tools](#ui-libraries--tools)
   - [UI/Code Generators \& App Scaffolding](#uicode-generators--app-scaffolding)
 - [Back-end](#back-end)
-  - [Desktop Frameworks](#desktop-frameworks)
+  - [Desktop Frameworks \& Installers](#desktop-frameworks--installers)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
@@ -109,6 +109,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Hover](https://www.hover.dev)                              | JS CSS   | Components  | Animated UI component set                           |
 | [Hono](https://hono.dev)                                    | JS CSS   | Components  | =                                                   |
 | [Marko](https://markojs.com)                                | JS CSS   | Components  | Extends HTML for dynamic sites                      |
+| [Next UI](https://nextui.org/)                              | JS CSS   | Components  | Styled, customizable UI components for Next JS      |
 | [Nuxt UI](https://ui.nuxt.com)                              | JS CSS   | Components  | Collection of styled, customizable UI components    |
 | [Plain Admin](https://plainadmin.com)                       | JS CSS   | Components  | Component library                                   |
 | [Preline](https://preline.co)                               | JS CSS   | Components  | React, Vue, and HTML5 ready                         |
@@ -181,6 +182,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Node system](https://github.com/Akascape/TkNodeSystem)                                      | TKinter       | <expand> element |
 | [Video player](https://github.com/Akascape/tkVideoPlayer)                                    | TKinter       | Drop in video player element, style how you wish |
 | [Visualiser](https://github.com/Akascape/TkVisualizer)                                       | TKinter       | <expand> element |
+| - | - | - |
+| [NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt)                                       | QT            | |
 
 ### UI Libraries & Tools
 
@@ -199,7 +202,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tiny MCE editor](https://github.com/tinymce/tinymce)             | JS        | #1 JS library for rich text editing. Available for React, Vue and Angular        |
 | [TUI Editor](https://github.com/nhn/tui.editor)                   | JS        | Markdown WYSIWYG Editor                                                          |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)            | JS        | Vue 3 library supporting drag and drop in many configurations                    |
-| [Zeropc](https://www.zerorpc.io)                                  | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
+| [Zerorpc](https://www.zerorpc.io)                                 | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
 
 ### UI/Code Generators & App Scaffolding
 
@@ -221,22 +224,24 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Back-end
 
-### Desktop Frameworks
+### Desktop Frameworks & Installers
 
 | SYSTEM NAME                                                                    | DESCRIPTION                                                  |
 | :----------------------------------------------------------------------------- | :----------------------------------------------------------- |
-| Electron | - |
+| [Electron](https://www.electronjs.org/) | - |
+| [Electron Forge](https://www.electronforge.io) | - |
 | Wails | - |
 | [Tauri](https://github.com/tauri-apps/tauri) | Integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
-| Neutralino? | - |
+
 
 ### Libraries & Tools
 
 | SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                       |
 |:--------------------------------------------------------------- |:-------- |:----------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
+| [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax. |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
-| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Enhanced clarity while debugging                                  |
+| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging                                  |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                              |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
@@ -250,6 +255,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
 | [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                 |
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
+| SQLAcademy | | |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
