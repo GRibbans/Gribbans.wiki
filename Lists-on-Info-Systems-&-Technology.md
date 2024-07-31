@@ -124,6 +124,8 @@ _Scope: File / Information / Reference / Project Management_
 
 _Scope: Content Generation and Management_
 
+> <mark>Table is WIP</mark>
+
 Details on Headless CMS and tools on content until there is enough for another table. 
 
 | SYSTEM NAME                                      | DESCRIPTION                                         |
@@ -224,39 +226,39 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 ## Backend-as-a-Service (BAAS) & Database Systems
 
-| SYSTEM NAME                                          | HOST         | DESCRIPTION                                                            |
-| ---------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
-| [DuckDB](https://duckdb.org/)                        | Local/Embed  | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
-| [LibSQL](https://turso.tech/libsql)                  | Local/Embed  | SQLite fork                                                            |
-| [Pocketbase](https://pocketbase.io)                  | Local/Embed  | Embedded database, REST API, authentication (OSS)                      |
-| [SQLite](https://github.com/sqlite/sqlite)           | Local/Embed  | SQLite database, REST API, authentication                              |
-| - | - | - | - |
-| [Airtable](https://www.airtable.com)                 | Spreadsheet  | Excel in cyberspace                                                    |
-| [Baserow](https://baserow.io/)                       | Spreadsheet  | Generate internal apps from data structures, OSS Airtable alt          | 
-| [NoCoDB](https://github.com/nocodb/nocodb)           | Spreadsheet  | Free open source Excel in cyber space Airtable (OSS)                   |
-| - | - | - | - |
-| [Dragonflydb.io](https://www.dragonflydb.io)         | Key Value    | Key-value store, drop in replacement for Redis                         |
-| [Redis](https://redis.io)                            | Key Value    | THe former OSS now not, 'big kahuna'                                   |
-| Rocks DB | - | - |
-| [Memcached](https://memcached.org)                   | Key Value    | - |
-| [Nats](http://nats.io)                               | Key Value    | - |
-| [RockDb](https://rocksdb.org)                        | Key Value    | - |
-| - | - | - | - |
-| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud | Low Latency Vector and NoSQL AI Database                               |
-| [Cloudflare D1](https://developers.cloudflare.com/d1)| Cloud        | Native serverless database. Available on Free and Paid plans           |
-| DyBase | - | - |
-| [Conduit](https://getconduit.dev/)                   | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
-| [Firebase](https://firebase.google.com/)             | Cloud        | Google database offering. |
-| Hydraso | - | Postgres with scalable analytics./ Self hosted with Docker (OSS) |
-| [InfluxDB](https://github.com/influxdata/influxdb)   | Local, Cloud | - |
-| Maria DB | - | - |
-| [PostgreSQL Neon](https://neon.tech)                 | Local, Cloud | Serverless Postgres database                                           |
-| [Supabase](https://supabase.com)                     | Local, Cloud | Database, local host option                                            |
-| [Xata](https://xata.io)                              | Cloud        | Serverless data platform for PostgreSQL. Free tier 15GB data, 2GB file storage |
-| - | - | - | - |
-| [Prisma](https://www.prisma.io/)                     | Db Tools     | - |
-| [Mimalloc](https://github.com/microsoft/mimalloc)    | Db Tools     | - |
-| [Memcache](https://memcached.org/)                   | Db Tools     | Free high-performance, distributed memory object caching system (OSS)  |
+| SYSTEM NAME                                                 | HOST         | DESCRIPTION                                                            |
+| ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [DuckDB](https://duckdb.org/)                               | Local/Embed  | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
+| [LibSQL](https://turso.tech/libsql)                         | Local/Embed  | SQLite fork                                                            |
+| [Pocketbase](https://pocketbase.io)                         | Local/Embed  | Embedded database, REST API, authentication (OSS)                      |
+| [SQLite](https://github.com/sqlite/sqlite)                  | Local/Embed  | SQLite database, REST API, authentication                              |
+| ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [Airtable](https://www.airtable.com)                        | Spreadsheet  | Excel in cyberspace                                                    |
+| [Baserow](https://baserow.io/)                              | Spreadsheet  | Generate internal apps from data structures, OSS Airtable alt          | 
+| [NoCoDB](https://github.com/nocodb/nocodb)                  | Spreadsheet  | Free open source Excel in cyber space Airtable (OSS)                   |
+| ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [Dragonflydb.io](https://www.dragonflydb.io)                | Key Value    | Key-value store, drop in replacement for Redis                         |
+| [Redis](https://redis.io)                                   | Key Value    | THe former OSS now not, 'big kahuna'                                   |
+| <mark>Rocks DB</mark>                                       | -            | -                                                                      |
+| [Memcached](https://memcached.org)                          | Key Value    | -                                                                      |
+| [Nats](http://nats.io)                                      | Key Value    | -                                                                      |
+| [RockDb](https://rocksdb.org)                               | Key Value    | -                                                                      |
+| ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud | Low Latency Vector and NoSQL AI Database                       |
+| [Cloudflare D1](https://developers.cloudflare.com/d1)       | Cloud        | Native serverless database. Available on Free and Paid plans           |
+| <mark>DyBase</mark>                                         | -            | -                                                                      |
+| [Conduit](https://getconduit.dev/)                          | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
+| [Firebase](https://firebase.google.com/)                    | Cloud        | Google database offering.                                              |
+| <mark>Hydraso</mark>                                        | -            | Postgres with scalable analytics./ Self hosted with Docker (OSS)       |
+| [InfluxDB](https://github.com/influxdata/influxdb)          | Local, Cloud | -                                                                      |
+| <mark>Maria DB</mark>                                       | -            | -                                                                      |
+| [PostgreSQL Neon](https://neon.tech)                        | Local, Cloud | Serverless Postgres database                                           |
+| [Supabase](https://supabase.com)                            | Local, Cloud | Database, local host option                                            |
+| [Xata](https://xata.io)                                     | Cloud        | Serverless data platform for PostgreSQL. Free tier 15GB data, 2GB file storage |
+| ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [Prisma](https://www.prisma.io/)                            | Db Tools     | -                                                                      |
+| [Mimalloc](https://github.com/microsoft/mimalloc)           | Db Tools     | -                                                                      |
+| [Memcache](https://memcached.org/)                          | Db Tools     | Free high-performance, distributed memory object caching system (OSS)  |
 
 ## Platforms-as-a-Service (PAAS)
 
@@ -304,7 +306,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## Cloud, Compute & Web Hosting
 
-> Table is _WIP_
+> <mark>Table is WIP</mark>
 
 | SYSTEM NAME                                           | DESCRIPTION                 |
 | ----------------------------------------------------- | --------------------------- |
