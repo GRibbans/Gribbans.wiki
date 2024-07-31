@@ -26,11 +26,13 @@ Covering JavaScript and CSS3 tools.
 | [Easing.js](http://robertpenner.com/easing)      | Easing function to play with feeling-of motion.                    |
 | [GSAP.js](https://gsap.com)                      | Premier web animation library.                                     |
 | [Kute.js](https://thednp.github.io/kute.js)      | Javascript animation engine.                                       |
-| [Locomotive.js](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects. |
-| [Lottiefiles](https://lottiefiles.com/free-animations) | AAE animations |
+| [Locomotive](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects.    |
+| [Lottie Files](https://lottiefiles.com)          | AAE animations |
+| [Motion](https://motion.dev)                     | Javascript animation toolbox.                                      |
 | [Popmotion.js](https://popmotion.io)             | Javascript animation toolbox.                                      |
 | [Preload.js](https://createjs.com/preloadjs)     | A JS library to manage and co-ordinate loading of assets and data. |
 | [Raphael.js](http://raphaeljs.com)               | JS library to simplify using vector graphics on the web.           |
+| [Remotion](https://www.remotion-animated.dev/)   | - |
 | [React Spring](https://react-spring.dev)         | Animation library for React applications.                          |
 | [Sal.js](https://mciastek.github.io/sal)         | Lightweight JavaScript scroll animation library                    |
 | [Theatre](https://www.theatrejs.com)             | JS animation library, interacts with THREE.js.                     |

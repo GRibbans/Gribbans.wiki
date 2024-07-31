@@ -140,6 +140,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Sanity](https://www.sanity.io)                  | SAAS                                                |
 | [Stackbit](https://www.stackbit.com)             |  -                                                  |
 | [Strapi](https://strapi.io)                      | Self hostable                                       |
+| [Tina CMS](https://tina.io/)                     | - |
 | [Cockroach Labs](https://www.cockroachlabs.com)  | _Web content editor_ Editor for composable websites |
 | [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                |
 | [Webiny](https://www.webiny.com)                 | -                                                   |
@@ -302,6 +303,8 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## Cloud, Compute & Web Hosting
 
+> Table is _WIP_
+
 | SYSTEM NAME                                           | DESCRIPTION                 |
 | ----------------------------------------------------- | --------------------------- |
 | Azure |
@@ -324,6 +327,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [OVH Cloud](https://www.ovhcloud.com/en-gb/) | - |
 | [Paperspace](https://www.paperspace.com/) | - |
 | [Redswitches](https://www.redswitches.com/) | - |
+| [Render](https://render.com/) | - |
 | [Scaleway](https://www.scaleway.com/en) | - |
 | [Surge.sh](https://surge.sh/) | - |
 | Vercel | - |

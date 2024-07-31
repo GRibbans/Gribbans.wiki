@@ -67,6 +67,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 - [Improviz](https://improviz.rumblesan.com/) - web-based generative graphic platform.
 - [Hydra at ojack](https://hydra.ojack.xyz/) - web-based generative graphic platform.
 - [P5 Live](https://teddavis.org/p5live/) - web-based generative graphic platform.
+- [Nodes](https://nodes.io/) - node-based UI for generative design 
 
 ## Shaders (GLSL)
 

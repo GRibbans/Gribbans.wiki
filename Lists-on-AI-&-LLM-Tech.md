@@ -12,7 +12,6 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 - [Table of Contents](#table-of-contents)
 - [AI Models](#ai-models)
-- [Standalone Utility Tools \& Apps](#standalone-utility-tools--apps)
 - [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
   - [LLM is Locally Hosted](#llm-is-locally-hosted)
   - [LLM is 3rd Party Hosted](#llm-is-3rd-party-hosted)
@@ -37,37 +36,34 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 
 This is just a list of model I have tried or made note of due to exceptional scoring in tests. All LLM models below have been released to the public, and so can be hosted locally.
 
-| LLM NAME                | PARAMETER   | FILE SIZE   | CONTEXT SIZE | RELEASE DATE | DESCRIPTION |
-| :-----------------------| ----------- | ----------- | ------------ | ------------ | :---------- |
-| [IBM Granite](https://github.com/ibm-granite/granite-code-models) | 8B | 4.6GB | 8.192K | 21-May-24 | For code generation, code explanation, code fixing etc. | 
-| [Llama3.1](https://ollama.com/library/llama3.1)                   | 8B | 4.7GB | 128K | <mark>23-Jul-24</mark> | By Meta. 70B (40GB) and 405B (231GB) also available |
-| [Llama3 Instruct](https://ollama.com/library/llama3)              | 8B | 4.7GB | - | - | By Meta, 8B is the budget mode from its latest release |
-| [Mistral 7B](https://ollama.com/library/mistral)                  | 7.3B | 4.1GB | 4k (sliding) | 27-Sep-23 | General purpose AI |
-| [Mistral NeMo](https://ollama.com/library/mistral-nemo)           | 12B | 7.1GB | 128K | <mark>24-Jul-24</mark> | General purpose AI |
-| [Openhermes v2.5](https://ollama.com/library/openhermes)          | 7.24B | 4.1GB | 8.192K | 11-Feb-23 | Fine-tuned by Teknium on Mistral with fully open datasets |
-| [Phi 3 Mini 4K](https://ollama.com/library/phi3)                  | 3.8B | 2.3GB | 4K | - | By Microsoft. Update to the Phi 3 model. |
-| [Phi 3 Small](https://ollama.com/library/phi3)                    | 3.8B | 2.3GB | - | - | Microsofts new small, but powerful (equiv. GPT 3.5) |
-| [Qwen v2](https://github.com/QwenLM/Qwen2)                        | 7B & 1.5B | 4.4GB & 0.9GB | - | - | 1.5B model, good for IDE code completion |
-| [Wizard LM2](https://ollama.com/library/wizardlm2)                | 7B | 4.1GB | - | - | MS's previous SOTA, May 2024. Fastest model (worst reasoning in WLM2 range) |
-| [Yi v1.5](https://ollama.com/library/yi)                          | 6B | 3.5GB | - | - | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data |
-| :-----------------------| ----------- | ----------- | ------------ | ------------ | :---------- |
-| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b)            | 6.7B | 7.2GB | - | - | Its highest test score is for coding in: Python |
-| [CodeGeex4](https://huggingface.co/THUDM/codegeex4-all-9b)        | 9B | 5.5GB | - | - | Currently it is highest scoring sub 10B param model for coding | 
-| [Codegemma Instruct](https://ollama.com/library/codegemma)        | 7B | 5.0GB | - | - | - | 
-| [CodeQwen 2.0](https://ollama.com/library/codeqwen)               | 7B | 4.4GB | - | - | Its highest test score is for coding in: _JS_ |
-| [Codestral](https://mistral.ai/news/codestral/)                   | 22B | 13GB | - | - | Mistrals first model focused on code generation, req. large capacity GPU |
-| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) | 16B | 8.9GB | - | - | Best coding model (July 2024), but req. large capacity GPU |
-| [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder)   | 6.7B | 3.8GB | - | - | - | 
-| :-----------------------| ----------- | ----------- | ------------ | ------------ | :---------- |
-| [All-minilm](https://ollama.com/library/all-minilm)               | 22M | 45MB | - | - | Embedding (RAG) model |
-| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M | 669MB | - | - | Embedding (RAG) model |
-| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text)   | 137M | 274MB | - | - | Embedding (RAG) model |
+| LLM NAME                                                          | PARAMETER | FILE SIZE | CONTEXT SIZE | RELEASE DATE       | DESCRIPTION                                                                    |
+| :-----------------------------------------------------------------| --------- | --------- | ------------ | ------------------ | :----------------------------------------------------------------------------- |
+| [IBM Granite](https://github.com/ibm-granite/granite-code-models) | 8B        | 4.6GB     | 8.192K       | 21-May-24          | For code generation, code explanation, code fixing etc.                        | 
+| [Llama3.1](https://ollama.com/library/llama3.1)                   | 8B        | 4.7GB     | 128K         | <mark>23Jul</mark> | By Meta. 70B (40GB) and 405B (231GB) also available                            |
+| [Llama3 Instruct](https://ollama.com/library/llama3)              | 8B        | 4.7GB     | -            | -                  | By Meta, 8B is the budget mode from its latest release                         |
+| [Mistral 7B](https://ollama.com/library/mistral)                  | 7.3B      | 4.1GB     | 4k           | 27-Sep-23          | General purpose AI                                                             |
+| [Mistral NeMo](https://ollama.com/library/mistral-nemo)           | 12B       | 7.1GB     | 128K         | <mark>24Jul</mark> | General purpose AI                                                             |
+| [Openhermes v2.5](https://ollama.com/library/openhermes)          | 7.24B     | 4.1GB     | 8.192K       | 11-Feb-23          | Fine-tuned by Teknium on Mistral with fully open datasets                      |
+| [Phi 3 Mini 4K](https://ollama.com/library/phi3)                  | 3.8B      | 2.3GB     | 4K           | -                  | By Microsoft. Update to the Phi 3 model.                                       |
+| [Phi 3 Small](https://ollama.com/library/phi3)                    | 3.8B      | 2.3GB     | -            | -                  | Microsofts new small, but powerful (equiv. GPT 3.5)                            |
+| [Qwen v2](https://github.com/QwenLM/Qwen2)                        | 7B & 1.5B | 4.4+0.9GB | -            | -                  | 1.5B model, good for IDE code completion                                       |
+| [Wizard LM2](https://ollama.com/library/wizardlm2)                | 7B        | 4.1GB     | -            | -                  | MS's previous SOTA, May 2024. Fastest model (worst reasoning in WLM2 range)    |
+| [Yi v1.5](https://ollama.com/library/yi)                          | 6B        | 3.5GB     | -            | -                  | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data                |
+| :-----------------------------------------------------------------| --------- | --------- | ------------ | ------------------ | :----------------------------------------------------------------------------- |
+| [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b)            | 6.7B      | 7.2GB     | -            | -                  | Its highest test score is for coding in: Python                                |
+| [CodeGeex4](https://huggingface.co/THUDM/codegeex4-all-9b)        | 9B        | 5.5GB     | -            | -                  | Currently it is highest scoring sub 10B param model for coding                 | 
+| [Codegemma Instruct](https://ollama.com/library/codegemma)        | 7B        | 5.0GB     | -            | -                  | -                                                                              | 
+| [CodeQwen 2.0](https://ollama.com/library/codeqwen)               | 7B        | 4.4GB     | -            | -                  | Its highest test score is for coding in: _JS_                                  |
+| [Codestral](https://mistral.ai/news/codestral/)                   | 22B       | 13GB      | -            | -                  | Mistrals first model focused on code generation, req. large capacity GPU       |
+| [DeepSeek-Coder-V2.1(0724)]                                       | ???       | ????      | -            | <mark>28Jul</mark> | Aider.chat ranks it second best model for coding related tasks. as at release  |
+| [Deepseek-coder v2](https://ollama.com/library/deepseek-coder-v2) | 16B       | 8.9GB     | -            | July-24            | Now former best coding model (July 2024), requires a large capacity GPU        |
+| [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder)   | 6.7B      | 3.8GB     | -            | -                  | -                                                                              | 
+| :-----------------------------------------------------------------| --------- | --------- | ------------ | ------------------ | :----------------------------------------------------------------------------- |
+| [All-minilm](https://ollama.com/library/all-minilm)               | 22M       | 45MB      | -            | -                  | Embedding (RAG) model                                                          |
+| [Mxbai-embed-large](https://ollama.com/library/mxbai-embed-large) | 335M      | 669MB     | -            | -                  | Embedding (RAG) model                                                          |
+| [Nomic-embed-text](https://ollama.com/library/nomic-embed-text)   | 137M      | 274MB     | -            | -                  | Embedding (RAG) model                                                          |
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
-
-## Standalone Utility Tools & Apps
-
-[OpenRouter](https://openrouter.ai/) -  unified interface for leveraging various Large Language Models (LLMs)
 
 ## End-User Systems with LLM Interaction
 
@@ -234,6 +230,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 
 ## To-do List
 
+- [ ] [OpenRouter](https://openrouter.ai/) -  unified interface for leveraging various Large Language Models (LLMs)
 - [ ] Add [TLDRaw](https://makereal.tldraw.com) - Converts drawings / images to HTML
 - [ ] Add [LangFlow](https://www.langflow.org) - LangChain GUI, designed with react-flow for prototyping AI flows
 - [ ] Add [LangFuse](https://github.com/langfuse) - LLM engineering platform, Docker-ready (OSS)
