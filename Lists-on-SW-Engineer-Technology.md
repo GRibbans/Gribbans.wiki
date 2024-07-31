@@ -363,7 +363,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                                | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
+| [Parcel](https://parceljs.org)                                                        | DX tool, zero configuration build system for JS |       
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
+| [Routify](https://routify.dev)                                                        | Advanced JS router: multiple Routers, multiple pages on a single layout |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                        | Browser based note taking app, uses the Web API IndexedDB |
 | [Snowpack](https://www.snowpack.dev)                                                  | fast frontend build tool for JS, supports many frameworks |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
