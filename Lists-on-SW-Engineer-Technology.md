@@ -365,6 +365,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                        | Browser based note taking app, uses the Web API IndexedDB |
+| [Snowpack](https://www.snowpack.dev)                                                  | fast frontend build tool for JS, supports many frameworks |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
 | [TextImage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
 | [VectorMaker](https://vectormaker.co/)                                                | Convert images into vector SVG |
@@ -374,16 +375,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-
 - [text](https://www.electronjs.org/docs/latest/tutorial/performance)
-- [text](https://www.electronjs.org/)
 - [text](https://www.electronjs.org/)
 - [ ] [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
 - [ ] [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
 - [ ] [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
 - [ ] [Bun](https://github.com/oven-sh/bun/) | JS | JavaScript runtime, bundler, test runner, and package manager |
 - [ ] [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
-- [ ] [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites)), written in Rust
+- [ ] [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites), written in Rust
 
 ### Completed ToDo Items
 - [x] ~~[Python Rio](https://rio.dev)~~
