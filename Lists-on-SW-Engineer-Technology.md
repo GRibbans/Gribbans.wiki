@@ -350,6 +350,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                                           | DESCRIPTION |
 | :------------------------------------------------------------------------------------ | :---------- |
+| [CanvasUI](https://github.com/canvasui/CanvasUI)                                      | WebGL canvas for webpage UI |
 | [CSS Grid Garden](https://cssgridgarden.com)                                          | Gamified CSS Grid practice |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite databases access and management |
 | [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium/VSCode |
