@@ -246,6 +246,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Cloudflare D1](https://developers.cloudflare.com/d1)| Cloud        | Native serverless database. Available on Free and Paid plans           |
 | DyBase | - | - |
 | [Conduit](https://getconduit.dev/)                   | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
+| [Firebase](https://firebase.google.com/)             | Cloud        | Google database offering. |
 | Hydraso | - | Postgres with scalable analytics./ Self hosted with Docker (OSS) |
 | [InfluxDB](https://github.com/influxdata/influxdb)   | Local, Cloud | - |
 | Maria DB | - | - |

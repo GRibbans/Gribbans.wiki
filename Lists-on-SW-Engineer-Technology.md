@@ -136,6 +136,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Tailkit](https://www.tailwind-kit.com)                   | JS CSS   | Components  | Tailwind CSS UI components                            |
 | + [Tailwind Elements](https://tw-elements.com)              | JS CSS   | Components  | Bootstrap components recreated with Tailwind CSS      |
 | + [Tailwind UI](https://tailwindui.com)                     | JS CSS   | Components  | React and Vue ready, plus vanilla HTML/CSS            |
+| [Tremor](https://www.tremor.so)                             | JS CSS   | Components  | Interesting set of components and blocks              |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components  | Vue focused library                                   |
 | + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components  | Paid, UI collection built with Vuetify                |
 | [Vuestic](https://ui.vuestic.dev)                           | JS CSS   | Components  | -                                                     |
@@ -216,6 +217,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [DivJoy](https://divjoy.com)                                                   | -                                                            |
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites     |
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                               |
+| [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)      | Boilerplate starter kits for various UI frameworks             |
 | [OpenUI](https://github.com/wandb/openui)                                      | Locally-hosted AI UI generator                               |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                               |
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                            |
@@ -355,6 +357,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)          | Specialist font panel, unique CSS handling, JS debugger | 
 | [Self-host Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                   | Creates `@font-face` to help self-host Google Fonts | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Selection covers new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
+| [Hypercolor](https://hypercolor.dev/)                                                 | - |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
