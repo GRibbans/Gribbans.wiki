@@ -172,7 +172,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [RunMe](https://runme.dev)               | Local/Cloud  | Run code snippets directly from documentation                        |
 | [Rundeck](https://rundeck.com)           | Local        | Task & workflow automation                                           |
 | [Saltcorn](https://saltcorn.com)         | Local        | Self-hostable internal dev platform for building db'd web apps (OSS) |
-| [Temporal](https://temporal.io/)         | - | - |
+| [Temporal](https://temporal.io/)         | -            | - |
 | [Tooljet](https://tooljet.com)           | Cloud        | Internal developer platform                                          |
 | [Trigger](https://trigger.dev)           | Cloud        | Task management, handle long running jobs                            |
 | [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                                     |
@@ -206,7 +206,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                                   |
 | [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                                 |
 | [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                                 |
-| Earthly                                                     | - |
+| [Earthly](https://earthly.dev)                             g | - |
 | [Flagger](https://github.com/fluxcd/flagger)                | Progressive delivery Kubernetes operator (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
 | [Flux CD](https://fluxcd.io)                                | Continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. (OSS) |
 | [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge' (OSS)                                 |
@@ -244,7 +244,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Nats](http://nats.io)                                      | Key Value    | -                                                                      |
 | [RockDb](https://rocksdb.org)                               | Key Value    | -                                                                      |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
-| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud | Low Latency Vector and NoSQL AI Database                       |
+| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud        | Low Latency Vector and NoSQL AI Database                       |
 | [Cloudflare D1](https://developers.cloudflare.com/d1)       | Cloud        | Native serverless database. Available on Free and Paid plans           |
 | <mark>DyBase</mark>                                         | -            | -                                                                      |
 | [Conduit](https://getconduit.dev/)                          | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
