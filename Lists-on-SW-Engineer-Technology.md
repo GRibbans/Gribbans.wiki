@@ -269,47 +269,46 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Testing
 
-| SYSTEM NAME                                             | LANGUAGE | GROUPING       | DESCRIPTION                                               |
-|:------------------------------------------------------- |:-------- |:-------------- |:--------------------------------------------------------- |
-| [Artillery](https://github.com/artilleryio/artillery)   | JS       | Performance    | - |
-| [Allure](https://github.com/allure-framework) | - | - | - |
-| [Behave](https://github.com/behave/behave) | - | - | - |
-| [Browserless](https://browserless.io)                   | N/A      | Testing        | Cloud test automation                                     |
-| [Bugasura](https://bugasura.io/)                        | N/A      | Testing        | AI-enabled bug reporting and issue tracking               |
-| [Concordion](https://concordion.org/index.html)         | Java     | Testing        | - |
-| [Cucumber](https://cucumber.io/) | - | - | - |
-| [Cypress](https://www.cypress.io/) | - | - | - |
-| [DevPi](https://www.devpi.net/)                         | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
-| [Eggplant](https://www.keysight.com/us/en/products/software/software-testing/eggplant-test.html) | - | - | - |
-| [Gatling](https://gatling.io)                           | JS       | Performance    | Performance testing (OSS)                                 |
-| [Gauge](https://gauge.org)                              | JS Python| Testing        | By Thoughtworks. Works with Taiko.                        |
-| [Helium](https://github.com/mherrmann/helium)           | Python   | Web App        | |
-| [HTTPIE](https://httpie.io)                             | Python   | API            | A desktop API testing client, handles JSON.               |
-| + [HTTPIE](https://github.com/httpie/cli)               | Python   | API            | Also available CLI for `http` requests                    |
-| [K6](https://k6.io/open-source)                         | JS       | Performance    | Load testing (OSS)                                        |
-| [Karma Runner](https://karma-runner.github.io/latest/index.html) | - | - | - |
-| [Katalon](https://katalon.com)                          | VARIOUS  | Testing        | UI and API testing, CI runnable                           |
-| [LambdaTest](https://www.lambdatest.com)                | VARIOUS  | Testing        | Cloud testing platform                                    |
-| [Locust](https://locust.io)                             | Python   | Performance    | Python load testing                                       |
-| [Nose2](https://nose2.io)                               | Python   | Testing        | Improved Python `unittest`                                |
-| [Nox](https://nox.thea.codes/en/stable/)                | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)     |
-| [Oxygen](https://oxygenhq.org)                          | -        | -              | - |
-| [Playwright](https://playwright.dev)                    | VARIOUS  | Testing        | E2E / functional testing                                  |
-| [Pre-Commit](https://github.com/pre-commit/pre-commit)  | Git      | Infrastructure | Framework for managing multi-language pre-commit hooks    |
-| [Puppetry](https://puppetry.app)                        | DSL      | Testing        | No code automation E2E                                    |
-| [Puppeteer](https://pptr.dev/)                          | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox)   |
-| [PyTest](https://docs.pytest.org/en/latest/)            | Python   | Testing        | Python testing                                            |
-|>> [pytest-env](https://pypi.org/project/pytest-env/)    | Python   | Testing        | Aet test env variables in `pytest.ini`/`pyproject.toml`   |
-|>> [PyTest Mock](https://pypi.org/project/pytest-mock/)  | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`    |
-| [Reqable](https://reqable.com)                          | N/A      | API            | Desktop API debugging and testing. Free community version |
-| [Visual Test](https://smartbear.com/product/visualtest) | N/A      | Testing        | By SMartBear. Automated regression comparative testing    |
-| [Sahi Pro](https://www.sahipro.com/) | - | - | - |
-| [Sikuli](https://github.com/smysnk/sikuli-framework) | - | - | - |
-| [Squash Test](https://www.squashtest.com)               | N/A      | Management     | Self-hostable test management platform (OSS)              |
-| [Swagger](https://swagger.io)                           | N/A      | API            | API testing tool by SmartBear                             |
-| [Taiko](https://taiko.dev/) | - | - | Node.js library for testing modern web applications (OSS) |
-| [Tox](https://tox.wiki/en/4.16.0/)                      | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)            |
-| [Watir](http://watir.com/) | - | - | - |
+| SYSTEM NAME                                                      | LANGUAGE | GROUPING       | DESCRIPTION                                               |
+|:---------------------------------------------------------------- |:-------- |:-------------- |:--------------------------------------------------------- |
+| [Artillery](https://github.com/artilleryio/artillery)            | JS       | Performance    | - |
+| [Allure](https://github.com/allure-framework)                    |          | -              | - |
+| [Behave](https://github.com/behave/behave)                       | -        | -              | - |
+| [Browserless](https://browserless.io)                            | N/A      | Testing        | Cloud test automation                                     |
+| [Bugasura](https://bugasura.io/)                                 | N/A      | Testing        | AI-enabled bug reporting and issue tracking               |
+| [Concordion](https://concordion.org/index.html)                  | Java     | Testing        | - |
+| [Cucumber](https://cucumber.io/)                                 | -        | -              | - |
+| [Cypress](https://www.cypress.io/)                               | -        | -              | - |
+| [DevPi](https://www.devpi.net/)                                  | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
+| [Gatling](https://gatling.io)                                    | JS       | Performance    | Performance testing (OSS)                                 |
+| [Gauge](https://gauge.org)                                       | JS Python| Testing        | By Thoughtworks. Works with Taiko.                        |
+| [Helium](https://github.com/mherrmann/helium)                    | Python   | Web App        | |
+| [HTTPIE](https://httpie.io)                                      | Python   | API            | A desktop API testing client, handles JSON.               |
+| + [HTTPIE](https://github.com/httpie/cli)                        | Python   | API            | Also available CLI for `http` requests                    |
+| [K6](https://k6.io/open-source)                                  | JS       | Performance    | Load testing (OSS)                                        |
+| [Karma Runner](https://karma-runner.github.io/latest/index.html) | -        | -              | - |
+| [Katalon](https://katalon.com)                                   | VARIOUS  | Testing        | UI and API testing, CI runnable                           |
+| [LambdaTest](https://www.lambdatest.com)                         | VARIOUS  | Testing        | Cloud testing platform                                    |
+| [Locust](https://locust.io)                                      | Python   | Performance    | Python load testing                                       |
+| [Nose2](https://nose2.io)                                        | Python   | Testing        | Improved Python `unittest`                                |
+| [Nox](https://nox.thea.codes/en/stable/)                         | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)     |
+| [Oxygen](https://oxygenhq.org)                                   | -        | -              | - |
+| [Playwright](https://playwright.dev)                             | VARIOUS  | Testing        | E2E / functional testing                                  |
+| [Pre-Commit](https://github.com/pre-commit/pre-commit)           | Git      | Infrastructure | Framework for managing multi-language pre-commit hooks    |
+| [Puppetry](https://puppetry.app)                                 | DSL      | Testing        | No code automation E2E                                    |
+| [Puppeteer](https://pptr.dev/)                                   | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox)   |
+| [PyTest](https://docs.pytest.org/en/latest/)                     | Python   | Testing        | Python testing                                            |
+|++ [pytest-env](https://pypi.org/project/pytest-env/)             | Python   | Testing        | Aet test env variables in `pytest.ini`/`pyproject.toml`   |
+|++ [PyTest Mock](https://pypi.org/project/pytest-mock/)           | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`    |
+| [Reqable](https://reqable.com)                                   | N/A      | API            | Desktop API debugging and testing. Free community version |
+| [Visual Test](https://smartbear.com/product/visualtest)          | N/A      | Testing        | By SMartBear. Automated regression comparative testing    |
+| [Sahi Pro](https://www.sahipro.com/)                             | -        | -              | - |
+| [Sikuli](https://github.com/smysnk/sikuli-framework)             | -        | -              | - |
+| [Squash Test](https://www.squashtest.com)                        | N/A      | Management     | Self-hostable test management platform (OSS)              |
+| [Swagger](https://swagger.io)                                    | N/A      | API            | API testing tool by SmartBear                             |
+| [Taiko](https://taiko.dev/)                                      | --       | -              | Node.js library for testing modern web applications (OSS) |
+| [Tox](https://tox.wiki/en/4.16.0/)                               | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)            |
+| [Watir](http://watir.com/)                                       | -        | -              | - |
 
 ### Documentation Platforms
 
@@ -377,6 +376,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
+- [ ] [Fastlite](https://answerdotai.github.io/fastlite/) - QoL improvements to _sqlite-utils_ 
 - [ ] [FastWSGI](https://github.com/jamesroberts/fastwsgi)
 - [ ] [React Spectrum](https://react-spectrum.adobe.com/react-spectrum/index.html)
 - [ ] [Electron performance](https://www.electronjs.org/docs/latest/tutorial/performance)
