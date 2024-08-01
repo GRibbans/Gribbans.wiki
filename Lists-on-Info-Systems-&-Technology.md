@@ -206,7 +206,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                                   |
 | [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                                 |
 | [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                                 |
-| [Earthly](https://earthly.dev)                             g | - |
+| [Earthly](https://earthly.dev)                              | - |
 | [Flagger](https://github.com/fluxcd/flagger)                | Progressive delivery Kubernetes operator (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
 | [Flux CD](https://fluxcd.io)                                | Continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. (OSS) |
 | [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge' (OSS)                                 |

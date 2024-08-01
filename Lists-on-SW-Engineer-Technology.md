@@ -239,7 +239,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | Wails | - |
 | [Tauri](https://github.com/tauri-apps/tauri) | Integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
 
-
 ### Libraries & Tools
 
 | SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                       |
@@ -378,8 +377,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Note Todo
 
-- [text](https://www.electronjs.org/docs/latest/tutorial/performance)
-- [text](https://www.electronjs.org/)
+- [ ] [FastWSGI](https://github.com/jamesroberts/fastwsgi)
+- [ ] [React Spectrum](https://react-spectrum.adobe.com/react-spectrum/index.html)
+- [ ] [Electron performance](https://www.electronjs.org/docs/latest/tutorial/performance)
+- [ ] [Electron JS](https://www.electronjs.org/)
 - [ ] [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
 - [ ] [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
 - [ ] [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
