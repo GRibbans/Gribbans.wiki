@@ -27,6 +27,7 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
   - [Miscellaneous Tools](#miscellaneous-tools)
   - [Plugins \& Extensions](#plugins--extensions)
     - [DaVinci Resolve Plugins](#davinci-resolve-plugins)
+  - [Inspiration Resources](#inspiration-resources)
   - [Web Articles and Video Tutorials](#web-articles-and-video-tutorials)
   - [Note Todo List](#note-todo-list)
   - [WIP Area](#wip-area)
@@ -203,6 +204,10 @@ Mostly for the Fusion Reactor Addon Manager.
 | [Upscaler](https://www.akascape.com/upscaler-fuse-for-resolve)                       | By Akascape. Uses AMD FidelityFX Super Resolution (FSR), Contrast Adaptive Sharpening (CAS) algorithm. |
 
 ***
+
+## Inspiration Resources
+
+- [Tympanus](https://tympanus.net/) - Tutorials from people with no skill issues.
 
 ## Web Articles and Video Tutorials
 

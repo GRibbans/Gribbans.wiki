@@ -276,6 +276,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Behave](https://github.com/behave/behave)                       | -        | -              | - |
 | [Browserless](https://browserless.io)                            | N/A      | Testing        | Cloud test automation                                     |
 | [Bugasura](https://bugasura.io/)                                 | N/A      | Testing        | AI-enabled bug reporting and issue tracking               |
+| [Chromatic](https://www.chromatic.com)                           | N/A      | Testing        | Visual testing & review tool for checking UI state        |
 | [Concordion](https://concordion.org/index.html)                  | Java     | Testing        | - |
 | [Cucumber](https://cucumber.io/)                                 | -        | -              | - |
 | [Cypress](https://www.cypress.io/)                               | -        | -              | - |
@@ -322,8 +323,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MarkDoc](https://markdoc.dev)                              | - |
 | [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                                       |
 | [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                              |
-| PDOC3 | - |
-| PyDoc | - |
+| <mark>PDOC3</mark> | - |
+| <mark>PyDoc</mark> | - |
 | [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects                    |
 | [ReDoc](https://github.com/Redocly/redoc)                   | Generate API documentation from OpenAPI (formerly Swagger) definitions (OSS) |
 | [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents                           |
