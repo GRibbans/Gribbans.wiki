@@ -139,6 +139,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Khroma](https://www.khroma.co/) - Colour palettes.
 - [Krita](https://krita.org/en) - Cross-platform software for creating digital art (OSS).
 - [Penpot](https://penpot.app) - Design and prototyping tool, an open-source Figma, cloud and self-hosted option available (OSS).
+- [Presentor](https://presentator.io/) - Free and Open source design feedback and presentation platform.
 - [UXPin](https://www.uxpin.com/) - Design UI with code-backed components.
 - [Web Studio](https://webstudio.is) - OSS alternative to Web Flow, Builder.io. Design tool but closer to an IDE than Figma. 
 
