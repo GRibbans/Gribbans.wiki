@@ -260,7 +260,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                             |
 | [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                 |
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
-| SQLAcademy | | |
+| [SQLAcademy](https://www.sqlalchemy.org)                        | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
+| [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | for interaction with SQL DBs, with Python objects                 |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
