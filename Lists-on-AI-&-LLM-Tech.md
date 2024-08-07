@@ -91,6 +91,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [GroqAI](https://console.groq.com/playground) * | AI Playground with fast inferrence. |
 | [Humata (Tilda)](https://www.humata.ai) | Model focused on the person, natural and realistic text. |
 | [HuggingFace Chat](https://huggingface.co/chat) * | Playground allowing access to a wide range of hosted models. |
+| [HuggingFace Spaces: Whisper Web](https://huggingface.co/spaces/Xenova/whisper-web) | Voice transcription from mic, file or url |
 | [Perplexity (Perplexity)](https://www.perplexity.ai) | Solid AI offering |
 | [Pi (Inflection AI)](https://pi.ai) | Interesting and original text analysis ability |
 | [Mistral AI (Mistral)](https://chat.mistral.ai/chat) | Very competant model |

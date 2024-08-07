@@ -38,6 +38,7 @@ Covering JavaScript and CSS3 tools.
 | [Theatre](https://www.theatrejs.com)             | JS animation library, interacts with THREE.js.                     |
 | [Tween.js](http://createjs.com/tweenjs)          | Library for tweening, animating HTML5 and JS properties.           |
 | [Velocity.js](http://velocityjs.org)             | Animation engine with the same API as jQuery's $.animate().        |
+| [Velvette](https://github.com/noamr/velvette)    | CSS view transitions                                               |
 | [VFX JS](https://amagi.dev/vfx-js)               | Apply WebGL shaders to HTML canvas elements                        |
 | [Vivus.js](https://github.com/maxwellito/vivus)  | Lightweight JavaScript class to animate SVGs.                      |
 

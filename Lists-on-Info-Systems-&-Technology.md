@@ -94,7 +94,9 @@ _Scope: File / Information / Reference / Project Management_
 | [VSCodium](https://github.com/VSCodium/vscodium)              | Underlying IDE which VSCode is built from (OSS)                                                      |
 | [WriterSide](https://www.jetbrains.com/writerside/)           | By Jetbrains. Text editor focused on writing documentation. Can export as a self contained website   |
 
-## Terminal and CLIs
+## Terminal CLI & TUI
+
+*Command line interface* (CLI), and *Test User Interface* (TUI).
 
 | SYSTEM NAME                                                   | GROUPING | DESCRIPTION |
 |:------------------------------------------------------------- |:-------- |:------------|
