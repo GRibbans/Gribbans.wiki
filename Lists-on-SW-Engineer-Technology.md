@@ -78,7 +78,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 ### UI Frameworks & Component Libraries
 
 | SYSTEM NAME                                                 | LANGUAGE | GROUPING      | DESCRIPTION                                           |
-|:----------------------------------------------------------- |:-------- |:------------- |:---------------------------------------------------   |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Atomizer](https://github.com/acss-io/atomizer)             | CSS      | Framework     | Interesting tool for CSS styling and files builds     |
 | [Bootstrap](https://getbootstrap.com/)                      | CSS      | Framework     | -                                                     |
 | [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)        | CSS      | Framework     | Utility complete framework < 45kb                     |
@@ -87,8 +87,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Milligram.io](https://milligram.io)                        | CSS      | Framework     | Minimalist CSS framework, only 2kb                    |
 | [Pico CSS](https://github.com/picocss/pico)                 | CSS      | Framework     | Minimal CSS Framework for semantic HTML               |
 | [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass                       |
-| [Wails](https://github.com/wailsapp/wails)                  | Go       | UI framework  | -                                                     |
-| -                                                           | -        | -             | -                                                     |                                                  |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
+| [Fyne](https://fyne.io)                                     | Go       | Desktop UI    | -                                                     | 
+| [Wails](https://github.com/wailsapp/wails)                  | Go       | Desktop UI    | -                                                     |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |                                               |
 | [Alpine JS](https://alpinejs.dev)                           | JS       | Web framework | Lightweight, JavaScript framework                     |
 | [Express JS](https://github.com/expressjs/express)          | JS       | Web framework | Minimalist framework for Node JS                      |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                         |
@@ -98,12 +100,12 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [SolidJS](https://www.solidjs.com)                          | JS       | Web framework | Responsive, UI framework                              |
 | [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web                       |
 | [Tachyons](https://tachyons.io)                             | JS       | Web framework | -                                                     |
-| -                                                           | -        | -             | -                                                     |
+|:----------------------------------------------------------- |:-------- |:------------- |:---------------------------------------------------   |
 | [BitsUI](https://www.bits-ui.com)                           | JS CSS   | Primitive Lib | A collection of headless component primitives         |
 | [Headless](https://github.com/rgossiaux/svelte-headlessui)  | JS CSS   | Primitive Lib | Svelte aligned                                        |
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components         |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                                |
-| -                                                           | -        | -             | -                                                     |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Catalyst](https://tailwindui.com/templates/catalyst)       | JS CSS   | Components    | Components library pack                               |
 | [Chakra v2](https://v2.chakra-ui.com)                       | JS CSS   | Components    | Modular, accessible library for React                 |
 | [Daisy UI](https://grid.glideapps.com)                      | JS CSS   | Components    | Component library for Tailwind CSS                    |
@@ -146,7 +148,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components    | -                                                     |
 | [Windstatic](https://windstatic.com)                        | JS CSS   | Components    | Elements & layouts using Tailwind CSS and Alpine.JS   |
 | [WindUI](https://wind-ui.com)                               | JS CSS   | Components    | Copy paste accessible for React and HTML              |
-| -                                                           | -        | -             | -                                                     |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 
 ### Desktop GUI Components
 
