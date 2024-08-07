@@ -10,7 +10,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Table of Contents](#table-of-contents)
 - [Personal Workflow](#personal-workflow)
 - [IDE \& Text (Code) Editors](#ide--text-code-editors)
-- [Terminal and CLIs](#terminal-and-clis)
+- [Terminal CLI \& TUI](#terminal-cli--tui)
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [Software-as-a-Service (SAAS), \& Locally Hosted Platforms](#software-as-a-service-saas--locally-hosted-platforms)
 - [APM (Application Performance Monitoring), Quality \& Security](#apm-application-performance-monitoring-quality--security)
@@ -153,6 +153,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 | SYSTEM NAME                              | HOST         | DESCRIPTION                                                          |
 | ---------------------------------------- | ------------ | -------------------------------------------------------------------- |
+| [Acticepieces](https://www.activepieces.com) | Local/Cloud | - |
 | [AirTable](https://www.airtable.com)     | Cloud        |                                                                      |
 | [AppSmith](https://appsmith.com)         | Local        | App-dev for internal tools                                           |
 | [AppWrite](https://appwrite.io)          | Cloud        | Dev platform                                                         |
@@ -162,6 +163,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Flutterflow](https://flutterflow.io)    | Cloud        | Developer platform for cross platform B2C apps                       |
 | [Glide](https://www.glideapps.com)       | Cloud        | Developer platform for internal apps, generous free tier             |
 | [Kestra](https://kestra.io)              | Local/Cloud  | Workflow and data pipeline automation                                |
+| [Make](https://www.make.com/en)          | Local/Cloud  | Workflow automation, top tier.                                       |
 | [n8n](https://n8n.io)                    | Local        | AI-enabled workflow and data automation (OSS)                        |
 | [Noodl](https://noodl.net)               | Local        | Free local AI assisted app development (OSS)                         |
 | [Pipedream](https://pipedream.com)       | Cloud        | Workflow middleware (like Zapier), generous free                     |

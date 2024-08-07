@@ -80,29 +80,30 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                 | LANGUAGE | GROUPING      | DESCRIPTION                                         |
 |:----------------------------------------------------------- |:-------- |:------------- |:--------------------------------------------------- |
 | [Atomizer](https://github.com/acss-io/atomizer)             | CSS      | Framework     | Interesting tool for CSS styling and files builds   |
+| [Bootstrap](https://getbootstrap.com/)                      | CSS      | Framework     | -                                                   |
 | [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)        | CSS      | Framework     | Utility complete framework < 45kb                   |
 | [Bulma](https://bulma.io)                                   | CSS      | Framework     | Useful for SvelteKit, until ecosystem matures       |
 | [Halfmoon](https://www.gethalfmoon.com)                     | CSS      | Framework     | -                                                   |
-| [Milligram.io](https://milligram.io)                        | CSS      | Framework     | Minimalist CSS framework, only 2kb
+| [Milligram.io](https://milligram.io)                        | CSS      | Framework     | Minimalist CSS framework, only 2kb                  |
 | [Pico CSS](https://github.com/picocss/pico)                 | CSS      | Framework     | Minimal CSS Framework for semantic HTML             |
 | [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass                     |
 | [Wails](https://github.com/wailsapp/wails)                  | Go       | UI framework  | -                                                   |
-| - | - | - | - |
-| [AlpineJS](https://alpinejs.dev)                            | JS       | Web framework | Lightweight, JavaScript framework                   |
+| -                                                           | -        | -             | -                                                   |                                                  |
+| [Alpine JS](https://alpinejs.dev)                           | JS       | Web framework | Lightweight, JavaScript framework                   |
+| [Express JS](https://github.com/expressjs/express)          | JS       | Web framework | Minimalist framework for Node JS                    |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                       |
-| [Petite Vue](https://github.com/vuejs/petite-vue)           | JS       | Web framework | - |
+| [Petite Vue](https://github.com/vuejs/petite-vue)           | JS       | Web framework | -                                                   |
 | [Preact](https://preactjs.com)                              | JS       | Web framework | React derivation, focusing on speed                 |
 | [Quasar](https://quasar.dev/)                               | JS       | Web framework | Vue.JS based framework                              |
 | [SolidJS](https://www.solidjs.com)                          | JS       | Web framework | Responsive, UI framework                            |
 | [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web                     |
-| [Tachyons](https://tachyons.io)                            | -        | Web framework | - |
-| - | - | - | - |
+| [Tachyons](https://tachyons.io)                             | JS       | Web framework | -                                                   |
+| -                                                           | -        | -             | -                                                   |
 | [BitsUI](https://www.bits-ui.com)                           | JS CSS   | Primitive Lib | A collection of headless component primitives       |
 | [Headless](https://github.com/rgossiaux/svelte-headlessui)  | JS CSS   | Primitive Lib | Svelte aligned                                      |
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components       |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                              |
-| - | - | - | - |
-| Bootstrap
+| -                                                           | -        | -             | -                                                   |
 | [Catalyst](https://tailwindui.com/templates/catalyst)       | JS CSS   | Components  | Components library pack                               |
 | [Chakra v2](https://v2.chakra-ui.com)                       | JS CSS   | Components  | Modular, accessible library for React                 |
 | [Daisy UI](https://grid.glideapps.com)                      | JS CSS   | Components  | Component library for Tailwind CSS                    |
@@ -110,7 +111,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Flowbite](https://flowbite.com/)                           | JS CSS   | Components  | Versions for React, Vue, Svelte etc.                  |
 | [Fresh](https://fresh.deno.dev)                             | JS CSS   | Components  | -                                                     |
 | [Hover](https://www.hover.dev)                              | JS CSS   | Components  | Animated UI component set                             |
-| [Hono](https://hono.dev)                                    | JS CSS   | Components  | =                                                     |
+| [Hono](https://hono.dev)                                    | JS CSS   | Components  | -                                                     |
+| [Mantine](https://mantine.dev)                              | JS CSS   | Components  | -                                                     |
 | [Material UI](https://mui.com/material-ui)                  | JS CSS   | Components  | React lib implementing Google's Material Design (OSS) |
 | [Marko](https://markojs.com)                                | JS CSS   | Components  | Extends HTML for dynamic sites                        |
 | [Next UI](https://nextui.org/)                              | JS CSS   | Components  | Styled, customizable UI components for Next JS        |
