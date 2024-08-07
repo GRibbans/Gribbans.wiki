@@ -140,48 +140,49 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Ghost](https://ghost.org)                       | Self-host on Docker                                 |
 | [Hygraph](https://hygraph.com)                   | -                                                   |
 | [Nocodb](https://nocodb.com)                     | -                                                   |
-| [Payload](https://payloadcms.com)                | - |
+| [Payload](https://payloadcms.com)                |  -                                                  |
 | [Sanity](https://www.sanity.io)                  | SAAS                                                |
 | [Stackbit](https://www.stackbit.com)             |  -                                                  |
 | [Strapi](https://strapi.io)                      | Self hostable                                       |
-| [Tina CMS](https://tina.io/)                     | - |
+| [Tina CMS](https://tina.io/)                     |  -                                                  |
 | [Cockroach Labs](https://www.cockroachlabs.com)  | _Web content editor_ Editor for composable websites |
 | [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                |
 | [Webiny](https://www.webiny.com)                 | -                                                   |
 
 ## Software-as-a-Service (SAAS), & Locally Hosted Platforms
 
-| SYSTEM NAME                              | HOST         | DESCRIPTION                                                          |
-| ---------------------------------------- | ------------ | -------------------------------------------------------------------- |
-| [Acticepieces](https://www.activepieces.com) | Local/Cloud | - |
-| [AirTable](https://www.airtable.com)     | Cloud        |                                                                      |
-| [AppSmith](https://appsmith.com)         | Local        | App-dev for internal tools                                           |
-| [AppWrite](https://appwrite.io)          | Cloud        | Dev platform                                                         |
-| [Bildr](https://www.bildr.com)           | Cloud        | B2C web app developer platform                                       |
-| [Bubble](https://bubble.io)              | Cloud        | B2C web app developer platform                                       |
-| [DronaHQ](https://www.dronahq.com)       | Cloud        | Low code app development platform for internal apps                  |
-| [Flutterflow](https://flutterflow.io)    | Cloud        | Developer platform for cross platform B2C apps                       |
-| [Glide](https://www.glideapps.com)       | Cloud        | Developer platform for internal apps, generous free tier             |
-| [Kestra](https://kestra.io)              | Local/Cloud  | Workflow and data pipeline automation                                |
-| [Make](https://www.make.com/en)          | Local/Cloud  | Workflow automation, top tier.                                       |
-| [n8n](https://n8n.io)                    | Local        | AI-enabled workflow and data automation (OSS)                        |
-| [Noodl](https://noodl.net)               | Local        | Free local AI assisted app development (OSS)                         |
-| [Pipedream](https://pipedream.com)       | Cloud        | Workflow middleware (like Zapier), generous free                     |
-| [Postman Flows](https://www.postman.com) | -            | Visual creation of API-driven workflows                              |
-| [Plasmic](https://www.plasmic.app)       | Local/Cloud  | React focused B2C app dev                                            |
-| [Prisma](https://www.prisma.io)          | Local/Cloud  | ORM for NodeJS, database tool                                        |
-| [Refine](https://refine.dev)             | Local        | React-based meta framework for data-heavy CRUD apps                  |
-| [Relume](https://www.relume.io)          | Cloud        | AI assisted 'NoLoCo' developer platform                              |
-| [Retool](https://retool.com)             | Cloud        | Internal developer platform                                          |
-| [RunMe](https://runme.dev)               | Local/Cloud  | Run code snippets directly from documentation                        |
-| [Rundeck](https://rundeck.com)           | Local        | Task & workflow automation                                           |
-| [Saltcorn](https://saltcorn.com)         | Local        | Self-hostable internal dev platform for building db'd web apps (OSS) |
-| [Temporal](https://temporal.io/)         | -            | - |
-| [Tooljet](https://tooljet.com)           | Cloud        | Internal developer platform                                          |
-| [Trigger](https://trigger.dev)           | Cloud        | Task management, handle long running jobs                            |
-| [Thunkable](https://thunkable.com)       | Cloud        | NoLoCode mobile app dev platform                                     |
-| [Windmill](https://windmill.dev)         | Local/Cloud  | Developer platform for internal tools (OSS)                          |
-    
+| SYSTEM NAME                                   | HOST         | DESCRIPTION                                                 |
+| --------------------------------------------- | ------------ | ----------------------------------------------------------- |
+| [Active Pieces](https://www.activepieces.com) | Local/Cloud  |                                                             |
+| [AirTable](https://www.airtable.com)          | Cloud        |                                                             |
+| [Appflowy](https://www.appflowy.io)           | Local/Cloud  | Collaborative workspace; projects, wikis etc. plus AI       |
+| [AppSmith](https://appsmith.com)              | Local        | App-dev for internal tools                                  |
+| [AppWrite](https://appwrite.io)               | Cloud        | Dev platform                                                |
+| [Bildr](https://www.bildr.com)                | Cloud        | B2C web app developer platform                              |
+| [Bubble](https://bubble.io)                   | Cloud        | B2C web app developer platform                              |
+| [DronaHQ](https://www.dronahq.com)            | Cloud        | Low code app development platform for internal apps         |
+| [Flutterflow](https://flutterflow.io)         | Cloud        | Developer platform for cross platform B2C apps              |
+| [Glide](https://www.glideapps.com)            | Cloud        | Developer platform for internal apps, generous free tier    |
+| [Kestra](https://kestra.io)                   | Local/Cloud  | Workflow and data pipeline automation                       |
+| [Make](https://www.make.com/en)               | Local/Cloud  | Workflow automation, top tier.                              |
+| [n8n](https://n8n.io)                         | Local        | AI-enabled workflow and data automation (OSS)               |
+| [Noodl](https://noodl.net)                    | Local        | Free local AI assisted app development (OSS)                |
+| [Pipedream](https://pipedream.com)            | Cloud        | Workflow middleware (like Zapier), generous free            |
+| [Postman Flows](https://www.postman.com)      | -            | Visual creation of API-driven workflows                     |
+| [Plasmic](https://www.plasmic.app)            | Local/Cloud  | React focused B2C app dev                                   |
+| [Prisma](https://www.prisma.io)               | Local/Cloud  | ORM for NodeJS, database tool                               |
+| [Refine](https://refine.dev)                  | Local        | React-based meta framework for data-heavy CRUD apps         |
+| [Relume](https://www.relume.io)               | Cloud        | AI assisted 'NoLoCo' developer platform                     |
+| [Retool](https://retool.com)                  | Cloud        | Internal developer platform                                 |
+| [RunMe](https://runme.dev)                    | Local/Cloud  | Run code snippets directly from documentation               |
+| [Rundeck](https://rundeck.com)                | Local        | Task & workflow automation                                  |
+| [Saltcorn](https://saltcorn.com)              | Local        | Setup internal dev platform, for data-driven web apps (OSS) |
+| [Temporal](https://temporal.io/)              | -            |                                                             |
+| [Tooljet](https://tooljet.com)                | Cloud        | Internal developer platform                                 |
+| [Trigger](https://trigger.dev)                | Cloud        | Task management, handle long running jobs                   |
+| [Thunkable](https://thunkable.com)            | Cloud        | NoLoCode mobile app dev platform                            |
+| [Windmill](https://windmill.dev)              | Local/Cloud  | Developer platform for internal tools (OSS)                 |
+         
 ## APM (Application Performance Monitoring), Quality & Security
 
 | SYSTEM NAME                                                  | DESCRIPTION                                                                          |
@@ -193,40 +194,40 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Logfire](https://pydantic.dev/logfire)                      | Python oriented observability platform (OSS)                                         |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry)      | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
 | [Open Telemetry](https://opentelemetry.io)                   | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
-| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools |
+| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools                                              |
 | [Rollbar](https://rollbar.com/)                              | Realtime error detection, and prediction. Free tier 5k error events pm               |
 | [Sentry](https://sentry.io/welcome)                          | Most used, Monitoring with Docker self-host option (OSS)                             |
 | [SigNoz](https://github.com/SigNoz/signoz)                   | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
-| [SonarLint](https://github.com/SonarSource/sonarlint-vscode) | - |
-| [SonarQube](https://www.sonarsource.com/products/sonarqube)  | - |
+| [SonarLint](https://github.com/SonarSource/sonarlint-vscode) |                                                                                      |
+| [SonarQube](https://www.sonarsource.com/products/sonarqube)  |                                                                                      |
 
 ## VCS & CI/CD
 
-| SYSTEM NAME                                                 | DESCRIPTION                                                                        |
-| :-----------------------------------------------------------| :--------------------------------------------------------------------------------- |
-| [Argo CD](https://github.com/argoproj/argo-cd)              | Kubernetes hosted Continuous Deployment                                            |
-| [Buddy](https://buddy.works)                                | CI/CD, claiming 'minimal-friction' automation platform                             |
-| [Buildbot](https://buildbot.net/)                           | Python framework for automating software build, test, and release (OSS)            |
-| [CircleCI](https://circleci.com)                            | Remote access. Generous free tier of 6,000 hours                                   |
-| [Codeberg](https://codeberg.org)                            | Git remote host, free for OSS code                                                 |
-| [Concourse CI](https://github.com/concourse/concourse)      | Automation pipeline, commonly used for CI/CD (OSS)                                 |
-| [Earthly](https://earthly.dev)                              | - |
-| [Flagger](https://github.com/fluxcd/flagger)                | Progressive delivery Kubernetes operator (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
-| [Flux CD](https://fluxcd.io)                                | Continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. (OSS) |
-| [Forgejo](https://forgejo.org)                              | Self-hosted lightweight software Git 'forge' (OSS)                                 |
-| [Fossil SCM](https://www.fossil-scm.org)                    | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.           |
-| [Gitea](https://about.gitea.com)                            | Code hosting, CI/CD, project management tools, package management                  |
-| [Gitness](https://gitness.com)                              | Self-hostable SVC, CI/CD (OSS)                                                     |
-| [GoCD](https://www.gocd.org/)                               | Free and open source CICD from ThoughtWork (OSS)                                   |
-| [Gogs](https://gogs.io)                                     | Self-hostable SVC, CI/CD (OSS)                                                     |
-| [Harness](https://www.harness.io)                           | Git repo host, CI/CD, Feature Flags, IaC Management                                |
-| [Jenkins X](https://jenkins-x.io)                           | CI/CD with Kubernetes. GitOps, Tekton pipelines, Secrets management                |
-| [Semaphore](https://semaphoreci.com/)                       | Aims to streamline developer workflows. Considered very fast. Free 7k cloud min/pm |
-| [Skaffold](https://skaffold.dev)                            | building, pushing and deploying your app to Kubernetes |
-| [Soft Serve](https://github.com/charmbracelet/soft-serve) * | Local-host Git with built-in SSH server                                            |
-| [TeamCity](https://www.jetbrains.com/teamcity)              | JetBrains mini GitHub, can be Docker hosted locally                                |
-| [Tekton](https://tekton.dev)                                | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)         |
-| Travis CI                                                   | - |
+| SYSTEM NAME                                               | DESCRIPTION                                                                    |
+| :-------------------------------------------------------- | :----------------------------------------------------------------------------- |
+| [Argo CD](https://github.com/argoproj/argo-cd)            | Kubernetes hosted Continuous Deployment                                        |
+| [Buddy](https://buddy.works)                              | CI/CD, claiming 'minimal-friction' automation platform                         |
+| [Buildbot](https://buildbot.net/)                         | Python framework for automating software build, test, and release (OSS)        |
+| [CircleCI](https://circleci.com)                          | Remote access. Generous free tier of 6,000 hours                               |
+| [Codeberg](https://codeberg.org)                          | Git remote host, free for OSS code                                             |
+| [Concourse CI](https://github.com/concourse/concourse)    | Automation pipeline, commonly used for CI/CD (OSS)                             |
+| [Earthly](https://earthly.dev)                            | -                                                                              |
+| [Flagger](https://github.com/fluxcd/flagger)              | Manage  Kubernetes deployments (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
+| [Flux CD](https://fluxcd.io)                              | Continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. (OSS)  |
+| [Forgejo](https://forgejo.org)                            | Self-hosted lightweight software Git 'forge' (OSS)                             |
+| [Fossil SCM](https://www.fossil-scm.org)                  | Non-Git based SCM. Features inc. Wiki, documentation timeline, chat etc.       |
+| [Gitea](https://about.gitea.com)                          | Code hosting, CI/CD, project management tools, package management              |
+| [Gitness](https://gitness.com)                            | Self-hostable SVC, CI/CD (OSS)                                                 |
+| [GoCD](https://www.gocd.org/)                             | Free and open source CICD from ThoughtWork (OSS)                               |
+| [Gogs](https://gogs.io)                                   | Self-hostable SVC, CI/CD (OSS)                                                 |
+| [Harness](https://www.harness.io)                         | Git repo host, CI/CD, Feature Flags, IaC Management                            |
+| [Jenkins X](https://jenkins-x.io)                         | CI/CD with Kubernetes. GitOps, Tekton pipelines, Secrets management            |
+| [Semaphore](https://semaphoreci.com/)                     | Streamline developer workflow. Very performant. Free 7k cloud min/pm           |
+| [Skaffold](https://skaffold.dev)                          | building, pushing and deploying your app to Kubernetes                         |
+| [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local-host Git with built-in SSH server                                        |
+| [TeamCity](https://www.jetbrains.com/teamcity)            | JetBrains mini GitHub, can be Docker hosted locally                            |
+| [Tekton](https://tekton.dev)                              | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)     |
+| Travis CI                                                 |                                                                              - |
 
 ## Backend-as-a-Service (BAAS) & Database Systems
 
