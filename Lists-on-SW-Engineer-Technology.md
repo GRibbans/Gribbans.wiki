@@ -95,6 +95,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Quasar](https://quasar.dev/)                               | JS       | Web framework | Vue.JS based framework                              |
 | [SolidJS](https://www.solidjs.com)                          | JS       | Web framework | Responsive, UI framework                            |
 | [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web                     |
+| [Tachyons](https://tachyons.io)                            | -        | Web framework | - |
 | - | - | - | - |
 | [BitsUI](https://www.bits-ui.com)                           | JS CSS   | Primitive Lib | A collection of headless component primitives       |
 | [Headless](https://github.com/rgossiaux/svelte-headlessui)  | JS CSS   | Primitive Lib | Svelte aligned                                      |
