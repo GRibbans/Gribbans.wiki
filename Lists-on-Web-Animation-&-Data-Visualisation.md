@@ -28,6 +28,7 @@ Covering JavaScript and CSS3 tools.
 | [Kute.js](https://thednp.github.io/kute.js)      | Javascript animation engine.                                       |
 | [Locomotive](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects.    |
 | [Lottie Files](https://lottiefiles.com)          | AAE animations |
+| Motion UI
 | [Motion](https://motion.dev)                     | Javascript animation toolbox.                                      |
 | [Popmotion.js](https://popmotion.io)             | Javascript animation toolbox.                                      |
 | [Preload.js](https://createjs.com/preloadjs)     | A JS library to manage and co-ordinate loading of assets and data. |
