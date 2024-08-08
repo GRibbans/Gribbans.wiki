@@ -239,9 +239,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                    | DESCRIPTION                                                       |
 | :--------------------------------------------- | :---------------------------------------------------------------- |
-| [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Appsweb apps.| 
+| [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Apps         | 
 | [Electron](https://www.electronjs.org/)        | -                                                                 |
 | [Electron Forge](https://www.electronforge.io) | -                                                                 |
+| [Fyne](https://fyne.io)                        | -                                                                 |
 | [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go                |
 | [Tauri](https://github.com/tauri-apps/tauri)   | Integrate any front-end framework that compiles to HTML/JS/ CSS   |
 
@@ -250,9 +251,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                       |
 |:--------------------------------------------------------------- |:-------- |:----------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
-| [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax. |
+| [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.    |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
-| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging                                  |
+| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging   |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
 | [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                              |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                            |
@@ -375,6 +376,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Parcel](https://parceljs.org)                                                        | DX tool, zero configuration build system for JS |       
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
 | [Routify](https://routify.dev)                                                        | Advanced JS router: multiple Routers, multiple pages on a single layout |
+| [Svelte REPL](https://svelte.dev/repl)                                                | Svelte sandbox correctly configured SvelteKit alternative available also |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                        | Browser based note taking app, uses the Web API IndexedDB |
 | [Snowpack](https://www.snowpack.dev)                                                  | fast frontend build tool for JS, supports many frameworks |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |

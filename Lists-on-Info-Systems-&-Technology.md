@@ -210,7 +210,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Buildbot](https://buildbot.net/)                         | Python framework for automating software build, test, and release (OSS)        |
 | [CircleCI](https://circleci.com)                          | Remote access. Generous free tier of 6,000 hours                               |
 | [Codeberg](https://codeberg.org)                          | Git remote host, free for OSS code                                             |
-| [Concourse CI](https://github.com/concourse/concourse)    | Automation pipeline, commonly used for CI/CD (OSS)                             |
+| [Concourse CI](https://github.com/concourse/concourse)    | From VMWare. Container based automation pipelines inc. CI/CD flows (OSS)       |
 | [Drone](https://www.drone.io)                             | -                                                                              |
 | [Earthly](https://earthly.dev)                            | -                                                                              |
 | [Flagger](https://github.com/fluxcd/flagger)              | Manage  Kubernetes deployments (deploy: Canary, A/B Testing, Blue/Green) (OSS) |
@@ -228,7 +228,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local-host Git with built-in SSH server                                        |
 | [TeamCity](https://www.jetbrains.com/teamcity)            | JetBrains mini GitHub, can be Docker hosted locally                            |
 | [Tekton](https://tekton.dev)                              | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)     |
-| [Travis CI ](https://www.travis-ci.com)                   |                                               |                                                                              - |
+| [Travis CI](https://www.travis-ci.com)                    |                                                                              - |
 
 ## Backend-as-a-Service (BAAS) & Database Systems
 
