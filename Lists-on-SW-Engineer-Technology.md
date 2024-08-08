@@ -17,7 +17,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [UI Libraries \& Tools](#ui-libraries--tools)
   - [UI/Code Generators \& App Scaffolding](#uicode-generators--app-scaffolding)
 - [Back-end](#back-end)
-  - [Desktop Frameworks \& Installers](#desktop-frameworks--installers)
+  - [Cross-Platform Enabling](#cross-platform-enabling)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
@@ -235,14 +235,15 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Back-end
 
-### Desktop Frameworks & Installers
+### Cross-Platform Enabling
 
-| SYSTEM NAME                                        | DESCRIPTION                                                  |
-| :------------------------------------------------- | :----------------------------------------------------------- |
-| [Electron](https://www.electronjs.org/)            | -                                                            |
-| [Electron Forge](https://www.electronforge.io)     | -                                                            |
-| [Wails](https://wails.io)                          | Build cross-platform desktop applications using Go           |
-| [Tauri](https://github.com/tauri-apps/tauri)       | Integrate any front-end framework that compiles to HTML, JS and CSS for building their user interface.
+| SYSTEM NAME                                    | DESCRIPTION                                                       |
+| :--------------------------------------------- | :---------------------------------------------------------------- |
+| [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Appsweb apps.| 
+| [Electron](https://www.electronjs.org/)        | -                                                                 |
+| [Electron Forge](https://www.electronforge.io) | -                                                                 |
+| [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go                |
+| [Tauri](https://github.com/tauri-apps/tauri)   | Integrate any front-end framework that compiles to HTML/JS/ CSS   |
 
 ### Libraries & Tools
 
