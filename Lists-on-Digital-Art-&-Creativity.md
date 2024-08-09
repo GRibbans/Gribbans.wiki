@@ -129,7 +129,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Darktable](https://www.darktable.org/) - A digital image workflow app inc. Lightroom (OSS).
 - [Topaz AI](https://www.topazlabs.com) - AI image and video enhancement, and upscaling (OSS).
 - [Tropy](https://tropy.org/) - Free open-source software that allows you to organize and describe photographs. Originally designed to support research material management.
-- [UpScayl](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS).
+- [UpScayl (AI)](https://github.com/upscayl/upscayl) - AI image up-scaling (OSS).
 
 ### Digital Image & Design Applications
 
@@ -146,17 +146,24 @@ N.B. For derivatives of VS Code/Codium.
 
 ### AI Image & Video Generation
 
-- [ReCraft](https://www.recraft.ai) - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
-- Replicate.com - (OSS)
-- Live-Portrait - Self-host option with >16GB RAM (OSS)
-- ToonCrafter - Take a MidJourney and turn into animation
+<mark>Section is WIP </mark>
+
+- Automatic111
+- ComfyUI
+- [ReCraft (AI)](https://www.recraft.ai) - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
+- Replicate.com (AI) - (OSS)
+- Live-Portrait (AI) - Self-host option with >16GB RAM (OSS)
+- Mid Journey (AI) - 
+- Stable Diffusion (AI) - 
+- SeaArt (AI) - 
+- ToonCrafter (AI) - Take a MidJourney static image, and turn into five second animation.
 
 ### Video Processing
 
-- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  tool for video post-production.
+- [AviSynth](http://avisynth.nl/index.php/Main_Page) -  Tool for video post-production.
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion.
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files.
-- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html)
+- [Cathodemer](https://www.hypertonal.net/cathodemer/features.html) - Simulate analogue video effects.
 - [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
 - [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
 - [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS).
