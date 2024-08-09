@@ -13,8 +13,8 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 - [Table of Contents](#table-of-contents)
 - [AI Models](#ai-models)
 - [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
-  - [LLM is Locally Hosted](#llm-is-locally-hosted)
-  - [LLM is 3rd Party Hosted](#llm-is-3rd-party-hosted)
+  - [Local Install Software](#local-install-software)
+  - [Remote Accessed Software](#remote-accessed-software)
   - [Coding Assistants](#coding-assistants)
 - [Application Development Platforms with LLM](#application-development-platforms-with-llm)
   - [Locally Hosted](#locally-hosted)
@@ -67,11 +67,12 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 ## End-User Systems with LLM Interaction
 
-### LLM is Locally Hosted
+### Local Install Software
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Desktop UI with RAG capabilities for local LLM |
+| [ChatGPTerminator](https://github.com/AineeJames/ChatGPTerminator) | - |
 | [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
 | [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
 | [Msty](https://msty.app) * | Desktop app for LLM chat |
@@ -79,7 +80,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [ShellGPT](https://github.com/TheR1D/shell_gpt) | Add LLM access and use within the terminal |
 | [Verba](https://github.com/weaviate/Verba) | Desktop UI with RAG capabilities to local LLM chat |
 
-### LLM is 3rd Party Hosted
+### Remote Accessed Software
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
