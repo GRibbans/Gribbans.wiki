@@ -59,7 +59,7 @@ _Scope: File / Information / Reference / Project Management_
 | [GitHub Projects](https://github.com/features/issues)      | Project management     | Create Issues, Projects, Roadmaps per GitHub repo |
 | [Linear](https://linear.app)                               | Project management     | Product management tool: Issues, Projects, Initiatives |
 | [Notion](https://www.notion.so)                            | Project management     | Cloud-based workflow management, desktop app available.  |
-| [Plane](https://plane.so)                                  | Project management     | Cloud and self-hosted project and product management app |
+| [Plane](https://plane.so)                                  | Project management     | Cloud and self-hosted project and product management app (OSS) |
 | [Trello](https://trello.com)                               | Project management     | Kanban, Task lists. |
 | [YouTrack](https://www.jetbrains.com/youtrack)             | Project management     | By JetBrains. Bug tracker, Issue and Project management |
 | - | - | - |
@@ -130,25 +130,26 @@ _Scope: Content Generation and Management_
 
 Details on Headless CMS and tools on content until there is enough for another table. 
 
-| SYSTEM NAME                                      | DESCRIPTION                                         |
-| :----------------------------------------------- | :-------------------------------------------------- |
-| [Airtable](https://www.airtable.com)             | -                                                   |
-| [Baserow](https://baserow.io)                    | -                                                   |
-| [Contentful](https://www.contentful.com)         | SAAS                                                |
-| [Craft.do](https://www.craft.do)                 | -                                                   |
-| [DeCap](https://decapcms.org)                    |  -                                                  |
-| [Ghost](https://ghost.org)                       | Self-host on Docker                                 |
-| [Hygraph](https://hygraph.com)                   | -                                                   |
-| [Nocodb](https://nocodb.com)                     | -                                                   |
-| [Payload](https://payloadcms.com)                |  -                                                  |
-| [Sanity](https://www.sanity.io)                  | SAAS                                                |
-| [Stackbit](https://www.stackbit.com)             |  -                                                  |
-| [Strapi](https://strapi.io)                      | Self hostable                                       |
-| [Tina CMS](https://tina.io/)                     |  -                                                  |
-| [Cockroach Labs](https://www.cockroachlabs.com)  | _Web content editor_ Editor for composable websites |
-| [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                |
-| [Webiny](https://www.webiny.com)                 | -                                                   |
-
+| SYSTEM NAME                                      | DESCRIPTION                                                        |
+| :----------------------------------------------- | :----------------------------------------------------------------  |
+| [Airtable](https://www.airtable.com)             | -                                                                  |
+| [Baserow](https://baserow.io)                    | -                                                                  |
+| [Contentful](https://www.contentful.com)         | SAAS                                                               |
+| [Craft.do](https://www.craft.do)                 | -                                                                  |
+| [Directus](https://directus.io)                  | Combines Headless CMS with Backend-as-a-Service (APIs, Auth) (OSS) |
+| [DeCap](https://decapcms.org)                    |  -                                                                 |
+| [Ghost](https://ghost.org)                       | Self-host on Docker                                                |
+| [Hygraph](https://hygraph.com)                   | -                                                                  |
+| [Nocodb](https://nocodb.com)                     | -                                                                  |
+| [Payload](https://payloadcms.com)                |  -                                                                 |
+| [Sanity](https://www.sanity.io)                  | SAAS                                                               |
+| [Stackbit](https://www.stackbit.com)             |  -                                                                 |
+| [Strapi](https://strapi.io)                      | Self hostable                                                      |
+| [Tina CMS](https://tina.io/)                     |  -                                                                 |
+| [Cockroach Labs](https://www.cockroachlabs.com)  | _Web content editor_ Editor for composable websites                |
+| [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                               |
+| [Webiny](https://www.webiny.com)                 | -                                                                  |
+               
 ## Software-as-a-Service (SAAS), & Locally Hosted Platforms
 
 | SYSTEM NAME                                   | HOST         | DESCRIPTION                                                 |
