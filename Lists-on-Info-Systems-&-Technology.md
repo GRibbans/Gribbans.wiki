@@ -181,6 +181,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Tooljet](https://tooljet.com)                | Cloud        | Internal developer platform                                 |
 | [Trigger](https://trigger.dev)                | Cloud        | Task management, handle long running jobs                   |
 | [Thunkable](https://thunkable.com)            | Cloud        | NoLoCode mobile app dev platform                            |
+| [Wappler](https://wappler.io)                 | Cloud        | Very good at allowing fast building of sites                |
 | [Windmill](https://windmill.dev)              | Local/Cloud  | Developer platform for internal tools (OSS)                 |
          
 ## APM (Application Performance Monitoring), Quality & Security
