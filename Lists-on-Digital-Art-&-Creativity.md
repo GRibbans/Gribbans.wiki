@@ -23,7 +23,7 @@ Resources for 2D/3D graphics, generative art, and digital still / moving images.
     - [Image Editing and Asset Management](#image-editing-and-asset-management)
     - [Digital Image \& Design Applications](#digital-image--design-applications)
     - [AI Image \& Video Generation](#ai-image--video-generation)
-    - [Video Processing](#video-processing)
+    - [Video Editing, Compositing, and Processing](#video-editing-compositing-and-processing)
   - [Miscellaneous Tools](#miscellaneous-tools)
   - [Plugins \& Extensions](#plugins--extensions)
     - [DaVinci Resolve Plugins](#davinci-resolve-plugins)
@@ -155,24 +155,25 @@ N.B. For derivatives of VS Code/Codium.
 - Live-Portrait (AI) - Self-host option with >16GB RAM (OSS)
 - Mid Journey (AI) - 
 - Stable Diffusion (AI) - 
-- SeaArt (AI) - 
+- SeaArt (AI) - FLUX.1 AI model from original creators of StableDiffusion. Very generous free tier (50 images per day).
 - ToonCrafter (AI) - Take a MidJourney static image, and turn into five second animation.
 
-### Video Processing
+### Video Editing, Compositing, and Processing
 
 - [AviSynth](http://avisynth.nl/index.php/Main_Page) -  Tool for video post-production.
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion.
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files.
 - [Cathodemer](https://www.hypertonal.net/cathodemer/features.html) - Simulate analogue video effects.
-- [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc.
+- [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc. Free version available.
 - [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
-- [FFMPEG](https://ffmpeg.org) - record, convert and stream audio and video (OSS).
-- [Handbrake](https://handbrake.fr) - tool for rendering final video files (OSS).
+- [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video (OSS).
+- [Handbrake](https://handbrake.fr) - Tool for rendering final video files (OSS).
 - [Media Encoder](https://www.adobe.com/uk/products/media-encoder.html) - *tip: use to create proxy LQ files for editing.
 - [Natron](https://natrongithub.github.io) - Video compositor for visual effects (OSS).
 - [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins.
-- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projectiondome mapping made simple.
+- [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projection dome mapping made simple.
 - [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS).
+- OpenShot - Free video editor
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS).
 - [Spout](https://spout.zeal.co/) - realtime video piping via GPU.
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.
@@ -192,6 +193,8 @@ N.B. For derivatives of VS Code/Codium.
 | [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs)                       | Open-source library for computational design in javascript.                      |
 | [Video.js](https://videojs.com/)                                               | HTML5 video player, handles adapative formats e.g. HLS as well as standard.      |
 | [AMD Open SDK](https://gpuopen.com)                                            | AMD GPU rendering libraries (OSS).                                               |
+| [AMD FSR](https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html) | AMD FidelityFX Super Resolution (FSR)                         | 
+| [AMD CAS](https://gpuopen.com/fidelityfx-cas)                                  | Contrast Adaptive Sharpening (CAS) algorithm.                                    |
 
 ## Plugins & Extensions
 
@@ -208,7 +211,7 @@ Mostly for the Fusion Reactor Addon Manager.
 | [Inference](https://akascape.gumroad.com/l/supermodulation)                          | By Akascape. HQ. Solo dev studio offering decent plugins      |
 | [Extreme Glitch](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | By Akascape. HQ. Solo dev studio offering decent plugins      |
 | [Rutt Etra](https://www.akascape.com/rutt-etra-davinci-resolve)                      | By Akascape. HQ. Solo dev studio offering decent plugins      |
-| [Upscaler](https://www.akascape.com/upscaler-fuse-for-resolve)                       | By Akascape. Uses AMD FidelityFX Super Resolution (FSR), Contrast Adaptive Sharpening (CAS) algorithm. |
+| [Upscaler](https://www.akascape.com/upscaler-fuse-for-resolve)                       | By Akascape. Uses AMD FSR and CAS                             |
 
 ***
 

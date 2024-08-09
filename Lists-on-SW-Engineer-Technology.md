@@ -90,7 +90,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Fyne](https://fyne.io)                                     | Go       | Desktop UI    | -                                                     | 
 | [Wails](https://github.com/wailsapp/wails)                  | Go       | Desktop UI    | -                                                     |
-|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |                                               |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Alpine JS](https://alpinejs.dev)                           | JS       | Web framework | Lightweight, JavaScript framework                     |
 | [Express JS](https://github.com/expressjs/express)          | JS       | Web framework | Minimalist framework for Node JS                      |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                         |
@@ -114,6 +114,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Fresh](https://fresh.deno.dev)                             | JS CSS   | Components    | -                                                     |
 | [Hover](https://www.hover.dev)                              | JS CSS   | Components    | Animated UI component set                             |
 | [Hono](https://hono.dev)                                    | JS CSS   | Components    | -                                                     |
+| [Magic UI](https://github.com/magicuidesign/magicui)        | JS CSS   | Components    | -                                                     |
 | [Mantine](https://mantine.dev)                              | JS CSS   | Components    | -                                                     |
 | [Material UI](https://mui.com/material-ui)                  | JS CSS   | Components    | React lib implementing Google's Material Design (OSS) |
 | [Marko](https://markojs.com)                                | JS CSS   | Components    | Extends HTML for dynamic sites                        |
