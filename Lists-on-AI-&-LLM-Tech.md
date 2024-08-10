@@ -24,6 +24,7 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
   - [System Development (Local Host)](#system-development-local-host)
   - [Systems Development (Remote Host)](#systems-development-remote-host)
   - [Local LLM Server Hosting](#local-llm-server-hosting)
+  - [Remote LLM Server Hosting](#remote-llm-server-hosting)
   - [Vector Databases (for RAG)](#vector-databases-for-rag)
 - [To-do List](#to-do-list)
   - [Completed To-do](#completed-to-do)
@@ -211,6 +212,12 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Oobabooga](https://github.com/oobabooga/text-generation-webui) | OSS backend |
 | [Ollama](https://ollama.com) * | LLM host backend, as of v0.2 (July) concurrency is enabled! Run multiple models in parallel, great for agentic setup (OSS) |
 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run OSS LLM, OpenAI-compatible API endpoints |
+
+### Remote LLM Server Hosting
+
+| SYSTEM NAME | DESCRIPTION |
+| ----------- | ----------- |
+[Anyscale](https://www.anyscale.com/) | AI compute platform |
 
 ### Vector Databases (for RAG)
 
