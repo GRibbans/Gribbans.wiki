@@ -256,7 +256,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | Electron Build                                 | - |
 | [Electron Forge](https://www.electronforge.io) | - |
 | [Fyne](https://fyne.io)                        | - |
-| [Neutralino](https://neutralino.js.org)        | - |
+| [Neutralino](https://neutralino.js.org)        | Builds as very small files, much smaller than electron |
 | [Tauri](https://github.com/tauri-apps/tauri)   | Integrate any front-end framework that compiles to HTML/JS/ CSS   |
 | [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go                |
 
