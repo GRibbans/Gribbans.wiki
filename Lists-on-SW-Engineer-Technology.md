@@ -370,6 +370,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [OpenStack](https://www.openstack.org/)                                             | Open source cloud operating system, IAAS                           |
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
+| [Stackblitz](https://stackblitz.com)                                                | Instant web dev environments, collaborative browser-based IDE      |
 
 ### Standalone Technology
 
