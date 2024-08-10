@@ -148,18 +148,22 @@ N.B. For derivatives of VS Code/Codium.
 
 ### AI Image & Video Generation
 
-<mark>Section is WIP </mark>
+<mark>Section is WIP - possibly move to main AI/LLM Note</mark>
 
-- Automatic111
-- ComfyUI
+- [Automatic1111](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - A Stable Diffusion web UI
+- [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Modular diffusion model GUI, api and backend with a graph/nodes interface.
+- [Easy Diffusion](https://easydiffusion.github.io/) - An easy to install and use distribution of Stable Diffusion, 
+- [Oobabooga](https://github.com/oobabooga/text-generation-webui) - Gradio web UI for Large Language Models.
 - [ReCraft (AI)](https://www.recraft.ai) - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
-- [Replicate](https://replicate.com)(AI) - (OSS)
+- [Replicate](https://replicate.com) - Run and fine-tune open-source models.
+- [Krea AI](https://www.krea.ai/home) - Online AI image/video generation and enhancement platform
 - [Live-Portrait](https://liveportrait.org) (AI) - Applies movement from video to animate static images. Self-host option with >16GB RAM (OSS)
-- [Mid Journey](https://www.midjourney.com/home) (AI) - 
-- [Stable Diffusion](https://stability.ai) (AI) - 
-- [SeaArt](https://www.seaart.ai) (AI) - FLUX.1 AI model from original creators of StableDiffusion. Very generous free tier (50 images per day).
-- [Tensor Art](https://tensor.art) (AI) - FLUX.1 AI model image generator site. 
-- [ToonCrafter](https://tooncrafter.net) (AI) - Take a MidJourney static image, and turn into five second animation.
+- [Mid Journey](https://www.midjourney.com/home) (AI) - Current leader in AI image generation platforms. Might be being overtaken by SeaArt / Tensor Art
+- [Run Pod](https://www.runpod.io/) - Cloud GPU for training and running AI
+- [Stable Diffusion](https://stability.ai) (AI) - Main image generation model
+- [SeaArt](https://www.seaart.ai) - FLUX.1 AI model from original creators of StableDiffusion. Very generous free tier (50 images per day).
+- [Tensor Art](https://tensor.art) - FLUX.1 AI model image generator site. 
+- [ToonCrafter](https://tooncrafter.net) - Take a MidJourney static image, and turn into five second animation.
 
 ### Video Editing, Compositing, and Processing
 

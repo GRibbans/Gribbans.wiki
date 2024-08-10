@@ -217,7 +217,10 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-[Anyscale](https://www.anyscale.com/) | AI compute platform |
+| [Anyscale](https://www.anyscale.com/) | AI compute platform |
+| [Paperspace](https://www.paperspace.com) | AI GPU platform |
+| [Run Diffusion](https://rundiffusion.com) | AI compute platform for Stable Diffusion (image) models |
+| [Vast AI](https://vast.ai) | AI compute hosting |
 
 ### Vector Databases (for RAG)
 
