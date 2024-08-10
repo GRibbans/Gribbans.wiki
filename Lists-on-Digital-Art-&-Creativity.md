@@ -162,7 +162,7 @@ N.B. For derivatives of VS Code/Codium.
 - [Run Pod](https://www.runpod.io/) - Cloud GPU for training and running AI
 - [Stable Diffusion](https://stability.ai) (AI) - Main image generation model
 - [SeaArt](https://www.seaart.ai) - FLUX.1 AI model from original creators of StableDiffusion. Very generous free tier (50 images per day).
-- [Tensor Art](https://tensor.art) - FLUX.1 AI model image generator site. 
+- [Tensor Art](https://tensor.art) - FLUX.1 AI model image generator site. Generous free tier. 
 - [ToonCrafter](https://tooncrafter.net) - Take a MidJourney static image, and turn into five second animation.
 
 ### Video Editing, Compositing, and Processing
