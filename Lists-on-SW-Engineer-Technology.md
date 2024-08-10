@@ -59,6 +59,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Slint](https://slint.dev)                                   | Python?  | Desktop & Web | 
 | [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Targetted at complex web apps, especially if they require visualisations / models |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
+| [Bottle](https://bottlepy.org/docs/dev)                      | Python   | Web           | Very lightweight web framework |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, focused on high performance and reliability |
 | [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
