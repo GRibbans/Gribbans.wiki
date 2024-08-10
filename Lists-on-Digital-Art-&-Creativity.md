@@ -152,12 +152,13 @@ N.B. For derivatives of VS Code/Codium.
 - Automatic111
 - ComfyUI
 - [ReCraft (AI)](https://www.recraft.ai) - Vector / raster image creation with AI assistant. Free tier is unlimited, but also public.
-- Replicate.com (AI) - (OSS)
-- Live-Portrait (AI) - Self-host option with >16GB RAM (OSS)
-- Mid Journey (AI) - 
-- Stable Diffusion (AI) - 
-- SeaArt (AI) - FLUX.1 AI model from original creators of StableDiffusion. Very generous free tier (50 images per day).
-- ToonCrafter (AI) - Take a MidJourney static image, and turn into five second animation.
+- [Replicate](https://replicate.com)(AI) - (OSS)
+- [Live-Portrait](https://liveportrait.org) (AI) - Applies movement from video to animate static images. Self-host option with >16GB RAM (OSS)
+- [Mid Journey](https://www.midjourney.com/home) (AI) - 
+- [Stable Diffusion](https://stability.ai) (AI) - 
+- [SeaArt](https://www.seaart.ai) (AI) - FLUX.1 AI model from original creators of StableDiffusion. Very generous free tier (50 images per day).
+- [Tensor Art](https://tensor.art) (AI) - FLUX.1 AI model image generator site. 
+- [ToonCrafter](https://tooncrafter.net) (AI) - Take a MidJourney static image, and turn into five second animation.
 
 ### Video Editing, Compositing, and Processing
 

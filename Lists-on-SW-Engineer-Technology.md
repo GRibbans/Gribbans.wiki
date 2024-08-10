@@ -17,7 +17,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
   - [UI Libraries \& Tools](#ui-libraries--tools)
   - [UI/Code Generators \& App Scaffolding](#uicode-generators--app-scaffolding)
 - [Back-end](#back-end)
-  - [Cross-Platform Enabling](#cross-platform-enabling)
+  - [Desktop (Cross-Platform Enabling)](#desktop-cross-platform-enabling)
   - [Libraries \& Tools](#libraries--tools)
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
@@ -108,9 +108,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Quasar](https://quasar.dev/)                               | JS       | Web framework | Vue.JS based framework                                |
 | [SolidJS](https://www.solidjs.com)                          | JS       | Web framework | Responsive, UI framework                              |
 | [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web                       |
-|:----------------------------------------------------------- |:-------- |:------------- |:---------------------------------------------------   |
+|:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [BitsUI](https://www.bits-ui.com)                           | JS CSS   | Primitive Lib | A collection of headless component primitives         |
-| [Headless](https://github.com/rgossiaux/svelte-headlessui)  | JS CSS   | Primitive Lib | Svelte aligned                                        |
+| [Headless UI Svelte port](https://github.com/rgossiaux/svelte-headlessui) | JS CSS  | Primitive Lib | Svelte aligned                           |
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components         |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                                |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
@@ -118,7 +118,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Chakra v2](https://v2.chakra-ui.com)                       | CSS HTML | Components    | Modular, accessible library for React                 |
 | [Daisy UI](https://grid.glideapps.com)                      | CSS HTML | Components    | Component library for Tailwind CSS                    |
 | [Fancyapps UI](https://fancyapps.com)                       | CSS HTML | Components    | Library of JavaScript UI components                   |
-| [Foundation](https://get.foundation)                        | CSS HTML | Components    ||
+| [Foundation](https://get.foundation)                        | CSS HTML | Components    | UI framework with copy and paste ready components     |
 | [Flowbite](https://flowbite.com/)                           | CSS HTML | Components    | Versions for React, Vue, Svelte etc.                  |
 | [Fresh](https://fresh.deno.dev)                             | CSS HTML | Components    | -                                                     |
 | [Hover](https://www.hover.dev)                              | CSS HTML | Components    | Animated UI component set                             |
@@ -247,16 +247,18 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ## Back-end
 
-### Cross-Platform Enabling
+### Desktop (Cross-Platform Enabling)
 
 | SYSTEM NAME                                    | DESCRIPTION                                                       |
 | :--------------------------------------------- | :---------------------------------------------------------------- |
 | [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Apps         | 
-| [Electron](https://www.electronjs.org/)        | -                                                                 |
-| [Electron Forge](https://www.electronforge.io) | -                                                                 |
-| [Fyne](https://fyne.io)                        | -                                                                 |
-| [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go                |
+| [Electron](https://www.electronjs.org/)        | - |
+| Electron Build                                 | - |
+| [Electron Forge](https://www.electronforge.io) | - |
+| [Fyne](https://fyne.io)                        | - |
+| [Neutralino](https://neutralino.js.org)        | - |
 | [Tauri](https://github.com/tauri-apps/tauri)   | Integrate any front-end framework that compiles to HTML/JS/ CSS   |
+| [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go                |
 
 ### Libraries & Tools
 
