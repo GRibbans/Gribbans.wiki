@@ -43,7 +43,6 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 ### Web Frameworks
 
 - [Babylon JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
-- [Panda 3D](https://github.com/panda3d/panda3d) - Cross-platform game engine for Python and C++, developed by Disney and CMU (OSS)
 - [P5 JS](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [P5 Py](https://github.com/p5py/p5) - P5 PY is a Python package based on the core ideas of Processing/P5 JS
 - [Pixi JS](https://pixijs.com) - 2D WebGL engine.
@@ -56,6 +55,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 ### Game Engines
 
 - [Love2D](https://github.com/love2d/love) - Lua based 2D game engine
+- [Panda 3D](https://github.com/panda3d/panda3d) - Cross-platform game engine for Python and C++, developed by Disney and CMU (OSS)
 - [Phaser JS](https://phaser.io/) - HTML5 game framework (OSS)
 - [Godot](https://godotengine.org) - 2D/3D game engine.
 - [PyGame](https://www.pygame.org) - game and multimedia application engine.
