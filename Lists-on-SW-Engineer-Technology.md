@@ -384,6 +384,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Self-host Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                   | Creates `@font-face` to help self-host Google Fonts | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Selection covers new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
 | [Hypercolor](https://hypercolor.dev/)                                                 | Gradient collection |
+| [Jinja](https://jinja.palletsprojects.com/en/3.1.x/)                                  | Popular templating engine for Python |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
