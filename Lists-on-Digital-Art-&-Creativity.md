@@ -47,6 +47,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 - [P5 Py](https://github.com/p5py/p5) - P5 PY is a Python package based on the core ideas of Processing/P5 JS
 - [Pixi JS](https://pixijs.com) - 2D WebGL engine.
 - [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models in browser.
+- [React Three Fibre](https://github.com/pmndrs/react-three-fiber) - A React renderer for Three.js
 - [Theatre JS](https://www.theatrejs.com) - JS animation library with a professional motion design toolset.
 - [Three.JS](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL.
 - [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web.
@@ -184,20 +185,20 @@ N.B. For derivatives of VS Code/Codium.
 
 ## Miscellaneous Tools
 
-| SYSTEM NAME                                                                    | DESCRIPTION                                                                      |
-|:------------------------------------------------------------------------------ |:-------------------------------------------------------------------------------- |
-| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve) | Various plugins.                                                                 |
-| [Bitmap font collection](https://github.com/masaeedu/bitmap-fonts)             | Bitmap font collection.                                                          | 
-| [Pillow](https://pypi.org/project/pillow)                                      | Adjust images, tone, colour etc.                                                 |
-| [Remotion](https://www.remotion.dev)                                           | Programmatically create MP4 videos using React                                   |
-| [Spector.js](https://spector.babylonjs.com)                                    | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
-| [SuperModulation](https://akascape.gumroad.com/l/supermodulation)              | Interference pattern FX plugin for DaVinci Resolve.                              |
-| [Tone.js](https://tonejs.github.io)                                            | Web Audio framework for creating interactive music in the browser.               |
-| [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs)                       | Open-source library for computational design in javascript.                      |
-| [Video.js](https://videojs.com/)                                               | HTML5 video player, handles adapative formats e.g. HLS as well as standard.      |
-| [AMD Open SDK](https://gpuopen.com)                                            | AMD GPU rendering libraries (OSS).                                               |
-| [AMD FSR](https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html) | AMD FidelityFX Super Resolution (FSR)                         | 
-| [AMD CAS](https://gpuopen.com/fidelityfx-cas)                                  | Contrast Adaptive Sharpening (CAS) algorithm.                                    |
+| SYSTEM NAME                                                                                       | DESCRIPTION                                                                      |
+|:------------------------------------------------------------------------------------------------- |:-------------------------------------------------------------------------------- |
+| [Akascape](https://www.akascape.com/extremeglitch-fuse-plugin-davinci-resolve)                    | Various plugins.                                                                 |
+| [Bitmap font collection](https://github.com/masaeedu/bitmap-fonts)                                | Bitmap font collection.                                                          | 
+| [Pillow](https://pypi.org/project/pillow)                                                         | Adjust images, tone, colour etc.                                                 |
+| [Remotion](https://www.remotion.dev)                                                              | Programmatically create MP4 videos using React                                   |
+| [Spector.js](https://spector.babylonjs.com)                                                       | Engine-agnostic JavaScript framework for exploring/troubleshooting WebGL scenes. |
+| [SuperModulation](https://akascape.gumroad.com/l/supermodulation)                                 | Interference pattern FX plugin for DaVinci Resolve.                              |
+| [Tone.js](https://tonejs.github.io)                                                               | Web Audio framework for creating interactive music in the browser.               |
+| [Toxiclib.js](https://github.com/hapticdata/toxiclibsjs)                                          | Open-source library for computational design in javascript.                      |
+| [Video.js](https://videojs.com/)                                                                  | HTML5 video player, handles adapative formats e.g. HLS as well as standard.      |
+| [AMD Open SDK](https://gpuopen.com)                                                               | AMD GPU rendering libraries (OSS).                                               |
+| [AMD FSR](https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html) | AMD FidelityFX Super Resolution (FSR)                                            | 
+| [AMD CAS](https://gpuopen.com/fidelityfx-cas)                                                     | Contrast Adaptive Sharpening (CAS) algorithm.                                    |
 
 ## Plugins & Extensions
 
