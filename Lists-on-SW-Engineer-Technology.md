@@ -35,32 +35,37 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
+| [Blessings](https://github.com/erikrose/blessings)           | Python   | CLI           | A Python wrapper lib for ncurses |
+| [Bubbletea](https://github.com/charmbracelet/bubbletea)      | Go       | CLI           | By CharmBracelet. Go framework based on Elm to build functional and stateful TUI apps |
 | [Curses](https://docs.python.org/3/howto/curses.html)        | Python   | CLI           | Library for terminal app creation. |
+| [Notcurses](https://github.com/dankamongmen/notcurses)       | Python   | CLI           | Bold character graphics/TUI library for C and Python |
 | [Rich](https://github.com/Textualize/rich)                   | Python   | CLI           | Library for rich text formatting in the terminal |
 | [Textual](https://textual.textualize.io)                     | Python   | CLI           | AppDev framework to enable Terminal Python UIs |
-| -                                                            | -        | -             | - |
-| [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero |
+| [Typer](https://typer.tiangolo.com/)                         | Python   | CLI           | Terminal app creation, by the maker of FastAPI |
+| [Unicurses](https://github.com/unicurses/unicurses)          | Python   | CLI           | aimed at providing the Curses functionality on all operating systems |
+|:------------------------------------------------------------ |:-------- |:------------- |:----------- |
+| [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero, cross platform GUI library |
 | [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
 | [FlaskWebGUI](https://github.com/ClimenteA/flaskwebgui)      | Python   | Desktop       | (_despite the name_) Create desktop applications with Flask, FastAPI, or Django |
 | [PyGObject](https://gnome.pages.gitlab.gnome.org/pygobject)  | Python   | Desktop       | Python and Linux apps |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
-| -                                                            | -        | -             | - |
+|:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
 | [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop & Web | Bitmap-styled, fully featured GUI framework |
-| FastHTML
+| FastHTML  | Python   | Desktop & Web | - |
 | [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
 | [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
 | [Slint](https://slint.dev)                                   | Python?  | Desktop & Web | 
 | [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | for complex web apps, especially if they require. visualisations / models       |
-| -                                                            | -        | -             | - |
+|:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, focused on high performance and reliability |
 | [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
 | [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           | Build React web app UI defined by declarative Python code  |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
 | [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
-| [Lona Web](https://lona-web.org/)                            | Python   | Web           | Wev app framework |
+| [Lona Web](https://lona-web.org/)                            | Python   | Web           | Web app framework |
 | [Mesop](https://github.com/google/mesop)                     | Python   | Web           | Build with AI, web apps powered by Flask |
 | [Pyramid](https://trypyramid.com)                            | Python   | Web           | Lighter than Django, more than Flask |
 | [PyFire](https://pyfyre.netlify.app)                         | Python   | Web           | Python UI framework for reactive web user interfaces |
@@ -69,13 +74,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Quart](https://github.com/pallets/quart)                    | Python   | Web           | Async micro framework for web apps, related to Flask |
 | [ReactPy](https://reactpy.dev)                               | Python   | Web           | Package for making user interfaces (UI) |
 | [Reflex](https://reflex.dev)                                 | Python   | Web           | Framework including ready-made components for web apps  |
-| [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder, similar to Streamlit |
 | [Sanic](https://sanic.dev/en/)                               | Python   | Web           | Asynchronous web framework |
 | [Solara](https://solara.dev)                                 | Python   | Web           | Jupyter and web application framework |
 | [Skulpt](https://github.com/skulpt/skulpt)                   | Python   | Web           | Run full Python in a browser (Brython is a subset) |
 | [Starlette](https://www.starlette.io)                        | Python   | Web           | Lightweight ASGI framework/toolkit, for async web services |
 | [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
+| [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder, similar to Streamlit |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
+|:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 
 ### UI Frameworks & Component Libraries
 
