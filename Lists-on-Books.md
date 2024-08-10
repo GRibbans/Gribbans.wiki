@@ -3,15 +3,15 @@
 A mixed platter of only non-fiction books I like, that others recommended to me or the wider world.
 
 | **BOOK TITLE**                               | **BOOK AUTHOR(s)**           | **COMMENT**                                                    |
-|----------------------------------------------|:----------------------------- |--------------------------------------------------------------- |
+|----------------------------------------------|:---------------------------- |--------------------------------------------------------------- |
 | Pro Git                                      | Scott Chacon, Ben Straub     | Available as a [free download](https://git-scm.com/book/en/v2) |
 | The software developer's guide to Linux      | David Cohen, Christian Sturm |                                                                |
 | An Introduction to General Systems Thinking  | Gerald M. Weinberg           |                                                                |
 | World Systems Analysis                       | Immanuel Wallerstein         |                                                                |
 | Building a Story Brand                       | Donald Miller                |                                                                |
-| Explore It                                   | Elisabeth Hendrickson        |                                                                |
+| Explore It                                   | Elisabeth Hendrickson        | Exploratory testing                                            |
 | Critical Thinking for Strategic Intelligence | K.H. Pherson, R.H. Pherson   |                                                                |
-| Rapid Development                            | Steve McConnell              |                                                                |
+| Rapid Development                            | Steve McConnell              | Although not considered a classic ala Pragmatic Programmer, it is full of extremely useful info. |
 | Fluent Python                                | Luciano Ramalho              |                                                                |
 | Team Topology                                | Matthew Skelton, Manuel Pais |                                                                |
 | Soft Systems Methodology in Action           | Peter Checkland, Jim Scholes |                                                                |
@@ -27,3 +27,4 @@ A mixed platter of only non-fiction books I like, that others recommended to me 
 | Specification By Example                     | G. Adzic                     |                                                                |
 | This is Lean                                 | N. Modig and P. Ahlstrom     |                                                                |
 | Text Analytics with Python                   | D. Sarkar                    | Available as a [Free download](https://kfsyscc.github.io/attachments/IT/Text_Analytics_with_Python.pdf) |
+| Getting Real                                 | Basecamp.com                 | Available as a [Free download](https://basecamp.com/gettingreal/getting-real.pdf) |
