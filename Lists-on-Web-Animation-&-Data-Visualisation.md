@@ -26,6 +26,7 @@ Covering JavaScript and CSS3 tools.
 | [Easing.js](http://robertpenner.com/easing)          | Easing function to play with feeling-of motion.                    |
 | [GSAP.js](https://gsap.com)                          | Premier web animation library.                                     |
 | [Kute.js](https://thednp.github.io/kute.js)          | Javascript animation engine.                                       |
+| [Lettering JS](https://letteringjs.com)              | A jQuery plugin for web typography                                 |
 | [Locomotive](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects.        |
 | [Lottie Files](https://lottiefiles.com)              | AAE animations                                                     |
 | [Motion UI](https://github.com/foundation/motion-ui) | Sass library for creating CSS transitions and animations           |
