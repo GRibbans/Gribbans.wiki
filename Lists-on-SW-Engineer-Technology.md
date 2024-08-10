@@ -118,7 +118,7 @@ SOlid
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components         |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                                |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
-| [Catalyst](https://tailwindui.com/templates/catalyst)       | CSS HTML | Components    | Components library pack                               |
+| [Catalyst](https://tailwindui.com/templates/catalyst)       | CSS HTML | Components    | Components library pack, from makers of Tailwind UI   |
 | [Chakra v2](https://v2.chakra-ui.com)                       | CSS HTML | Components    | Modular, accessible library for React                 |
 | [Daisy UI](https://grid.glideapps.com)                      | CSS HTML | Components    | Component library for Tailwind CSS                    |
 | [Fancyapps UI](https://fancyapps.com)                       | CSS HTML | Components    | Library of JavaScript UI components                   |
