@@ -367,7 +367,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
 | [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [OpenStack](https://www.openstack.org/)                                             | - |
+| [OpenStack](https://www.openstack.org/)                                             | Open source cloud operating system, IAAS                           |
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
 
