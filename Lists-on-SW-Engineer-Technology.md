@@ -61,7 +61,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Bottle](https://bottlepy.org/docs/dev)                      | Python   | Web           | Very lightweight web framework |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
-| [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, focused on high performance and reliability |
+| [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, focused on performance & reliability |
 | [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
 | [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           | Build React web app UI defined by declarative Python code  |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | Micro framework for building web applications |
