@@ -86,6 +86,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### UI Frameworks & Component Libraries
 
+Meteor
+SOlid
+
 | SYSTEM NAME                                                 | LANGUAGE | GROUPING      | DESCRIPTION                                           |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Atomizer](https://github.com/acss-io/atomizer)             | CSS      | Framework     | Interesting tool for CSS styling and files builds     |
@@ -124,6 +127,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Fresh](https://fresh.deno.dev)                             | CSS HTML | Components    | -                                                     |
 | [Hover](https://www.hover.dev)                              | CSS HTML | Components    | Animated UI component set                             |
 | [Hono](https://hono.dev)                                    | CSS HTML | Components    | -                                                     |
+| [Hyper UI](https://www.hyperui.dev)                         | CSS HTML | Components    | Open Source Tailwind CSS Components                   |
 | [Magic UI](https://github.com/magicuidesign/magicui)        | CSS HTML | Components    | -                                                     |
 | [Mantine](https://mantine.dev)                              | CSS HTML | Components    | -                                                     |
 | [Material UI](https://mui.com/material-ui)                  | CSS HTML | Components    | React lib implementing Google's Material Design (OSS) |
