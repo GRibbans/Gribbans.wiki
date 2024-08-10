@@ -33,7 +33,7 @@ Covering JavaScript and CSS3 tools.
 | [Popmotion.js](https://popmotion.io)                 | Javascript animation toolbox.                                      |
 | [Preload.js](https://createjs.com/preloadjs)         | A JS library to manage and co-ordinate loading of assets and data. |
 | [Raphael.js](http://raphaeljs.com)                   | JS library to simplify using vector graphics on the web.           |
-| [Remotion Animated](https://www.remotion-animated.dev) | Animation library for Remotion JS library                          |
+| [Remotion Animated](https://www.remotion-animated.dev) | Animation library for Remotion JS library                        |
 | [React Spring](https://react-spring.dev)             | Animation library for React applications.                          |
 | [Sal.js](https://mciastek.github.io/sal)             | Lightweight JavaScript scroll animation library                    |
 | [Theatre](https://www.theatrejs.com)                 | JS animation library, interacts with THREE.js.                     |
