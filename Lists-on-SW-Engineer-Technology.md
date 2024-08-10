@@ -107,6 +107,7 @@ SOlid
 | [Alpine JS](https://alpinejs.dev)                           | JS       | Web framework | Lightweight, JavaScript framework                     |
 | [Express JS](https://github.com/expressjs/express)          | JS       | Web framework | Minimalist framework for Node JS                      |
 | [Gridsome](https://gridsome.org)                            | JS       | Web framework | JAMstack framework for Vue.JS                         |
+| [Meteor](https://www.meteor.com)                            | JS       | Web framework | Full-stack JavaScript framework                       |
 | [Petite Vue](https://github.com/vuejs/petite-vue)           | JS       | Web framework | -                                                     |
 | [Preact](https://preactjs.com)                              | JS       | Web framework | React derivation, focusing on speed                   |
 | [Quasar](https://quasar.dev/)                               | JS       | Web framework | Vue.JS based framework                                |
@@ -289,6 +290,7 @@ SOlid
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
 | [SQLAcademy](https://www.sqlalchemy.org)                        | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
 | [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | for interaction with SQL DBs, with Python objects                 |
+| SOcket.io
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
