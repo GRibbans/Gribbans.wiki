@@ -52,7 +52,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
 | [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop & Web | Bitmap-styled, fully featured GUI framework |
-| FastHTML  | Python   | Desktop & Web | - |
+| [FastHTML](https://github.com/AnswerDotAI/fasthtml)          | Python   | Desktop & Web | By Answers.ai. Python only tool to enable quick web app development |
 | [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
 | [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
