@@ -266,6 +266,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:--------------------------------------------------------------- |:-------- |:----------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.            |
 | [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.    |
+| [Diesel](https://diesel.rs/)                                    | Rust     | Db ORM, useful if using Tauri to create desktop apps              |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2 |
 | [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging   |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)        |
