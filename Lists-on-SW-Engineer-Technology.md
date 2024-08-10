@@ -87,6 +87,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Milligram.io](https://milligram.io)                        | CSS      | Framework     | Minimalist CSS framework, only 2kb                    |
 | [Pico CSS](https://github.com/picocss/pico)                 | CSS      | Framework     | Minimal CSS Framework for semantic HTML               |
 | [Spruce](https://github.com/conedevelopment/sprucecss)      | CSS      | Framework     | CSS design system built on Sass                       |
+| [TailWind](https://tailwindcss.com)                         | CSS HTML | Framework     | The powerful web styling behemoth                     |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Fyne](https://fyne.io)                                     | Go       | Desktop UI    | -                                                     | 
 | [Wails](https://github.com/wailsapp/wails)                  | Go       | Desktop UI    | -                                                     |
@@ -99,56 +100,57 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Quasar](https://quasar.dev/)                               | JS       | Web framework | Vue.JS based framework                                |
 | [SolidJS](https://www.solidjs.com)                          | JS       | Web framework | Responsive, UI framework                              |
 | [SvelteKit](https://github.com/sveltejs/kit)                | JS       | Web framework | Svelte JS refocused for the web                       |
-| [Tachyons](https://tachyons.io)                             | JS       | Web framework | -                                                     |
 |:----------------------------------------------------------- |:-------- |:------------- |:---------------------------------------------------   |
 | [BitsUI](https://www.bits-ui.com)                           | JS CSS   | Primitive Lib | A collection of headless component primitives         |
 | [Headless](https://github.com/rgossiaux/svelte-headlessui)  | JS CSS   | Primitive Lib | Svelte aligned                                        |
 | [MeltUI](https://melt-ui.com)                               | JS CSS   | Primitive Lib | Low-level builder API for headless components         |
 | [Radix Primitives](https://github.com/radix-ui/primitives)  | JS CSS   | Primitive Lib | Primitive library pack                                |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
-| [Catalyst](https://tailwindui.com/templates/catalyst)       | JS CSS   | Components    | Components library pack                               |
-| [Chakra v2](https://v2.chakra-ui.com)                       | JS CSS   | Components    | Modular, accessible library for React                 |
-| [Daisy UI](https://grid.glideapps.com)                      | JS CSS   | Components    | Component library for Tailwind CSS                    |
-| [Fancyapps UI](https://fancyapps.com)                       | JS CSS   | Components    | Library of JavaScript UI components                   |
-| [Flowbite](https://flowbite.com/)                           | JS CSS   | Components    | Versions for React, Vue, Svelte etc.                  |
-| [Fresh](https://fresh.deno.dev)                             | JS CSS   | Components    | -                                                     |
-| [Hover](https://www.hover.dev)                              | JS CSS   | Components    | Animated UI component set                             |
-| [Hono](https://hono.dev)                                    | JS CSS   | Components    | -                                                     |
-| [Magic UI](https://github.com/magicuidesign/magicui)        | JS CSS   | Components    | -                                                     |
-| [Mantine](https://mantine.dev)                              | JS CSS   | Components    | -                                                     |
-| [Material UI](https://mui.com/material-ui)                  | JS CSS   | Components    | React lib implementing Google's Material Design (OSS) |
-| [Marko](https://markojs.com)                                | JS CSS   | Components    | Extends HTML for dynamic sites                        |
-| [Next UI](https://nextui.org/)                              | JS CSS   | Components    | Styled, customizable UI components for Next JS        |
-| [Nuxt UI](https://ui.nuxt.com)                              | JS CSS   | Components    | Collection of styled, customizable UI components      |
-| [Plain Admin](https://plainadmin.com)                       | JS CSS   | Components    | Component library                                     |
-| [Preline](https://preline.co)                               | JS CSS   | Components    | React, Vue, and HTML5 ready                           |
-| [Radix](https://radix-ui.com)                               | JS CSS   | Components    | Component library optimized for fast development      |
-| + [Radix-Vue](https://radix-vue.com)                        | JS CSS   | Components    | Vue aligned component collection                      |
-| [React-Admin](https://marmelab.com/react-admin)             | JS CSS   | Components    | React Framework for B2B Apps                          |
-| [React ARIA](https://react-spectrum.adobe.com/react-aria)   | JS CSS   | Components    | ARIA aligned component collection                     |
-| [Remix](https://remix.run/)                                 | JS CSS   | Components    | Progressive enhancement and accessibility focused     |
-| [Sailboat](https://sailboatui.com)                          | JS CSS   | Components    | UI component library for Tailwind CSS                 |
-| [Semantic UI](http://www.semantic-ui.com)                   | JS CSS   | Components    | CSS components                                        |
-| + [SemanticUI React](https://react.semantic-ui.com)         | JS CSS   | Components    | Official React integration for Semantic UI            |
-| [Shadcn](https://ui.shadcn.com)                             | JS CSS   | Components    | Minimal styled component library                      |
-| + [Shadcn (Vue)](https://shadcn-vue.com)                    | JS CSS   | Components    | Unofficial port to Vue                                |
-| + [Shadcn (Svelte)](https://www.shadcn-svelte.com)          | JS CSS   | Components    | Unofficial port to Svelte                             |
-| [Shoelace](https://shoelace.style)                          | JS CSS   | Components    | Forward-thinking library of web components            |
-| [SkeletonUI](https://www.skeleton.dev)                      | JS CSS   | Components    | Decent, like DaisyUI                                  |
-| [Svelte Material UI](https://sveltematerialui.com)          | JS CSS   | Components    | Svelte Material UI components                         |
-| [Svelte UX](https://svelte-ux.techniq.dev)                  | JS CSS   | Components    | Collection of Svelte components                       |
-| [_TailWind_](https://tailwindcss.com)                       | CSS      | Framework     | The powerful web styling behemoth                     |
-| + [Tailgrids](https://tailgrids.com)                        | JS CSS   | Components    | Tailwind CSS UI components                            |
-| + [Tailkit](https://www.tailwind-kit.com)                   | JS CSS   | Components    | Tailwind CSS UI components                            |
-| + [Tailwind Elements](https://tw-elements.com)              | JS CSS   | Components    | Bootstrap components recreated with Tailwind CSS      |
-| + [Tailwind UI](https://tailwindui.com)                     | JS CSS   | Components    | React and Vue ready, plus vanilla HTML/CSS            |
-| [Tremor](https://www.tremor.so)                             | JS CSS   | Components    | Interesting set of components and blocks              |
-| [Vuetify](https://github.com/vuetifyjs/vuetify)             | JS CSS   | Components    | Vue focused library                                   |
-| + [Vuetify Snips](https://snips.vuetifyjs.com)              | JS CSS   | Components    | Paid, UI collection built with Vuetify                |
-| [Vuestic](https://ui.vuestic.dev)                           | JS CSS   | Components    | -                                                     |
-| [Vuesax](https://github.com/lusaxweb/vuesax)                | JS CSS   | Components    | -                                                     |
-| [Windstatic](https://windstatic.com)                        | JS CSS   | Components    | Elements & layouts using Tailwind CSS and Alpine.JS   |
-| [WindUI](https://wind-ui.com)                               | JS CSS   | Components    | Copy paste accessible for React and HTML              |
+| [Catalyst](https://tailwindui.com/templates/catalyst)       | CSS HTML | Components    | Components library pack                               |
+| [Chakra v2](https://v2.chakra-ui.com)                       | CSS HTML | Components    | Modular, accessible library for React                 |
+| [Daisy UI](https://grid.glideapps.com)                      | CSS HTML | Components    | Component library for Tailwind CSS                    |
+| [Fancyapps UI](https://fancyapps.com)                       | CSS HTML | Components    | Library of JavaScript UI components                   |
+| [Foundation](https://get.foundation)                        | CSS HTML | Components    ||
+| [Flowbite](https://flowbite.com/)                           | CSS HTML | Components    | Versions for React, Vue, Svelte etc.                  |
+| [Fresh](https://fresh.deno.dev)                             | CSS HTML | Components    | -                                                     |
+| [Hover](https://www.hover.dev)                              | CSS HTML | Components    | Animated UI component set                             |
+| [Hono](https://hono.dev)                                    | CSS HTML | Components    | -                                                     |
+| [Magic UI](https://github.com/magicuidesign/magicui)        | CSS HTML | Components    | -                                                     |
+| [Mantine](https://mantine.dev)                              | CSS HTML | Components    | -                                                     |
+| [Material UI](https://mui.com/material-ui)                  | CSS HTML | Components    | React lib implementing Google's Material Design (OSS) |
+| [Marko](https://markojs.com)                                | CSS HTML | Components    | Extends HTML for dynamic sites                        |
+| [Next UI](https://nextui.org/)                              | CSS HTML | Components    | Styled, customizable UI components for Next JS        |
+| [Nuxt UI](https://ui.nuxt.com)                              | CSS HTML | Components    | Collection of styled, customizable UI components      |
+| [Plain Admin](https://plainadmin.com)                       | CSS HTML | Components    | Component library                                     |
+| [Preline](https://preline.co)                               | CSS HTML | Components    | React, Vue, and HTML5 ready                           |
+| [Radix](https://radix-ui.com)                               | CSS HTML | Components    | Component library optimized for fast development      |
+| + [Radix-Vue](https://radix-vue.com)                        | CSS HTML | Components    | Vue aligned component collection                      |
+| [React-Admin](https://marmelab.com/react-admin)             | CSS HTML | Components    | React Framework for B2B Apps                          |
+| [React ARIA](https://react-spectrum.adobe.com/react-aria)   | CSS HTML | Components    | ARIA aligned component collection                     |
+| [Remix](https://remix.run/)                                 | CSS HTML | Components    | Progressive enhancement and accessibility focused     |
+| [Sailboat](https://sailboatui.com)                          | CSS HTML | Components    | UI component library for Tailwind CSS                 |
+| [Semantic UI](http://www.semantic-ui.com)                   | CSS HTML | Components    | CSS components                                        |
+| + [SemanticUI React](https://react.semantic-ui.com)         | CSS HTML | Components    | Official React integration for Semantic UI            |
+| [Shadcn](https://ui.shadcn.com)                             | CSS HTML | Components    | Minimal styled component library                      |
+| + [Shadcn (Vue)](https://shadcn-vue.com)                    | CSS HTML | Components    | Unofficial port to Vue                                |
+| + [Shadcn (Svelte)](https://www.shadcn-svelte.com)          | CSS HTML | Components    | Unofficial port to Svelte                             |
+| [Shoelace](https://shoelace.style)                          | CSS HTML | Components    | Forward-thinking library of web components            |
+| [SkeletonUI](https://www.skeleton.dev)                      | CSS HTML | Components    | Decent, like DaisyUI                                  |
+| [Svelte Material UI](https://sveltematerialui.com)          | CSS HTML | Components    | Svelte Material UI components                         |
+| [Svelte UX](https://svelte-ux.techniq.dev)                  | CSS HTML | Components    | Collection of Svelte components                       |
+| [Tachyons](https://tachyons.io)                             | CSS HTML | Components    | Older style component set, has a unique ezine style   |
+| [TailWind](https://tailwindcss.com)                         | CSS HTML | Framework     | The powerful web styling behemoth                     |
+| + [Tailgrids](https://tailgrids.com)                        | CSS HTML | Components    | Tailwind CSS UI components                            |
+| + [Tailkit](https://www.tailwind-kit.com)                   | CSS HTML | Components    | Tailwind CSS UI components                            |
+| + [Tailwind Elements](https://tw-elements.com)              | CSS HTML | Components    | Bootstrap components recreated with Tailwind CSS      |
+| + [Tailwind UI](https://tailwindui.com)                     | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS            |
+| [Tremor](https://www.tremor.so)                             | CSS HTML | Components    | Interesting set of components and blocks              |
+| [Vuetify](https://github.com/vuetifyjs/vuetify)             | CSS HTML | Components    | Vue focused library                                   |
+| + [Vuetify Snips](https://snips.vuetifyjs.com)              | CSS HTML | Components    | Paid, UI collection built with Vuetify                |
+| [Vuestic](https://ui.vuestic.dev)                           | CSS HTML | Components    | -                                                     |
+| [Vuesax](https://github.com/lusaxweb/vuesax)                | CSS HTML | Components    | -                                                     |
+| [Windstatic](https://windstatic.com)                        | CSS HTML | Components    | Elements & layouts using Tailwind CSS and Alpine.JS   |
+| [WindUI](https://wind-ui.com)                               | CSS HTML | Components    | Copy paste accessible for React and HTML              |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 
 ### Desktop GUI Components
@@ -175,7 +177,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Calculator](https://github.com/Lorg0n/im-calculator)                                        | DearPyGUI     | -                                                |
 | [Drag and Drop](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)                        | DearPyGUI     | Windows only file drag and drop                  |
 | [Draggable Node Editor](https://github.com/DataExplorerUser/drag_drop_node_editor)           | DearPyGUI     | drag and drop node                               |
-| -                                                                                            | -             | -                                                |                                               
+| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |                                          
 | [Colour picker](https://github.com/Akascape/CTkColorPicker)                                  | Customtkinter | Standard colour picker element                   |
 | [Custom tooltips](https://github.com/Akascape/CTkToolTip)                                    | Customtkinter | Custom pointer icon element                      |
 | [Dropdown menu](https://github.com/Akascape/CTkScrollableDropdown)                           | CustomTKinter | Drop down nav-style element                      |
@@ -188,19 +190,19 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Range selection](https://github.com/Akascape/CTkRangeSlider)                                | Customtkinter | Slider for ranges element                        |
 | [Table](https://github.com/Akascape/CTkTable)                                                | Customtkinter | Data table element                               |
 | [XY scrollable frame](https://github.com/Akascape/CTkXYFrame)                                | Customtkinter | Scrollable window frame                          |
-| -                                                                                            | -             | -                                                |   
+| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 | [Node system](https://github.com/Akascape/TkNodeSystem)                                      | TKinter       | <expand> element                                 |
 | [Video player](https://github.com/Akascape/tkVideoPlayer)                                    | TKinter       | Drop in video player element, style how you wish |
 | [Visualiser](https://github.com/Akascape/TkVisualizer)                                       | TKinter       | <expand> element                                 |
-| -                                                                                            | -             | -                                                |   
+| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 | [NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt)                                       | QT            | -                                                |
+| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 
 ### UI Libraries & Tools
 
 | SYSTEM NAME                                                       | LANGUAGE  | DESCRIPTION                                                                      |
 |:----------------------------------------------------------------- |:--------- |:-------------------------------------------------------------------------------- |
 | [AG Grid](https://www.ag-grid.com/)                               | JS        | Advanced JS and CSS grid                                                         |
-| [Pragmatic DnD](https://atlassian.design/components/pragmatic-drag-and-drop/) | JS | By Atlassian. A Draggable / Drag-and-Drop library                           |
 | [DocTOC](https://github.com/thlorenz/doctoc)                      | JS        | Auto-document TOC for Git Readme.md (GitLab/Hub, BitBucket, Ghost, Node)         |
 | [Editor JS](https://editorjs.io)                                  | JS        | Block-style editor with a universal JSON output (OSS)                            |
 | [MarkDoc](https://github.com/markdoc/markdoc)                     | JS        | Markdown-based authoring framework                                               |
@@ -213,7 +215,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tiny MCE editor](https://github.com/tinymce/tinymce)             | JS        | #1 JS library for rich text editing. Available for React, Vue and Angular        |
 | [TUI Editor](https://github.com/nhn/tui.editor)                   | JS        | Markdown WYSIWYG Editor                                                          |
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)            | JS        | Vue 3 library supporting drag and drop in many configurations                    |
-| [Zerorpc](https://www.zerorpc.io)                                 | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
+| [ZeroRPC](https://www.zerorpc.io)                                 | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
 
 ### UI/Code Generators & App Scaffolding
 
@@ -223,7 +225,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [DivJoy](https://divjoy.com)                                                   | -                                                            |
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites     |
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                               |
-| [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)      | Boilerplate starter kits for various UI frameworks             |
+| [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)        | Boilerplate starter kits for various UI frameworks           |
 | [OpenUI](https://github.com/wandb/openui)                                      | Locally-hosted AI UI generator                               |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                               |
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                            |
@@ -231,6 +233,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                |
 | [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                   |
 | [V0](https://v0.dev)                                                           | Created by Vercel, it is a React UI generator (limited free) |
+| [Wasp](https://wasp-lang.dev)                                                  | Full stack Rails-like framework for React, Node.js and Prisma |
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                       |
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                            |
 

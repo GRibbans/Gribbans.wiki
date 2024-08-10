@@ -44,10 +44,10 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 
 - [Babylon JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
 - [P5 JS](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
-- [P5py](https://github.com/p5py/p5) - p5py is a Python package based on the core ideas of Processing/P5 JS
+- [P5 Py](https://github.com/p5py/p5) - P5 PY is a Python package based on the core ideas of Processing/P5 JS
 - [Pixi JS](https://pixijs.com) - 2D WebGL engine.
 - [React components for Spline](https://github.com/splinetool/react-spline) - Run Spline models in browser.
-- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity.
+- [Theatre JS](https://www.theatrejs.com) - JS animation library with a professional motion design toolset.
 - [Three.JS](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL.
 - [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web.
 
@@ -62,6 +62,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 
 - [Blender](https://www.blender.org/) - Full-size 3D creation suite: 3D modelling, animation, rendering to video editing +.
 - [Processing.org](https://processing.org) Generative art application, with runner/viewer.
+- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity.
 
 ### 3rd Party Platforms
 
@@ -96,7 +97,7 @@ Gallery of ideas, for fragment and vertex shaders.
 N.B. For derivatives of VS Code/Codium.
 
 - [3D Viewer for VSCode](https://marketplace.visualstudio.com/items?itemName=slevesque.vscode-3dviewer)
-- [glsl-canvas](https://marketplace.visualstudio.com/items?itemName=circledev.glsl-canvas)
+- [GLSL-Canvas](https://marketplace.visualstudio.com/items?itemName=circledev.glsl-canvas)
 - [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor)
 - [WebGL Shader Viewer](https://marketplace.visualstudio.com/items?itemName=mateuszmigas.webgl-shader-viewer)
 
