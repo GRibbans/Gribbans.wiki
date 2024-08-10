@@ -53,11 +53,11 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
 | [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop & Web | Bitmap-styled, fully featured GUI framework |
 | [FastHTML](https://github.com/AnswerDotAI/fasthtml)          | Python   | Desktop & Web | By Answers.ai. Python only tool to enable quick web app development |
-| [Flet](https://flet.dev)                                     | Python   | Desktop       | Create web, mobile and desktop apps using Flutter |
+| [Flet](https://flet.dev)                                     | Python   | Desktop & Web | Create web, mobile and desktop apps using Flutter |
 | [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
 | [Slint](https://slint.dev)                                   | Python?  | Desktop & Web | 
-| [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | for complex web apps, especially if they require. visualisations / models       |
+| [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Targetted at complex web apps, especially if they require visualisations / models |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | ASGI/WSGI web API framework, focused on high performance and reliability |
