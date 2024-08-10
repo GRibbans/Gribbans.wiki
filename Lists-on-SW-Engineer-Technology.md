@@ -86,9 +86,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### UI Frameworks & Component Libraries
 
-Meteor
-SOlid
-
 | SYSTEM NAME                                                 | LANGUAGE | GROUPING      | DESCRIPTION                                           |
 |:----------------------------------------------------------- |:-------- |:------------- |:----------------------------------------------------- |
 | [Atomizer](https://github.com/acss-io/atomizer)             | CSS      | Framework     | Interesting tool for CSS styling and files builds     |
