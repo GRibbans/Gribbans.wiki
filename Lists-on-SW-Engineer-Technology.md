@@ -389,6 +389,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                                | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
+| [React Try-out Template](https://gist.githubusercontent.com/gaearon/0275b1e1518599bbeafcde4722e79ed1/raw/db72dcbf3384ee1708c4a07d3be79860db04bff0/example.html) | Use React in browser |
 | [Parcel](https://parceljs.org)                                                        | DX tool, zero configuration build system for JS |       
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
 | [Routify](https://routify.dev)                                                        | Advanced JS router: multiple Routers, multiple pages on a single layout |
