@@ -180,6 +180,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Vuesax](https://github.com/lusaxweb/vuesax)                                 | CSS HTML | Components    | -                                                        |
 | [Windstatic](https://windstatic.com)                                         | CSS HTML | Components    | Elements & layouts using Tailwind CSS and Alpine.JS      |
 | [WindUI](https://wind-ui.com)                                                | CSS HTML | Components    | Copy paste accessible for React and HTML                 |
+| [Wired JS](https://wiredjs.com)                                              | CSS HTML | Components    | Collection of custom elements that appear hand drawn     |
 |:---------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
 
 ### Desktop GUI Components
