@@ -107,21 +107,31 @@ _Scope: File / Information / Reference / Project Management_
 | [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
 | [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
 | [Wishlight](https://github.com/charmbracelet/wishlist)        | Terminal | Terminal, SSH with TailScale (VPN), run as SSH client or server |
-| - | - | - |
+|:------------------------------------------------------------- |:-------- |:------------|
+| [Amp](https://github.com/jmacdonald/amp)                      | CLI      | Text editor for your terminal |
+| [Atac](https://github.com/Julien-cpsn/ATAC)                   | CLI      | API client (postman like) in your terminal  |
 | [BAT](https://github.com/sharkdp/bat)                         | CLI      | CAT clone, view files, contents with syntax highlighting |
+| [Browsr](https://github.com/juftin/browsr)                    | CLI      | File explorer in your terminal supporting all filesystem |
 | [CTOP](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
 | [CURL](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
 | [FD](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
 | [GH (GitHub CLI)](https://cli.github.com/)                    | CLI      | GitHubs CLI |
+| [GHQ](https://github.com/x-motemen/ghq)                       | CLI      | Remote repository management made easy |
 | [Gitui](https://github.com/extrawurst/gitui)                  | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
+| [GRV](https://github.com/rgburke/grv)                         | CLI      | A Git Repository Viewer |
+| [Harlequin](https://harlequin.sh)                             | CLI      | SQL IDE for Your Terminal |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
 | [LazyGit](https://github.com/jesseduffield/lazygit)           | CLI      | Simple terminal UI for git commands |
 | [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
 | [Midnight Commander](https://github.com/MidnightCommander/mc) | CLI      | User shell with  text-mode full-screen interface |
 | [SD](https://github.com/chmln/sd)                             | CLI      | Find & replace CLI (sed alternative), no Regex |
+| [Tailspin](https://github.com/bensadeh/tailspin)              | CLI      | Log file highlighter |
+| [Tiptop](https://github.com/nschloe/tiptop)                   | CLI      | Command-line system monitoring |
 | [Tre-command](https://github.com/dduan/tre)                   | CLI      | A modern alternative to the tree command |
 | [TTYD](https://github.com/tsl0922/ttyd)                       | CLI      | CLI tool for sharing terminal over the web |
+| [Visidata](https://github.com/saulpw/visidata)                | CLI      | Terminal spreadsheet multi-tool for discovering and arranging data. |
+|:------------------------------------------------------------- |:-------- |:------------|
 
 ## Headless Content Management Software (CMS)
 
@@ -319,31 +329,32 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                                           | DESCRIPTION                 |
 | ----------------------------------------------------- | --------------------------- |
-| Azure |
-| [Cloudflare](https://cloudflare.com/) | - |
-| [Cloudflare Pages](https://pages.cloudflare.com/) | - |
-| [Digital Ocean](https://www.digitalocean.com/) | - |
+| [Amazom AWS](https://aws.amazon.com) | - |
+| [Azure](https://azure.microsoft.com/en-gb) |
+| [Cloudflare](https://cloudflare.com) | - |
+| [Cloudflare Pages](https://pages.cloudflare.com) | - |
+| [Digital Ocean](https://www.digitalocean.com) | - |
 | [Fly.io](https://fly.io) | - |
-| Google Cloud Platform (GCP) | - |
+| [Google Cloud Platform (GCP)](https://cloud.google.com/free/?hl=en) | - |
 | [Green for Geeks](https://www.greengeeks.com/cpanel-hosting) | - |
-| Heroku | - |
+| [Heroku](https://www.heroku.com) | - |
 | [Hetzner (Web)](https://www.hetzner.com/webhosting)   | - |
 | [Hetzner (Cloud)](https://www.hetzner.com/cloud)      | - |
-| IBM | - |
+| [IBM](https://www.ibm.com/cloud/free) | - |
 | [LeaseWeb](https://www.leaseweb.com/en/products-services/dedicated-servers) | = |
-| [Linode](https://www.linode.com/) | Formerly Akamai |
+| [Linode](https://www.linode.com) | Formerly Akamai |
 | [Netlify](https://www.netlify.com) | - |
 | [Open Stack (Managed)](https://ubuntu.com/openstack/managed) | - |
-| Oracle | - |
-| Oracle Free Tier | - |
+| [Oracle Free Tier](https://www.oracle.com/uk/cloud/free) | - |
 | [OVH Cloud](https://www.ovhcloud.com/en-gb/) | - |
-| [Paperspace](https://www.paperspace.com/) | - |
-| [Redswitches](https://www.redswitches.com/) | - |
-| [Render](https://render.com/) | - |
+| [Paperspace](https://www.paperspace.com) | - |
+| [Railway](https://railway.app) | - |
+| [Redswitches](https://www.redswitches.com) | - |
+| [Render](https://render.com) | - |
 | [Scaleway](https://www.scaleway.com/en) | - |
-| [Surge.sh](https://surge.sh/) | - |
-| Vercel | - |
-| [Vultr](https://www.vultr.com/) | - | 
+| [Surge.sh](https://surge.sh) | - |
+| [Vercel](https://vercel.com) | - |
+| [Vultr](https://www.vultr.com) | - | 
 
 ## Container Host Infrastructure
 
