@@ -54,11 +54,12 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 
 ### Game Engines
 
+- [Godot](https://godotengine.org) - 2D/3D game engine.
 - [Love2D](https://github.com/love2d/love) - Lua based 2D game engine
 - [Panda 3D](https://github.com/panda3d/panda3d) - Cross-platform game engine for Python and C++, developed by Disney and CMU (OSS)
 - [Phaser JS](https://phaser.io/) - HTML5 game framework (OSS)
-- [Godot](https://godotengine.org) - 2D/3D game engine.
-- [PyGame](https://www.pygame.org) - game and multimedia application engine.
+- [PyGame](https://www.pygame.org) - Game and multimedia application engine.
+- [Pyglet](https://github.com/pyglet/pyglet) - Easy-to-use Python library for developing games and other visually rich media
 
 ### Desktop Platforms
 
