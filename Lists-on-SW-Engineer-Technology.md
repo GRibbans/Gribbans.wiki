@@ -164,7 +164,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Shadcn (Svelte)](https://www.shadcn-svelte.com)                           | CSS HTML | Components    | Unofficial port to Svelte                                |
 | [Shoelace](https://shoelace.style)                                           | CSS HTML | Components    | Forward-thinking library of web components               |
 | [SkeletonUI](https://www.skeleton.dev)                                       | CSS HTML | Components    | Decent, like DaisyUI                                     |
-| [Styled Components](https://styled-components.com/) | - | - |
+| [Styled Components](https://styled-components.com/)                          | CSS HTML | Components    | - |
 | [Svelte Material UI](https://sveltematerialui.com)                           | CSS HTML | Components    | Svelte Material UI components                            |
 | [Svelte UX](https://svelte-ux.techniq.dev)                                   | CSS HTML | Components    | Collection of Svelte components                          |
 | [Tachyons](https://tachyons.io)                                              | CSS HTML | Components    | Older style component set, has a unique ezine style      |
