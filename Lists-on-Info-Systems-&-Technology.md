@@ -189,7 +189,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [RunMe](https://runme.dev)                    | Local/Cloud  | Run code snippets directly from documentation               |
 | [Rundeck](https://rundeck.com)                | Local        | Task & workflow automation                                  |
 | [Saltcorn](https://saltcorn.com)              | Local        | Setup internal dev platform, for data-driven web apps (OSS) |
-| [Temporal](https://temporal.io/)              | -            |                                                             |
+| [Toddle](https://toddle.dev)                  | Cloud        | Collaborative programming platform & app host |
 | [Tooljet](https://tooljet.com)                | Cloud        | Internal developer platform                                 |
 | [Trigger](https://trigger.dev)                | Cloud        | Task management, handle long running jobs                   |
 | [Thunkable](https://thunkable.com)            | Cloud        | NoLoCode mobile app dev platform                            |
@@ -213,6 +213,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [SigNoz](https://github.com/SigNoz/signoz)                   | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
 | [SonarLint](https://github.com/SonarSource/sonarlint-vscode) |                                                                                      |
 | [SonarQube](https://www.sonarsource.com/products/sonarqube)  |                                                                                      |
+| [Temporal](https://temporal.io/)                             | Uptime monitor |
 
 ## VCS & CI/CD
 
