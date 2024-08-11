@@ -36,7 +36,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | SYSTEM NAME                                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Blessings](https://github.com/erikrose/blessings)           | Python   | CLI           | A Python wrapper lib for ncurses |
-| [Bubbletea](https://github.com/charmbracelet/bubbletea)      | Go       | CLI           | By CharmBracelet. Go framework based on Elm to build functional and stateful TUI apps |
+| [Bubbletea](https://github.com/charmbracelet/bubbletea)      | Go       | CLI           | By CharmBracelet. Based on Elm, for functional and stateful TUI apps |
 | [Curses](https://docs.python.org/3/howto/curses.html)        | Python   | CLI           | Library for terminal app creation. |
 | [Notcurses](https://github.com/dankamongmen/notcurses)       | Python   | CLI           | Bold character graphics/TUI library for C and Python |
 | [Rich](https://github.com/Textualize/rich)                   | Python   | CLI           | Library for rich text formatting in the terminal |
@@ -119,7 +119,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:----------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
 | [Catalyst](https://tailwindui.com/templates/catalyst)       | CSS HTML | Components    | Components library pack, from makers of Tailwind UI      |
 | [Chakra v2](https://v2.chakra-ui.com)                       | CSS HTML | Components    | Modular, accessible library for React                    |
+| [Copy UI](https://copyui.com)                               | CSS HTML | Components    | - |
 | [Daisy UI](https://grid.glideapps.com)                      | CSS HTML | Components    | Component library for Tailwind CSS                       |
+| [Drab](https://drab.robino.dev)                             | CSS HTML | Components    | - |
 | [Fancyapps UI](https://fancyapps.com)                       | CSS HTML | Components    | Library of JavaScript UI components                      |
 | [Foundation](https://get.foundation)                        | CSS HTML | Components    | UI framework with copy and paste ready components        |
 | [Flowbite](https://flowbite.com/)                           | CSS HTML | Components    | Versions for React, Vue, Svelte etc.                     |
@@ -172,7 +174,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PY Window Styles](https://github.com/Akascape/py-window-styles)                             | Toolkit       | Standalone Windows theme selector element        |
 | [Toolkit](https://github.com/Akascape/tkinter-toolkit)                                       | Toolkit       | Standalone toolkit app                           |
 | [Theme Maker](https://github.com/Akascape/CTkThemeMaker)                                     | Toolkit       | Standalone CustomTKinter theme toolkit app       |
-| -                                                                                            | -             | -                                                |
+| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 | [Animate](https://github.com/mrtnRitter/DearPyGui_Animate)                                   | DearPyGUI     | -                                                |
 | [Theme Plugin Editor](https://github.com/awcook97/DearPyGui_EditThemePlugin)                 | DearPyGUI     | -                                                |
 | [File Dialog](https://github.com/totallynotdrait/file_dialog)                                | DearPyGUI     | -                                                |
@@ -189,7 +191,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Calculator](https://github.com/Lorg0n/im-calculator)                                        | DearPyGUI     | -                                                |
 | [Drag and Drop](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)                        | DearPyGUI     | Windows only file drag and drop                  |
 | [Draggable Node Editor](https://github.com/DataExplorerUser/drag_drop_node_editor)           | DearPyGUI     | drag and drop node                               |
-| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |                                          
+| :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 | [Colour picker](https://github.com/Akascape/CTkColorPicker)                                  | Customtkinter | Standard colour picker element                   |
 | [Custom tooltips](https://github.com/Akascape/CTkToolTip)                                    | Customtkinter | Custom pointer icon element                      |
 | [Dropdown menu](https://github.com/Akascape/CTkScrollableDropdown)                           | CustomTKinter | Drop down nav-style element                      |
@@ -288,7 +290,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`     |
 | [SQLAcademy](https://www.sqlalchemy.org)                        | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
 | [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | for interaction with SQL DBs, with Python objects                 |
-| SOcket.io
+| [Socket.io](https://socket.io)                                  | JS       | NodeJS. Event-driven library for real-time web applications       |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                              |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                       |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                    |
