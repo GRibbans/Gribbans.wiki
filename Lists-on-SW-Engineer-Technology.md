@@ -119,9 +119,10 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 |:---------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
 | [Ant Design](https://ant.design)                                             | CSS HTML | Components    | - |  
 | [Ant Design (Vue)](https://antdv.com)                                        | CSS HTML | Components    | Vue / Nuxt ready |
-| [Base UI](https://mui.com/base-ui/getting-started/)                          | CSS HTML | Components    | |
-[Blueprint UI](https://blueprintui.dev) |                                      | CSS HTML | Components    | - |
- [Catalyst](https://tailwindui.com/templates/catalyst)                         | CSS HTML | Components    | Components library pack, from makers of Tailwind UI      |
+| [AtlasKit](https://atlassian.design/components)                              | CSS HTML | Components    | By Atlassian. Set of components (and primitives) |
+| [Base UI](https://mui.com/base-ui/getting-started/)                          | CSS HTML | Components    | - |
+| [Blueprint UI](https://blueprintui.dev) |                                    | CSS HTML | Components    | - |
+| [Catalyst](https://tailwindui.com/templates/catalyst)                        | CSS HTML | Components    | Components library pack, from makers of Tailwind UI      |
 | [Chakra v2](https://v2.chakra-ui.com)                                        | CSS HTML | Components    | Modular, accessible library for React                    |
 | [Copy UI](https://copyui.com)                                                | CSS HTML | Components    | -                                                        |
 | [Daisy UI](https://grid.glideapps.com)                                       | CSS HTML | Components    | Component library for Tailwind CSS                       |
