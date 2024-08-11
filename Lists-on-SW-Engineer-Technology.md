@@ -348,7 +348,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management. Free for < 10 users             |
 | [Docsify](https://docsify.js.org)                           | Generates HTML documents from .md files on-the-fly                           | 
 | [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React                |
-| [Doxygen](https://www.doxygen.nl)                           | Automates the generation of documentation from source code comments (OSS)     |
+| [Doxygen](https://www.doxygen.nl)                           | Automates the generation of documentation from source code comments (OSS)    |
 | [Gitbook](https://www.gitbook.com)                          | Web host for documentation. Expensive, no OSS allowance                      |
 | [MarkDoc](https://markdoc.dev)                              | - |
 | [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                                       |
@@ -398,7 +398,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                                | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
-| [React Try-out Template](https://gist.githubusercontent.com/gaearon/0275b1e1518599bbeafcde4722e79ed1/raw/db72dcbf3384ee1708c4a07d3be79860db04bff0/example.html) | Use React in browser |
 | [Parcel](https://parceljs.org)                                                        | DX tool, zero configuration build system for JS |       
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
 | [Routify](https://routify.dev)                                                        | Advanced JS router: multiple Routers, multiple pages on a single layout |
