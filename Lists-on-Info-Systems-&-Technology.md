@@ -203,8 +203,10 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Airbrake](https://www.airbrake.io/)                         | Error monitoring and performance analysis. No free tier                              |
 | [Bugsnag](https://www.bugsnag.com/)                          | diagnostics, debug workflow, 247 monitoring Free tier is 7.5K events/1M spans pm     |
 | [CodeCov](https://about.codecov.io)                          | By Sentry.io, code coverage analysis platform                                        |
+| Datadog | |
 | [Highlight](https://www.highlight.io/)                       | Many other apps integrated. Full stack monitoring platform (OSS)                     |
 | [Logfire](https://pydantic.dev/logfire)                      | Python oriented observability platform (OSS)                                         |
+| New Relic | |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry)      | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
 | [Open Telemetry](https://opentelemetry.io)                   | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
 | [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools                                              |

@@ -165,6 +165,7 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [Promptmetheus.com](https://promptmetheus.com) | - |
 | [Promptlayer](https://promptlayer.com) | Manage prompts, evaluate models and oversight of chat usage |
 | [Release.ai](https://release.ai) | AI Development and Deployment platform for private AI apps |
+| [Restack](https://www.restack.io/) | - |
 | [Together AI](https://www.together.ai) | - |
 | [VectorShift](https://vectorshift.ai) | No-Low Code to build AI focused apps and workflows |
 

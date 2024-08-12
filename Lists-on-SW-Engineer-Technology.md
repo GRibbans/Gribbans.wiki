@@ -424,6 +424,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Snowpack](https://www.snowpack.dev)                                                  | fast frontend build tool for JS, supports many frameworks |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
 | [TextImage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
+| [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin) | TypeScript Vue Plugin (VS Code) |
 | [VectorMaker](https://vectormaker.co/)                                                | Convert images into vector SVG |
 | [Vite JS](https://vitejs.dev)                                                         | Fast build dev server, pre-bundles dependencies via esbuild       |
 
