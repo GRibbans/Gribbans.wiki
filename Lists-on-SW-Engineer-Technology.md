@@ -406,12 +406,14 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [CSS Grid Garden](https://cssgridgarden.com)                                          | Gamified CSS Grid practice |
 | [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite3 databases access and management |
 | [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium / VSCode |
+| [Dexie JS](https://dexie.org/)                                                        | A minimalistic wrapper for IndexedDB |
 | [Flexbox Groggy](https://flexboxfroggy.com)                                           | Gamified CSS Flexbox practice |
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)          | Specialist font panel, unique CSS handling, JS debugger | 
 | [Self-host Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                   | Creates `@font-face` to help self-host Google Fonts | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Selection covers new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
 | [Hypercolor](https://hypercolor.dev/)                                                 | Gradient collection |
 | [Jinja](https://jinja.palletsprojects.com/en/3.1.x/)                                  | Popular templating engine for Python |
+| [LocalForage](https://github.com/localForage/localForage)                             | Offline storage. Wraps IndexedDB, WebSQL, or localStorage using a simple API |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
 | [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option |
