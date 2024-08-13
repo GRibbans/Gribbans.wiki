@@ -178,6 +178,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Tailwind Elements](https://tw-elements.com)                            | CSS HTML | Components    | CtrlC/V'able, Bootstrap components recreated in Tailwind |
 | + [Tailwind UI](https://tailwindui.com)                                   | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS               |
 | [Tremor](https://www.tremor.so)                                           | CSS HTML | Components    | Interesting set of components and blocks                 |
+| [Unify UI](https://uno.unify-ui.dev/)                                     | CSS HTML | Components    | Components use UnoCSS, Vue JS / Nuxt JS                  |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)                           | CSS HTML | Components    | Vue focused library                                      |
 | + [Vuetify Snips](https://snips.vuetifyjs.com)                            | CSS HTML | Components    | Paid, UI collection built with Vuetify                   |
 | [Vuestic](https://ui.vuestic.dev)                                         | CSS HTML | Components    | -                                                        |
