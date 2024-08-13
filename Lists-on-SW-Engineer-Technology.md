@@ -117,7 +117,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [MeltUI](https://melt-ui.com)                                             | JS CSS   | Primitive Lib | Low-level builder API for headless components            |
 | [Radix Primitives](https://github.com/radix-ui/primitives)                | JS CSS   | Primitive Lib | Primitive library pack                                   |
 |:------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
-| [Ant Design](https://ant.design)                                          | CSS HTML | Components    | -                                                        | 
+| [Ant Design](https://ant.design)                                          | CSS HTML | Components    | By Alibaba. A top three most popular UI kit              | 
 | [Ant Design (Vue)](https://antdv.com)                                     | CSS HTML | Components    | Vue / Nuxt ready                                         |
 | [AtlasKit](https://atlassian.design/components)                           | CSS HTML | Components    | By Atlassian. Set of components (and primitives)         |
 | [Base UI](https://mui.com/base-ui/getting-started/)                       | CSS HTML | Components    | -                                                        |
@@ -144,6 +144,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Material UI](https://mui.com/material-ui)                                | CSS HTML | Components    | React lib implementing Google's Material Design (OSS)    |
 | [Marko](https://markojs.com)                                              | CSS HTML | Components    | Extends HTML for dynamic sites                           |
 | [Minimal](https://minimals.cc/)                                           | CSS HTML | Components    | -                                                        |
+| [Mynaui](https://mynaui.com)                                              | CSS HTML | Components    | -                                                        |
 | [Naive](https://www.naiveui.com/en-US/os-theme)                           | CSS HTML | Components    | A Vue JS component library                               |
 | [Next UI](https://nextui.org/)                                            | CSS HTML | Components    | Styled, customizable UI components for Next JS           |
 | [Nuxt UI](https://ui.nuxt.com)                                            | CSS HTML | Components    | Collection of styled, customizable UI components         |
