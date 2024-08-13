@@ -114,13 +114,13 @@ _Scope: File / Information / Reference / Project Management_
 | [Browsr](https://github.com/juftin/browsr)                    | CLI      | File explorer in your terminal supporting all filesystem |
 | [CTOP](https://github.com/bcicen/ctop)                        | CLI      | Graphical overview of real-time metrics for multiple containers |
 | [CURL](https://github.com/curl/curl)                          | CLI      | CLI and library for transferring data with URL syntax |
-| [FD](https://github.com/sharkdp/fd)                           | CLI      | fast and user-friendly alternative to 'find' |
-| [GH (GitHub CLI)](https://cli.github.com/)                    | CLI      | GitHubs CLI |
+| [FD](https://github.com/sharkdp/fd)                           | CLI      | Fast and user-friendly alternative to 'find' |
+| [GH (GitHub CLI)](https://cli.github.com/)                    | CLI      | By GitHub. A CLI to handle repo, and repo management |
 | [GHQ](https://github.com/x-motemen/ghq)                       | CLI      | Remote repository management made easy |
 | [Gitui](https://github.com/extrawurst/gitui)                  | CLI      | CLI for managing Git |
 | [Glow](https://github.com/charmbracelet/glow)                 | CLI      | A markdown reader |
-| [GRV](https://github.com/rgburke/grv)                         | CLI      | A Git Repository Viewer |
-| [Harlequin](https://harlequin.sh)                             | CLI      | SQL IDE for Your Terminal |
+| [GRV](https://github.com/rgburke/grv)                         | CLI      | A Git repository viewer |
+| [Harlequin](https://harlequin.sh)                             | CLI      | SQL IDE for the terminal |
 | [Lazydocker](https://github.com/jesseduffield/lazydocker)     | CLI      | UI for both docker and docker-compose |
 | [LazyGit](https://github.com/jesseduffield/lazygit)           | CLI      | Simple terminal UI for git commands |
 | [Micro](https://micro-editor.github.io)                       | CLI      | Terminal-based text editor |
@@ -143,20 +143,20 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 | SYSTEM NAME                                      | DESCRIPTION                                                        |
 | :----------------------------------------------- | :----------------------------------------------------------------  |
-| [Airtable](https://www.airtable.com)             | -                                                                  |
-| [Baserow](https://baserow.io)                    | -                                                                  |
+| [Airtable](https://www.airtable.com)             | More a database (Excel-like spreadsheet), but can serve content    |
+| [Baserow](https://baserow.io)                    | Open source version of Airtable (OSS)                              |
 | [Contentful](https://www.contentful.com)         | SAAS                                                               |
 | [Craft.do](https://www.craft.do)                 | -                                                                  |
 | [Directus](https://directus.io)                  | Combines Headless CMS with Backend-as-a-Service (APIs, Auth) (OSS) |
-| [DeCap](https://decapcms.org)                    |  -                                                                 |
+| [DeCap](https://decapcms.org)                    | -                                                                  |
 | [Ghost](https://ghost.org)                       | Self-host on Docker                                                |
 | [Hygraph](https://hygraph.com)                   | -                                                                  |
 | [Nocodb](https://nocodb.com)                     | -                                                                  |
-| [Payload](https://payloadcms.com)                |  -                                                                 |
-| [Sanity](https://www.sanity.io)                  | SAAS                                                               |
-| [Stackbit](https://www.stackbit.com)             |  -                                                                 |
-| [Strapi](https://strapi.io)                      | Self hostable                                                      |
-| [Tina CMS](https://tina.io/)                     |  -                                                                 |
+| [Payload](https://payloadcms.com)                | -                                                                  |
+| [Sanity](https://www.sanity.io)                  | SAAS. Most popular with dev's and start-ups                        |
+| [Stackbit](https://www.stackbit.com)             | -                                                                  |
+| [Strapi](https://strapi.io)                      | Self hostable (OSS)                                                |
+| [Tina CMS](https://tina.io/)                     | -                                                                  |
 | [Cockroach Labs](https://www.cockroachlabs.com)  | _Web content editor_ Editor for composable websites                |
 | [Wagtail](https://github.com/wagtail/wagtail)    | Python and Drupal headless CMS (OSS)                               |
 | [Webiny](https://www.webiny.com)                 | -                                                                  |
@@ -165,9 +165,9 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 | SYSTEM NAME                                   | HOST         | DESCRIPTION                                                 |
 | --------------------------------------------- | ------------ | ----------------------------------------------------------- |
-| [Active Pieces](https://www.activepieces.com) | Local/Cloud  |                                                             |
-| [AirTable](https://www.airtable.com)          | Cloud        |                                                             |
-| [Appflowy](https://www.appflowy.io)           | Local/Cloud  | Collaborative workspace; projects, wikis etc. plus AI       |
+| [Active Pieces](https://www.activepieces.com) | Local/Cloud  | Workflow automation, like n8n or Kestra                     |
+| [AirTable](https://www.airtable.com)          | Cloud        | Spreadsheet database                                        |
+| [Appflowy](https://www.appflowy.io)           | Local/Cloud  | Like Notion. Collaborative workspace, projects, wikis (OSS) |
 | [AppSmith](https://appsmith.com)              | Local        | App-dev for internal tools                                  |
 | [AppWrite](https://appwrite.io)               | Cloud        | Dev platform                                                |
 | [Bildr](https://www.bildr.com)                | Cloud        | B2C web app developer platform                              |
@@ -181,7 +181,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Noodl](https://noodl.net)                    | Local        | Free local AI assisted app development (OSS)                |
 | [Pipedream](https://pipedream.com)            | Cloud        | Workflow middleware (like Zapier), generous free            |
 | [Postman Flows](https://www.postman.com)      | -            | Visual creation of API-driven workflows                     |
-| [Plasmic](https://www.plasmic.app)            | Local/Cloud  | React focused B2C app dev                                   |
+| [Plasmic](https://www.plasmic.app)            | Local/Cloud  | React focused B2C app dev. Can be self-hosted (OSS)         |
 | [Prisma](https://www.prisma.io)               | Local/Cloud  | ORM for NodeJS, database tool                               |
 | [Refine](https://refine.dev)                  | Local        | React-based meta framework for data-heavy CRUD apps         |
 | [Relume](https://www.relume.io)               | Cloud        | AI assisted 'NoLoCo' developer platform                     |
@@ -189,7 +189,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [RunMe](https://runme.dev)                    | Local/Cloud  | Run code snippets directly from documentation               |
 | [Rundeck](https://rundeck.com)                | Local        | Task & workflow automation                                  |
 | [Saltcorn](https://saltcorn.com)              | Local        | Setup internal dev platform, for data-driven web apps (OSS) |
-| [Toddle](https://toddle.dev)                  | Cloud        | Collaborative programming platform & app host |
+| [Toddle](https://toddle.dev)                  | Cloud        | Collaborative programming platform & app host               |
 | [Tooljet](https://tooljet.com)                | Cloud        | Internal developer platform                                 |
 | [Trigger](https://trigger.dev)                | Cloud        | Task management, handle long running jobs                   |
 | [Thunkable](https://thunkable.com)            | Cloud        | NoLoCode mobile app dev platform                            |

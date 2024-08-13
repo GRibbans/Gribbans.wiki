@@ -381,30 +381,31 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                                         | DESCRIPTION                                                        |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Codepen](https://codepen.io)                                                       | - 
-| [Codesandbox](https://codesandbox.io)                                               | - |
+| [Codepen](https://codepen.io)                                                       | Developer front-end                                                | 
+| [Codesandbox](https://codesandbox.io)                                               | Developer cloud IDE                                                |
 | [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                      |
 | [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
 | [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
 | [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                    |
-| [GitHub CodeSpaces](https://github.com/codespaces)                                  | 120 hr/month free, cloud-based developer env                       |
+| [GitHub CodeSpaces](https://github.com/codespaces)                                  | Developer cloud IDE. 120 hr/pm free,                               |
 | [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
 | [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
-| [LocalStack](https://www.localstack.cloud)                                          | Local-host an AWS instance for development                         |
+| [LocalStack](https://www.localstack.cloud)                                          | Host your own AWS stack, local-host instance for development       |
 | [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
 | [OpenStack](https://www.openstack.org/)                                             | Open source cloud operating system, IAAS                           |
 | [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |
 | [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
-| [Stackblitz](https://stackblitz.com)                                                | Instant web dev environments, collaborative browser-based IDE      |
+| [Stack Blitz](https://stackblitz.com)                                               | Instant web dev environments, collaborative browser-based IDE      |
 
 ### Standalone Technology
 
 | SYSTEM NAME                                                                           | DESCRIPTION |
 | :------------------------------------------------------------------------------------ | :---------- |
+| [Baklava JS](https://github.com/newcat/baklavajs)                                     | Graph / node editor in the browser using VueJS |
 | [CanvasUI](https://github.com/canvasui/CanvasUI)                                      | WebGL canvas for webpage UI |
 | [CSS Grid Garden](https://cssgridgarden.com)                                          | Gamified CSS Grid practice |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite databases access and management |
-| [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium/VSCode |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite3 databases access and management |
+| [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium / VSCode |
 | [Flexbox Groggy](https://flexboxfroggy.com)                                           | Gamified CSS Flexbox practice |
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)          | Specialist font panel, unique CSS handling, JS debugger | 
 | [Self-host Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                   | Creates `@font-face` to help self-host Google Fonts | 
@@ -413,20 +414,21 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Jinja](https://jinja.palletsprojects.com/en/3.1.x/)                                  | Popular templating engine for Python |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |
 | [Modern Font Stacks](https://modernfontstacks.com)                                    | List of CSS typeface classification for every modern OS |
-| [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option|
+| [MS Default Devcontainer](https://hub.docker.com/r/microsoft/devcontainers-universal) | Range of languages installed, used by GitHUb Code Spaces as default option |
 | [Nerd Fonts](https://www.nerdfonts.com/font-downloads)                                | Free fonts collection, good for bitmap-style terminals fonts |
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
 | [Parcel](https://parceljs.org)                                                        | DX tool, zero configuration build system for JS |       
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
+| [React Devtools](https://www.npmjs.com/package/react-devtools)                        | Assists investigation of React behaviour e.g states etc. |
 | [Routify](https://routify.dev)                                                        | Advanced JS router: multiple Routers, multiple pages on a single layout |
 | [Svelte REPL](https://svelte.dev/repl)                                                | Svelte sandbox correctly configured SvelteKit alternative available also |
 | [Snipp.in](https://github.com/haxzie/snipp.in)                                        | Browser based note taking app, uses the Web API IndexedDB |
 | [Snowpack](https://www.snowpack.dev)                                                  | fast frontend build tool for JS, supports many frameworks |
 | [SVG Repo Tools](https://www.svgrepo.com/tools)                                       | List of tools related to SVG, and vector design |
-| [TextImage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
+| [Text Mage](https://github.com/Akascape/TEXTEMAGE)                                    | Desktop app to extract text from images using Tesseract |
 | [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.vscode-typescript-vue-plugin) | TypeScript Vue Plugin (VS Code) |
 | [VectorMaker](https://vectormaker.co/)                                                | Convert images into vector SVG |
-| [Vite JS](https://vitejs.dev)                                                         | Fast build dev server, pre-bundles dependencies via esbuild       |
+| [Vite JS](https://vitejs.dev)                                                         | Fast build dev server, pre-bundles dependencies via esbuild |
 
 ***
 
