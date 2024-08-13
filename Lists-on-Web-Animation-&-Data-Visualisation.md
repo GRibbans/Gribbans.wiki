@@ -71,8 +71,7 @@ TBC
 
 ## Note Todo
 
-- [ ] Anime.js
 - [ ] Add Animate On Scroll library
+- [ ] TBC 
+- [x] Anime.js
 - [x] Add https://jscharting.com/
-- [ ] Add 
-- [ ] Add 
