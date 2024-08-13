@@ -183,6 +183,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [WindUI](https://wind-ui.com)                                                | CSS HTML | Components    | Copy paste accessible for React and HTML                 |
 | [Wired JS](https://wiredjs.com)                                              | CSS HTML | Components    | Collection of custom elements that appear hand drawn     |
 |:---------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
+| [Tailkits](https://tailkits.com/)                                            | CSS HTML | Collection    | Collated lists of frontend UI elements, templates etc.   |
 
 ### Desktop GUI Components
 
