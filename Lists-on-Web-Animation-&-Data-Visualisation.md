@@ -30,6 +30,7 @@ Covering JavaScript and CSS3 tools.
 | [Lettering JS](https://letteringjs.com)                         | A jQuery plugin for web typography                            |
 | [Locomotive](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects.              |
 | [Lottie Files](https://lottiefiles.com)                         | AAE animations                                                |
+| [Manim](https://github.com/3b1b/manim)                          | An engine for precise programmatic animations                 |
 | [Motion UI](https://github.com/foundation/motion-ui)            | Sass library for creating CSS transitions and animations      |
 | [Motion](https://motion.dev)                                    | Javascript animation toolbox.                                 |
 | [Popmotion.js](https://popmotion.io)                            | Javascript animation toolbox.                                 |
@@ -60,7 +61,6 @@ Covering JavaScript and CSS3 tools.
 | [JS Charting](https://jscharting.com)                            | - |
 | [Mermaid](https://mermaid.js.org)                                | JS based diagramming and charting tool                        |
 | + [Mermaid Editor](https://mermaid.live/)                        | Free online editor and rendering of Mermaid diagrams          |
-| [Manim](https://github.com/3b1b/manim)                           | An engine for precise programmatic animations                 |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                                              |
 
 ***
