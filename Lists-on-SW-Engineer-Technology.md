@@ -149,6 +149,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Naive](https://www.naiveui.com/en-US/os-theme)                           | CSS HTML | Components    | A Vue JS component library                               |
 | [Next UI](https://nextui.org/)                                            | CSS HTML | Components    | Styled, customizable UI components for Next JS           |
 | [Nuxt UI](https://ui.nuxt.com)                                            | CSS HTML | Components    | Collection of styled, customizable UI components         |
+| [Park UI](https://park-ui.com)                                            | CSS HTML | Components    | Built from Ark UI and Panda CSS                          |
 | [Plain Admin](https://plainadmin.com)                                     | CSS HTML | Components    | Component library                                        |
 | [Preline](https://preline.co)                                             | CSS HTML | Components    | React, Vue, and HTML5 ready                              |
 | [Prime Vue](https://primevue.org)                                         | CSS HTML | Components    | For Vue and Nuxt,                                        |
