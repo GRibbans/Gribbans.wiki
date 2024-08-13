@@ -126,6 +126,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Chakra v2](https://v2.chakra-ui.com)                                     | CSS HTML | Components    | Modular, accessible library for React                    |
 | [Copy UI](https://copyui.com)                                             | CSS HTML | Components    | -                                                        |
 | [Daisy UI](https://grid.glideapps.com)                                    | CSS HTML | Components    | Component library for Tailwind CSS                       |
+| [David UI](https://www.david-ui-angular.com)                              | CSS HTML | Components    | Business focused, Tailwind CSS and Angular library       |
 | [Drab](https://drab.robino.dev)                                           | CSS HTML | Components    | -                                                        |
 | [Element Plus](https://element-plus.org)                                  | CSS HTML | Components    | 39 components, for Vue and Nuxt                          |
 | [Fancyapps UI](https://fancyapps.com)                                     | CSS HTML | Components    | Library of JavaScript UI components                      |
@@ -143,7 +144,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Mantine](https://mantine.dev)                                            | CSS HTML | Components    | -                                                        |
 | [Material UI](https://mui.com/material-ui)                                | CSS HTML | Components    | React lib implementing Google's Material Design (OSS)    |
 | [Marko](https://markojs.com)                                              | CSS HTML | Components    | Extends HTML for dynamic sites                           |
-| [Minimal](https://minimals.cc/)                                           | CSS HTML | Components    | -                                                        |
+| [Minimal](https://minimals.cc )                                           | CSS HTML | Components    | -                                                        |
 | [Mynaui](https://mynaui.com)                                              | CSS HTML | Components    | -                                                        |
 | [Naive](https://www.naiveui.com/en-US/os-theme)                           | CSS HTML | Components    | A Vue JS component library                               |
 | [Next UI](https://nextui.org/)                                            | CSS HTML | Components    | Styled, customizable UI components for Next JS           |
