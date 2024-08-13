@@ -184,6 +184,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Wired JS](https://wiredjs.com)                                              | CSS HTML | Components    | Collection of custom elements that appear hand drawn     |
 |:---------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
 | [Tailkits](https://tailkits.com/)                                            | CSS HTML | Collection    | Collated lists of frontend UI elements, templates etc.   |
+| [Taildashboards](https://taildashboards.com)                                 | CSS HTML | Collection    | Fifteen free dashboards for Tailwind CSS and Alpine JS   |
 
 ### Desktop GUI Components
 
