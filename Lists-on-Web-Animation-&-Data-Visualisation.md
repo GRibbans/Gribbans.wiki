@@ -20,30 +20,31 @@ Covering JavaScript and CSS3 tools.
 | :--------------------------------------------------- | :----------------------------------------------------------------- |
 | [Animate.CSS](https://animate.style)                 | Cross-browser CSS3 animations.                                     |
 | [Anime.js](https://animejs.com)                      | Lightweight JavaScript animation library.                          |
-| [Bounce](http://bouncejs.com)                        | CSS3 web animations.                                               |
-| [Create.js](https://createjs.com)                    | A suite of modular Javascript libraries and tools.                 |
-| [Easel.js](https://createjs.com/easeljs)             | JS library simplifying use of HTML5 Canvas elements.               |
-| [Easing.js](http://robertpenner.com/easing)          | Easing function to play with feeling-of motion.                    |
-| [GSAP.js](https://gsap.com)                          | Premier web animation library.                                     |
-| [Kute.js](https://thednp.github.io/kute.js)          | Javascript animation engine.                                       |
+| [Barba JS](https://barba.js.org/)                    | Animated transitions between pages                                 |
+| [Bounce JS](http://bouncejs.com)                     |<mark> CSS3 web animations </mark>                                  |
+| [Create JS](https://createjs.com)                    | A suite of modular Javascript libraries and tools.                 |
+| [Easel JS](https://createjs.com/easeljs)             | JS library simplifying use of HTML5 Canvas elements.               |
+| [Easing JS](http://robertpenner.com/easing)          | Easing function to play with feeling-of motion.                    |
+| [GSAP JS](https://gsap.com)                          | Premier web animation library.                                     |
+| [Kute JS](https://thednp.github.io/kute.js)          | Javascript animation engine.                                       |
 | [Lettering JS](https://letteringjs.com)              | A jQuery plugin for web typography                                 |
 | [Locomotive](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects.        |
 | [Lottie Files](https://lottiefiles.com)              | AAE animations                                                     |
 | [Motion UI](https://github.com/foundation/motion-ui) | Sass library for creating CSS transitions and animations           |
 | [Motion](https://motion.dev)                         | Javascript animation toolbox.                                      |
 | [Popmotion.js](https://popmotion.io)                 | Javascript animation toolbox.                                      |
-| [Preload.js](https://createjs.com/preloadjs)         | A JS library to manage and co-ordinate loading of assets and data. |
-| [Raphael.js](http://raphaeljs.com)                   | JS library to simplify using vector graphics on the web.           |
+| [Preload JS](https://createjs.com/preloadjs)         | A JS library to manage and co-ordinate loading of assets and data. |
+| [Raphael JS](http://raphaeljs.com)                   | JS library to simplify using vector graphics on the web.           |
 | [Remotion Animated](https://www.remotion-animated.dev) | Animation library for Remotion JS library                        |
 | [React Spring](https://react-spring.dev)             | Animation library for React applications.                          |
-| [Sal.js](https://mciastek.github.io/sal)             | Lightweight JavaScript scroll animation library                    |
-| [Theatre](https://www.theatrejs.com)                 | JS animation library, interacts with THREE.js.                     |
-| [Tween.js](http://createjs.com/tweenjs)              | Library for tweening, animating HTML5 and JS properties.           |
-| [Typed](https://github.com/mattboldt/typed.js)       | Typing Animation Library                                           |
-| [Velocity.js](http://velocityjs.org)                 | Animation engine with the same API as jQuery's $.animate().        |
+| [Sal JS](https://mciastek.github.io/sal)             | Lightweight JavaScript scroll animation library                    |
+| [Theatre JS](https://www.theatrejs.com)              | JS animation library, interacts with THREE.js.                     |
+| [Tween JS](http://createjs.com/tweenjs)              | Library for tweening, animating HTML5 and JS properties.           |
+| [Typed JS](https://github.com/mattboldt/typed.js)    | Typing Animation Library                                           |
+| [Velocity JS](http://velocityjs.org)                 | Animation engine with the same API as jQuery's $.animate().        |
 | [Velvette](https://github.com/noamr/velvette)        | CSS view transitions                                               |
 | [VFX JS](https://amagi.dev/vfx-js)                   | Apply WebGL shaders to HTML canvas elements                        |
-| [Vivus.js](https://github.com/maxwellito/vivus)      | Lightweight JavaScript class to animate SVGs.                      |
+| [Vivus JS](https://github.com/maxwellito/vivus)      | Lightweight JavaScript class to animate SVGs.                      |
 
 ## Diagramming & Data Visualisation Tools
 
