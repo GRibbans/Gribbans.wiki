@@ -104,6 +104,7 @@ _Scope: File / Information / Reference / Project Management_
 | [Hyper](https://github.com/vercel/hyper)                      | Terminal | By Vercel, modern terminal application |
 | [PowerShell](https://github.com/PowerShell/PowerShell)        | Terminal | Updated terminal |
 | [Tabby](https://github.com/Eugeny/tabby)                      | Terminal | Tabby (formerly Terminus) is a configurable terminal emulator, SSH |
+| [Terminal++](https://terminalpp.com)                          | Terminal | Minimalist terminal emulator |
 | [Termius](https://termius.com/)                               | Terminal | SSH and terminal in one, with encrypted credential vault |
 | [Windows Terminal](https://github.com/microsoft/terminal)     | Terminal | Microsofts new multi-tabbed terminal |
 | [Wishlight](https://github.com/charmbracelet/wishlist)        | Terminal | Terminal, SSH with TailScale (VPN), run as SSH client or server |
