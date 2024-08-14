@@ -86,6 +86,26 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### UI Frameworks & Component Libraries
 
+
+[Neo-brutalism](https://www.neobrutalism.dev/) | A collection of neo-brutalism-styled Tailwind component |
+[Pagedone](https://pagedone.io) | 1000+ UI components made with Tailwind CSS
+[Pines UI](https://devdojo.com/pines) | Alpine JS and Tailwind CSS components
+[UI Ibelick](https://ui.ibelick.com/) | Dark mode React and Tailwind components and effects |
+[Ripple UI](https://www.ripple-ui.com) | React and Tailwind CSS component library
+[Storefront UI](https://docs.storefrontui.io/v2/) | Tailwind components for Vue, React, and Qwik |
+[Kutty](https://kutty.netlify.app/) | By Netlify. Prebuilt Tailwind components
+[Material Tailwind](https://www.material-tailwind.com/) | Inspired by Material Design. Tailwind CSS and 460+ React Components and 245+ Blocks |
+[Flowrift](https://flowrift.com/w/) | Tailwind UI Blocks | 
+[Daisy UI components](https://daisyui.com/components) | 55 Tailwind CSS components, for the popular Daisy UI library |
+[Postsrc](https://postsrc.com/components) | Tailwind CSS components |
+[Windstatic](https://windstatic.com) | 197+ Alpine JS and Tailwind CSS elements, layouts, and templates |
+[Wickedblocks](https://wickedblocks.dev) | 120+ Tailwind responsive component and blocks |
+
+[Web3templates](https://web3templates.com/)
+[Website Template: AstroJS, AlpineJS, Tailwind](https://web3templates.com/preview/astroship)
+[Example: Next JS & AI Chatbot Integration](https://tailkits.com/templates/nextjs-ai-chatbot)
+[ShadCN Blocks](https://ui.shadcn.com/blocks) | Framework agnostic. Large functionality templates, made with multiple components |
+
 | SYSTEM NAME                                                               | LANGUAGE | GROUPING      | DESCRIPTION                                              |
 |:------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
 | [Atomizer](https://github.com/acss-io/atomizer)                           | CSS      | Framework     | Interesting tool for CSS styling and files builds        |
@@ -173,11 +193,17 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Svelte Material UI](https://sveltematerialui.com)                        | CSS HTML | Components    | Svelte Material UI components                            |
 | [Svelte UX](https://svelte-ux.techniq.dev)                                | CSS HTML | Components    | Collection of Svelte components                          |
 | [Tachyons](https://tachyons.io)                                           | CSS HTML | Components    | Older style component set, has a unique ezine style      |
+| [Tailblocks](https://tailblocks.cc)                                       | CSS HTML | Components    ||   |
 | [TailWind](https://tailwindcss.com)                                       | CSS HTML | Framework     | The powerful web styling behemoth                        |
-| + [Tailgrids](https://tailgrids.com)                                      | CSS HTML | Components    | Tailwind CSS UI components                               |
-| + [Tailkit](https://www.tailwind-kit.com)                                 | CSS HTML | Components    | Tailwind CSS UI components                               |
-| + [Tailwind Elements](https://tw-elements.com)                            | CSS HTML | Components    | CtrlC/V'able, Bootstrap components recreated in Tailwind |
-| + [Tailwind UI](https://tailwindui.com)                                   | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS               |
+| [Tailgrids](https://tailgrids.com)                                        | CSS HTML | Components    | Tailwind CSS UI components                               |
+| [Tailkit](https://www.tailwind-kit.com)                                   | CSS HTML | Components    | Tailwind CSS UI components                               |
+| [Tailspark](https://tailspark.co)                                         | CSS HTML | Components    | | 350+ Tailwind CSS component library for React JS  and Vue JS
+| [Tailus](https://tailus.io/)                                              | CSS HTML | Components    || Tailwind and HTML components
+| [Tailwindtap](https://www.tailwindtap.com)                                | CSS HTML | Components    | | React and Tailwind components
+| [Tailwind Elements](https://tw-elements.com)                              | CSS HTML | Components    | CtrlC/V'able, Bootstrap components recreated in Tailwind |
+| [Tailwind UI](https://tailwindui.com)                                     | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS               |
+| [Tailwind Widgets](https://tailwindwidgets.com)                           | CSS HTML | Components    || Free (amongst some paid) components |
+| [TW Elements](https://tw-elements.com/)                                   | CSS HTML | Components    || 500+ Tailwind UI kit |
 | [Tremor](https://www.tremor.so)                                           | CSS HTML | Components    | Interesting set of components and blocks                 |
 | [Unify UI](https://uno.unify-ui.dev/)                                     | CSS HTML | Components    | Components use UnoCSS, Vue JS / Nuxt JS                  |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)                           | CSS HTML | Components    | Vue focused library                                      |
@@ -428,6 +454,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Neumorphism CSS](https://neumorphism.io)                                             | Neumorphism element CSS generator |
 | [Parcel](https://parceljs.org)                                                        | DX tool, zero configuration build system for JS |       
 | [Profile 'Shield' Cards](https://github.com/0l1v3rr/github-readme-tech-stack)         | Create custom tech-stack cards |
+| [Official Python Docker](https://hub.docker.com/_/python)                             | The official Python image available in Docker |
 | [React Devtools](https://www.npmjs.com/package/react-devtools)                        | Assists investigation of React behaviour e.g states etc. |
 | [Routify](https://routify.dev)                                                        | Advanced JS router: multiple Routers, multiple pages on a single layout |
 | [Svelte REPL](https://svelte.dev/repl)                                                | Svelte sandbox correctly configured SvelteKit alternative available also |
