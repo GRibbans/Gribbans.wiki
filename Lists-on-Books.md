@@ -39,6 +39,6 @@ A mixed platter of non-fiction books I like, that others recommended to me or th
 | Python for Everyone                                   | -                            | Available as a [Free download / read](https://www.py4e.com/book) |
 | Beyond the Basic Stuff with Python                    | Al Sweigart                  | Available [Free to read](https://inventwithpython.com/beyond/) |
 | Test-Driven Web Development with Python               | Harry J Percival             | Available [Free to read](https://www.obeythetestinggoat.com/pages/book.html#toc) |
-| - | - | Available as a Free download / read |
+| Automate the Boring Stuff                             | Al Sweigart                  | Available [Free to read ](https://automatetheboringstuff.com/)|
 | - | - | Available as a Free download / read |
 | - | - | Available as a Free download / read |
