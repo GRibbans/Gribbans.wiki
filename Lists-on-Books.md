@@ -42,3 +42,4 @@ A mixed platter of non-fiction books I like, that others recommended to me or th
 | Automate the Boring Stuff                             | Al Sweigart                  | Available [Free to read ](https://automatetheboringstuff.com/)|
 | A Byte of Python                                      | -                            | Available [Free to read](https://python.swaroopch.com) |
 | The Modern JavaScript Tutorial                        | -                            | Available [Free to read](https://javascript.info) |
+| Exploring ES6                                         | -                            | Available [Free to read](https://exploringjs.com/es6.html) |
