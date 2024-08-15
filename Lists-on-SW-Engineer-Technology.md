@@ -403,7 +403,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React                |
 | [Doxygen](https://www.doxygen.nl)                           | Automates the generation of documentation from source code comments (OSS)    |
 | [Gitbook](https://www.gitbook.com)                          | Cloud hosted documentation. Free tier. OSS can apply for free offering       |
-| [JSDoc 3](https://jsdoc.app)                                  | JSDoc 3 is an API documentation generator for JavaScript                     |
+| [JSDoc 3](https://jsdoc.app)                                | JSDoc 3 is an API documentation generator for JavaScript                     |
 | [MarkDoc](https://markdoc.dev)                              | Markdown-based syntax and toolchain for custom documentation sites           |
 | [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                                       |
 | [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                              |
