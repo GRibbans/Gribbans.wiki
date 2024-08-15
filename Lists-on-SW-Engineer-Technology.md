@@ -123,12 +123,16 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Alpine JS](https://alpinejs.dev)                                         | JS       | Web framework | Lightweight, JavaScript framework                        |
 | [Express JS](https://github.com/expressjs/express)                        | JS       | Web framework | Minimalist framework for Node JS                         |
 | [Gridsome](https://gridsome.org)                                          | JS       | Web framework | JAMstack framework for Vue.JS                            |
+| [HTMX](https://htmx.org)                                                  | JS       | Web framework | -                                                        | 
 | [Meteor](https://www.meteor.com)                                          | JS       | Web framework | Full-stack JavaScript framework                          |
+| [Next JS](https://nextjs.org/)                                            | JS       | Web framework | -                                                        |
+| [Nuxt JS](https://nuxt.com/)                                              | JS       | Web framework | -                                                        |
 | [Petite Vue](https://github.com/vuejs/petite-vue)                         | JS       | Web framework | -                                                        |
 | [Preact](https://preactjs.com)                                            | JS       | Web framework | React derivation, focusing on speed                      |
-| [SolidJS](https://www.solidjs.com)                                        | JS       | Web framework | Responsive, UI framework                                 |
+| [Solid JS](https://www.solidjs.com)                                       | JS       | Web framework | Responsive, UI framework                                 |
 | [SvelteKit](https://github.com/sveltejs/kit)                              | JS       | Web framework | Svelte JS refocused for the web                          |
 | [Van JS](https://vanjs.org)                                               | JS       | Web framework | A 1.0kB reactive UI framework without React/JSX          |
+| [Vue JS](https://vuejs.org)                                               | JS       | Web framework | - |
 |:------------------------------------------------------------------------- |:-------- |:------------- |:-------------------------------------------------------- |
 | [BitsUI](https://www.bits-ui.com)                                         | JS CSS   | Primitive Lib | A collection of headless component primitives            |
 | [Headless UI Svelte port](https://github.com/rgossiaux/svelte-headlessui) | JS CSS   | Primitive Lib | Svelte aligned                                           |
@@ -186,22 +190,23 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | + [Shadcn (Vue)](https://shadcn-vue.com)                                  | CSS HTML | Components    | Unofficial port to Vue                                   |
 | + [Shadcn (Svelte)](https://www.shadcn-svelte.com)                        | CSS HTML | Components    | Unofficial port to Svelte                                |
 | [Shoelace](https://shoelace.style)                                        | CSS HTML | Components    | Forward-thinking library of web components               |
+| [Shuffle](https://shuffle.dev/components)                                 | CSS HTML | Components    | Huge no. of components. Tailwind, Bootstrap, MUI, & Bulma |
 | [SkeletonUI](https://www.skeleton.dev)                                    | CSS HTML | Components    | Decent, like DaisyUI                                     |
 | [Styled Components](https://styled-components.com/)                       | CSS HTML | Components    | -                                                        |
 | [Svelte Material UI](https://sveltematerialui.com)                        | CSS HTML | Components    | Svelte Material UI components                            |
 | [Svelte UX](https://svelte-ux.techniq.dev)                                | CSS HTML | Components    | Collection of Svelte components                          |
 | [Tachyons](https://tachyons.io)                                           | CSS HTML | Components    | Older style component set, has a unique ezine style      |
-| [Tailblocks](https://tailblocks.cc)                                       | CSS HTML | Components    ||   |
+| [Tailblocks](https://tailblocks.cc)                                       | CSS HTML | Components    | -                                                        |
 | [TailWind](https://tailwindcss.com)                                       | CSS HTML | Framework     | The powerful web styling behemoth                        |
 | [Tailgrids](https://tailgrids.com)                                        | CSS HTML | Components    | Tailwind CSS UI components                               |
 | [Tailkit](https://www.tailwind-kit.com)                                   | CSS HTML | Components    | Tailwind CSS UI components                               |
-| [Tailspark](https://tailspark.co)                                         | CSS HTML | Components    | | 350+ Tailwind CSS component library for React JS  and Vue JS
-| [Tailus](https://tailus.io/)                                              | CSS HTML | Components    || Tailwind and HTML components
-| [Tailwindtap](https://www.tailwindtap.com)                                | CSS HTML | Components    | | React and Tailwind components
+| [Tailspark](https://tailspark.co)                                         | CSS HTML | Components    | 350+ Tailwind CSS component library for React JS  and Vue JS |
+| [Tailus](https://tailus.io/)                                              | CSS HTML | Components    | Tailwind and HTML components                             |
+| [Tailwindtap](https://www.tailwindtap.com)                                | CSS HTML | Components    | React and Tailwind components                            |
 | [Tailwind Elements](https://tw-elements.com)                              | CSS HTML | Components    | CtrlC/V'able, Bootstrap components recreated in Tailwind |
 | [Tailwind UI](https://tailwindui.com)                                     | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS               |
-| [Tailwind Widgets](https://tailwindwidgets.com)                           | CSS HTML | Components    || Free (amongst some paid) components |
-| [TW Elements](https://tw-elements.com/)                                   | CSS HTML | Components    || 500+ Tailwind UI kit |
+| [Tailwind Widgets](https://tailwindwidgets.com)                           | CSS HTML | Components    | Free (amongst some paid) components                      |
+| [TW Elements](https://tw-elements.com/)                                   | CSS HTML | Components    | 500+ Tailwind UI kit                                     |
 | [Tremor](https://www.tremor.so)                                           | CSS HTML | Components    | Interesting set of components and blocks                 |
 | [Unify UI](https://uno.unify-ui.dev/)                                     | CSS HTML | Components    | Components use UnoCSS, Vue JS / Nuxt JS                  |
 | [Vuetify](https://github.com/vuetifyjs/vuetify)                           | CSS HTML | Components    | Vue focused library                                      |
@@ -274,7 +279,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Monaco](https://github.com/microsoft/monaco-editor)              | ?         | By Microsoft. Code editor component                                              |
 | [Pragmatic](https://github.com/atlassian/pragmatic-drag-and-drop) | JS        | By Atlassian. A low level drag and drop toolchain UI library                     |
 | [ReMark](https://github.com/remarkjs)                             | JS        | Markdown processor powered by plugins (OSS)                                      |
-| [Shuffle](https://shuffle.dev/components)                         | Various   |                                                                                  |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)               | JS        | WYSIWYG html editor, with no dependencies                                        |
 | [Tiny MCE editor](https://github.com/tinymce/tinymce)             | JS        | #1 JS library for rich text editing. Available for React, Vue and Angular        |
 | [TUI Editor](https://github.com/nhn/tui.editor)                   | JS        | Markdown WYSIWYG Editor                                                          |
@@ -297,8 +301,9 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                             |
 | [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS        |
 | [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                 |
+| [Taxonomy](https://github.com/shadcn-ui/taxonomy)                              | A SAAS template by the maker of ShadCN                        |
 | [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                    |
-| [V0](https://v0.dev)                                                           | Created by Vercel, it is a React UI generator (limited free)  |
+| [V0](https://v0.dev)                                                           | Created by Vercel. A React UI generator (limited free)        |
 | [Wasp](https://wasp-lang.dev)                                                  | Full stack Rails-like framework for React, Node.js and Prisma |
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                        |
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                             |
