@@ -100,7 +100,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 [Windstatic](https://windstatic.com) | 197+ Alpine JS and Tailwind CSS elements, layouts, and templates |
 [Wickedblocks](https://wickedblocks.dev) | 120+ Tailwind responsive component and blocks |
 [Web3templates](https://web3templates.com/)
-[Website Template: AstroJS, AlpineJS, Tailwind](https://web3templates.com/preview/astroship)
 [Example: Next JS & AI Chatbot Integration](https://tailkits.com/templates/nextjs-ai-chatbot)
 [ShadCN Blocks](https://ui.shadcn.com/blocks) | Framework agnostic. Large functionality templates, made with multiple components |
 
@@ -306,6 +305,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [V0](https://v0.dev)                                                           | Created by Vercel. A React UI generator (limited free)        |
 | [Wasp](https://wasp-lang.dev)                                                  | Full stack Rails-like framework for React, Node.js and Prisma |
 | [Websim.ai](https://websim.ai)                                                 | 3rd party hosted AI-based UI generator                        |
+| [Template: Astroship](https://web3templates.com/preview/astroship)             | Website Template: AstroJS, AlpineJS, Tailwind                 |
 | [Yeoman](https://yeoman.io/generators)                                         | Library of scaffolding frameworks                             |
 
 ## Back-end
