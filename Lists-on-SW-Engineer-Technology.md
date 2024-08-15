@@ -3,9 +3,7 @@
 > [!IMPORTANT]  
 > Page is a WIP
 
-A few lists collating interesting developer-oriented technologies.
-
-Many have been found tucked away in throw-away Reddit posts/comments, or recommended in Youtube videos/comments. Some I have used, many I have not.
+A few lists collating interesting developer-oriented technologies, found tucked away in random Reddit posts/comments, or recommended in Youtube videos/comments. Some I have used, many I have not. so far.
 
 ## Table of Contents
 
