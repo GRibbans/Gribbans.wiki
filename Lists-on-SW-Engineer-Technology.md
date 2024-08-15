@@ -247,7 +247,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Calculator](https://github.com/Lorg0n/im-calculator)                                        | DearPyGUI     | -                                                |
 | [Drag and Drop](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)                        | DearPyGUI     | Windows only file drag and drop                  |
 | [Draggable Node Editor](https://github.com/DataExplorerUser/drag_drop_node_editor)           | DearPyGUI     | drag and drop node                               |
-| [i.) DearPyGUI Examples](https://github.com/my1e5/dpg-examples)                             \| DearPyGUI     | Examples of various features                     |
+| [i.) DearPyGUI Examples](https://github.com/my1e5/dpg-examples)                              | DearPyGUI     | Examples of various features                     |
 | [ii.) DearPyGUI Examples](https://github.com/yet-another-alex/dearpygui-examples)            | DearPyGUI     | Examples of various features                     |
 | :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 | [Colour picker](https://github.com/Akascape/CTkColorPicker)                                  | Customtkinter | Standard colour picker element                   |
