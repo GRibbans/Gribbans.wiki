@@ -86,7 +86,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### UI Frameworks & Component Libraries
 
-
 [Neo-brutalism](https://www.neobrutalism.dev/) | A collection of neo-brutalism-styled Tailwind component |
 [Pagedone](https://pagedone.io) | 1000+ UI components made with Tailwind CSS
 [Pines UI](https://devdojo.com/pines) | Alpine JS and Tailwind CSS components
@@ -100,7 +99,6 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 [Postsrc](https://postsrc.com/components) | Tailwind CSS components |
 [Windstatic](https://windstatic.com) | 197+ Alpine JS and Tailwind CSS elements, layouts, and templates |
 [Wickedblocks](https://wickedblocks.dev) | 120+ Tailwind responsive component and blocks |
-
 [Web3templates](https://web3templates.com/)
 [Website Template: AstroJS, AlpineJS, Tailwind](https://web3templates.com/preview/astroship)
 [Example: Next JS & AI Chatbot Integration](https://tailkits.com/templates/nextjs-ai-chatbot)
@@ -241,6 +239,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Calculator](https://github.com/Lorg0n/im-calculator)                                        | DearPyGUI     | -                                                |
 | [Drag and Drop](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)                        | DearPyGUI     | Windows only file drag and drop                  |
 | [Draggable Node Editor](https://github.com/DataExplorerUser/drag_drop_node_editor)           | DearPyGUI     | drag and drop node                               |
+| [i.) DearPyGUI Examples](https://github.com/my1e5/dpg-examples)                             \| DearPyGUI     | Examples of various features                     |
+| [ii.) DearPyGUI Examples](https://github.com/yet-another-alex/dearpygui-examples)            | DearPyGUI     | Examples of various features                     |
 | :------------------------------------------------------------------------------------------- |:------------- |------------------------------------------------- |
 | [Colour picker](https://github.com/Akascape/CTkColorPicker)                                  | Customtkinter | Standard colour picker element                   |
 | [Custom tooltips](https://github.com/Akascape/CTkToolTip)                                    | Customtkinter | Custom pointer icon element                      |
@@ -278,6 +278,7 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 | [Sun Editor](https://github.com/JiHong88/SunEditor)               | JS        | WYSIWYG html editor, with no dependencies                                        |
 | [Tiny MCE editor](https://github.com/tinymce/tinymce)             | JS        | #1 JS library for rich text editing. Available for React, Vue and Angular        |
 | [TUI Editor](https://github.com/nhn/tui.editor)                   | JS        | Markdown WYSIWYG Editor                                                          |
+| [Typograms](https://github.com/google/typograms)                  | JS        | By Google. Lightweight image format for simple diagrams in technical docs        |
 | [UI Library Picker from Vercel](https://ui-libs.vercel.app/)      | JS CSS    | By Vercel, 'info cards' on various UI libraries                                  | 
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)            | JS        | Vue 3 library supporting drag and drop in many configurations                    |
 | [ZeroRPC](https://www.zerorpc.io)                                 | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
@@ -286,8 +287,8 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 | SYSTEM NAME                                                                    | DESCRIPTION                                                   |
 | :----------------------------------------------------------------------------- | :------------------------------------------------------------ |
-| [AnimaApp](https://www.animaapp.com)                                           | -                                                             |
-| [DivJoy](https://divjoy.com)                                                   | -                                                             |
+| [AnimaApp](https://www.animaapp.com)                                           | Figma to code platform, with AI                               |
+| [DivJoy](https://divjoy.com)                                                   | React codebase generator                                      |
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites      |
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                                |
 | [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)        | Boilerplate starter kits for various UI frameworks            |
@@ -306,24 +307,25 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Desktop (Cross-Platform Enabling)
 
-| SYSTEM NAME                                    | DESCRIPTION                                                     |
-| :--------------------------------------------- | :-------------------------------------------------------------- |
-| [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Apps       | 
-| [Electron](https://www.electronjs.org/)        | -                                                               |
-| [Electron Build ](https://www.electron.build)  | Package, build an Electron app with “auto update” support       |
-| [Electron Forge](https://www.electronforge.io) | -                                                               |
-| [Fyne](https://fyne.io)                        | -                                                               |
-| [Neutralino](https://neutralino.js.org)        | Builds as very small files, much smaller than electron          |
-| [Tauri](https://github.com/tauri-apps/tauri)   | Integrate any front-end framework that compiles to HTML/JS/ CSS |
-| [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go              |
+| SYSTEM NAME                                    | DESCRIPTION                                                                   |
+| :--------------------------------------------- | :---------------------------------------------------------------------------  |
+| [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Apps                     | 
+| [Electron](https://www.electronjs.org/)        | The most popular tool (battle-tested), includes a lot of useful functionality |
+| [Electron Build ](https://www.electron.build)  | Package, build an Electron app with “auto update” support                     |
+| [Electron Forge](https://www.electronforge.io) | The second set of tools to build using the Electron framework                 |
+| [Fyne](https://fyne.io)                        | Builds for the GO language                                                    |
+| [Neutralino](https://neutralino.js.org)        | Builds as very small files, much smaller than electron                        |
+| [Tauri](https://github.com/tauri-apps/tauri)   | Integrate any front-end framework that compiles to HTML/JS/ CSS               |
+| [Wails](https://wails.io)                      | Build cross-platform desktop applications using Go                            |
 
 ### Libraries & Tools
 
 | SYSTEM NAME                                                     | LANGUAGE | DESCRIPTION                                                                  |
 |:--------------------------------------------------------------- |:-------- |:---------------------------------------------------------------------------- |
-| [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | FUnction supports coding CLI, handling help tasks etc.                       |
+| [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | Function supports coding CLI, handling help tasks etc.                       |
 | [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.               |
-| [Diesel](https://diesel.rs/)                                    | Rust     | Db ORM, useful if using Tauri to create desktop apps                         |
+| [Diesel](https://diesel.rs/)                                    | Rust     | DB ORM, useful if using Tauri to create desktop apps                         |
+| [Go Fiber](https://github.com/gofiber/fiber)                    | Go       | Express inspired web framework written in Go                                 |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
 | [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)                   |
@@ -350,85 +352,86 @@ Many have been found tucked away in throw-away Reddit posts/comments, or recomme
 
 ### Testing
 
-| SYSTEM NAME                                                      | LANGUAGE | GROUPING       | DESCRIPTION                                               |
-|:---------------------------------------------------------------- |:-------- |:-------------- |:--------------------------------------------------------- |
-| [Artillery](https://github.com/artilleryio/artillery)            | JS       | Performance    | -                                                         |
-| [Allure](https://github.com/allure-framework)                    |          | -              | -                                                         |
-| [Behave](https://github.com/behave/behave)                       | -        | -              | -                                                         |
-| [Browserless](https://browserless.io)                            | N/A      | Testing        | Cloud test automation                                     |
-| [Bugasura](https://bugasura.io/)                                 | N/A      | Testing        | AI-enabled bug reporting and issue tracking               |
-| [Chromatic](https://www.chromatic.com)                           | N/A      | Testing        | Visual testing & review tool for checking UI state        |
-| [Concordion](https://concordion.org/index.html)                  | Java     | Testing        | -                                                         |
-| [Cucumber](https://cucumber.io/)                                 | -        | -              | -                                                         |
-| [Cypress](https://www.cypress.io/)                               | -        | -              | -                                                         |
-| [DevPi](https://www.devpi.net/)                                  | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool     |
-| [Gatling](https://gatling.io)                                    | JS       | Performance    | Performance testing (OSS)                                 |
-| [Gauge](https://gauge.org)                                       | JS Python| Testing        | By Thoughtworks. Works with Taiko.                        |
-| [Helium](https://github.com/mherrmann/helium)                    | Python   | Web App        |  -                                                        |
-| [HTTPIE](https://httpie.io)                                      | Python   | API            | A desktop API testing client, handles JSON.               |
-| + [HTTPIE](https://github.com/httpie/cli)                        | Python   | API            | Also available CLI for `http` requests                    |
-| [K6](https://k6.io/open-source)                                  | JS       | Performance    | Load testing (OSS)                                        |
-| [Karma Runner](https://karma-runner.github.io/latest/index.html) | -        | -              | -                                                         |
-| [Katalon](https://katalon.com)                                   | VARIOUS  | Testing        | UI and API testing, CI runnable                           |
-| [LambdaTest](https://www.lambdatest.com)                         | VARIOUS  | Testing        | Cloud testing platform                                    |
-| [Locust](https://locust.io)                                      | Python   | Performance    | Python load testing                                       |
-| [Nose2](https://nose2.io)                                        | Python   | Testing        | Improved Python `unittest`                                |
-| [Nox](https://nox.thea.codes/en/stable/)                         | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)     |
-| [Oxygen](https://oxygenhq.org)                                   | -        | -              | -                                                         |
-| [Playwright](https://playwright.dev)                             | VARIOUS  | Testing        | E2E / functional testing                                  |
-| [Pre-Commit](https://github.com/pre-commit/pre-commit)           | Git      | Infrastructure | Framework for managing multi-language pre-commit hooks    |
-| [Puppetry](https://puppetry.app)                                 | DSL      | Testing        | No code automation E2E                                    |
-| [Puppeteer](https://pptr.dev/)                                   | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox)   |
-| [PyTest](https://docs.pytest.org/en/latest/)                     | Python   | Testing        | Python testing                                            |
-|++ [pytest-env](https://pypi.org/project/pytest-env/)             | Python   | Testing        | Aet test env variables in `pytest.ini`/`pyproject.toml`   |
-|++ [PyTest Mock](https://pypi.org/project/pytest-mock/)           | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`    |
-| [Reqable](https://reqable.com)                                   | N/A      | API            | Desktop API debugging and testing. Free community version |
-| [Visual Test](https://smartbear.com/product/visualtest)          | N/A      | Testing        | By SMartBear. Automated regression comparative testing    |
-| [Sahi Pro](https://www.sahipro.com/)                             | -        | -              | -                                                         |
-| [Sikuli](https://github.com/smysnk/sikuli-framework)             | -        | -              | -                                                         |
-| [Squash Test](https://www.squashtest.com)                        | N/A      | Management     | Self-hostable test management platform (OSS)              |
-| [Swagger](https://swagger.io)                                    | N/A      | API            | API testing tool by SmartBear                             |
-| [Taiko](https://taiko.dev/)                                      | --       | -              | Node.js library for testing modern web applications (OSS) |
-| [Tox](https://tox.wiki/en/4.16.0/)                               | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)            |
-| [Watir](http://watir.com/)                                       | -        | -              | -                                                         |
+| SYSTEM NAME                                                      | LANGUAGE | GROUPING       | DESCRIPTION                                                          |
+|:---------------------------------------------------------------- |:-------- |:-------------- |:-------------------------------------------------------------------- |
+| [Artillery](https://github.com/artilleryio/artillery)            | JS       | Performance    | Load testing platform                                                |
+| [Allure](https://github.com/allure-framework)                    | VARIOUS  | Management     | Lightweight multi-language (inc. Python, JS) test reporting          |
+| [Behave](https://github.com/behave/behave)                       | Python   | Infrastructure | Behaviour-Driven Development (BDD) dev tool, assists test creation   |
+| [Browserless](https://browserless.io)                            | N/A      | Testing        | Cloud test automation                                                |
+| [Bugasura](https://bugasura.io/)                                 | N/A      | Management     | AI-enabled bug reporting and issue tracking                          |
+| [Chromatic](https://www.chromatic.com)                           | N/A      | Testing        | Visual testing & review tool for checking UI state                   |
+| [Concordion](https://concordion.org/index.html)                  | Java     | Infrastructure | Requirements into executable specifications                          |
+| [Cucumber](https://cucumber.io/)                                 | Gerkin   | Infrastructure | Requirement collaboration for Behaviour-Driven Development (BDD)     |
+| [Cypress](https://www.cypress.io/)                               | JS       | E2E            | Frontend test automation tool for regression                         |
+| [DevPi](https://www.devpi.net/)                                  | Python   | Infrastructure | PyPi staging server, packaging, testing, release tool                |
+| [Gatling](https://gatling.io)                                    | JS       | Performance    | Performance testing (OSS)                                            |
+| [Gauge](https://gauge.org)                                       | JS Python| Testing        | By Thoughtworks. Works with Taiko.                                   |
+| [Helium](https://github.com/mherrmann/helium)                    | Python   | Web App        | Lighter web automation with Python                                   |
+| [HTTPIE](https://httpie.io)                                      | Python   | API            | A desktop API testing client, handles JSON.                          |
+| + [HTTPIE](https://github.com/httpie/cli)                        | Python   | API            | Also available CLI for `http` requests                               |
+| [K6](https://k6.io/open-source)                                  | JS       | Performance    | Load testing (OSS)                                                   |
+| [Karma Runner](https://karma-runner.github.io/latest/index.html) | VARIOUS  | Testing        | By Angular. Test runner for a range of testing frameworks and tools  |
+| [Katalon](https://katalon.com)                                   | VARIOUS  | Testing        | UI and API testing, CI runnable                                      |
+| [LambdaTest](https://www.lambdatest.com)                         | VARIOUS  | Testing        | Cloud testing platform                                               |
+| [Locust](https://locust.io)                                      | Python   | Performance    | Python load testing                                                  |
+| [Nose2](https://nose2.io)                                        | Python   | Testing        | Improved Python `unittest`                                           |
+| [Nox](https://nox.thea.codes/en/stable/)                         | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)                |
+| [Oxygen](https://oxygenhq.org)                                   | N/A      | Infrastructure | Assists setting up testing infrastructure Selenium & Appium          |
+| [Playwright](https://playwright.dev)                             | VARIOUS  | Testing        | E2E / functional testing                                             |
+| [Pre-Commit](https://github.com/pre-commit/pre-commit)           | Git      | Infrastructure | Framework for managing multi-language pre-commit hooks               |
+| [Puppetry](https://puppetry.app)                                 | DSL      | Testing        | No code automation E2E                                               |
+| [Puppeteer](https://pptr.dev/)                                   | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox)              |
+| [PyTest](https://docs.pytest.org/en/latest/)                     | Python   | Testing        | Python testing                                                       |
+|++ [pytest-env](https://pypi.org/project/pytest-env/)             | Python   | Testing        | Aet test env variables in `pytest.ini`/`pyproject.toml`              |
+|++ [PyTest Mock](https://pypi.org/project/pytest-mock/)           | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`               |
+| [Reqable](https://reqable.com)                                   | N/A      | API            | Desktop API debugging and testing. Free community version            |
+| [Visual Test](https://smartbear.com/product/visualtest)          | N/A      | Testing        | By SMartBear. Automated regression comparative testing               |
+| [Sahi Pro](https://www.sahipro.com/)                             | N/A      | Testing        | No-code test automation tool                                         |
+| [Sikuli](https://github.com/smysnk/sikuli-framework)             | Java     | Testing        | Adds object-oriented abstraction to Sikuli for testing  GUI elements |
+| [Squash Test](https://www.squashtest.com)                        | N/A      | Management     | Self-hostable test management platform (OSS)                         |
+| [Swagger](https://swagger.io)                                    | N/A      | API            | API testing tool by SmartBear                                        |
+| [Taiko](https://taiko.dev/)                                      | JS       | Testing        | Node.js library for testing modern web applications (OSS)            |
+| [Tox](https://tox.wiki/en/4.16.0/)                               | Python   | Infrastructure | Virtual env. management and test CLI (see Nox)                       |
+| [Watir](http://watir.com/)                                       | Ruby     | Testing        | Browser test automation tool                                         |
 
 ### Documentation Platforms
 
 | SYSTEM NAME                                                 | DESCRIPTION                                                                  |
 | :---------------------------------------------------------- | :--------------------------------------------------------------------------- |
-| [Confluence](https://www.atlassian.com/software/confluence) | Centralised document storage and management. Free for < 10 users             |
+| [Confluence](https://www.atlassian.com/software/confluence) | Cloud hosted document storage and management. Free for < 10 users            |
 | [Docsify](https://docsify.js.org)                           | Generates HTML documents from .md files on-the-fly                           | 
 | [Docusaurus](https://docusaurus.io)                         | Uses MDX (markdown superset with JSX) to build HTML and React                |
 | [Doxygen](https://www.doxygen.nl)                           | Automates the generation of documentation from source code comments (OSS)    |
-| [Gitbook](https://www.gitbook.com)                          | Web host for documentation. Expensive, no OSS allowance                      |
-| [MarkDoc](https://markdoc.dev)                              | -                                                                            |
+| [Gitbook](https://www.gitbook.com)                          | Cloud hosted documentation. Free tier. OSS can apply for free offering       |
+| [MarkDoc](https://markdoc.dev)                              | Markdown-based syntax and toolchain for custom documentation sites           |
 | [Mintlify](https://mintlify.com)                            | Customer facing documentation platform                                       |
 | [MKDocs](https://www.mkdocs.org)                            | Static site generator for project documentation                              |
-| <mark>PDOC3</mark> |-                                                                            |
-| <mark>PyDoc</mark> |-                                                                            |
-| [Readthedocs](https://about.readthedocs.com)                | Web host for project documentation. Free for OSS projects                    |
+| [PDOC3](https://pdoc3.github.io/pdoc)                       | Auto-generate API documentation for Python projects                          |
+| [PyDoc](https://docs.python.org/3/library/pydoc.html)       | Automatically generates documentation from Python modules                    |
+| [Readthedocs](https://about.readthedocs.com)                | Cloud hosted project documentation. Free for OSS projects                    |
 | [ReDoc](https://github.com/Redocly/redoc)                   | Generate API documentation from OpenAPI (formerly Swagger) definitions (OSS) |
 | [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents                           |
 
 ### Environments as a Service (EAAS), Container & Cloud Systems
 
-| SYSTEM NAME                                                                         | DESCRIPTION                                                        |
-| ----------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Codepen](https://codepen.io)                                                       | Developer front-end                                                | 
-| [Codesandbox](https://codesandbox.io)                                               | Developer cloud IDE                                                |
-| [Coder](https://github.com/coder/coder)                                             | Remote development environments via Terraform                      |
-| [Containers.dev](https://containers.dev)                                            | Repo for developer containers                                      |
-| [Daytona](https://github.com/daytonaio/daytona)                                     | Self-host, DevEnv on any infrastructure, with a single command     |
-| [Garden](https://garden.io)                                                         | Ephemeral Kubernetes environments for dev, test                    |
-| [GitHub CodeSpaces](https://github.com/codespaces)                                  | Developer cloud IDE. 120 hr/pm free,                               |
-| [GitPod](https://www.gitpod.io/)                                                    | 50 hr/month free, cloud-based developer envs                       |
-| [JetBrains Spaces](https://www.jetbrains.com/space)                                 | Manage remote development VMs                                      |
-| [LocalStack](https://www.localstack.cloud)                                          | Host your own AWS stack, local-host instance for development       |
-| [OpenShift Dev Spaces](https://developers.redhat.com/products/openshift-dev-spaces) | Redhat dev env                                                     |
-| [OpenStack](https://www.openstack.org/)                                             | Open source cloud operating system, IAAS                           |
-| [Qovery](https://www.qovery.com)                                                    | Internal developer platform for ephemeral dev / test environments  |
-| [Squash Test Env](https://www.squash.io)                                            | Ephemeral test environments                                        |
-| [Stack Blitz](https://stackblitz.com)                                               | Instant web dev environments, collaborative browser-based IDE      |
+| SYSTEM NAME                                            | DESCRIPTION                                                              |
+| ------------------------------------------------------ | ------------------------------------------------------------------------ |
+| [Codepen](https://codepen.io)                          | Developer front-end                                                      | 
+| [Codesandbox](https://codesandbox.io)                  | Developer cloud IDE. 40 hours worth of VM credits per month              |
+| [Coder](https://github.com/coder/coder)                | Remote development environments via Terraform                            |
+| [Containers.dev](https://containers.dev)               | Repo for developer containers                                            |
+| [Daytona](https://github.com/daytonaio/daytona)        | Self-host, DevEnv on any infrastructure, with a single command           |
+| [Garden](https://garden.io)                            | Ephemeral Kubernetes environments for dev, test                          |
+| [GitHub CodeSpaces](https://github.com/codespaces)     | Developer cloud IDE. 120 hr/pm free,                                     |
+| [GitPod](https://www.gitpod.io/)                       | 50 hr/month free, cloud-based developer envs                             |
+| [JetBrains Spaces](https://www.jetbrains.com/space)    | Manage remote development VMs                                            |
+| [LocalStack](https://www.localstack.cloud)             | Host your own AWS stack, local-host instance for development             |
+| [OpenStack](https://www.openstack.org/)                | Open source cloud operating system, IAAS                                 |
+| [Qovery](https://www.qovery.com)                       | Internal developer platform for ephemeral dev / test environments        |
+| [Repl.it](https://replit.com)                          | Free tier offers 10GB storage, 10GB transfer                             |
+| [Squash Test Env](https://www.squash.io)               | Ephemeral test environments                                              |
+| [Stack Blitz](https://stackblitz.com)                  | Instant web dev environments, collaborative browser-based IDE            |
+| [TestContainers](https://testcontainers.com)           | Open source framework for lightweight Docker instances for testing (OSS) |
 
 ### Standalone Technology
 

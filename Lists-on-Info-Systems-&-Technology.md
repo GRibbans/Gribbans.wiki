@@ -245,13 +245,14 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Soft Serve](https://github.com/charmbracelet/soft-serve) | Local-host Git with built-in SSH server                                        |
 | [TeamCity](https://www.jetbrains.com/teamcity)            | JetBrains mini GitHub, can be Docker hosted locally                            |
 | [Tekton](https://tekton.dev)                              | Simple, fast out-of-the-box. Works with Skaffold container builds CD (OSS)     |
-| [Travis CI](https://www.travis-ci.com)                    |                                                                              - |
+| [Travis CI](https://www.travis-ci.com)                    | Continuous Integration. Minimal Configuration as Code (YAML)                   |
 
 ## Backend-as-a-Service (BAAS) & Database Systems
 
 | SYSTEM NAME                                                 | HOST         | DESCRIPTION                                                            |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
 | [DuckDB](https://duckdb.org/)                               | Local/Embed  | Lightweight, focused on OLAP. ACID-compliant, no external dependencies | 
+| [DyBase](http://www.garret.ru/~knizhnik/dybase.html)        | Local/Embed  | Object oriented embedded db for languages with dynamic type checking   |
 | [LibSQL](https://turso.tech/libsql)                         | Local/Embed  | SQLite fork                                                            |
 | [Pocketbase](https://pocketbase.io)                         | Local/Embed  | Embedded database, REST API, authentication (OSS)                      |
 | [SQLite](https://github.com/sqlite/sqlite)                  | Local/Embed  | SQLite database, REST API, authentication                              |
@@ -261,26 +262,24 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [NoCoDB](https://github.com/nocodb/nocodb)                  | Spreadsheet  | Free open source Excel in cyber space Airtable (OSS)                   |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
 | [Dragonflydb.io](https://www.dragonflydb.io)                | Key Value    | Key-value store, drop in replacement for Redis                         |
-| [Redis](https://redis.io)                                   | Key Value    | THe former OSS now not, 'big kahuna'                                   |
-| <mark>Rocks DB</mark>                                       | -            | -                                                                      |
-| [Memcached](https://memcached.org)                          | Key Value    | -                                                                      |
-| [Nats](http://nats.io)                                      | Key Value    | -                                                                      |
-| [RockDb](https://rocksdb.org)                               | Key Value    | -                                                                      |
+| [Redis](https://redis.io)                                   | Key Value    | The former OSS now not, 'big kahuna'                                   |
+| [Rocks DB](https://rocksdb.org)                             | Key Value    | Embedded database for key-value data                                   |
+| [Memcached](https://memcached.org)                          | Key Value    | In-memory key-value store, distributed memory object caching system    |
+| [Nats](http://nats.io)                                      | Key Value    | Connectivity, middleware but includes a key/value store                |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
-| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud        | Low Latency Vector and NoSQL AI Database                       |
+| [AstraDB](https://www.datastax.com/products/datastax-astra) | Cloud        | Low Latency Vector and NoSQL AI Database                               |
 | [Cloudflare D1](https://developers.cloudflare.com/d1)       | Cloud        | Native serverless database. Available on Free and Paid plans           |
-| <mark>DyBase</mark>                                         | -            | -                                                                      |
 | [Conduit](https://getconduit.dev/)                          | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
 | [Firebase](https://firebase.google.com/)                    | Cloud        | Google database offering.                                              |
-| <mark>Hydraso</mark>                                        | -            | Postgres with scalable analytics./ Self hosted with Docker (OSS)       |
-| [InfluxDB](https://github.com/influxdata/influxdb)          | Local, Cloud | -                                                                      |
-| <mark>Maria DB</mark>                                       | -            | -                                                                      |
+| [Hydra](https://www.hydra.so)                               | Local, Cloud | Postgres with scalable analytics./ Self hosted with Docker (OSS)       |
+| [InfluxDB](https://github.com/influxdata/influxdb)          | Local, Cloud | Scalable datastore for metrics, events, and real-time analytics        |
+| [Maria DB](https://mariadb.org)                             | Local, Cloud | RDBMS with Vector Search (used with AI RAG embedding) (OSS)            |
 | [PostgreSQL Neon](https://neon.tech)                        | Local, Cloud | Serverless Postgres database                                           |
 | [Supabase](https://supabase.com)                            | Local, Cloud | Database, local host option                                            |
-| [Xata](https://xata.io)                                     | Cloud        | Serverless data platform for PostgreSQL. Free tier 15GB data, 2GB file storage |
+| [Xata](https://xata.io)                                     | Cloud        | PostgreSQL Serverless data platform. Free tier 15GB data, 2GB storage  |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
-| [Prisma](https://www.prisma.io/)                            | Db Tools     | -                                                                      |
-| [Mimalloc](https://github.com/microsoft/mimalloc)           | Db Tools     | -                                                                      |
+| [Prisma](https://www.prisma.io/)                            | Db Tools     | Interface to simplify database interactions                            |
+| [Mimalloc](https://github.com/microsoft/mimalloc)           | Db Tools     | By Microsoft. Compact general purpose allocator. High performance      |
 | [Memcache](https://memcached.org/)                          | Db Tools     | Free high-performance, distributed memory object caching system (OSS)  |
 
 ## Platforms-as-a-Service (PAAS)
@@ -295,11 +294,12 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## Remote Access & Security
 
-| SYSTEM NAME                               | DESCRIPTION                                         |
-| ----------------------------------------- | --------------------------------------------------- |
-| [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                 |
-| [Kasm](https://kasmweb.com)               | Access remote desktops via browser                  |
-| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network   |      
+| SYSTEM NAME                               | DESCRIPTION                                             |
+| ----------------------------------------- | ------------------------------------------------------- |
+| [Go Teleport](https://goteleport.com)     | Zero trust access using SSH, Kubernetes and HTTPS (OSS) |
+| [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                     |
+| [Kasm](https://kasmweb.com)               | Access remote desktops via browser                      |
+| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network       |      
 
 ## Server Management Dashboard
 
@@ -313,19 +313,19 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## Servers & Server Utilities
 
-| SYSTEM NAME                                                    | DESCRIPTION                                                                                                |
-| :------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------- |
-| [Caddy](https://caddyserver.com)                               | Open-source web server written in Go. Automatic TLS (SSL) cert management (OSS)                            |
-| [Emby](https://emby.media)                                     | Media streaming server, homelab oriented                                                                   |
-| [Jellyfin](https://jellyfin.org)                               | Host and stream media, homelab oriented                                                                    |
-| [LetsEncrypt](https://letsencrypt.org)                         | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS                              |
-| [NGINX](https://nginx.org/en)                                  | HTTP/2+3, reverse proxy, supports memcached                                                                |
-| [nGrok](https://ngrok.com)                                     | Secure ingress point: load balancing, reverse proxy, firewall, API gateway                                 |
-| [Open Media Server](https://www.openmediavault.org)            | Debian based NAS server, can also handling media streaming. Homelab oriented                               |
-| [SWAG](https://hub.docker.com/r/linuxserver/swag)              | '_Secure Web Application Gateway_' (SWAG) Container Image                                                  |
-| [Traefik](https://traefik.io)                                  | App. Proxy (auto routing), API Gateway, Load balancing. Authentication e.g. OAuth, Key Mgmt e.g. HashiCorp |
-| [Universal Media Server](https://www.universalmediaserver.com) | DLNA-compliant UPnP media server. Homelab oriented                                                         |
-| [ZeroSSL](https://zerossl.com)                                 | TLS (SSL) certificate authority                                                                            |
+| SYSTEM NAME                                                    | DESCRIPTION                                                                                     |
+| :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- |
+| [Caddy](https://caddyserver.com)                               | Open-source web server written in Go. Automatic TLS (SSL) cert management (OSS)                 |
+| [Emby](https://emby.media)                                     | Media streaming server, homelab oriented                                                        |
+| [Jellyfin](https://jellyfin.org)                               | Host server and stream media, homelab oriented                                                  |
+| [LetsEncrypt](https://letsencrypt.org)                         | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS                   |
+| [NGINX](https://nginx.org/en)                                  | HTTP/2+3, reverse proxy, supports memcached                                                     |
+| [nGrok](https://ngrok.com)                                     | Secure ingress point: load balancing, reverse proxy, firewall, API gateway                      |
+| [Open Media Server](https://www.openmediavault.org)            | Debian based NAS server, can also handling media streaming. Homelab oriented                    |
+| [SWAG](https://hub.docker.com/r/linuxserver/swag)              | '_Secure Web Application Gateway_' (SWAG) Container Image                                       |
+| [Traefik](https://traefik.io)                                  | App. Proxy (auto routing), API Gateway, Load balancing. Authentication, Key Mgmt e.g. HashiCorp |
+| [Universal Media Server](https://www.universalmediaserver.com) | DLNA-compliant UPnP media server. Homelab oriented                                              |
+| [ZeroSSL](https://zerossl.com)                                 | TLS (SSL) certificate authority                                                                 |
 
 ## Cloud, Compute & Web Hosting
 
@@ -364,7 +364,6 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 | SYSTEM NAME                                                            | DESCRIPTION                                   |
 | ---------------------------------------------------------------------- | --------------------------------------------- |
-| [Codes and Box](https://codesandbox.io)                                | -                                             |
 | [DevPod](https://devpod.sh)                                            | -                                             |
 | [Docker](https://docker.io)                                            | The original containers                       |
 | [Kind](https://kind.sigs.k8s.io)                                       | Host Kubernetes, Docker                       |
