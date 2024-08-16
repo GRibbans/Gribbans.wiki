@@ -92,6 +92,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Bulma](https://bulma.io)                                            | CSS      | Framework     | Useful for SvelteKit, until ecosystem matures                |
 | [Halfmoon](https://www.gethalfmoon.com)                              | CSS      | Framework     | -                                                            |
 | [Milligram.io](https://milligram.io)                                 | CSS      | Framework     | Minimalist CSS framework, only 2kb                           |
+| [PostCSS](https://postcss.org)                                       | CSS      | Framework     | CSS from JavaScript                                          |
 | [Pico CSS](https://github.com/picocss/pico)                          | CSS      | Framework     | Minimal CSS Framework for semantic HTML                      |
 | [Spruce](https://github.com/conedevelopment/sprucecss)               | CSS      | Framework     | CSS design system built on Sass                              |
 | [TailWind](https://tailwindcss.com)                                  | CSS      | Framework     | The powerful web styling behemoth                            |
@@ -111,12 +112,14 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [HTMX JS](https://htmx.org)                                          | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
 | [Hyperscript](https://hyperscript.org)                               | JS       | Web framework | Pairs with HTMX. Enhance with concise DOM, event, async      |
 | [HyperView](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client. Server-driven mobile apps |
+| Lit JS
 | [Meteor JS](https://www.meteor.com)                                  | JS       | Web framework | Full-stack JavaScript framework                              |
 | [Mithril JS](https://mithril.js.org)                                 | JS       | Web framework | 9kb client-side JS framework for Single Page Apps            |
 | [Next JS](https://nextjs.org/)                                       | JS       | Web framework | Opinionated framework focused on web apps                    |
 | [Nuxt JS](https://nuxt.com/)                                         | JS       | Web framework | Vue-linked alternative to Next JS                            |
 | [Petite Vue](https://github.com/vuejs/petite-vue)                    | JS       | Web framework | 6kb subset of Vue, optimized for progressive enhancement     |
 | [Preact](https://preactjs.com)                                       | JS       | Web framework | 3kB alternative to React                                     |
+| Refine JS
 | [Remix](https://remix.run)                                           | JS       | Web framework | Full stack framework, focused on progressive enhancement     |
 | [Solid JS](https://www.solidjs.com)                                  | JS       | Web framework | Responsive, UI framework                                     |
 | [SvelteKit](https://github.com/sveltejs/kit)                         | JS       | Web framework | Svelte JS refocused for the web                              |
@@ -380,6 +383,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Helium](https://github.com/mherrmann/helium)                    | Python   | Web App        | Lighter web automation with Python                                   |
 | [HTTPIE](https://httpie.io)                                      | Python   | API            | A desktop API testing client, handles JSON.                          |
 | + [HTTPIE](https://github.com/httpie/cli)                        | Python   | API            | Also available CLI for `http` requests                               |
+| [Jest](https://jestjs.io)                                        | JS       | Testing        | Testing Framework with a focus on simplicity (zero config)           |
 | [K6](https://k6.io/open-source)                                  | JS       | Performance    | Load testing (OSS)                                                   |
 | [Karma Runner](https://karma-runner.github.io/latest/index.html) | VARIOUS  | Testing        | By Angular. Test runner for a range of testing frameworks and tools  |
 | [Katalon](https://katalon.com)                                   | VARIOUS  | Testing        | UI and API testing, CI runnable                                      |
