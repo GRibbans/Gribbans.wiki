@@ -109,6 +109,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Gridsome](https://gridsome.org)                                     | JS       | Web framework | JAMstack framework for Vue.JS                                |
 | [HTMX JS](https://htmx.org)                                          | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
 | [Hyperscript](https://hyperscript.org)                               | JS       | Web framework | Pairs with HTMX. Enhance with concise DOM, event, async      |
+| [HyperView](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client. Server-driven mobile apps |
 | [Meteor](https://www.meteor.com)                                     | JS       | Web framework | Full-stack JavaScript framework                              |
 | [Mithril JS](https://mithril.js.org)                                 | JS       | Web framework | 9kb client-side JS framework for Single Page Apps            |
 | [Next JS](https://nextjs.org/)                                       | JS       | Web framework | Opinionated framework focused on web apps                    |
