@@ -104,6 +104,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Angular JS](https://v17.angular.io)                                 | JS       | Web framework | TypeScript-based, focused single-page web applications       |
 | [Astro JS](https://astro.build)                                      | JS       | Web framework | Focused on content-driven websites                           |
 | [Aurelia JS](https://aurelia.io)                                     | JS       | Web framework | Straight forward JS framework                                |
+| [Data Star](https://data-star.dev)                                   | JS       | Web framework |   |
 | [Ember JS](https://emberjs.com)                                      | JS       | Web framework | Framework that utilizes a component-service pattern          |
 | [Express JS](https://github.com/expressjs/express)                   | JS       | Web framework | Minimalist framework for Node JS                             |
 | [Gridsome](https://gridsome.org)                                     | JS       | Web framework | JAMstack framework for Vue.JS                                |
@@ -334,6 +335,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | Function supports coding CLI, handling help tasks etc.                       |
 | [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.               |
 | [Diesel](https://diesel.rs/)                                    | Rust     | DB ORM, useful if using Tauri to create desktop apps                         |
+| [FastSQL](https://github.com/fastai/fastsql)                    | Python   | BY FastAPI. LIbrary of extra usability for SQLAlchemy v2                     |
 | [Go Fiber](https://github.com/gofiber/fiber)                    | Go       | Express inspired web framework written in Go                                 |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
 | [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
