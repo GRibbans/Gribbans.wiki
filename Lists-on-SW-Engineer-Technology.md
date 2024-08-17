@@ -175,6 +175,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Postsrc](https://postsrc.com/components)                            | CSS HTML | Components    | Tailwind CSS components                                      |
 | [Preline](https://preline.co)                                        | CSS HTML | Components    | React, Vue, and HTML5 ready                                  |
 | [Prime Vue](https://primevue.org)                                    | CSS HTML | Components    | For Vue and Nuxt,                                            |
+| [Prime React](https://primereact.org)                                | CSS HTML | Components    | React based feature-rich UI components                       |
 | [Quasar](https://quasar.dev)                                         | CSS HTML | Components    | -                                                            |
 | [Radix](https://radix-ui.com)                                        | CSS HTML | Components    | Component library optimized for fast development             |
 | + [Radix-Vue](https://radix-vue.com)                                 | CSS HTML | Components    | Vue aligned component collection                             |
