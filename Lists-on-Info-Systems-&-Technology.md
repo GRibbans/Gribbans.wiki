@@ -14,14 +14,14 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Headless Content Management Software (CMS)](#headless-content-management-software-cms)
 - [Software-as-a-Service (SAAS), \& Locally Hosted Platforms](#software-as-a-service-saas--locally-hosted-platforms)
 - [APM (Application Performance Monitoring), Quality \& Security](#apm-application-performance-monitoring-quality--security)
-- [VCS \& CI/CD](#vcs--cicd)
+- [VCS/Code Repo \& CI/CD](#vcscode-repo--cicd)
 - [Backend-as-a-Service (BAAS) \& Database Systems](#backend-as-a-service-baas--database-systems)
 - [Platforms-as-a-Service (PAAS)](#platforms-as-a-service-paas)
-- [Remote Access \& Security](#remote-access--security)
+- [Remote Access \& Authentication](#remote-access--authentication)
 - [Server Management Dashboard](#server-management-dashboard)
 - [Servers \& Server Utilities](#servers--server-utilities)
 - [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
-- [Container Host Infrastructure](#container-host-infrastructure)
+- [Container Host \& Virtual Machine Infrastructure](#container-host--virtual-machine-infrastructure)
 - [Operating Systems](#operating-systems)
 - [To-do Task List](#to-do-task-list)
   - [Completed To-do](#completed-to-do)
@@ -219,16 +219,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [SonarQube](https://www.sonarsource.com/products/sonarqube)  |                                                                                      |
 | [Temporal](https://temporal.io/)                             | Uptime monitor |
 
-## VCS & CI/CD
-
-Remotely
-Mesh Central
-Netbird - VPN
-Mullvad VPN
-TailScale VPN
-Dashy
-Authentic
-LXConsole
+## VCS/Code Repo & CI/CD
 
 | SYSTEM NAME                                                                   | DESCRIPTION                                                                      |
 | :---------------------------------------------------------------------------- | :------------------------------------------------------------------------------- |
@@ -275,6 +266,7 @@ LXConsole
 | [NoCoDB](https://github.com/nocodb/nocodb)                  | Spreadsheet  | Free open source Excel in cyber space Airtable (OSS)                   |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
 | [Dragonflydb.io](https://www.dragonflydb.io)                | Key Value    | Key-value store, drop in replacement for Redis                         |
+| [Foundation DB](https://www.foundationdb.org)               | Cloud        | Distributed, transactional key-value store (OSS)                       |
 | [Redis](https://redis.io)                                   | Key Value    | The former OSS now not, 'big kahuna'                                   |
 | [Rocks DB](https://rocksdb.org)                             | Key Value    | Embedded database for key-value data                                   |
 | [Memcached](https://memcached.org)                          | Key Value    | In-memory key-value store, distributed memory object caching system    |
@@ -284,13 +276,14 @@ LXConsole
 | [Cloudflare D1](https://developers.cloudflare.com/d1)       | Cloud        | Native serverless database. Available on Free and Paid plans           |
 | [Conduit](https://getconduit.dev/)                          | Local, Cloud | NodeJS-based Backend as a Service (BAAS), Self-Hosted backend server.  |
 | [Firebase](https://firebase.google.com/)                    | Cloud        | Google database offering.                                              |
-| [Hydra](https://www.hydra.so)                               | Local, Cloud | Postgres with scalable analytics./ Self hosted with Docker (OSS)       |
+| [Hydra](https://www.hydra.so)                               | Local, Cloud | Postgres with scalable analytics. Self hosted with Docker (OSS)        |
 | [InfluxDB](https://github.com/influxdata/influxdb)          | Local, Cloud | Scalable datastore for metrics, events, and real-time analytics        |
 | [Maria DB](https://mariadb.org)                             | Local, Cloud | RDBMS with Vector Search (used with AI RAG embedding) (OSS)            |
 | [Minio](https://github.com/minio/minio)                     | Local        | Amazon S3 cloud storage compatible object store (OSS)                  |
 | [PostgreSQL Neon](https://neon.tech)                        | Local, Cloud | Serverless Postgres database                                           |
 | [Supabase](https://supabase.com)                            | Local, Cloud | Database, local host option                                            |
-| [Xata](https://xata.io)                                     | Cloud        | PostgreSQL Serverless data platform. Free tier 15GB data, 2GB storage  |
+| [Tigerbeetle](https://tigerbeetle.com)                      | Local, Cloud | DB focused on financial transactions                                   |
+| [Xata](https://xata.io)                                     | Cloud        | PostgreSQL serverless data platform. Free tier 15GB data, 2GB storage  |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
 | [DB Browser for SQLite](https://sqlitebrowser.org/)         | Db Tools     | Visual tool to create, search, and edit SQLite databases               |
 | [Prisma](https://www.prisma.io/)                            | Db Tools     | Interface to simplify database interactions                            |
@@ -307,7 +300,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Coolify](https://coolify.io)    | Personal hosting platform            |
 | [Dokploy](https://dokploy.com)   | Uses Docker and Traefik              |
 
-## Remote Access & Security
+## Remote Access & Authentication
 
 | SYSTEM NAME                               | DESCRIPTION                                             |
 | ----------------------------------------- | ------------------------------------------------------- |
@@ -375,7 +368,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Vercel](https://vercel.com) | - |
 | [Vultr](https://www.vultr.com) | - | 
 
-## Container Host Infrastructure
+## Container Host & Virtual Machine Infrastructure
 
 | SYSTEM NAME                                                            | DESCRIPTION                                   |
 | ---------------------------------------------------------------------- | --------------------------------------------- |
@@ -409,6 +402,16 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
+- [ ] Remotely
+- [ ] Mesh Central
+- [ ] Netbird - VPN
+- [ ] Mullvad VPN
+- [ ] TailScale VPN
+- [ ] [Dashy](https://dashy.to) | Open source,  customizable, easy to use, privacy-respecting dashboard (OSS)
+- [ ] [Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide
+- [ ] [LXConsole](https://github.com/PenningLabs/lxconsole)
+- [ ] [Next Cloud](https://nextcloud.com)
+- [ ] [Own Cloud](https://owncloud.com)
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
