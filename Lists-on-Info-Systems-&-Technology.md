@@ -407,19 +407,12 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
-- [ ] [Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide
-- [ ] [Remotely](https://github.com/immense/Remotely) | Remote access management *N.B. only supported reverse proxy is Caddy |
-- [ ] [Mesh Central](https://github.com/Ylianst/MeshCentral) | Web-based remote monitoring, management, remote desktop sessions |
-- [ ] [Netbird](https://netbird.io) | Configuration-free peer-to-peer private network, centralized access control |
-- [x] [Mullvad VPN](https://mullvad.net/en) |  WireGuard and OpenVPN protocols, and Shadowsocks as a bridge protocol (OSS) |
-- [x] [Dashy](https://dashy.to) | Open source,  customizable, easy to use, privacy-respecting dashboard (OSS)
 - [ ] [LXConsole](https://github.com/PenningLabs/lxconsole)
 - [ ] [Next Cloud](https://nextcloud.com)
 - [ ] [Own Cloud](https://owncloud.com)
 - [ ] [RunMe](https://runme.dev) - Interesting Tech. Turns .md doc into runnable commands, similar to Jupyter. 
 - [ ] [Code Canvas by Jetbrains](https://www.jetbrains.com/ide-services/codecanvas) - secure remote-access dev env
 - [ ] [Google Container Tools](https://github.com/GoogleContainerTools)
-- [x] [LetsEncrypt]
 - [ ] [Tigerbeetle] - what should the section title be?
 - [ ] [MiniKube]
 - [ ] [K3D]
@@ -428,6 +421,13 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ### Completed To-do
 
+- [x] ~~[Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide~~
+- [x] ~~[Remotely](https://github.com/immense/Remotely) | Remote access management *N.B. only supported reverse proxy is Caddy |~~
+- [x] ~~[Mesh Central](https://github.com/Ylianst/MeshCentral) | Web-based remote monitoring, management, remote desktop sessions |~~
+- [x] ~~[Netbird](https://netbird.io) | Configuration-free peer-to-peer private network, centralized access control |~~
+- [x] ~~[Mullvad VPN](https://mullvad.net/en) |  WireGuard and OpenVPN protocols, and Shadowsocks as a bridge protocol (OSS) |~~
+- [x] ~~[Dashy](https://dashy.to) | Open source,  customizable, easy to use, privacy-respecting dashboard (OSS)~~
+- [x] ~~[LetsEncrypt]~~
 - [x] ~~[Cursor.sh] Add IDE cursor.sh (built in AI assistant)~~
 - [x] ~~[Dashy](https://dashy.to) - HomeLab dashboard:~~
 - [x] ~~[Heimdall](https://heimdall.site)~~
