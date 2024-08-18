@@ -275,6 +275,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Hydra](https://www.hydra.so)                               | Local, Cloud | Postgres with scalable analytics./ Self hosted with Docker (OSS)       |
 | [InfluxDB](https://github.com/influxdata/influxdb)          | Local, Cloud | Scalable datastore for metrics, events, and real-time analytics        |
 | [Maria DB](https://mariadb.org)                             | Local, Cloud | RDBMS with Vector Search (used with AI RAG embedding) (OSS)            |
+| [Minio](https://github.com/minio/minio)                     | Local        | Amazon S3 cloud storage compatible object store (OSS)                  |
 | [PostgreSQL Neon](https://neon.tech)                        | Local, Cloud | Serverless Postgres database                                           |
 | [Supabase](https://supabase.com)                            | Local, Cloud | Database, local host option                                            |
 | [Xata](https://xata.io)                                     | Cloud        | PostgreSQL Serverless data platform. Free tier 15GB data, 2GB storage  |
