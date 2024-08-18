@@ -173,13 +173,14 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [AppWrite](https://appwrite.io)               | Cloud        | Dev platform                                                |
 | [Bildr](https://www.bildr.com)                | Cloud        | B2C web app developer platform                              |
 | [Bubble](https://bubble.io)                   | Cloud        | B2C web app developer platform                              |
+| [Budibase](https://budibase.com)              | Local/Cloud  | Modern, low-code platform, for internal applications (OSS)  |
 | [DronaHQ](https://www.dronahq.com)            | Cloud        | Low code app development platform for internal apps         |
 | [Flutterflow](https://flutterflow.io)         | Cloud        | Developer platform for cross platform B2C apps              |
 | [Glide](https://www.glideapps.com)            | Cloud        | Developer platform for internal apps, generous free tier    |
 | [Kestra](https://kestra.io)                   | Local/Cloud  | Workflow and data pipeline automation                       |
 | [Make](https://www.make.com/en)               | Local/Cloud  | Workflow automation, top tier.                              |
 | [n8n](https://n8n.io)                         | Local        | AI-enabled workflow and data automation (OSS)               |
-| [Noodl](https://noodl.net)                    | Local        | Free local AI assisted app development (OSS)                |
+| [Noodl](https://noodl.net)                    | Local        | Well featured, local AI assisted app dev platform (OSS)     |
 | [Pipedream](https://pipedream.com)            | Cloud        | Workflow middleware (like Zapier), generous free            |
 | [Postman Flows](https://www.postman.com)      | -            | Visual creation of API-driven workflows                     |
 | [Plasmic](https://www.plasmic.app)            | Local/Cloud  | React focused B2C app dev. Can be self-hosted (OSS)         |
