@@ -281,6 +281,7 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Supabase](https://supabase.com)                            | Local, Cloud | Database, local host option                                            |
 | [Xata](https://xata.io)                                     | Cloud        | PostgreSQL Serverless data platform. Free tier 15GB data, 2GB storage  |
 | ----------------------------------------------------------- | ------------ | ---------------------------------------------------------------------- |
+| [DB Browser for SQLite](https://sqlitebrowser.org/)         | Db Tools     | Visual tool to create, search, and edit SQLite databases               |
 | [Prisma](https://www.prisma.io/)                            | Db Tools     | Interface to simplify database interactions                            |
 | [Mimalloc](https://github.com/microsoft/mimalloc)           | Db Tools     | By Microsoft. Compact general purpose allocator. High performance      |
 | [Memcache](https://memcached.org/)                          | Db Tools     | Free high-performance, distributed memory object caching system (OSS)  |
