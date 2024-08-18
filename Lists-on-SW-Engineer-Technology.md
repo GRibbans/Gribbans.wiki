@@ -101,19 +101,27 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Fyne](https://fyne.io)                                              | Go       | Desktop UI    | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                           | Go       | Desktop UI    | -                                                            |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
+| [Adonis JS](https://adonisjs.com/)                                   | TS       | Node          | TypeScript-first web framework for web apps and API servers  |
+| [Express JS](https://github.com/expressjs/express)                   | JS       | Node          | Minimalist framework for Node JS                             |
+| [Hapi JS](https://hapi.dev)                                          | JS       | Node          | By Walmart. Focus on session management, security, testing   |
+| [Koa JS](https://koajs.com)                                          | JS       | Node          | By Express team. Uses async functions to remove callbacks    | 
+| [Loopback JS](https://loopback.io)                                   | TS       | Node          | TypeScript framework for building APIs and microservices     |
+| [Meteor JS](https://www.meteor.com)                                  | JS       | Node          | Full-stack JavaScript framework                              |
+| [Nest JS](https://nestjs.com)                                        | JS       | Node          | For progressive enhanced, server-side applications           |
+| [Sails JS](https://sailsjs.com)                                      | JS       | Node          | Popular MVC framework. Data API and SOA                      |
+| [Socket.io](https://socket.io/)                                      | JS       | Node          | Bidirectional low-latency communication                      |
+|:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
 | [Alpine JS](https://alpinejs.dev)                                    | JS       | Web framework | Lightweight, JavaScript framework                            |
 | [Angular JS](https://v17.angular.io)                                 | JS       | Web framework | TypeScript-based, focused single-page web applications       |
 | [Astro JS](https://astro.build)                                      | JS       | Web framework | Focused on content-driven websites                           |
 | [Aurelia JS](https://aurelia.io)                                     | JS       | Web framework | Straight forward JS framework                                |
-| [Data Star](https://data-star.dev)                                   | TS       | Web framework | 13.5kb lib for hypermedia systems. HTMX/AlpineJS alternative |
+| [Data Star](https://data-star.dev)                                   | TS       | Web framework | 13.5kb lib for hypermedia systems. HTMX/Alpine alternative   |
 | [Ember JS](https://emberjs.com)                                      | JS       | Web framework | Framework that utilizes a component-service pattern          |
-| [Express JS](https://github.com/expressjs/express)                   | JS       | Web framework | Minimalist framework for Node JS                             |
 | [Gridsome](https://gridsome.org)                                     | JS       | Web framework | JAMstack framework for Vue.JS                                |
-| [HTMX JS](https://htmx.org)                                          | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
+| [HTMX](https://htmx.org)                                             | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
 | [Hyperscript](https://hyperscript.org)                               | JS       | Web framework | Pairs with HTMX. Enhance with concise DOM, event, async      |
 | [HyperView](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client. Server-driven mobile apps |
 | [Lit JS](https://lit.dev)                                            | JS       | Web framework | Built using the Web Component standard                       |
-| [Meteor JS](https://www.meteor.com)                                  | JS       | Web framework | Full-stack JavaScript framework                              |
 | [Mithril JS](https://mithril.js.org)                                 | JS       | Web framework | 9kb client-side JS framework for Single Page Apps            |
 | [Next JS](https://nextjs.org/)                                       | JS       | Web framework | Opinionated framework focused on web apps                    |
 | [Nuxt JS](https://nuxt.com/)                                         | JS       | Web framework | Vue-linked alternative to Next JS                            |
@@ -225,8 +233,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [WindUI](https://wind-ui.com)                                        | CSS HTML | Components    | Copy paste accessible for React and HTML                     |
 | [Wired JS](https://wiredjs.com)                                      | CSS HTML | Components    | Collection of custom elements that appear hand drawn         |
 |:---------------------------------------------------------------------|:-------- |:------------- |:--------------------------------------------------------     |
-| [TailKits Components](https://tailkits.com/components)               | CSS HTML | Collection    | Collated lists of frontend UI elements, templates etc.       |
-| [Taildashboards](https://taildashboards.com)                         | CSS HTML | Collection    | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
+| [TailKits Components](https://tailkits.com/components)               | CSS HTML | Resource      | Collated lists of frontend UI elements, templates etc.       |
+| [Taildashboards](https://taildashboards.com)                         | CSS HTML | Resource      | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
 
 ### Desktop GUI Components
 
