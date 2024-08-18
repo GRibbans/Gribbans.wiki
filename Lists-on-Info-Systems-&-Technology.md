@@ -17,7 +17,7 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [VCS/Code Repo \& CI/CD](#vcscode-repo--cicd)
 - [Backend-as-a-Service (BAAS) \& Database Systems](#backend-as-a-service-baas--database-systems)
 - [Platforms-as-a-Service (PAAS)](#platforms-as-a-service-paas)
-- [Remote Access \& Authentication](#remote-access--authentication)
+- [Remote Access, Connectivity \& Authentication](#remote-access-connectivity--authentication)
 - [Server Management Dashboard](#server-management-dashboard)
 - [Servers \& Server Utilities](#servers--server-utilities)
 - [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
@@ -300,14 +300,15 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Coolify](https://coolify.io)    | Personal hosting platform            |
 | [Dokploy](https://dokploy.com)   | Uses Docker and Traefik              |
 
-## Remote Access & Authentication
+## Remote Access, Connectivity & Authentication
 
-| SYSTEM NAME                               | DESCRIPTION                                             |
-| ----------------------------------------- | ------------------------------------------------------- |
-| [Go Teleport](https://goteleport.com)     | Zero trust access using SSH, Kubernetes and HTTPS (OSS) |
-| [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                     |
-| [Kasm](https://kasmweb.com)               | Access remote desktops via browser                      |
-| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network       |      
+| SYSTEM NAME                               | DESCRIPTION                                                      |
+| ----------------------------------------- | ---------------------------------------------------------------  |
+| [Go Teleport](https://goteleport.com)     | Zero trust access using SSH, Kubernetes and HTTPS (OSS)          |
+| [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                              |
+| [Kasm](https://kasmweb.com)               | Access remote desktops via browser                               |
+| [Mullvad VPN](https://mullvad.net/en)     | WireGuard,  OpenVPN protocols, Shadowsocks bridge protocol (OSS) |
+| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network                |      
 
 ## Server Management Dashboard
 
@@ -402,12 +403,11 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
-- [ ] Remotely
-- [ ] Mesh Central
-- [ ] Netbird - VPN
-- [ ] Mullvad VPN
-- [ ] TailScale VPN
-- [ ] [Dashy](https://dashy.to) | Open source,  customizable, easy to use, privacy-respecting dashboard (OSS)
+- [ ] [Remotely](https://github.com/immense/Remotely) | Remote access management *N.B. only supported reverse proxy is Caddy |
+- [ ] [Mesh Central](https://github.com/Ylianst/MeshCentral) | Web-based remote monitoring, management, remote desktop sessions |
+- [ ] [Netbird](https://netbird.io) | Configuration-free peer-to-peer private network, centralized access control |
+- [ ] [Mullvad VPN](https://mullvad.net/en) |  WireGuard and OpenVPN protocols, and Shadowsocks as a bridge protocol (OSS) |
+- [x] [Dashy](https://dashy.to) | Open source,  customizable, easy to use, privacy-respecting dashboard (OSS)
 - [ ] [Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide
 - [ ] [LXConsole](https://github.com/PenningLabs/lxconsole)
 - [ ] [Next Cloud](https://nextcloud.com)
