@@ -221,9 +221,20 @@ Details on Headless CMS and tools on content until there is enough for another t
 
 ## VCS & CI/CD
 
+Remotely
+Mesh Central
+Netbird - VPN
+Mullvad VPN
+TailScale VPN
+Dashy
+Authentic
+LXConsole
+
 | SYSTEM NAME                                                                   | DESCRIPTION                                                                      |
 | :---------------------------------------------------------------------------- | :------------------------------------------------------------------------------- |
 | [Argo CD](https://github.com/argoproj/argo-cd)                                | Kubernetes hosted Continuous Deployment                                          |
+| [Bamboo](https://www.atlassian.com/software/bamboo)                           | By Atlassian. CI system                                                          |
+| [Bitbucket](https://bitbucket.org)                                            | By Atlassian. Code repository and management                                     |
 | [Buddy](https://buddy.works)                                                  | CI/CD, claiming 'minimal-friction' automation platform                           |
 | [Buildbot](https://buildbot.net/)                                             | Python framework for automating software build, test, and release (OSS)          |
 | [CircleCI](https://circleci.com)                                              | Remote access. Generous free tier of 6,000 hours                                 |
@@ -313,7 +324,7 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Flame](https://github.com/pawelmalak/flame) | Self-hosted start-page for your server             |
 | [Heimdall](https://heimdall.site)            | Server application management dashboard            |
 | [Homearr](https://homarr.dev)                | Server management dashboard                        |
-| [Webmin](https://webmin.com)                 | UNIX server system administration                  |
+| [Webmin](https://webmin.com)                 | bare metal UNIX server system administration       |
 
 ## Servers & Server Utilities
 
