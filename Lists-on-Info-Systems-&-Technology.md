@@ -302,23 +302,27 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## Remote Access, Connectivity & Authentication
 
-| SYSTEM NAME                               | DESCRIPTION                                                      |
-| ----------------------------------------- | ---------------------------------------------------------------  |
-| [Go Teleport](https://goteleport.com)     | Zero trust access using SSH, Kubernetes and HTTPS (OSS)          |
-| [Guacamole](https://guacamole.apache.org) | Browser remote access to desktop PC                              |
-| [Kasm](https://kasmweb.com)               | Access remote desktops via browser                               |
-| [Mullvad VPN](https://mullvad.net/en)     | WireGuard,  OpenVPN protocols, Shadowsocks bridge protocol (OSS) |
-| [TailScale](https://tailscale.com)        | Zero-config, p2p software-defined private network                |      
+| SYSTEM NAME                                           | DESCRIPTION                                                                 |
+| ----------------------------------------------------- | --------------------------------------------------------------------------- |
+| [Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide                                                |
+| [Go Teleport](https://goteleport.com)                 | Zero trust access using SSH, Kubernetes and HTTPS (OSS)                     |
+| [Guacamole](https://guacamole.apache.org)             | Browser remote access to desktop PC                                         |
+| [Kasm](https://kasmweb.com)                           | Access remote desktops via browser                                          |
+| [Mullvad VPN](https://mullvad.net/en)                 | WireGuard,  OpenVPN protocols, Shadowsocks bridge protocol (OSS)            |
+| [Netbird](https://netbird.io)                         | Configuration-free peer-to-peer private network, centralized access control |
+| [Remotely](https://github.com/immense/Remotely)       | Remote access management *N.B. only supported reverse proxy is Caddy        |
+| [TailScale](https://tailscale.com)                    | Zero-config, p2p software-defined private network                           |
 
 ## Server Management Dashboard
 
-| SYSTEM NAME                                  | DESCRIPTION                                        |
-| :------------------------------------------- | :------------------------------------------------- |
-| [Dashy](https://dashy.to)                    | HomeLab server management dashboard (OSS)          |
-| [Flame](https://github.com/pawelmalak/flame) | Self-hosted start-page for your server             |
-| [Heimdall](https://heimdall.site)            | Server application management dashboard            |
-| [Homearr](https://homarr.dev)                | Server management dashboard                        |
-| [Webmin](https://webmin.com)                 | bare metal UNIX server system administration       |
+| SYSTEM NAME                                            | DESCRIPTION                                                      |
+| :----------------------------------------------------- | :--------------------------------------------------------------- |
+| [Dashy](https://dashy.to)                              | HomeLab server management dashboard (OSS)                        |
+| [Flame](https://github.com/pawelmalak/flame)           | Self-hosted start-page for your server                           |
+| [Heimdall](https://heimdall.site)                      | Server application management dashboard                          |
+| [Homearr](https://homarr.dev)                          | Server management dashboard                                      |
+| [Mesh Central](https://github.com/Ylianst/MeshCentral) | Web-based remote monitoring, management, remote desktop sessions |
+| [Webmin](https://webmin.com)                           | Bare metal UNIX server system administration                     |
 
 ## Servers & Server Utilities
 
@@ -403,12 +407,12 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 
 ## To-do Task List
 
+- [ ] [Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide
 - [ ] [Remotely](https://github.com/immense/Remotely) | Remote access management *N.B. only supported reverse proxy is Caddy |
 - [ ] [Mesh Central](https://github.com/Ylianst/MeshCentral) | Web-based remote monitoring, management, remote desktop sessions |
 - [ ] [Netbird](https://netbird.io) | Configuration-free peer-to-peer private network, centralized access control |
-- [ ] [Mullvad VPN](https://mullvad.net/en) |  WireGuard and OpenVPN protocols, and Shadowsocks as a bridge protocol (OSS) |
+- [x] [Mullvad VPN](https://mullvad.net/en) |  WireGuard and OpenVPN protocols, and Shadowsocks as a bridge protocol (OSS) |
 - [x] [Dashy](https://dashy.to) | Open source,  customizable, easy to use, privacy-respecting dashboard (OSS)
-- [ ] [Authentik](https://github.com/goauthentik/authentik) | open-source Identity Provide
 - [ ] [LXConsole](https://github.com/PenningLabs/lxconsole)
 - [ ] [Next Cloud](https://nextcloud.com)
 - [ ] [Own Cloud](https://owncloud.com)
