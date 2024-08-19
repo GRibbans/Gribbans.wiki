@@ -18,8 +18,8 @@ Lists of IS and IT software worth investigating for use in future projects.
 - [Backend-as-a-Service (BAAS) \& Database Systems](#backend-as-a-service-baas--database-systems)
 - [Platforms-as-a-Service (PAAS)](#platforms-as-a-service-paas)
 - [Remote Access, Connectivity \& Authentication](#remote-access-connectivity--authentication)
-- [Server Management Dashboard](#server-management-dashboard)
-- [Servers \& Server Utilities](#servers--server-utilities)
+- [Server Management: Dashboard and Utilities](#server-management-dashboard-and-utilities)
+- [Servers](#servers)
 - [Cloud, Compute \& Web Hosting](#cloud-compute--web-hosting)
 - [Container Host \& Virtual Machine Infrastructure](#container-host--virtual-machine-infrastructure)
 - [Operating Systems](#operating-systems)
@@ -200,24 +200,24 @@ Details on Headless CMS and tools on content until there is enough for another t
          
 ## APM (Application Performance Monitoring), Quality & Security
 
-| SYSTEM NAME                                                  | DESCRIPTION                                                                          |
-| :----------------------------------------------------------- | :----------------------------------------------------------------------------------- |
-| [Airbrake](https://www.airbrake.io/)                         | Error monitoring and performance analysis. No free tier                              |
-| [Bugsnag](https://www.bugsnag.com/)                          | diagnostics, debug workflow, 247 monitoring Free tier is 7.5K events/1M spans pm     |
-| [CodeCov](https://about.codecov.io)                          | By Sentry.io, code coverage analysis platform                                        |
-| Datadog | |
-| [Highlight](https://www.highlight.io/)                       | Many other apps integrated. Full stack monitoring platform (OSS)                     |
-| [Logfire](https://pydantic.dev/logfire)                      | Python oriented observability platform (OSS)                                         |
-| New Relic | |
-| [OpenLLMetry](https://github.com/traceloop/openllmetry)      | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
-| [Open Telemetry](https://opentelemetry.io)                   | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
-| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools                                              |
-| [Rollbar](https://rollbar.com/)                              | Realtime error detection, and prediction. Free tier 5k error events pm               |
-| [Sentry](https://sentry.io/welcome)                          | Most used, Monitoring with Docker self-host option (OSS)                             |
-| [SigNoz](https://github.com/SigNoz/signoz)                   | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
-| [SonarLint](https://github.com/SonarSource/sonarlint-vscode) |                                                                                      |
-| [SonarQube](https://www.sonarsource.com/products/sonarqube)  |                                                                                      |
-| [Temporal](https://temporal.io/)                             | Uptime monitor |
+| SYSTEM NAME                                                             | DESCRIPTION                                                                          |
+| :---------------------------------------------------------------------- | :----------------------------------------------------------------------------------- |
+| [Airbrake](https://www.airbrake.io/)                                    | Error monitoring and performance analysis. No free tier                              |
+| [Bugsnag](https://www.bugsnag.com/)                                     | diagnostics, debug workflow, 247 monitoring Free tier is 7.5K events/1M spans pm     |
+| [CodeCov](https://about.codecov.io)                                     | By Sentry.io, code coverage analysis platform                                        |
+| [Datadog](https://www.datadoghq.com/)                                   | Observability platform, monitoring including security                                |
+| [Highlight](https://www.highlight.io/)                                  | Many other apps integrated. Full stack monitoring platform (OSS)                     |
+| [Logfire](https://pydantic.dev/logfire)                                 | Python oriented observability platform (OSS)                                         |
+| [New Relic](https://newrelic.com)                                       | Observability platform, monitor, debug, and improve the tech stack                   |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry)                 | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
+| [Open Telemetry](https://opentelemetry.io)                              | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
+| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools                                                         |
+| [Rollbar](https://rollbar.com/)                                         | Realtime error detection, and prediction. Free tier 5k error events pm               |
+| [Sentry](https://sentry.io/welcome)                                     | Most used, Monitoring with Docker self-host option (OSS)                             |
+| [SigNoz](https://github.com/SigNoz/signoz)                              | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
+| [SonarLint](https://github.com/SonarSource/sonarlint-vscode)            | -                                                                                    |
+| [SonarQube](https://www.sonarsource.com/products/sonarqube)             | -                                                                                    |
+| [Temporal](https://temporal.io/)                                        | Uptime monitor                                                                       |
 
 ## VCS/Code Repo & CI/CD
 
@@ -309,12 +309,12 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Guacamole](https://guacamole.apache.org)              | Browser remote access to desktop PC                                         |
 | [Kasm](https://kasmweb.com)                            | Access remote desktops via browser                                          |
 | [Mesh Central](https://github.com/Ylianst/MeshCentral) | Web-based remote monitoring, TeamViewer-esque remote desktop                |
-| [Mullvad VPN](https://mullvad.net/en)                  | WireGuard,  OpenVPN protocols, Shadowsocks bridge protocol (OSS)            |
+| [Mullvad VPN](https://mullvad.net/en)                  | WireGuard, OpenVPN protocols, Shadowsocks bridge protocol (OSS)             |
 | [Netbird](https://netbird.io)                          | Configuration-free peer-to-peer private network, centralized access control |
 | [Remotely](https://github.com/immense/Remotely)        | Remote access management *N.B. only supported reverse proxy is Caddy        |
 | [TailScale](https://tailscale.com)                     | Zero-config, p2p software-defined private network                           |
 
-## Server Management Dashboard
+## Server Management: Dashboard and Utilities
 
 | SYSTEM NAME                                            | DESCRIPTION                                                      |
 | :----------------------------------------------------- | :--------------------------------------------------------------- |
@@ -322,23 +322,24 @@ _List of self hosted, OSS platform-as-a-source (PAAS)_
 | [Flame](https://github.com/pawelmalak/flame)           | Self-hosted start-page for your server                           |
 | [Heimdall](https://heimdall.site)                      | Server application management dashboard                          |
 | [Homearr](https://homarr.dev)                          | Server management dashboard                                      |
+| [LetsEncrypt](https://letsencrypt.org)                 | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS |
+| [NGINX Proxy Manager](https://nginxproxymanager.com)   | Expose web services on your network. Free SSL with Let's Encrypt |
 | [Webmin](https://webmin.com)                           | Bare metal UNIX server system administration                     |
+| [ZeroSSL](https://zerossl.com)                         | TLS (SSL) certificate authority                                  |
 
-## Servers & Server Utilities
+## Servers
 
 | SYSTEM NAME                                                    | DESCRIPTION                                                                                     |
 | :------------------------------------------------------------- | :---------------------------------------------------------------------------------------------- |
 | [Caddy](https://caddyserver.com)                               | Open-source web server written in Go. Automatic TLS (SSL) cert management (OSS)                 |
 | [Emby](https://emby.media)                                     | Media streaming server, homelab oriented                                                        |
 | [Jellyfin](https://jellyfin.org)                               | Host server and stream media, homelab oriented                                                  |
-| [LetsEncrypt](https://letsencrypt.org)                         | Non-profit TLS certification authority aka distributor of SSL certs for HTTPS                   |
 | [NGINX](https://nginx.org/en)                                  | HTTP/2+3, reverse proxy, supports memcached                                                     |
 | [nGrok](https://ngrok.com)                                     | Secure ingress point: load balancing, reverse proxy, firewall, API gateway                      |
 | [Open Media Server](https://www.openmediavault.org)            | Debian based NAS server, can also handling media streaming. Homelab oriented                    |
 | [SWAG](https://hub.docker.com/r/linuxserver/swag)              | '_Secure Web Application Gateway_' (SWAG) Container Image                                       |
 | [Traefik](https://traefik.io)                                  | App. Proxy (auto routing), API Gateway, Load balancing. Authentication, Key Mgmt e.g. HashiCorp |
 | [Universal Media Server](https://www.universalmediaserver.com) | DLNA-compliant UPnP media server. Homelab oriented                                              |
-| [ZeroSSL](https://zerossl.com)                                 | TLS (SSL) certificate authority                                                                 |
 
 ## Cloud, Compute & Web Hosting
 
