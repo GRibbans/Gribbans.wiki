@@ -43,6 +43,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 ### Web Frameworks
 
 - [Babylon JS](http://babylonjs.com) - JavaScript library and 3D engine for HTML5 real time 3D graphics.
+- [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web.
 - [P5 JS](https://p5js.org) - a web version of Processing.org using JavaScript instead of Java / Python.
 - [P5 Py](https://github.com/p5py/p5) - P5 PY is a Python package based on the core ideas of Processing/P5 JS
 - [Pixi JS](https://pixijs.com) - 2D WebGL engine.
@@ -50,7 +51,7 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 - [React Three Fibre](https://github.com/pmndrs/react-three-fiber) - A React renderer for Three.js
 - [Theatre JS](https://www.theatrejs.com) - JS animation library with a professional motion design toolset.
 - [Three.JS](https://threejs.org) - JS library/API for 3D computer graphics in a web browser using WebGL.
-- [Matter.JS](https://brm.io/matter-js) - A 2D physics engine for the web.
+- [Voxel CSS](https://github.com/HunterLarco/voxel.css) - Lightweight 3D CSS voxel library
 
 ### Game Engines
 
@@ -140,13 +141,15 @@ N.B. For derivatives of VS Code/Codium.
 - [Affinity Photo 2 / Designer 2](https://affinity.serif.com/en-gb/) - Rivals Adobe Photoshop, Illustrator, at a far more reasonable price point.
 - [DrawIO](https://app.diagrams.net) - Diagramming tool.
 - [Figma](https://www.figma.com)  - Design and prototyping tool.
+- [Framer](https://www.framer.com/) - ???
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app.
 - [Khroma](https://www.khroma.co/) - Colour palettes.
 - [Krita](https://krita.org/en) - Cross-platform software for creating digital art (OSS).
 - [Penpot](https://penpot.app) - Design and prototyping tool, an open-source Figma, cloud and self-hosted option available (OSS).
 - [Presentor](https://presentator.io/) - Free and Open source design feedback and presentation platform.
 - [UXPin](https://www.uxpin.com/) - Design UI with code-backed components.
-- [Web Studio](https://webstudio.is) - OSS alternative to Web Flow, Builder.io. Design tool but closer to an IDE than Figma. 
+- [Web Studio](https://webstudio.is) - OSS alternative to Web Flow, Builder.io. More a visual IDE compared to Figma. 
+- [Origami](https://origami.design/) - By Facebook. Design, animate, and prototype. OSX only
 
 ### AI Image & Video Generation
 

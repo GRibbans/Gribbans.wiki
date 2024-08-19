@@ -101,13 +101,15 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Fyne](https://fyne.io)                                              | Go       | Desktop UI    | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                           | Go       | Desktop UI    | -                                                            |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
-| [Adonis JS](https://adonisjs.com/)                                   | TS       | Node          | TypeScript-first web framework for web apps and API servers  |
+| [Adonis JS](https://adonisjs.com/)                                   | TS       | Node          | Laravel but for JS not PHP. Makes web apps and API servers   |
+| Elysia JS
 | [Express JS](https://github.com/expressjs/express)                   | JS       | Node          | Minimalist framework for Node JS                             |
+| [Fastify](https://fastify.dev)                                       | JS       | Node          | low overhead web framework, for Node.js                      |
 | [Hapi JS](https://hapi.dev)                                          | JS       | Node          | By Walmart. Focus on session management, security, testing   |
 | [Koa JS](https://koajs.com)                                          | JS       | Node          | By Express team. Uses async functions to remove callbacks    | 
 | [Loopback JS](https://loopback.io)                                   | TS       | Node          | TypeScript framework for building APIs and microservices     |
 | [Meteor JS](https://www.meteor.com)                                  | JS       | Node          | Full-stack JavaScript framework                              |
-| [Nest JS](https://nestjs.com)                                        | JS       | Node          | For progressive enhanced, server-side applications           |
+| [Nest JS](https://nestjs.com)                                        | JS       | Node          | Like Angular. For progressive enhanced, server-side apps     |
 | [Sails JS](https://sailsjs.com)                                      | JS       | Node          | Popular MVC framework. Data API and SOA                      |
 | [Socket.io](https://socket.io/)                                      | JS       | Node          | Bidirectional low-latency communication                      |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
