@@ -210,13 +210,13 @@ Details on Headless CMS and tools on content until there is enough for another t
 | [Logfire](https://pydantic.dev/logfire)                                 | Python oriented observability platform (OSS)                                         |
 | [New Relic](https://newrelic.com)                                       | Observability platform, monitor, debug, and improve the tech stack                   |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry)                 | Open-source observability for your LLM app, providers, vector dbs (OSS)              |
-| [Open Telemetry](https://opentelemetry.io)                              | Collected API/SDK/tools to instrument telemetry data (OSS). Many Go apps it monitors |
-| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | OWASP list of SCA/SAST tools                                                         |
+| [Open Telemetry](https://opentelemetry.io)                              | Collated API/SDK/tools to instrument telemetry data (OSS).                           |
+| [OWASP SCA](https://owasp.org/www-community/Source_Code_Analysis_Tools) | Useful OWASP list of SCA/SAST tools                                                  |
 | [Rollbar](https://rollbar.com/)                                         | Realtime error detection, and prediction. Free tier 5k error events pm               |
 | [Sentry](https://sentry.io/welcome)                                     | Most used, Monitoring with Docker self-host option (OSS)                             |
 | [SigNoz](https://github.com/SigNoz/signoz)                              | Logs, metrics, exceptions; similar to Datadog, New Relic (OSS)                       |
-| [SonarLint](https://github.com/SonarSource/sonarlint-vscode)            | -                                                                                    |
-| [SonarQube](https://www.sonarsource.com/products/sonarqube)             | -                                                                                    |
+| [SonarLint](https://github.com/SonarSource/sonarlint-vscode)            | Highlight issues that can lead to bugs, vulnerabilities                              |
+| [SonarQube](https://www.sonarsource.com/products/sonarqube)             | Code quality tool                                                                    |
 | [Temporal](https://temporal.io/)                                        | Uptime monitor                                                                       |
 
 ## VCS/Code Repo & CI/CD
