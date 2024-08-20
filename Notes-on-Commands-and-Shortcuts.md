@@ -1,9 +1,9 @@
 [[/images/ghwiki-header-img20.jpg|Image at the top of each wiki page, all Header Images use abstract geometric motifs]]
 
-# List of KB Shortcuts
+# List of Commands and Shortcuts
 
-- [List of KB Shortcuts](#list-of-kb-shortcuts)
-  - [All Applications (and Windows)](#all-applications-and-windows)
+- [List of Commands and Shortcuts](#list-of-commands-and-shortcuts)
+  - [Windows OS (and some applications)](#windows-os-and-some-applications)
   - [IDE](#ide)
   - [Web Browsers](#web-browsers)
   - [Node JS](#node-js)
@@ -12,7 +12,7 @@
 
 ***
 
-## All Applications (and Windows)
+##  Windows OS (and some applications)
 
 `Shift + F10` | Equivalent to right-click, opens a content menu usually
 
