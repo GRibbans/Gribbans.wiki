@@ -79,18 +79,18 @@
 
 <details>
 <summary>
-    <strong>List commands available under Node JS functionality</strong>
+    <strong>Node JS (NVM, NPM) Commands</strong>
 </summary>
 
 | Command                                | Description                                                   |
 |:-------------------------------------- |:------------------------------------------------------------- |
 | `nvm list`                             | List Node JS versions installed by Node Version Manager (NVM) |
-|:-------------------------------------- |:------------------------------------------------------------- |
+|--------------------------------------- |-------------------------------------------------------------- |
 | `npm list`                             | List local packages installed by NPM                          |
 | `npm i <package>`                      | Local - Install package.json dependencies via NPM             | 
 | `npm un <package>`                     | Local - Uninstall package.json dependencies                   |
 | `npm up <package>`                     | Local - Update package.json dependencies                      |
-|:-------------------------------------- |:------------------------------------------------------------- |
+|--------------------------------------- |-------------------------------------------------------------- |
 | `npm ls -g`                            | Global - List packages installed by NPM                       |
 | `npm -g uninstall <package>`           | Global - Uninstall package.json dependencies                  |
 | `npm update -g <package> <package>...` | Global - Update package.json dependencies                     |
