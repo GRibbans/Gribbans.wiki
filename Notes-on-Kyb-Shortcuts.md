@@ -77,6 +77,11 @@
 
 ## Node JS
 
+<details>
+<summary>
+    <strong>List commands available under Node JS functionality</strong>
+</summary>
+
 | Command                                | Description                                                   |
 |:-------------------------------------- |:------------------------------------------------------------- |
 | `nvm list`                             | List Node JS versions installed by Node Version Manager (NVM) |
@@ -89,6 +94,8 @@
 | `npm ls -g`                            | Global - List packages installed by NPM                       |
 | `npm -g uninstall <package>`           | Global - Uninstall package.json dependencies                  |
 | `npm update -g <package> <package>...` | Global - Update package.json dependencies                     |
+
+</details>
 
 ## Markdown in GitHub
 
