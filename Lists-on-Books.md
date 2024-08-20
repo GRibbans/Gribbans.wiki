@@ -32,7 +32,7 @@ A mixed platter of non-fiction books I like, that others recommended to me or th
 |------------------------------------------------------ |:------------------------ |------------- |
 | Pro Git [download](https://git-scm.com/book/en/v2)    | Scott Chacon, Ben Straub | - |
 | Text Analytics with Python [download](https://kfsyscc.github.io/attachments/IT/Text_Analytics_with_Python.pdf) | D. Sarkar | - |
-| Getting Real [download](https://basecamp.com/gettingreal/getting-real.pdf) | Basecamp.com | - |
+| Getting Real [download](https://basecamp.com/gettingreal/getting-real.pdf) | Basecamp.com | An excellent walkthrough on a way to approach building product and applications |
 | The Hitch-hikers Guide to Python [download / read](https://docs.python-guide.org) | - | - |
 | How to Think like a Computer Scientist [download / read](https://greenteapress.com/thinkpython/thinkCSpy/html) | - | - |
 | Learn Python the Hard Way v5 [download / read](https://learnpythonthehardway.org/book/) | - | - |
