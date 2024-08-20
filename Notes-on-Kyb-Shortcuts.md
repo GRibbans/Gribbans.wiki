@@ -80,14 +80,15 @@
 | Command                                | Description                                                   |
 |:-------------------------------------- |:------------------------------------------------------------- |
 | `nvm list`                             | List Node JS versions installed by Node Version Manager (NVM) |
+|:-------------------------------------- |:------------------------------------------------------------- |
 | `npm list`                             | List local packages installed by NPM                          |
-| `npm run`                              | List packages available to run                                |
-| `npm i <package>`                      | Install local package.json dependencies via NPM               | 
-| `npm un <package>`                     | Uninstall local package.json dependencies                     |
-| `npm up <package>`                     | Update local package.json dependencies                        |
-| `npm ls -g`                            | List global packages installed by NPM                         |
-| `npm -g uninstall <package>`           | Uninstall global package.json dependencies                    |
-| `npm update -g <package> <package>...` | Update global package.json dependencies                       |
+| `npm i <package>`                      | Local - Install package.json dependencies via NPM             | 
+| `npm un <package>`                     | Local - Uninstall package.json dependencies                   |
+| `npm up <package>`                     | Local - Update package.json dependencies                      |
+|:-------------------------------------- |:------------------------------------------------------------- |
+| `npm ls -g`                            | Global - List packages installed by NPM                       |
+| `npm -g uninstall <package>`           | Global - Uninstall package.json dependencies                  |
+| `npm update -g <package> <package>...` | Global - Update package.json dependencies                     |
 
 ## Markdown in GitHub
 
