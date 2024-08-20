@@ -39,7 +39,7 @@ _Scope: File / Information / Reference / Project Management_
 | :--------------------------------------------------------- |:---------------------- | :------------------------------------------------ |
 | [ArgDown](https://argdown.org)                             | Information management | Argumentation analysis, outlines lines of reason |
 | [Codex Docs](https://github.com/codex-team/codex.docs)     | Information management | Application creation and library for internal, public or personal docs |
-| [DEVON](https://www.devontechnologies.com/apps/devonthink) | Information management | - |
+| [DEVON](https://www.devontechnologies.com/apps/devonthink) | Information management | Unique 'true' information manager, integrates day to day sources of data |
 | [Docear](https://docear.org/)                              | Information management | Part information mapper and part reference manager |
 | [Freeplane](https://docs.freeplane.org)                    | Information management | Tool for concept mapping / information mapping |
 | [Joplin](https://joplinapp.org)                            | Information management | Note-taking app. Uses a database, but export to .md available (OSS) |
