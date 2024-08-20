@@ -6,6 +6,7 @@
   - [All Applications (and Windows)](#all-applications-and-windows)
   - [IDE](#ide)
   - [Web Browsers](#web-browsers)
+  - [Node JS](#node-js)
   - [Markdown in GitHub](#markdown-in-github)
     - [Alerts (aka 'call-outs')](#alerts-aka-call-outs)
 
@@ -14,7 +15,6 @@
 ## All Applications (and Windows)
 
 `Shift + F10` | Equivalent to right-click, opens a content menu usually
-
 
 ## IDE
 
@@ -31,7 +31,7 @@
 | `Alt + Up/Down Arrow`        | Move text element up/down rows  |
 | `Ctrl + Shift +  E`          | View project folder contents    |
 | `Ctrl + Alt + Up/Down Arrow` | Add cursor up/down              |
-| `Alt + S`                    | Mark text as ~~strike-through~~  |
+| `Alt + S`                    | Mark text as ~~strike-through~~ |
 
 </details>
 
@@ -43,7 +43,7 @@
 </summary>
 
 | Command                       | Description                                                   |
-|:------------------------------|:   ---------------------------------------------------------- |
+|:------------------------------|:------------------------------------------------------------- |
 | `Ctrl + L` or `F6`            | Move cursor to URL input area                                 |
 | `Alt + F`                     | Open the Chrome menu (only way to access Reading List)        |
 | `Ctrl + Shift + O`            | Open the Bookmarks Manager                                    |
@@ -62,7 +62,6 @@
 | `Space` or `PgDn`             | Scroll down a web page, a screen at a time                    |
 | `Shift + Space` or `PgUp`     | Scroll up a web page, a screen at a time                      |
 
-
 </details>
 
 <details>
@@ -72,8 +71,23 @@
 
 | Command             | Description                    |
 |:------------------- |:------------------------------ |
-| `Ctrl + L` | Move cursor to URL input area |
+| `Ctrl + L`          | Move cursor to URL input area  |
+
 </details>
+
+## Node JS
+
+| Command                                | Description                                                   |
+|:-------------------------------------- |:------------------------------------------------------------- |
+| `nvm list`                             | List Node JS versions installed by Node Version Manager (NVM) |
+| `npm list`                             | List local packages installed by NPM                          |
+| `npm run`                              | List packages available to run                                |
+| `npm i <package>`                      | Install local package.json dependencies via NPM               | 
+| `npm un <package>`                     | Uninstall local package.json dependencies                     |
+| `npm up <package>`                     | Update local package.json dependencies                        |
+| `npm ls -g`                            | List global packages installed by NPM                         |
+| `npm -g uninstall <package>`           | Uninstall global package.json dependencies                    |
+| `npm update -g <package> <package>...` | Update global package.json dependencies                       |
 
 ## Markdown in GitHub
 
