@@ -34,6 +34,9 @@ _Scope: File / Information / Reference / Project Management_
 
 | SYSTEM NAME                                                | GROUPING               | DESCRIPTION                                       |
 | :--------------------------------------------------------- |:---------------------- | :------------------------------------------------ |
+| [Miro Talk](https://github.com/miroslavpejic85/mirotalk)   | Idea & communication   | WebRTC P2P real-time video and audio communication (OSS) |
+| [Open Board](https://github.com/OpenBoard-org/OpenBoard)   | Idea & communication   | Cross-platform interactive whiteboard application (OSS) | 
+| :--------------------------------------------------------- |:---------------------- | :------------------------------------------------ |
 | [ArgDown](https://argdown.org)                             | Information management | Argumentation analysis, outlines lines of reason |
 | [Codex Docs](https://github.com/codex-team/codex.docs)     | Information management | Application creation and library for internal, public or personal docs |
 | [DEVON](https://www.devontechnologies.com/apps/devonthink) | Information management | - |

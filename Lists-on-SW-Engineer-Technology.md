@@ -101,8 +101,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Fyne](https://fyne.io)                                              | Go       | Desktop UI    | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                           | Go       | Desktop UI    | -                                                            |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
-| [Adonis JS](https://adonisjs.com/)                                   | TS       | Node          | Laravel but for JS not PHP. Makes web apps and API servers   |
-| Elysia JS
+| [Adonis JS](https://adonisjs.com)                                    | TS       | Node          | Laravel but for JS not PHP. Makes web apps and API servers   |
+| [Elysia JS](https://elysiajs.com)                                    | TS       | Node          | TypeScript with End-to-End Type Safety, use with Bun         |
 | [Express JS](https://github.com/expressjs/express)                   | JS       | Node          | Minimalist framework for Node JS                             |
 | [Fastify](https://fastify.dev)                                       | JS       | Node          | low overhead web framework, for Node.js                      |
 | [Hapi JS](https://hapi.dev)                                          | JS       | Node          | By Walmart. Focus on session management, security, testing   |
