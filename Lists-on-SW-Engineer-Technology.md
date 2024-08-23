@@ -197,6 +197,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [React-Admin](https://marmelab.com/react-admin)                      | CSS HTML | Components    | React Framework for B2B Apps                                 |
 | [React ARIA](https://react-spectrum.adobe.com/react-aria)            | CSS HTML | Components    | ARIA aligned component collection                            |
 | [React Spectrum](https://react-spectrum.adobe.com/react-spectrum)    | CSS HTML | Components    | By Adobe.  Components are designed with accessibility        |
+| [React Virtualised](https://bvaughn.github.io/react-virtualized)     | CSS HTML | Components    | - |
 | [Readymade UI](https://readymadeui.com)                              | CSS HTML | Components    | Huge collection of 600+ pre-built Tailwind UI components     |
 | [Rebass](https://github.com/rebassjs/rebass)                         | CSS HTML | Components    | - |
 | [Remix](https://remix.run/)                                          | CSS HTML | Components    | Progressive enhancement and accessibility focused            |
