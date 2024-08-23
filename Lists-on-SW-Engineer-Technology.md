@@ -222,6 +222,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Tailwind Elements](https://tw-elements.com)                         | CSS HTML | Components    | CtrlC/V'able, Bootstrap components recreated in Tailwind     |
 | [Tailwind UI](https://tailwindui.com)                                | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS                   |
 | [Tailwind Widgets](https://tailwindwidgets.com)                      | CSS HTML | Components    | Free (amongst some paid) components                          |
+| [Theme UI](https://theme-ui.com)                                     | CSS HTML | Components    | - |
 | [TW Elements](https://tw-elements.com/)                              | CSS HTML | Components    | 500+ Tailwind UI kit                                         |
 | [Tremor](https://www.tremor.so)                                      | CSS HTML | Components    | Interesting set of components and blocks                     |
 | [Unify UI](https://uno.unify-ui.dev/)                                | CSS HTML | Components    | Components use UnoCSS, Vue JS / Nuxt JS                      |
