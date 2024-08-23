@@ -237,12 +237,13 @@ Mostly for the Fusion Reactor Addon Manager.
 A collection of useful or interesting learning resources.
 
 - [An introduction to Shader Art Coding](https://www.youtube.com/watch?v=f4s1h2YETNY)
-- [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
-- [Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
-- [GLSL & Shaders Tutorial - Understanding Syntax & Ideas Behind Vertex & Fragment Shaders](https://www.youtube.com/watch?v=xZM8UJqN1eY)
 - [Introduction to Signed Distance Fields](https://www.youtube.com/watch?v=pEdlZ9W2Xs0)
+- [Introduction to shaders: Learn the basics!](https://www.youtube.com/watch?v=3mfvZ-mdtZQ&t=12s)
 - [Three.js Shaders (GLSL) Crash Course For Absolute Beginners](https://www.youtube.com/watch?v=oKbCaj1J6EI)
-
+- [GLSL & Shaders Tutorial - Understanding Syntax & Ideas Behind Vertex & Fragment Shaders](https://www.youtube.com/watch?v=xZM8UJqN1eY)
+- [How to Datamosh Photos](https://www.youtube.com/watch?v=VrU_uleQTm8)
+- [Introduction to Da Vinci Resolve (by Freecodecamp)](https://www.youtube.com/watch?v=mgCqndlTWFU) (240 minutes)
+  
 ***
 
 ## Note Todo List
