@@ -154,6 +154,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [David UI](https://www.david-ui-angular.com)                         | CSS HTML | Components    | Business focused, Tailwind CSS and Angular library           |
 | [Drab](https://drab.robino.dev)                                      | CSS HTML | Components    | -                                                            |
 | [Element Plus](https://element-plus.org)                             | CSS HTML | Components    | 39 components, for Vue and Nuxt                              |
+| [Evergreen](https://evergreen.segment.com)                           | CSS HTML | Components    | - |
 | [Fancyapps UI](https://fancyapps.com)                                | CSS HTML | Components    | Library of JavaScript UI components                          |
 | [Foundation](https://get.foundation)                                 | CSS HTML | Components    | UI framework with copy and paste ready components            |
 | [Fomantic UI](https://fomantic-ui.com)                               | CSS HTML | Components    | -                                                            |

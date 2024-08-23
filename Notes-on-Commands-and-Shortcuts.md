@@ -85,6 +85,7 @@
 | Command                                | Description                                                   |
 |:-------------------------------------- |:------------------------------------------------------------- |
 | `nvm list`                             | List Node JS versions installed by Node Version Manager (NVM) |
+| `nvm install-latest-npm`               | NVM command to Update NPM                                     |
 |--------------------------------------- |-------------------------------------------------------------- |
 | `npm list`                             | List local packages installed by NPM                          |
 | `npm i <package>`                      | Local - Install package.json dependencies via NPM             | 
