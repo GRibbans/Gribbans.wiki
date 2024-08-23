@@ -164,6 +164,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Flowbite (Vue)](https://flowbite-vue.com)                           | CSS HTML | Components    | Suitable for Vue and Nuxt                                    |
 | [Flowrift](https://flowrift.com/w/)                                  | CSS HTML | Components    | Tailwind UI Blocks                                           | 
 | [Fresh](https://fresh.deno.dev)                                      | CSS HTML | Components    | -                                                            |
+| [Gestalt](https://gestalt.pinterest.systems/home)                    | CSS HTML | Components    | -                                                            |
 | [Headless UI](https://headlessui.com)                                | CSS HTML | Components    | Suitable for Vue and Nuxt                                    |
 | [Hover](https://www.hover.dev)                                       | CSS HTML | Components    | Animated UI component set                                    |
 | [Hono](https://hono.dev)                                             | CSS HTML | Components    | -                                                            |
