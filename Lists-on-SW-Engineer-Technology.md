@@ -194,6 +194,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [React ARIA](https://react-spectrum.adobe.com/react-aria)            | CSS HTML | Components    | ARIA aligned component collection                            |
 | [React Spectrum](https://react-spectrum.adobe.com/react-spectrum)    | CSS HTML | Components    | By Adobe.  Components are designed with accessibility        |
 | [Readymade UI](https://readymadeui.com)                              | CSS HTML | Components    | Huge collection of 600+ pre-built Tailwind UI components     |
+| [Rebass](https://github.com/rebassjs/rebass)                         | CSS HTML | Components    | - |
 | [Remix](https://remix.run/)                                          | CSS HTML | Components    | Progressive enhancement and accessibility focused            |
 | [Ripple UI](https://www.ripple-ui.com)                               | CSS HTML | Components    | React and Tailwind CSS component library                     |
 | [Sailboat](https://sailboatui.com)                                   | CSS HTML | Components    | UI component library for Tailwind CSS                        |
