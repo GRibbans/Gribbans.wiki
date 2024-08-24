@@ -37,6 +37,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 | SYSTEM NAME    | DESCRIPTION      |
 | :------------- | :--------------- |
+| On the binding problem in Artificial Neural Networks | [2012.05208](https://arxiv.org/pdf/2012.05208) |
 | AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906) | 
 | Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271) | 
 | Chain-of-Note - Enhancing robustness in Retrieval Augmented Large Language Models | [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210) | 
@@ -203,13 +204,13 @@ Context caching is particularly well suited to scenarios where a substantial ini
 
 - [ ] _Joint Embedding Predictive Architecture (JEPA)_
 - [ ] Find paper on 'groking' and benefits of extended learning, and how LLM are overcoming the mid-point diminishing return.
-- [ ] Add research paper: '_Connectionism_' and _Cognitive Architecture: A Critical Analysis_ by Jerry A. Foder and Zenon W. Pylsshyn
-- [ ] Add research paper:	On the binding problem in Artificial Neural Networks
+- [ ] Add research paper: _Connectionism_ and _Cognitive Architecture: A Critical Analysis_ by Jerry A. Foder and Zenon W. Pylsshyn
+- [x] ~~Add research paper:	On the binding problem in Artificial Neural Networks [2012.05208](https://arxiv.org/pdf/2012.05208)~~
 - [ ] Papers by Jurgen Schimdhuber
 - [ ] RAG / RALM
 - [ ] Multi-modal
 - [ ] Agents / Agentic
 - [ ] Micro-Agents
 - [ ] Fine-Tuning
-- [ ] RAG + Fine-Tuning
+- [ ] RAG + Fine-tuning
 - [ ] Parallel running of models
