@@ -249,7 +249,7 @@ A collection of useful or interesting learning resources.
 ## Note Todo List
 
 - [ ] [TopHat](https://kaasiand.cool/tophat/) bitmap font creator
-- [ ] [TImeline](https://github.com/mierau/playdate-timeline)
+- [ ] [Timeline](https://github.com/mierau/playdate-timeline)
 - [ ] Pixi.js  open-source, cross-platform 2D engine
 - [ ] Add QTGMC
 - [ ] Add plugins: Stitch_n_Glitch_3 / GmicPlugin_x64 / PixelDrifter
