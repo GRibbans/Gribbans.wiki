@@ -235,7 +235,7 @@ N.B. LLMs using RAG, are called _Retrieval-augmented language models (RALMs)_
 | ----------- | ----------- |
 | [Chroma Db](https://www.trychroma.com) | Local bare-metal or container (OSS) |
 | [Pinecone](https://www.pinecone.io) |(OSS) |
-| [LanceDb](https://lancedb.com) | Embeddable vector db (OSS) |
+| [LanceDb](https://lancedb.com) | Embedded vector db (OSS), good for local storage by a LLMApp |
 | [Milvus](https://milvus.io/) | Easily installed (via PIP) vector database (OSS) |
 | [OpenSearch](https://opensearch.org/platform/search/vector-database.html) | Combines vector with traditional lexical, and hybrid search and analytic (OSS) |
 | [PgVector](https://github.com/pgvector/pgvector) | Vector model addon to PostgreSQL |

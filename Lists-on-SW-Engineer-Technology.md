@@ -81,6 +81,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder, similar to Streamlit |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
+| [Wave](https://github.com/h2oai/wave)                        | Python   | Web           | Realtime web apps and dashboards for Python |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 
 ### UI Frameworks & Component Libraries
@@ -486,6 +487,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 | SYSTEM NAME                                                                           | DESCRIPTION |
 | :------------------------------------------------------------------------------------ | :---------- |
+| [Alembic](https://github.com/sqlalchemy/alembic)                                      | By makers of SQLAlchemy. A database migrations tool. |
 | [Baklava JS](https://github.com/newcat/baklavajs)                                     | Graph / node editor in the browser using VueJS |
 | [CanvasUI](https://github.com/canvasui/CanvasUI)                                      | WebGL canvas for webpage UI |
 | [CSS Grid Garden](https://cssgridgarden.com)                                          | Gamified CSS Grid practice |
