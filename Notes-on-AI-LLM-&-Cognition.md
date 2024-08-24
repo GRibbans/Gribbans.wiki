@@ -31,6 +31,8 @@
 
 Collection of journal articles, mainly found across HuggingFace posts, and certain YouTube channels.
 
+[ARXIV](https://arxiv.org/list/cs/recent) - By Cornell University, it is one of the main sites publishing AI & LLM related papers.
+
 > [!NOTE]  
 > Find the journal article on extreme extended training to form geometric learning and recall.
 > Addendum - article was on 'groking'.

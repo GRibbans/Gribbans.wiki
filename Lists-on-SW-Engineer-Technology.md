@@ -81,7 +81,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Streamlit](https://streamlit.io)                            | Python   | Web           | Turn data scripts into shareable a web app |
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder, similar to Streamlit |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
-| [Wave](https://github.com/h2oai/wave)                        | Python   | Web           | Realtime web apps and dashboards for Python |
+| [Wave](https://github.com/h2oai/wave)                        | Python   | Web           | Enables creating realtime analytic web apps / dashboards for Python |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 
 ### UI Frameworks & Component Libraries
