@@ -21,6 +21,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
   - [Testing](#testing)
   - [Documentation Platforms](#documentation-platforms)
   - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
+  - [AI \& LLM Development Libraries](#ai--llm-development-libraries)
   - [Standalone Technology](#standalone-technology)
 - [Note Todo](#note-todo)
   - [Completed ToDo Items](#completed-todo-items)
@@ -474,6 +475,12 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Squash Test Env](https://www.squash.io)               | Ephemeral test environments                                              |
 | [Stack Blitz](https://stackblitz.com)                  | Instant web dev environments, collaborative browser-based IDE            |
 | [TestContainers](https://testcontainers.com)           | Open source framework for lightweight Docker instances for testing (OSS) |
+
+### AI & LLM Development Libraries
+
+| SYSTEM NAME                                            | DESCRIPTION                                                 |
+| ------------------------------------------------------ | ----------------------------------------------------------- |
+| [Faiss](https://github.com/facebookresearch/faiss)     | Efficient similarity search and clustering of dense vectors |
 
 ### Standalone Technology
 
