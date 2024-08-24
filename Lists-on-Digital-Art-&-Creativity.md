@@ -250,10 +250,10 @@ A collection of useful or interesting learning resources.
 
 - [ ] [TopHat](https://kaasiand.cool/tophat/) bitmap font creator
 - [ ] [Timeline](https://github.com/mierau/playdate-timeline)
-- [ ] Pixi.js  open-source, cross-platform 2D engine
+- [ ] Pixi.js open-source, cross-platform 2D engine
 - [ ] Add QTGMC
 - [ ] Add plugins: Stitch_n_Glitch_3 / GmicPlugin_x64 / PixelDrifter
-- [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [=Turbulent Noise / Dehancer / XF CHroma Fuse]
+- [ ] Add [Motion VFX] / [AE Juice] / [Reactor Fusion] / [Turbulent Noise / Dehancer / XF CHroma Fuse]
 - [ ] Add shadertoy-unofficial-plugin browser extension 
 - [ ] [OpenGL ES Shading Language (GLSL)](https://shaderific.com/glsl.html)
 - [ ] [Shaderific for OpenGL ES](https://www.shaderific.com/)

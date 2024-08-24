@@ -117,12 +117,13 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Angular JS](https://v17.angular.io)                                 | JS       | Web framework | TypeScript-based, focused single-page web applications       |
 | [Astro JS](https://astro.build)                                      | JS       | Web framework | Focused on content-driven websites                           |
 | [Aurelia JS](https://aurelia.io)                                     | JS       | Web framework | Straight forward JS framework                                |
+| [Blueprint JS](https://blueprintjs.com)                              | JS       | Web framework | Flexible UI components                                       |
 | [Data Star](https://data-star.dev)                                   | TS       | Web framework | 13.5kb lib for hypermedia systems. HTMX/Alpine alternative   |
 | [Ember JS](https://emberjs.com)                                      | JS       | Web framework | Framework that utilizes a component-service pattern          |
 | [Gridsome](https://gridsome.org)                                     | JS       | Web framework | JAMstack framework for Vue.JS                                |
 | [HTMX](https://htmx.org)                                             | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
 | [Hyperscript](https://hyperscript.org)                               | JS       | Web framework | Pairs with HTMX. Enhance with concise DOM, event, async      |
-| [HyperView](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client. Server-driven mobile apps |
+| [HyperView](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client for server-driven mobile apps |
 | [Lit JS](https://lit.dev)                                            | JS       | Web framework | Built using the Web Component standard                       |
 | [Mithril JS](https://mithril.js.org)                                 | JS       | Web framework | 9kb client-side JS framework for Single Page Apps            |
 | [Next JS](https://nextjs.org/)                                       | JS       | Web framework | Opinionated framework focused on web apps                    |
@@ -148,17 +149,17 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [AtlasKit](https://atlassian.design/components)                      | CSS HTML | Components    | By Atlassian. Set of components (and primitives)             |
 | [Base UI](https://mui.com/base-ui/getting-started/)                  | CSS HTML | Components    | Library of headless ("unstyled") React components            |
 | [Blueprint UI](https://blueprintui.dev)                              | CSS HTML | Components    | Flexible UI components                                       |
-| [Blueprint JS](https://blueprintjs.com)                              | JS       | Web framework | Flexible UI components |                                      
 | [Catalyst](https://tailwindui.com/templates/catalyst)                | CSS HTML | Components    | Components library pack, from makers of Tailwind UI          |
 | [Chakra UI v2](https://v2.chakra-ui.com)                             | CSS HTML | Components    | Modular, accessible library for React                        |
 | [Copy UI](https://copyui.com)                                        | CSS HTML | Components    | Extensive component library                                  |
-| [Core UI React](https://coreui.io/react)                             | CSS HTML | Components    | - |
+| [Core UI](https://coreui.io)                                         | CSS HTML | Components    | -                                                            |
+| [Core UI React](https://coreui.io/react)                             | CSS HTML | Components    | -                                                            |
 | [Daisy UI](https://grid.glideapps.com)                               | CSS HTML | Components    | Component library for Tailwind CSS                           |
 | [Daisy UI components](https://daisyui.com/components)                | CSS HTML | Components    | 55 Tailwind CSS components, for the  Daisy UI library        |
 | [David UI](https://www.david-ui-angular.com)                         | CSS HTML | Components    | Business focused, Tailwind CSS and Angular library           |
 | [Drab](https://drab.robino.dev)                                      | CSS HTML | Components    | -                                                            |
 | [Element Plus](https://element-plus.org)                             | CSS HTML | Components    | 39 components, for Vue and Nuxt                              |
-| [Evergreen](https://evergreen.segment.com)                           | CSS HTML | Components    | - |
+| [Evergreen](https://evergreen.segment.com)                           | CSS HTML | Components    | -                                                            |
 | [Fancyapps UI](https://fancyapps.com)                                | CSS HTML | Components    | Library of JavaScript UI components                          |
 | [Foundation](https://get.foundation)                                 | CSS HTML | Components    | UI framework with copy and paste ready components            |
 | [Fomantic UI](https://fomantic-ui.com)                               | CSS HTML | Components    | -                                                            |
@@ -185,14 +186,14 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Neo-brutalism](https://www.neobrutalism.dev/)                       | CSS HTML | Components    | A collection of neo-brutalism-styled Tailwind component      |
 | [Next UI](https://nextui.org/)                                       | CSS HTML | Components    | Styled, customizable UI components for Next JS               |
 | [Nuxt UI](https://ui.nuxt.com)                                       | CSS HTML | Components    | Collection of styled, customizable UI components             |
-| [Onsen UI](https://github.com/OnsenUI/OnsenUI)                       | CSS HTML | Components    | - |
+| [Onsen UI](https://github.com/OnsenUI/OnsenUI)                       | CSS HTML | Components    | -                                                            |
 | [Pagedone](https://pagedone.io)                                      | CSS HTML | Components    | 1000+ UI components made with Tailwind CSS                   |
 | [Park UI](https://park-ui.com)                                       | CSS HTML | Components    | Built from Ark UI, Panda CSS. For React, Vue and SolidJS     |
 | [Pines UI](https://devdojo.com/pines)                                | CSS HTML | Components    | Alpine JS and Tailwind CSS components                        |
 | [Plain Admin](https://plainadmin.com)                                | CSS HTML | Components    | Component library                                            |
 | [Postsrc](https://postsrc.com/components)                            | CSS HTML | Components    | Tailwind CSS components                                      |
 | [Preline](https://preline.co)                                        | CSS HTML | Components    | React, Vue, and HTML5 ready                                  |
-| [Prime Faces](https://www.primefaces.org)                            | CSS HTML | Components    | - |
+| [Prime Faces](https://www.primefaces.org)                            | CSS HTML | Components    | -                                                            |
 | [Prime React](https://primereact.org)                                | CSS HTML | Components    | React based feature-rich UI components                       |
 | [Prime Vue](https://primevue.org)                                    | CSS HTML | Components    | For Vue and Nuxt,                                            |
 | [Quasar](https://quasar.dev)                                         | CSS HTML | Components    | -                                                            |
@@ -201,10 +202,10 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [React-Admin](https://marmelab.com/react-admin)                      | CSS HTML | Components    | React Framework for B2B Apps                                 |
 | [React ARIA](https://react-spectrum.adobe.com/react-aria)            | CSS HTML | Components    | ARIA aligned component collection                            |
 | [React Spectrum](https://react-spectrum.adobe.com/react-spectrum)    | CSS HTML | Components    | By Adobe.  Components are designed with accessibility        |
-| [React Suite](https://rsuitejs.com)                                  | CSS HTML | Components    | - |
-| [React Virtualised](https://bvaughn.github.io/react-virtualized)     | CSS HTML | Components    | - |
+| [React Suite](https://rsuitejs.com)                                  | CSS HTML | Components    | -                                                            |
+| [React Virtualised](https://bvaughn.github.io/react-virtualized)     | CSS HTML | Components    | -                                                            |
 | [Readymade UI](https://readymadeui.com)                              | CSS HTML | Components    | Huge collection of 600+ pre-built Tailwind UI components     |
-| [Rebass](https://github.com/rebassjs/rebass)                         | CSS HTML | Components    | - |
+| [Rebass](https://github.com/rebassjs/rebass)                         | CSS HTML | Components    | -                                                            |
 | [Remix](https://remix.run/)                                          | CSS HTML | Components    | Progressive enhancement and accessibility focused            |
 | [Ripple UI](https://www.ripple-ui.com)                               | CSS HTML | Components    | React and Tailwind CSS component library                     |
 | [Sailboat](https://sailboatui.com)                                   | CSS HTML | Components    | UI component library for Tailwind CSS                        |
@@ -232,7 +233,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Tailwind Elements](https://tw-elements.com)                         | CSS HTML | Components    | CtrlC/V'able, Bootstrap components recreated in Tailwind     |
 | [Tailwind UI](https://tailwindui.com)                                | CSS HTML | Components    | React and Vue ready, plus vanilla HTML/CSS                   |
 | [Tailwind Widgets](https://tailwindwidgets.com)                      | CSS HTML | Components    | Free (amongst some paid) components                          |
-| [Theme UI](https://theme-ui.com)                                     | CSS HTML | Components    | - |
+| [Theme UI](https://theme-ui.com)                                     | CSS HTML | Components    | -                                                            |
 | [TW Elements](https://tw-elements.com/)                              | CSS HTML | Components    | 500+ Tailwind UI kit                                         |
 | [Tremor](https://www.tremor.so)                                      | CSS HTML | Components    | Interesting set of components and blocks                     |
 | [Unify UI](https://uno.unify-ui.dev/)                                | CSS HTML | Components    | Components use UnoCSS, Vue JS / Nuxt JS                      |
@@ -247,7 +248,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Windstatic](https://windstatic.com)                                 | CSS HTML | Components    | 197+ Alpine JS, Tailwind CSS elements, layouts, templates    |
 | [WindUI](https://wind-ui.com)                                        | CSS HTML | Components    | Copy paste accessible for React and HTML                     |
 | [Wired JS](https://wiredjs.com)                                      | CSS HTML | Components    | Collection of custom elements that appear hand drawn         |
-|:---------------------------------------------------------------------|:-------- |:------------- |:--------------------------------------------------------     |
+|:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
 | [TailKits Components](https://tailkits.com/components)               | CSS HTML | Resource      | Collated lists of frontend UI elements, templates etc.       |
 | [Taildashboards](https://taildashboards.com)                         | CSS HTML | Resource      | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
 
