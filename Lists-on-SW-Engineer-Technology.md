@@ -328,14 +328,17 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | SYSTEM NAME                                                                    | DESCRIPTION                                                   |
 | :----------------------------------------------------------------------------- | :------------------------------------------------------------ |
 | [AnimaApp](https://www.animaapp.com)                                           | Figma to code platform, with AI                               |
+| [CSS Grid](https://www.w3schools.com/css/css_grid.asp)                         | CSS grid based page layout                                    |
+| [CSS3 responsive layout](https://codepen.io/kazzkiq/pen/pvqvxO)                | -                                                             |
 | [DivJoy](https://divjoy.com)                                                   | React codebase generator                                      |
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites      |
+| [Electron Vite](https://electron-vite.org)                                     | -                                                             |
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                                |
 | [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)        | Boilerplate starter kits for various UI frameworks            |
 | [OpenUI](https://github.com/wandb/openui)                                      | Locally-hosted AI UI generator                                |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                                |
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                             |
-| [Scaffoldhub](https://www.scaffoldhub.io)                                      | Next JS generator, with Prisma, shadcn/UI, TailwindCSS        |
+| [Scaffold Hub](https://www.scaffoldhub.io)                                     | Next JS generator, with Prisma, shadcn/UI, TailwindCSS        |
 | [Tailwind CSS Grid](https://www.designtoolshub.com/tailwind-css/grid-generator)| CSS Grid tool                                                 |
 | [Taxonomy](https://github.com/shadcn-ui/taxonomy)                              | A SAAS template by the maker of ShadCN                        |
 | [TLDRaw](https://makereal.tldraw.com)                                          | Hand-drawn image to web UI                                    |
@@ -380,6 +383,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [PyOxidizer](https://github.com/indygreg/PyOxidizer)            | Python   | Packing tool utility for producing binaries that embed Python                |
 | [PyOxy](https://pyoxidizer.readthedocs.io/en/latest/pyoxy.html) | Python   | An alternative Python runner                                                 |
 | [React Markdown](https://github.com/remarkjs/react-markdown)    | JS       | Markdown component for React                                                 |
+| [React Redux](https://react-redux.js.org)                       | JS       | Bindings to allow UI to Redux Store interaction                              |
+| [Redux](https://redux.js.org)                                   | JS       | Library to assist with global state management in React apps                 |
 | [Reloadium](https://github.com/reloadware/reloadium)            | Python   | Python hot reloading and profiling                                           |
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                                        |
 | [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                            |

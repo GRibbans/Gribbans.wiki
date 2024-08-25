@@ -54,11 +54,13 @@ Covering JavaScript and CSS3 tools.
 | [ASCIIflow](https://github.com/lewish/asciiflow)                 | ASCII diagramming tool                                        |
 | [Bokeh](https://github.com/bokeh/bokeh)                          | Python Data visualisation / charting tool                     |
 | [D3](https://d3js.org/)                                          | JS based library to assist with custom dynamic visualizations |
-| [Dash](https://plotly.com/dash/)                                 | - |
+| [Dash](https://plotly.com/dash/)                                 | By Plotly. Data App Platform for Python                       |
 | [DrawIO](https://app.diagrams.net)                               | Free desktop / online diagram software                        |
 | [Eraser](https://www.eraser.io)                                  | Markdown editor, collaboration, and diagram-as-code builder   |
 | [Go.JS](https://gojs.net)                                        | Diagramming framework for interactive data visualisation      |
-| [JS Charting](https://jscharting.com)                            | - |
+| [JS Charting](https://jscharting.com)                            | 150+ advanced chart types                                     |
+| [Markmap](https://github.com/dundalek/markmap)                   | Original maker of Markmap                                     |
+| [Markmap v2](https://github.com/markmap/markmap)                 | Fork of Markmap driven by plain text                          |
 | [Mermaid](https://mermaid.js.org)                                | JS based diagramming and charting tool                        |
 | + [Mermaid Editor](https://mermaid.live/)                        | Free online editor and rendering of Mermaid diagrams          |
 | [React Diagrams](https://github.com/projectstorm/react-diagrams) | Diagramming tool                                              |
