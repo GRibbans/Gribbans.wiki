@@ -93,7 +93,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)                 | CSS      | Framework     | Utility complete framework < 45kb                            |
 | [Bulma](https://bulma.io)                                            | CSS      | Framework     | Useful for SvelteKit, until ecosystem matures                |
 | [Halfmoon](https://www.gethalfmoon.com)                              | CSS      | Framework     | -                                                            |
-| [Milligram.io](https://milligram.io)                                 | CSS      | Framework     | Minimalist CSS framework, only 2kb                           |
+| [Milligram](https://milligram.io)                                    | CSS      | Framework     | Minimalist CSS framework, only 2kb                           |
 | [PostCSS](https://postcss.org)                                       | CSS      | Framework     | CSS from JavaScript                                          |
 | [Pico CSS](https://github.com/picocss/pico)                          | CSS      | Framework     | Minimal CSS Framework for semantic HTML                      |
 | [Spruce](https://github.com/conedevelopment/sprucecss)               | CSS      | Framework     | CSS design system built on Sass                              |
@@ -230,7 +230,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Storefront UI](https://docs.storefrontui.io/v2/)                    | CSS HTML | Components    | Tailwind components for Vue, React, and Qwik                 |
 | [Tachyons](https://tachyons.io)                                      | CSS HTML | Components    | Older style component set, has a unique ezine style          |
 | [Tailblocks](https://tailblocks.cc)                                  | CSS HTML | Components    | -                                                            |
-| [TailWind](https://tailwindcss.com)                                  | CSS HTML | Framework     | The powerful web styling behemoth                            |
 | [Tailgrids](https://tailgrids.com)                                   | CSS HTML | Components    | Tailwind CSS UI components                                   |
 | [Tailkit](https://www.tailwind-kit.com)                              | CSS HTML | Components    | Tailwind CSS UI components                                   |
 | [Tailspark](https://tailspark.co)                                    | CSS HTML | Components    | 350+ Tailwind CSS component library for React JS  and Vue JS |
