@@ -373,7 +373,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [FastSQL](https://github.com/fastai/fastsql)                    | Python   | BY FastAPI. LIbrary of extra usability for SQLAlchemy v2                     |
 | [Go Fiber](https://github.com/gofiber/fiber)                    | Go       | Express inspired web framework written in Go                                 |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
-| [Ice cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
+| [Ice Cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)                   |
 | [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                                         |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                                       |
@@ -389,7 +389,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                                        |
 | [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                            |
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`                |
-| [SQLAcademy](https://www.sqlalchemy.org)                        | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
+| [SQL Academy](https://www.sqlalchemy.org)                       | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
 | [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | for interaction with SQL DBs, with Python objects                            |
 | [Socket.io](https://socket.io)                                  | JS       | NodeJS. Event-driven library for real-time web applications                  |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                                         |

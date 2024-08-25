@@ -29,15 +29,16 @@ Covering JavaScript and CSS3 tools.
 | [Kute JS](https://thednp.github.io/kute.js)                     | Javascript animation engine.                                  |
 | [Lettering JS](https://letteringjs.com)                         | A jQuery plugin for web typography                            |
 | [Locomotive](https://locomotivemtl.github.io/locomotive-scroll) | Browser scroll, smoothing, and parallax effects.              |
-| [Lottie Files](https://lottiefiles.com)                         | AAE animations                                                |
+| [Lottie Files](https://lottiefiles.com)                         | AAE animation files                                           |
 | [Manim](https://github.com/3b1b/manim)                          | An engine for precise programmatic animations                 |
 | [Motion UI](https://github.com/foundation/motion-ui)            | Sass library for creating CSS transitions and animations      |
 | [Motion](https://motion.dev)                                    | Javascript animation toolbox.                                 |
 | [Popmotion.js](https://popmotion.io)                            | Javascript animation toolbox.                                 |
 | [Preload JS](https://createjs.com/preloadjs)                    | A JS library to manage and co-ordinate loading of assets/data |
 | [Raphael JS](http://raphaeljs.com)                              | JS library to simplify using vector graphics on the web.      |
-| [Remotion Animated](https://www.remotion-animated.dev)          | Animation library for Remotion JS library                     |
+| [React Motion](https://github.com/chenglou/react-motion)        | Library to assist with animation motion curves e.g. easing    |
 | [React Spring](https://react-spring.dev)                        | Animation library for React applications.                     |
+| [Remotion Animated](https://www.remotion-animated.dev)          | Animation library for Remotion JS library                     |
 | [Sal JS](https://mciastek.github.io/sal)                        | Lightweight JavaScript scroll animation library               |
 | [Theatre JS](https://www.theatrejs.com)                         | JS animation library, interacts with THREE.js.                |
 | [Tween JS](http://createjs.com/tweenjs)                         | Library for tweening, animating HTML5 and JS properties.      |
