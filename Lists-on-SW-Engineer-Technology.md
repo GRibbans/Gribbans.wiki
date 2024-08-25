@@ -145,7 +145,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Bits UI](https://www.bits-ui.com)                                   | JS CSS   | Primitive Lib | A collection of headless component primitives                |
 | [Headless UI Svelte](https://github.com/rgossiaux/svelte-headlessui) | JS CSS   | Primitive Lib | Svelte aligned                                               |
 | [Melt UI](https://melt-ui.com)                                       | JS CSS   | Primitive Lib | Low-level builder API for headless components                |
-| [Porsche Design System](https://designsystem.porsche.com/v3)         | JS CSS   | Primitive Lib | - |
+| [Porsche Design System](https://designsystem.porsche.com/v3)         | JS CSS   | Primitive Lib | -                                                            |
 | [Radix Primitives](https://github.com/radix-ui/primitives)           | JS CSS   | Primitive Lib | Primitive library pack                                       |
 |:-------------------------------------------------------------------- |:-------- |:------------- |:------------------------------------------------------------ |
 | [Ant Design](https://ant.design)                                     | CSS HTML | Components    | By Alibaba. A top three most popular UI kit                  | 
@@ -222,6 +222,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [ShadCN Blocks](https://ui.shadcn.com/blocks)                        | CSS HTML | Components    | Framework agnostic. Many templates, with multiple components |
 | [Shoelace](https://shoelace.style)                                   | CSS HTML | Components    | Forward-thinking library of web components                   |
 | [Shuffle](https://shuffle.dev/components)                            | CSS HTML | Components    | Huge no. of components. Tailwind, Bootstrap, MUI, & Bulma    |
+| [Siemans Industrial Experience](https://ix.siemens.io)               | CSS HTML | Components    | -                                                            |
 | [SkeletonUI](https://www.skeleton.dev)                               | CSS HTML | Components    | Decent, like DaisyUI                                         |
 | [Styled Components](https://styled-components.com/)                  | CSS HTML | Components    | -                                                            |
 | [Svelte Material UI](https://sveltematerialui.com)                   | CSS HTML | Components    | Svelte Material UI components                                |
