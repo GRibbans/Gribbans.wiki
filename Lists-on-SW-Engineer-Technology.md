@@ -158,6 +158,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Copy UI](https://copyui.com)                                        | CSS HTML | Components    | Extensive component library                                  |
 | [Core UI](https://coreui.io)                                         | CSS HTML | Components    | -                                                            |
 | [Core UI React](https://coreui.io/react)                             | CSS HTML | Components    | -                                                            |
+| [Core UI Vue](https://coreui.io/vue)                                 | CSS HTML | Components    | -                                                            |
 | [Daisy UI](https://grid.glideapps.com)                               | CSS HTML | Components    | Component library for Tailwind CSS                           |
 | [Daisy UI components](https://daisyui.com/components)                | CSS HTML | Components    | 55 Tailwind CSS components, for the  Daisy UI library        |
 | [David UI](https://www.david-ui-angular.com)                         | CSS HTML | Components    | Business focused, Tailwind CSS and Angular library           |
