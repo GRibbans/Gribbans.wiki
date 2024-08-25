@@ -132,6 +132,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Nuxt JS](https://nuxt.com/)                                         | JS       | Web framework | Vue-linked alternative to Next JS                            |
 | [Petite Vue](https://github.com/vuejs/petite-vue)                    | JS       | Web framework | 6kb subset of Vue, optimized for progressive enhancement     |
 | [Preact](https://preactjs.com)                                       | JS       | Web framework | 3kB alternative to React                                     |
+| [Redwood JS](https://redwoodjs.com)                                  | JS       | Web framework | - |
 | [React Redux](https://react-redux.js.org)                            | JS       | Web framework | - |
 | [React Router](https://reactrouter.com/en/main)                      | JS       | Web framework | - |
 | [Refine JS](https://refine.dev/)                                     | JS       | Web framework | React meta-framework for CRUD-heavy web                      |
@@ -144,7 +145,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Bits UI](https://www.bits-ui.com)                                   | JS CSS   | Primitive Lib | A collection of headless component primitives                |
 | [Headless UI Svelte](https://github.com/rgossiaux/svelte-headlessui) | JS CSS   | Primitive Lib | Svelte aligned                                               |
 | [Melt UI](https://melt-ui.com)                                       | JS CSS   | Primitive Lib | Low-level builder API for headless components                |
-| [Porche Design System](https://designsystem.porsche.com/v3)          | JS CSS   | Primitive Lib | - |
+| [Porsche Design System](https://designsystem.porsche.com/v3)         | JS CSS   | Primitive Lib | - |
 | [Radix Primitives](https://github.com/radix-ui/primitives)           | JS CSS   | Primitive Lib | Primitive library pack                                       |
 |:-------------------------------------------------------------------- |:-------- |:------------- |:------------------------------------------------------------ |
 | [Ant Design](https://ant.design)                                     | CSS HTML | Components    | By Alibaba. A top three most popular UI kit                  | 
