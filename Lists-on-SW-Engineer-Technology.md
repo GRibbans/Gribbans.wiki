@@ -122,6 +122,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Blueprint JS](https://blueprintjs.com)                              | JS       | Web framework | Flexible UI components                                       |
 | [Data Star](https://data-star.dev)                                   | TS       | Web framework | 13.5kb lib for hypermedia systems. HTMX/Alpine alternative   |
 | [Ember JS](https://emberjs.com)                                      | JS       | Web framework | Framework that utilizes a component-service pattern          |
+| [Gestalt](https://gestalt.pinterest.systems)                         | JS       | Web framework | By Pintrest. Design system with a solid range of components  |
 | [Gridsome](https://gridsome.org)                                     | JS       | Web framework | JAMstack framework for Vue.JS                                |
 | [HTMX](https://htmx.org)                                             | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
 | [Hyperscript](https://hyperscript.org)                               | JS       | Web framework | Pairs with HTMX. Enhance with concise DOM, event, async      |
