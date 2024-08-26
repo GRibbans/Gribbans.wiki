@@ -140,6 +140,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Remix](https://remix.run)                                           | JS       | Web framework | Full stack framework, focused on progressive enhancement     |
 | [Solid JS](https://www.solidjs.com)                                  | JS       | Web framework | Responsive, UI framework                                     |
 | [SvelteKit](https://github.com/sveltejs/kit)                         | JS       | Web framework | Svelte JS refocused for the web                              |
+| [Sycamore](https://github.com/sycamore-rs/sycamore)                  | Rust     | Web framework | Reactive library, create web apps in Rust and WebAssembly    |
 | [Van JS](https://vanjs.org)                                          | JS       | Web framework | A 1.0kB reactive UI framework without React/JSX              |
 | [Vue JS](https://vuejs.org)                                          | JS       | Web framework | A model–view–view model front end JS framework               |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
