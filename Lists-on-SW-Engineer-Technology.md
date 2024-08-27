@@ -120,6 +120,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Astro JS](https://astro.build)                                      | JS       | Web framework | Focused on content-driven websites                           |
 | [Aurelia JS](https://aurelia.io)                                     | JS       | Web framework | Straight forward JS framework                                |
 | [Blueprint JS](https://blueprintjs.com)                              | JS       | Web framework | Flexible UI components                                       |
+| [Code Igniter](https://codeigniter.com)                              | PHP      | Web framework | - |
 | [Data Star](https://data-star.dev)                                   | TS       | Web framework | 13.5kb lib for hypermedia systems. HTMX / Alpine alternative |
 | [Ember JS](https://emberjs.com)                                      | JS       | Web framework | Framework that utilizes a component-service pattern          |
 | [Gatsby](https://www.gatsbyjs.com)                                   | JS       | Web framework | Static site generator built on Node.js, React, GraphQL (OSS) |
@@ -127,7 +128,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Gridsome](https://gridsome.org)                                     | JS       | Web framework | JAMstack framework for Vue.JS                                |
 | [HTMX](https://htmx.org)                                             | JS       | Web framework | Very lightweight, dependency-free, no build process req.     | 
 | [Hyperscript](https://hyperscript.org)                               | JS       | Web framework | Pairs with HTMX. Enhance with concise DOM, event, async      |
-| [HyperView](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client for server-driven mobile apps |
+| [Hyperview](https://hyperview.org)                                   | JS       | Web framework | Hypermedia format, React Native client for server-driven mobile apps |
+| [Laravel](https://laravel.com)                                       | PHP      | Web framework | - |
 | [Lit JS](https://lit.dev)                                            | JS       | Web framework | Built using the Web Component standard                       |
 | [Mithril JS](https://mithril.js.org)                                 | JS       | Web framework | 9kb client-side JS framework for Single Page Apps            |
 | [Next JS](https://nextjs.org)                                        | JS       | Web framework | Opinionated framework focused on web apps                    |
@@ -135,8 +137,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Petite Vue](https://github.com/vuejs/petite-vue)                    | JS       | Web framework | 6kb subset of Vue, optimized for progressive enhancement     |
 | [Preact](https://preactjs.com)                                       | JS       | Web framework | 3kB alternative to React                                     |
 | [Redwood JS](https://redwoodjs.com)                                  | JS       | Web framework | - |
-| [React Redux](https://react-redux.js.org)                            | JS       | Web framework | - |
-| [React Router](https://reactrouter.com/en/main)                      | JS       | Web framework | - |
+| [React Redux](https://react-redux.js.org)                            | JS       | Web framework | State management library for React                           |
+| [React Router](https://reactrouter.com/en/main)                      | JS       | Web framework | Routing library for React.Most popular                       |
 | [Refine JS](https://refine.dev)                                      | JS       | Web framework | React meta-framework for CRUD-heavy web                      |
 | [Remix JS](https://remix.run)                                        | JS       | Web framework | Full stack framework, focused on progressive enhancement     |
 | [Solid JS](https://www.solidjs.com)                                  | JS       | Web framework | Responsive, UI framework                                     |
@@ -144,6 +146,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Sycamore](https://github.com/sycamore-rs/sycamore)                  | Rust     | Web framework | Reactive library, create web apps in Rust and WebAssembly    |
 | [Van JS](https://vanjs.org)                                          | JS       | Web framework | A 1.0kB reactive UI framework without React/JSX              |
 | [Vue JS](https://vuejs.org)                                          | JS       | Web framework | A model–view–view model front end JS framework               |
+| [Yii 2](https://www.yiiframework.com)                                | PHP      | Web framework | - |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
 | [Bits UI](https://www.bits-ui.com)                                   | JS CSS   | Primitive Lib | A collection of headless component primitives                |
 | [Headless UI Svelte](https://github.com/rgossiaux/svelte-headlessui) | JS CSS   | Primitive Lib | Svelte aligned                                               |
@@ -153,17 +156,17 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 |:-------------------------------------------------------------------- |:-------- |:------------- |:------------------------------------------------------------ |
 | [Ant Design](https://ant.design)                                     | CSS HTML | Components    | By Alibaba. A top three most popular UI kit                  | 
 | [Ant Design (Vue)](https://antdv.com)                                | CSS HTML | Components    | Ant design library for Vue / Nuxt frameworks                 |
-| [AtlasKit](https://atlassian.design/components)                      | CSS HTML | Components    | By Atlassian. Set of components (and primitives)             |
+| [Atlas Kit](https://atlassian.design/components)                     | CSS HTML | Components    | By Atlassian. Set of components (and primitives)             |
 | [Base UI](https://mui.com/base-ui/getting-started/)                  | CSS HTML | Components    | Library of headless ("unstyled") React components            |
 | [Blueprint UI](https://blueprintui.dev)                              | CSS HTML | Components    | Flexible UI components                                       |
 | [Catalyst](https://tailwindui.com/templates/catalyst)                | CSS HTML | Components    | Components library pack, from makers of Tailwind UI          |
 | [Chakra UI v2](https://v2.chakra-ui.com)                             | CSS HTML | Components    | Modular, accessible library for React                        |
 | [Copy UI](https://copyui.com)                                        | CSS HTML | Components    | Extensive component library                                  |
 | [Core UI](https://coreui.io)                                         | CSS HTML | Components    | -                                                            |
-| [Core UI React](https://coreui.io/react)                             | CSS HTML | Components    | -                                                            |
-| [Core UI Vue](https://coreui.io/vue)                                 | CSS HTML | Components    | -                                                            |
-| [Daisy UI](https://grid.glideapps.com)                               | CSS HTML | Components    | Component library for Tailwind CSS                           |
-| [Daisy UI components](https://daisyui.com/components)                | CSS HTML | Components    | 55 Tailwind CSS components, for the  Daisy UI library        |
+| [Core UI (React)](https://coreui.io/react)                           | CSS HTML | Components    | -                                                            |
+| [Core UI (Vue)](https://coreui.io/vue)                               | CSS HTML | Components    | -                                                            |
+| [Glide Apps](https://grid.glideapps.com)                             | CSS HTML | Components    | Component library for Tailwind CSS                           |
+| [Daisy UI](https://daisyui.com/components)                           | CSS HTML | Components    | 55 Tailwind CSS components, for the  Daisy UI library        |
 | [David UI](https://www.david-ui-angular.com)                         | CSS HTML | Components    | Business focused, Tailwind CSS and Angular library           |
 | [Drab](https://drab.robino.dev)                                      | CSS HTML | Components    | -                                                            |
 | [Element Plus](https://element-plus.org)                             | CSS HTML | Components    | 39 components, for Vue and Nuxt                              |
@@ -189,7 +192,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Material UI](https://mui.com/material-ui)                           | CSS HTML | Components    | React lib implementing Google's Material Design (OSS)        |
 | [Material Tailwind](https://www.material-tailwind.com)               | CSS HTML | Components    | Tailwind CSS and 460+ React Components and 245+ Blocks       |
 | [Minimals](https://minimals.cc )                                     | CSS HTML | Components    | -                                                            |
-| [Mynaui](https://mynaui.com)                                         | CSS HTML | Components    | -                                                            |
+| [Myna UI](https://mynaui.com)                                        | CSS HTML | Components    | -                                                            |
 | [Naive](https://www.naiveui.com/en-US/os-theme)                      | CSS HTML | Components    | A Vue JS component library                                   |
 | [Neo-brutalism](https://www.neobrutalism.dev)                        | CSS HTML | Components    | A collection of neo-brutalism-styled Tailwind component      |
 | [Next UI](https://nextui.org/)                                       | CSS HTML | Components    | Styled, customizable UI components for Next JS               |
@@ -250,15 +253,15 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | + [Vuetify Snips](https://snips.vuetifyjs.com)                       | CSS HTML | Components    | Paid, UI collection built with Vuetify                       |
 | [Vuestic](https://ui.vuestic.dev)                                    | CSS HTML | Components    | -                                                            |
 | [Vuesax](https://github.com/lusaxweb/vuesax)                         | CSS HTML | Components    | -                                                            |
-| [Windstatic](https://windstatic.com)                                 | CSS HTML | Components    | Elements & layouts using Tailwind CSS and Alpine.JS          |
-| [Web3templates](https://web3templates.com)                           | CSS HTML | Components    | -                                                            |
-| [Wickedblocks](https://wickedblocks.dev)                             | CSS HTML | Components    | 120+ Tailwind responsive component and blocks                |
-| [Windstatic](https://windstatic.com)                                 | CSS HTML | Components    | 197+ Alpine JS, Tailwind CSS elements, layouts, templates    |
-| [WindUI](https://wind-ui.com)                                        | CSS HTML | Components    | Copy paste accessible for React and HTML                     |
+| [Wind Static](https://windstatic.com)                                | CSS HTML | Components    | Elements & layouts using Tailwind CSS and Alpine.JS          |
+| [Web3 Templates](https://web3templates.com)                          | CSS HTML | Components    | -                                                            |
+| [Wicked Blocks](https://wickedblocks.dev)                            | CSS HTML | Components    | 120+ Tailwind responsive component and blocks                |
+| [Wind Static](https://windstatic.com)                                | CSS HTML | Components    | 197+ Alpine JS, Tailwind CSS elements, layouts, templates    |
+| [Wind UI](https://wind-ui.com)                                       | CSS HTML | Components    | Copy paste accessible for React and HTML                     |
 | [Wired JS](https://wiredjs.com)                                      | CSS HTML | Components    | Collection of custom elements that appear hand drawn         |
 |:---------------------------------------------------------------------|:-------- |:------------- |:------------------------------------------------------------ |
 | [TailKits Components](https://tailkits.com/components)               | CSS HTML | Resource      | Collated lists of frontend UI elements, templates etc.       |
-| [Taildashboards](https://taildashboards.com)                         | CSS HTML | Resource      | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
+| [Tail Dashboards](https://taildashboards.com)                        | CSS HTML | Resource      | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
 
 ### Desktop GUI Components
 
@@ -374,12 +377,14 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 |:--------------------------------------------------------------- |:-------- |:---------------------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | Function supports coding CLI, handling help tasks etc.                       |
 | [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.               |
+| [CSS Nano](https://github.com/cssnano/cssnano)                  | CSS      | -                                                                            |
 | [Diesel](https://diesel.rs/)                                    | Rust     | DB ORM, useful if using Tauri to create desktop apps                         |
-| [FastSQL](https://github.com/fastai/fastsql)                    | Python   | BY FastAPI. LIbrary of extra usability for SQLAlchemy v2                     |
+| [FastSQL](https://github.com/fastai/fastsql)                    | Python   | By FastAPI. Library of extra usability for SQLAlchemy v2                     |
 | [Go Fiber](https://github.com/gofiber/fiber)                    | Go       | Express inspired web framework written in Go                                 |
 | [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
 | [Ice Cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)                   |
+| [Lightning CSS](https://lightningcss.dev)                       | CSS      | -                                                                            |
 | [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                                         |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                                       |
 | [Prettier](https://github.com/prettier/prettier)                | Various  | Auto code formatting                                                         |
@@ -546,8 +551,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 - [ ] [Uvicorn](https://www.uvicorn.org) | Python | ASGI server. Asynchronous, more suited for web sockets etc. |
 - [ ] [Gunicorn](https://gunicorn.org) | Python | WSGI HTTP Server (for UNIX) |
 - [ ] [Tornado](https://www.tornadoweb.org/en/stable) | Python | Web framework, async library, HTTP server |
-- [ ] [Bun](https://github.com/oven-sh/bun/) | JS | JavaScript runtime, bundler, test runner, and package manager |
-- [ ] [Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also) |
+- [X] ~~[Bun](https://github.com/oven-sh/bun/) JavaScript runtime, bundler, test runner, and package manager~~
+- [X] ~~[Deno](https://deno.com/) | JS | A better, more secure JS Runtime alternative to NodeJS (++ dependency handling also)~~
 - [ ] [Tauri](https://github.com/agmmnn/tauri-ui) - Electron alternative (makes desktop apps from JS sites), written in Rust
 
 ### Completed ToDo Items

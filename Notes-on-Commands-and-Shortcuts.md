@@ -98,6 +98,14 @@
 
 </details>
 
+## VS Codium / VS Code / Cursor
+
+| Command                                | Description                                                   |
+|:-------------------------------------- |:------------------------------------------------------------- |
+| `Shift+Alt+Left` or `Shift+Alt+Right`  | Quickly shrink or expand the current selection.               | 
+|  |  |
+|  |  |
+
 ## Markdown in GitHub
 
 - [GitHub CLI](https://cli.github.com/manual/gh)
