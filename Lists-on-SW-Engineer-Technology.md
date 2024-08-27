@@ -381,7 +381,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Diesel](https://diesel.rs/)                                    | Rust     | DB ORM, useful if using Tauri to create desktop apps                         |
 | [FastSQL](https://github.com/fastai/fastsql)                    | Python   | By FastAPI. Library of extra usability for SQLAlchemy v2                     |
 | [Go Fiber](https://github.com/gofiber/fiber)                    | Go       | Express inspired web framework written in Go                                 |
-| [HttpX](https://www.python-httpx.org)                           | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
+| [HTTP X](https://www.python-httpx.org)                          | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
 | [Ice Cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)                   |
 | [Lightning CSS](https://lightningcss.dev)                       | CSS      | -                                                                            |
@@ -397,8 +397,9 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Redux](https://redux.js.org)                                   | JS       | Library to assist with global state management in React apps                 |
 | [Reloadium](https://github.com/reloadware/reloadium)            | Python   | Python hot reloading and profiling                                           |
 | [Requests](https://pypi.org/project/requests/)                  | Python   | HTTP requests library                                                        |
-| [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                            |
+| [RS Build](https://github.com/web-infra-dev/rsbuild)            | JS       | A Rust (Rspack) based build tool                                             |
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`                |
+| [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                            |
 | [SQL Academy](https://www.sqlalchemy.org)                       | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
 | [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | for interaction with SQL DBs, with Python objects                            |
 | [Socket.io](https://socket.io)                                  | JS       | NodeJS. Event-driven library for real-time web applications                  |
