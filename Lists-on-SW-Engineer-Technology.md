@@ -442,6 +442,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Katalon](https://katalon.com)                                   | VARIOUS  | Testing        | UI and API testing, CI runnable                                      |
 | [LambdaTest](https://www.lambdatest.com)                         | VARIOUS  | Testing        | Cloud testing platform                                               |
 | [Locust](https://locust.io)                                      | Python   | Performance    | Python load testing                                                  |
+| [Mutmut](https://github.com/boxed/mutmut)                        | Python   | Testing        | Mutation testing system                                              |
 | [Nose2](https://nose2.io)                                        | Python   | Testing        | Improved Python `unittest`                                           |
 | [Nox](https://nox.thea.codes/en/stable/)                         | Python   | Infrastructure | Virtual environment management and test CLI (see Tox)                |
 | [Oxygen](https://oxygenhq.org)                                   | N/A      | Infrastructure | Assists setting up testing infrastructure Selenium & Appium          |
