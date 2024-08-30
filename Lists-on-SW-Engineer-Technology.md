@@ -450,10 +450,12 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Puppetry](https://puppetry.app)                                 | DSL      | Testing        | No code automation E2E                                               |
 | [Puppeteer](https://pptr.dev/)                                   | JS       | Testing        | Node.js library high-level API control (Chrome/Firefox)              |
 | [PyTest](https://docs.pytest.org/en/latest/)                     | Python   | Testing        | Python testing                                                       |
-| + [pytest-env](https://pypi.org/project/pytest-env/)             | Python   | Testing        | Aet test env variables in `pytest.ini`/`pyproject.toml`              |
-| + [PyTest Mock](https://pypi.org/project/pytest-mock/)           | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`               |
+| + [Plugin List](https://docs.pytest.org/en/stable/reference/plugin_list.html) | Python | Testing | Plugins list available at pytest.org                             |
+| ++ [PyTest-Env](https://pypi.org/project/pytest-env/)            | Python   | Testing        | Set Environment Variables in a `pytest.ini`/`pyproject.toml`         |
+| ++ [PyTest-Freezeblaster](https://pypi.org/project/pytest-freezeblaster) | Python | Testing  | Wrap tests with fixtures in freeze_time                              |
+| ++ [PyTest Mock](https://pypi.org/project/pytest-mock)           | Python   | Testing        | Mocker fixture wraps the `mock` package `patching API`               |
 | [Reqable](https://reqable.com)                                   | N/A      | API            | Desktop API debugging and testing. Free community version            |
-| [Visual Test](https://smartbear.com/product/visualtest)          | N/A      | Testing        | By SMartBear. Automated regression comparative testing               |
+| [Visual Test](https://smartbear.com/product/visualtest)          | N/A      | Testing        | By SmartBear. Automated regression comparative testing               |
 | [Sahi Pro](https://www.sahipro.com/)                             | N/A      | Testing        | No-code test automation tool                                         |
 | [Sikuli](https://github.com/smysnk/sikuli-framework)             | Java     | Testing        | Adds object-oriented abstraction to Sikuli for testing  GUI elements |
 | [Squash Test](https://www.squashtest.com)                        | N/A      | Management     | Self-hostable test management platform (OSS)                         |
