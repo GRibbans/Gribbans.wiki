@@ -56,7 +56,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
 | [Slint](https://slint.dev)                                   | Python?  | Desktop & Web | - |
-| [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Targetted at complex web apps, especially if visualisations / models |
+| [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Targetted at complex web apps, especially visualisations / rendering models |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
 | [Bottle](https://bottlepy.org/docs/dev)                      | Python   | Web           | Very lightweight web framework |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
@@ -204,7 +204,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Plain Admin](https://plainadmin.com)                                | CSS HTML | Components    | Component library                                            |
 | [Postsrc](https://postsrc.com/components)                            | CSS HTML | Components    | Tailwind CSS components                                      |
 | [Preline](https://preline.co)                                        | CSS HTML | Components    | React, Vue, and HTML5 ready                                  |
-| [Prime Faces](https://www.primefaces.org)                            | CSS HTML | Components    | -                                                            |
+| [Prime Faces](https://www.primefaces.org)                            | Java     | Components    | JSF framework and components                                 |
 | [Prime React](https://primereact.org)                                | CSS HTML | Components    | React based feature-rich UI components                       |
 | [Prime Vue](https://primevue.org)                                    | CSS HTML | Components    | For Vue and Nuxt,                                            |
 | [Quasar](https://quasar.dev)                                         | CSS HTML | Components    | -                                                            |
@@ -377,16 +377,17 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 |:--------------------------------------------------------------- |:-------- |:---------------------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | Function supports coding CLI, handling help tasks etc.                       |
 | [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.               |
-| [CSS Nano](https://github.com/cssnano/cssnano)                  | CSS      | -                                                                            |
+| [CSS Nano](https://github.com/cssnano/cssnano)                  | CSS      | CSS compression (minifier) tool                                              |
 | [Diesel](https://diesel.rs/)                                    | Rust     | DB ORM, useful if using Tauri to create desktop apps                         |
 | [FastSQL](https://github.com/fastai/fastsql)                    | Python   | By FastAPI. Library of extra usability for SQLAlchemy v2                     |
 | [Go Fiber](https://github.com/gofiber/fiber)                    | Go       | Express inspired web framework written in Go                                 |
 | [HTTP X](https://www.python-httpx.org)                          | Python   | HTTP client for sync and async APIs, supports HTTP/1.1 and HTTP/2            |
 | [Ice Cream](https://github.com/gruns/icecream)                  | Python   | Improved logging messages, for enhanced clarity while debugging              |
 | [Inline-CSS](https://github.com/jonkemp/inline-css)             | Python   | Convert applicable CSS from linked file to inline (emails)                   |
-| [Lightning CSS](https://lightningcss.dev)                       | CSS      | -                                                                            |
-| [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library                                         |
+| [Lightning CSS](https://lightningcss.dev)                       | CSS      | CSS parser, transformer, bundler, and minifier                               |
+| [MsgSpec](https://github.com/jcrist/msgspec)                    | Python   | Serialisation and validation library. Faster than Pydantic                   |
 | [Mistune](https://github.com/lepture/mistune)                   | Python   | Python markdown parser                                                       |
+| [PostCSS](https://github.com/postcss/postcss)                   | JS (CSS) | JS tools to manipulate CSS, linting, variables and mixins, transpiling       |
 | [Prettier](https://github.com/prettier/prettier)                | Various  | Auto code formatting                                                         |
 | [Pydantic](https://github.com/pydantic/pydantic)                | Python   | Data validation using Python type hints                                      |
 | [PyMyPDF](https://pypi.org/project/PyMuPDF/)                    | Python   | PDF viewer                                                                   |
@@ -406,6 +407,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                                         |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                                  |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                               |
+| [Zustand](https://github.com/pmndrs/zustand)                    | JS       | Streamlined state management for React                                       |
 
 ## Miscellaneous
 
