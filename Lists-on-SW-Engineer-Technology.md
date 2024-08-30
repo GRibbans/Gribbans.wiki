@@ -336,12 +336,12 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | :----------------------------------------------------------------------------- | :------------------------------------------------------------ |
 | [AnimaApp](https://www.animaapp.com)                                           | Figma to code platform, with AI                               |
 | [CSS Grid](https://www.w3schools.com/css/css_grid.asp)                         | CSS grid based page layout                                    |
-| [CSS3 responsive layout](https://codepen.io/kazzkiq/pen/pvqvxO)                | -                                                             |
+| [CSS3 Responsive Layout](https://codepen.io/kazzkiq/pen/pvqvxO)                | -                                                             |
 | [DivJoy](https://divjoy.com)                                                   | React codebase generator                                      |
 | [Docsify](https://docsify.js.org/)                                             | Markdown to HTML on-the-fly, good as documentation sites      |
 | [Electron Vite](https://electron-vite.org)                                     | -                                                             |
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                                |
-| [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)        | Boilerplate starter kits for various UI frameworks            |
+| [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)        | Webpage Interactivity starter kits for various UI frameworks  |
 | [OpenUI](https://github.com/wandb/openui)                                      | Locally-hosted AI UI generator                                |
 | [Nuxtor](https://github.com/NicolaSpadari/nuxtor)                              | Desktop apps with Tauri, Nuxt 3 and UnoCSS                    |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                                |
@@ -363,7 +363,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | SYSTEM NAME                                    | DESCRIPTION                                                                   |
 | :--------------------------------------------- | :---------------------------------------------------------------------------  |
 | [Capacitor](https://capacitorjs.com)           | Native runtime for iOS, Android, and Progressive Web Apps                     | 
-| [Electron](https://www.electronjs.org/)        | The most popular tool (battle-tested), includes a lot of useful functionality |
+| [Electron](https://www.electronjs.org)         | The most popular tool (battle-tested), includes a lot of useful functionality |
 | [Electron Build ](https://www.electron.build)  | Package, build an Electron app with “auto update” support                     |
 | [Electron Forge](https://www.electronforge.io) | The second set of tools to build using the Electron framework                 |
 | [Fyne](https://fyne.io)                        | Builds for the GO language                                                    |
@@ -402,9 +402,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Ruff](https://github.com/astral-sh/ruff)                       | Python   | Fast linter and code formatter, replaces `PyLint` and `Black`                |
 | [Rye](https://github.com/astral-sh/rye)                         | Python   | Project and package management, inc. `Ruff`, `UV`                            |
 | [SQL Academy](https://www.sqlalchemy.org)                       | Python   | SQL Toolkit and Object Relational Mapper, persistence patterns for DB access |
-| [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | for interaction with SQL DBs, with Python objects                            |
+| [SQL Model](https://github.com/tiangolo/sqlmodel)               | Python   | For interaction with SQL DBs, with Python objects                            |
 | [Socket.io](https://socket.io)                                  | JS       | NodeJS. Event-driven library for real-time web applications                  |
-| [Sun Editor](https://github.com/JiHong88/SunEditor)             | JS       | Open source text editor for web apps                                         |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                                  |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                               |
 | [Zustand](https://github.com/pmndrs/zustand)                    | JS       | Streamlined state management for React                                       |
