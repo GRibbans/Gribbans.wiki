@@ -154,6 +154,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Motion Primitives](https://motion-primitives.com)                   | JS CSS   | Primitive Lib | -                                                            |
 | [Porsche Design System](https://designsystem.porsche.com/v3)         | JS CSS   | Primitive Lib | -                                                            |
 | [Radix Primitives](https://github.com/radix-ui/primitives)           | JS CSS   | Primitive Lib | Primitive library pack                                       |
+| [Shoelace](https://shoelace.style)                                   | JS CSS   | Primitive Lib | Forward-thinking library of web components and JS framework  |
 |:-------------------------------------------------------------------- |:-------- |:------------- |:------------------------------------------------------------ |
 | [Animata](https://animata.design)                                    | CSS HTML | Components    | -                                                            |
 | [Ant Design](https://ant.design)                                     | CSS HTML | Components    | By Alibaba. A top three most popular UI kit                  | 
@@ -229,7 +230,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | + [Shadcn (Vue)](https://shadcn-vue.com)                             | CSS HTML | Components    | Unofficial port to Vue                                       |
 | + [Shadcn (Svelte)](https://www.shadcn-svelte.com)                   | CSS HTML | Components    | Unofficial port to Svelte                                    |
 | [ShadCN Blocks](https://ui.shadcn.com/blocks)                        | CSS HTML | Components    | Framework agnostic. Many templates, with multiple components |
-| [Shoelace](https://shoelace.style)                                   | CSS HTML | Components    | Forward-thinking library of web components                   |
 | [Shuffle](https://shuffle.dev/components)                            | CSS HTML | Components    | Huge no. of components. Tailwind, Bootstrap, MUI, & Bulma    |
 | [Siemans Industrial Experience](https://ix.siemens.io)               | CSS HTML | Components    | -                                                            |
 | [SkeletonUI](https://www.skeleton.dev)                               | CSS HTML | Components    | Decent, like DaisyUI                                         |
