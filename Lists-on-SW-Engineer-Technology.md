@@ -380,6 +380,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 |:--------------------------------------------------------------- |:-------- |:---------------------------------------------------------------------------- |
 | [ArgParse](https://docs.python.org/3/library/argparse.html)     | Python   | Function supports coding CLI, handling help tasks etc.                       |
 | [Asyncio](https://docs.python.org/3/library/asyncio.html)       | Python   | Library to write concurrent code using the async/await syntax.               |
+| [Content Layer](https://contentlayer.dev)                       | JS       | SDK to convert markdown (so far) content into JSON                           |
 | [CSS Nano](https://github.com/cssnano/cssnano)                  | CSS      | CSS compression (minifier) tool                                              |
 | [Diesel](https://diesel.rs/)                                    | Rust     | DB ORM, useful if using Tauri to create desktop apps                         |
 | [FastSQL](https://github.com/fastai/fastsql)                    | Python   | By FastAPI. Library of extra usability for SQLAlchemy v2                     |
