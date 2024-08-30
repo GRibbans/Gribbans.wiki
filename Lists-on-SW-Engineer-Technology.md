@@ -323,6 +323,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [MarkDoc](https://github.com/markdoc/markdoc)                     | JS        | Markdown-based authoring framework                                               |
 | [Markdown It](https://github.com/markdown-it/markdown-it)         | JS        | Markdown parser                                                                  |
 | [Monaco](https://github.com/microsoft/monaco-editor)              | JS        | By Microsoft. Code editor component                                              |
+| [Next Auth JS](https://next-auth.js.org)                          | JS        | Authentication for Next.js                                                       |
 | [Pragmatic](https://github.com/atlassian/pragmatic-drag-and-drop) | JS        | By Atlassian. A low level drag and drop toolchain UI library                     |
 | [ReMark](https://github.com/remarkjs)                             | JS        | Markdown processor powered by plugins (OSS)                                      |
 | [Sun Editor](https://github.com/JiHong88/SunEditor)               | JS        | WYSIWYG html editor, with no dependencies                                        |
