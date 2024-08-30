@@ -237,6 +237,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Svelte Material UI](https://sveltematerialui.com)                   | CSS HTML | Components    | Svelte Material UI components                                |
 | [Svelte UX](https://svelte-ux.techniq.dev)                           | CSS HTML | Components    | Collection of Svelte components                              |
 | [Storefront UI](https://docs.storefrontui.io/v2/)                    | CSS HTML | Components    | Tailwind components for Vue, React, and Qwik                 |
+| [Syntax UI](https://syntaxui.com)                                    | CSS HTML | Components    | Free UI components for RAD                                   |
 | [Tachyons](https://tachyons.io)                                      | CSS HTML | Components    | Older style component set, has a unique ezine style          |
 | [Tailblocks](https://tailblocks.cc)                                  | CSS HTML | Components    | -                                                            |
 | [Tailgrids](https://tailgrids.com)                                   | CSS HTML | Components    | Tailwind CSS UI components                                   |
