@@ -346,6 +346,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [GlideApps](https://grid.glideapps.com)                                        | React-ready editable data grid                                |
 | [GSAP Starter Collection](https://stackblitz.com/@gsap-dev/collections)        | Webpage Interactivity starter kits for various UI frameworks  |
 | [OpenUI](https://github.com/wandb/openui)                                      | Locally-hosted AI UI generator                                |
+| [NextJS SAAS Starter](https://github.com/michaelshimeles/nextjs-starter-kit)   | Tailwind, Supabase, Prisma, Tanstack Query, Clerk, Shadcn etc |
 | [Nuxtor](https://github.com/NicolaSpadari/nuxtor)                              | Desktop apps with Tauri, Nuxt 3 and UnoCSS                    |
 | [Prompt2ui](https://github.com/sullyo/prompt2ui)                               | Locally-hosted AI UI generator                                |
 | [PyHipster](https://pyhipster.github.io)                                       | -                                                             |
