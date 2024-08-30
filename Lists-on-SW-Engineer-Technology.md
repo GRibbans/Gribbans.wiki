@@ -332,7 +332,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Typograms](https://github.com/google/typograms)                  | JS        | By Google. Lightweight image format for simple diagrams in technical docs        |
 | [UI Library Picker from Vercel](https://ui-libs.vercel.app/)      | JS CSS    | By Vercel. 'info cards' on various UI libraries                                  | 
 | [Vue Drag and Drop](https://vue-fluid-dnd.netlify.app)            | JS        | Vue 3 library supporting drag and drop in many configurations                    |
-| [ZeroRPC](https://www.zerorpc.io)                                 | Py NodeJS | Language-agnostic lib. for server-side internal messages e.g. link JS and Python |
 
 ### UI/Code Generators & App Scaffolding
 
@@ -410,6 +409,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Socket.io](https://socket.io)                                  | JS       | NodeJS. Event-driven library for real-time web applications                  |
 | [Trio](https://github.com/python-trio/trio)                     | Python   | Library cover for async concurrency and I/O                                  |
 | [UV](https://github.com/astral-sh/uv)                           | Python   | Package installer and resolver. Replaces `PIP`                               |
+| [ZeroRPC](https://www.zerorpc.io)                               | Various  | Language-agnostic. For server-side internal messages e.g. link JS and Python |
 | [Zustand](https://github.com/pmndrs/zustand)                    | JS       | Streamlined state management for React                                       |
 
 ## Miscellaneous
