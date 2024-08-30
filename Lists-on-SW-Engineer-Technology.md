@@ -427,6 +427,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Browserless](https://browserless.io)                            | N/A      | Testing        | Cloud test automation                                                |
 | [Bugasura](https://bugasura.io/)                                 | N/A      | Management     | AI-enabled bug reporting and issue tracking                          |
 | [Chromatic](https://www.chromatic.com)                           | N/A      | Testing        | Visual testing & review tool for checking UI state                   |
+| [Crosshair](https://github.com/pschanely/CrossHair)              | Python   | Testing        | - |
 | [Concordion](https://concordion.org/index.html)                  | Java     | Infrastructure | Requirements into executable specifications                          |
 | [Cucumber](https://cucumber.io/)                                 | Gerkin   | Infrastructure | Requirement collaboration for Behaviour-Driven Development (BDD)     |
 | [Cypress](https://www.cypress.io/)                               | JS       | E2E            | Frontend test automation tool for regression                         |
