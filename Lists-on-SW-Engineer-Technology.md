@@ -437,6 +437,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Helium](https://github.com/mherrmann/helium)                    | Python   | Web App        | Lighter web automation with Python                                   |
 | [HTTPIE](https://httpie.io)                                      | Python   | API            | A desktop API testing client, handles JSON.                          |
 | + [HTTPIE](https://github.com/httpie/cli)                        | Python   | API            | Also available CLI for `http` requests                               |
+| [Hypothesis](https://github.com/HypothesisWorks/hypothesis)      | Python   | Testing        | Property-based testing: tests parametrized by a source of examples   |
 | [Jest](https://jestjs.io)                                        | JS       | Testing        | Testing Framework with a focus on simplicity (zero config)           |
 | [K6](https://k6.io/open-source)                                  | JS       | Performance    | Load testing (OSS)                                                   |
 | [Karma Runner](https://karma-runner.github.io/latest/index.html) | VARIOUS  | Testing        | By Angular. Test runner for a range of testing frameworks and tools  |
