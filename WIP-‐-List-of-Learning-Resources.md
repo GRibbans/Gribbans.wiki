@@ -59,6 +59,7 @@ _ GCP
 ## Other Learning Resources
 
 | TITLE (& URL)                                                                       | SUBJECT      | TYPE      | DESCRIPTION                                     |
+|:-------------------------------------------                                         |:-----------  |:--------  |:---------------------------------------------   |
 | [CSS Grid, Complete Guide](https://css-tricks.com/snippets/css/complete-guide-grid) | CSS          | Reading   | -                                               |
 | [Beginner Tailwind](https://www.youtube.com/watch?v=wEM5NdJ-8HY)                    | CSS          | Watching  | (9 hours)                                       |
 | [Git & GitHub for Beginners](https://www.youtube.com/watch?v=iCKAWxfVWUY)           | Git          | Watching  | (45 minutes)                                    |
