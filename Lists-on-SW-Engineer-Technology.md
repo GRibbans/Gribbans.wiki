@@ -20,7 +20,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 - [Miscellaneous](#miscellaneous)
   - [Testing](#testing)
   - [Documentation Platforms](#documentation-platforms)
-  - [Environments as a Service (EAAS), Container \& Cloud Systems](#environments-as-a-service-eaas-container--cloud-systems)
+  - [Cloud IDEs, Environments as a Service (EAAS) (Containers \& Cloud Systems)](#cloud-ides-environments-as-a-service-eaas-containers--cloud-systems)
   - [AI \& LLM Development Libraries](#ai--llm-development-libraries)
   - [Standalone Technology](#standalone-technology)
 - [Note Todo](#note-todo)
@@ -487,7 +487,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [ReDoc](https://github.com/Redocly/redoc)                   | Generate API documentation from OpenAPI (formerly Swagger) definitions (OSS) |
 | [Sphinx](https://www.sphinx-doc.org)                        | Generate from code, structured technical documents                           |
 
-### Environments as a Service (EAAS), Container & Cloud Systems
+### Cloud IDEs, Environments as a Service (EAAS) (Containers & Cloud Systems)
 
 | SYSTEM NAME                                            | DESCRIPTION                                                              |
 | ------------------------------------------------------ | ------------------------------------------------------------------------ |
@@ -498,14 +498,16 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Daytona](https://github.com/daytonaio/daytona)        | Self-host, create a devenv on any infrastructure, with a single command  |
 | [Garden](https://garden.io)                            | Ephemeral Kubernetes environments for dev, test                          |
 | [GitHub CodeSpaces](https://github.com/codespaces)     | Developer cloud IDE. 120 hr/pm free,                                     |
-| [GitPod](https://www.gitpod.io/)                       | 50 hr/month free, cloud-based developer envs                             |
+| [GitPod](https://www.gitpod.io)                        | 50 hr/month free, cloud-based developer envs                             |
+| [IDX](https://idx.google.com)                          | By Google. Free cloud IDE                                                |
 | [JetBrains Spaces](https://www.jetbrains.com/space)    | Manage remote development VMs                                            |
 | [LocalStack](https://www.localstack.cloud)             | Host your own AWS stack, local-host instance for development             |
 | [OpenStack](https://www.openstack.org/)                | Open source cloud operating system, IAAS                                 |
 | [Qovery](https://www.qovery.com)                       | Internal developer platform for ephemeral dev / test environments        |
-| [Repl.it](https://replit.com)                          | Free tier offers 10GB storage, 10GB transfer                             |
-| [Squash Test Env](https://www.squash.io)               | Ephemeral test environments                                              |
+| [Repl.it](https://replit.com)                          | Cloud IDE. Free tier offers 10GB storage, 10GB transfer                  |
+| [Squash Test Env](https://www.squash.io)               | Ephemeral test environments.                                             |
 | [Stack Blitz](https://stackblitz.com)                  | Instant web dev environments, collaborative browser-based IDE            |
+| [Svelte REPL](https://svelte.dev/)                     | Cheeky little online REPL for testing out Svelte ideas                   |
 | [Test Containers](https://testcontainers.com)          | Open source framework for lightweight Docker instances for testing (OSS) |
 
 ### AI & LLM Development Libraries
