@@ -78,6 +78,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [ChatGPTerminator](https://github.com/AineeJames/ChatGPTerminator) | - |
 | [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
 | [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
+| [Kotaemon](https://github.com/Cinnamon/kotaemon) | RAG-based (load your own documents to embed ready for AI use) chat app. Supports local LLM. (OSS)
 | [Msty](https://msty.app) * | Desktop app for LLM chat |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
 | [ShellGPT](https://github.com/TheR1D/shell_gpt) | Add LLM access and use within the terminal |
