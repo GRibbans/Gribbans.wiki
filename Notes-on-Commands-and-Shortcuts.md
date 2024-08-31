@@ -7,6 +7,7 @@
   - [IDE](#ide)
   - [Web Browsers](#web-browsers)
   - [Node JS](#node-js)
+  - [VS Codium (VS Code, Cursor)](#vs-codium-vs-code-cursor)
   - [Markdown in GitHub](#markdown-in-github)
     - [Alerts (aka 'call-outs')](#alerts-aka-call-outs)
 
@@ -98,13 +99,20 @@
 
 </details>
 
-## VS Codium / VS Code / Cursor
+## VS Codium (VS Code, Cursor)
+
+<details>
+<summary>
+    <strong>VS Codium (VS Code, Cursor) Commands</strong>
+</summary>
 
 | Command                                | Description                                                   |
 |:-------------------------------------- |:------------------------------------------------------------- |
 | `Shift+Alt+Left` or `Shift+Alt+Right`  | Quickly shrink or expand the current selection.               | 
 |  |  |
 |  |  |
+
+</details>
 
 ## Markdown in GitHub
 
