@@ -12,6 +12,8 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 - [Table of Contents](#table-of-contents)
 - [AI Models](#ai-models)
+- [LLM Leader-boards](#llm-leader-boards)
+  - [Table of LLM Models](#table-of-llm-models)
 - [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
   - [Local Install Software](#local-install-software)
   - [Remote Accessed Software](#remote-accessed-software)
@@ -33,7 +35,12 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 ## AI Models
 
-[LMSYS Leader Board](https://chat.lmsys.org/?leaderboard) this rankings is based of blind side-bys-de human evaluation. So is a good ranking of purely human opinion, so covers intrinsically, many aspects which we value in an AI model.
+## LLM Leader-boards
+
+- [LMSYS Leader-board](https://chat.lmsys.org/?leaderboard) this rankings is based of blind side-bys-de human evaluation. So is a good ranking of purely human opinion, so covers intrinsically, many aspects which we value in an AI model.
+- [Aider Leader-board](https://aider.chat/docs/leaderboards) Aider is a well regarded code assistant; the ranking table is focused towards this use case.
+
+### Table of LLM Models
 
 Below is a list of models which I have come across that have been noted by others (usually from Huggingface or Reddit). All LLM models below have been released to the public, and can be hosted locally.
 
@@ -41,16 +48,16 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 
 | LLM NAME                                                              | PARAMETER | FILE SIZE | CONTEXT SIZE | RELEASE DATE | DESCRIPTION                                                                    |
 | :-------------------------------------------------------------------- | --------- | --------- | ------------ | ------------ | :----------------------------------------------------------------------------- |
-| [IBM Granite](https://github.com/ibm-granite/granite-code-models)     | 8B        | 4.6GB     | 8.192K       | May-24       | For code generation, code explanation, code fixing etc.                        | 
+| [Granite](https://github.com/ibm-granite/granite-code-models)         | 8B        | 4.6GB     | 8.192K       | May-24       | By IBM. For code generation, code explanation, code fixing etc.                | 
 | [Llama3.1](https://ollama.com/library/llama3.1)                       | 8B        | 4.7GB     | 128K         | Jul-24       | By Meta. 70B (40GB) and 405B (231GB) also available                            |
-| [Llama3 Instruct](https://ollama.com/library/llama3)                  | 8B        | 4.7GB     | -            | -            | By Meta, 8B is the budget mode from its latest release                         |
+| [Llama3 Instruct](https://ollama.com/library/llama3)                  | 8B        | 4.7GB     | -            | -            | By Meta. 8B is the budget mode from its latest release                         |
 | [Mistral 7B](https://ollama.com/library/mistral)                      | 7.3B      | 4.1GB     | 4k           | Sep-23       | General purpose AI                                                             |
 | [Mistral NeMo](https://ollama.com/library/mistral-nemo)               | 12B       | 7.1GB     | 128K         | Jul-24       | General purpose AI                                                             |
 | [Openhermes v2.5](https://ollama.com/library/openhermes)              | 7.24B     | 4.1GB     | 8.192K       | Feb-23       | Fine-tuned by Teknium on Mistral with fully open datasets                      |
 | [Phi 3 Mini 4K](https://ollama.com/library/phi3)                      | 3.8B      | 2.3GB     | 4K           | -            | By Microsoft. Update to the Phi 3 model.                                       |
 | [Phi 3 Small](https://ollama.com/library/phi3)                        | 3.8B      | 2.3GB     | -            | -            | Microsofts new small, but powerful (equiv. GPT 3.5)                            |
 | [Qwen v2](https://github.com/QwenLM/Qwen2)                            | 7B & 1.5B | 4.4+0.9GB | -            | -            | 1.5B model, good for IDE code completion                                       |
-| [Wizard LM2](https://ollama.com/library/wizardlm2)                    | 7B        | 4.1GB     | -            | -            | MS's previous SOTA, May 2024. Fastest model (worst reasoning in WLM2 range)    |
+| [Wizard LM2](https://ollama.com/library/wizardlm2)                    | 7B        | 4.1GB     | -            | May-24       | By Microsoft. Previous fFastest model (worst reasoning in WLM2 range)          |
 | [Yi v1.5](https://ollama.com/library/yi)                              | 6B        | 3.5GB     | -            | -            | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data                |
 | :-------------------------------------------------------------------- | --------- | --------- | ------------ | ------------ | :----------------------------------------------------------------------------- |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b)                | 6.7B      | 7.2GB     | -            | -            | Its highest test score is for coding in: Python                                |
@@ -78,8 +85,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [ChatGPTerminator](https://github.com/AineeJames/ChatGPTerminator) | - |
 | [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
 | [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
-| [Kotaemon](https://github.com/Cinnamon/kotaemon) | RAG-based (load your own documents to embed ready for AI use) chat app. Supports local LLM. (OSS)
-| [Msty](https://msty.app) * | Desktop app for LLM chat |
+| [Kotaemon](https://github.com/Cinnamon/kotaemon) | RAG-based (load your own documents to embed ready for AI use) chat app. Supports local LLM. (O| [Msty](https://msty.app) * | Desktop app for LLM chat |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
 | [ShellGPT](https://github.com/TheR1D/shell_gpt) | Add LLM access and use within the terminal |
 | [Verba](https://github.com/weaviate/Verba) | Desktop UI with RAG capabilities to local LLM chat |
