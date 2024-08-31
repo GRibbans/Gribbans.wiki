@@ -491,7 +491,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 | SYSTEM NAME                                            | DESCRIPTION                                                              |
 | ------------------------------------------------------ | ------------------------------------------------------------------------ |
-| [Codepen](https://codepen.io)                          | Developer front-end                                                      | 
+| [Codepen](https://codepen.io)                          | Developer front-end / portfolio / social media                           | 
 | [Codesandbox](https://codesandbox.io)                  | Developer cloud IDE. 40 hours worth of VM credits per month              |
 | [Coder](https://github.com/coder/coder)                | Remote development environments via Terraform                            |
 | [Containers.dev](https://containers.dev)               | Repo for developer containers                                            |
