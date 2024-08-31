@@ -31,6 +31,10 @@ Repo wiki is for ~~code snippets~~, guides, references, bookmarks and tech ephem
 </tr>
 </table>
 
+WIP pages
+
+- [WIP Learning Resources](WIP-‐-List-of-Learning-Resources)
+
 ## My Tech-stack
 
 💬
