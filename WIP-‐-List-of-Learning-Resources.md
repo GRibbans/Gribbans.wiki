@@ -18,7 +18,7 @@ _ GCP
 ## Courses by Providers
 
 | TITLE (& URL)                                                                                                | SUBJECT     | PROVIDER     | DESCRIPTION                  |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | [Learn Python](https://try.codecademy.com/learn-python-3)                                                    | Python      | Code Academy | -                            |
 |   | - | Code Academy  | - |
 |   | - | Code Academy  | - |
@@ -27,30 +27,30 @@ _ GCP
 |   | - | Code Academy  | - |
 |   | - | Code Academy  | - |
 |   | - | Code Academy  | - |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | - | - | Code Crafters | - |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | [Python for Everybody](https://www.youtube.com/watch?v=8DvywoWv6fI)                                          | Python      | FreeCodeCamp  | -                           |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | - | - | Hyper Skill | - |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | - | - |Frontend Masters| - |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | [Garden.io](https://killercoda.com/garden-io)                                                                | Environment | KillerCoda    | -                           |
 | [Podman](https://killercoda.com/podman)                                                                      | Environment | KillerCoda    | -                           |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | [Intermediate](https://www.theodinproject.com/paths/full-stack-javascript/courses/intermediate-html-and-css) | HTML CSS    | Odin Project  | -                           |
 | [Advanced](https://www.theodinproject.com/paths/full-stack-javascript/courses/advanced-html-and-css)         | HTML CSS    | Odin Project  | -                           |
 | [JavaScript](https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript)                  | JavaScript  | Odin Project  | -                           |
 | [Node JS](https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs)                         | JS          | Odin Project  | -                           |
 | [React](https://www.theodinproject.com/paths/full-stack-javascript/courses/react)                            | JS          | Odin Project  | -                           |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | [Frontend Developer Path](https://v2.scrimba.com/the-frontend-developer-career-path-c0j)                     | Various     | Scrimba       | (80 hours)                  |
 | [Learn Tailwind CSS](https://v2.scrimba.com/learn-tailwind-css-c010)                                         | CSS         | Scrimba       | (2.6 hours)                 |
 | [Learn JavaScript](https://v2.scrimba.com/learn-javascript-c0v)                                              | JavaScript  | Scrimba       | (9.3 hours)                 |
 | [Learn React](https://v2.scrimba.com/learn-react-c0e)                                                        | JavaScript  | Scrimba       | (13.6 hours)                |
 | [Advanced React](https://v2.scrimba.com/advanced-react-c02h)                                                 | JavaScript  | Scrimba       | (13.2 hours)                |
-|:--------------------------------------------------------                                       --------------|:------------|:-------------|:---------------------------- |
+|:----------------------------------------------------------------------------------------------------------   |:------------|:-------------|:---------------------------- |
 | [Python Programming MOOC 2024](https://programming-24.mooc.fi)                                               | Python      | MOOC          |                             |
 | [CS50 with Python (Verified Certificate)](https://cs50.edx.org/python)                                       | Python      | HarvardX, EDX |                             |
 | [CS50 with Python (Professional Certificate)](https://cs50.edx.org/programs/python)                          | Python      | HarvardX, EDX |                             |
