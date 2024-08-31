@@ -59,7 +59,7 @@ Grouped by `Providers`, then ordered alphabetically by `Title`.
 | [Python Programming MOOC 2024](https://programming-24.mooc.fi)                                                 | Python      | Uni of Helenski  | MOOC                            |
 | + [CS50 with Python (Verified Certificate)](https://cs50.edx.org/python)                                       | Python      | HarvardX, EDX    |                                 |
 | + [CS50 with Python (Professional Certificate)](https://cs50.edx.org/programs/python)                          | Python      | HarvardX, EDX    |                                 |
-| [CS50 Introduction to Artificial Intelligence with Python](https://cs50.harvard.edu/ai/2024)                   | Gen. A.I.   | HarvardX, EDX    |                                 |
+| [CS50 Introduction to A.I. with Python](https://cs50.harvard.edu/ai/2024)                                      | Gen. A.I.   | HarvardX, EDX    |                                 |
 | + [CS50 for A.I. (Verified Certificate)](https://cs50.edx.org/ai)                                              | Gen. A.I.   | HarvardX, EDX    |                                 |
 | + [CS50 for A.I. (Professional Certificate)](https://cs50.edx.org/programs/ai)                                 | Gen. A.I.   | HarvardX, EDX    |                                 |
 
