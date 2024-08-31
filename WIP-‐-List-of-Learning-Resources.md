@@ -18,7 +18,7 @@ _ Microsoft - TBD
 
 ## Pathways and Courses
 
-Grouped by Providers
+Grouped by `Providers`, then ordered alphabetically by `Title`.
 
 | TITLE (& URL)                                                                                                  | SUBJECT     | PROVIDER         | DESCRIPTION                     |
 |:----------------------------------------------------------------                                               |:------------|:-------------    |:----------------------------    |
@@ -64,6 +64,8 @@ Grouped by Providers
 | + [CS50 for Artificial Intelligence (Professional Certificate)](https://cs50.edx.org/programs/ai)              | Gen. A.I.   | HarvardX, EDX    |                                 |
 
 ## Other Learning Resources
+
+Grouped by `Subject`, then ordered alphabetically by `Title`.
 
 | TITLE (& URL)                                                                       | SUBJECT      | TYPE      | DESCRIPTION                                     |
 |:-------------------------------------------                                         |:-----------  |:--------  |:---------------------------------------------   |
