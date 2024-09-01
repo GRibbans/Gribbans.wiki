@@ -88,7 +88,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 | SYSTEM NAME                                                        | LANGUAGE | GROUPING   | DESCRIPTION                                                  |
 |:-------------------------------------------------------------------|:-------- |:-----------|:------------------------------------------------------------ |
-| [98](https://jdan.github.io/98.css)                                | CSS      | Framework  | CSS library to replicate the look of Windows 98              |
+| [98](https://jdan.github.io/98.css)                                | CSS      | Framework  | Replicate the look of Windows 98                             |
 | [Atomizer](https://github.com/acss-io/atomizer)                    | CSS      | Framework  | Interesting tool for CSS styling and files builds            |
 | [Bootstrap](https://getbootstrap.com)                              | CSS      | Framework  | -                                                            |
 | [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)               | CSS      | Framework  | Utility complete framework < 45kb                            |
@@ -100,7 +100,10 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Pico CSS](https://github.com/picocss/pico)                        | CSS      | Framework  | Minimal CSS Framework for semantic HTML                      |
 | [Spruce](https://github.com/conedevelopment/sprucecss)             | CSS      | Framework  | CSS design system built on Sass                              |
 | [TailWind](https://tailwindcss.com)                                | CSS      | Framework  | The powerful web styling behemoth                            |
+| [TUI CSS](https://github.com/vinibiavatti1/TuiCss)                 | CSS      | Framework  | Replicate Windows DOS UI                                     |
 | [UnoCSS](https://unocss.dev)                                       | CSS      | Framework  | Consistent design with predefined styles                     |
+| [Windows 7](https://khang-nd.github.io/7.css)                      | CSS      | Framework  | Replicate Windows 7 aesthetic                                |
+| [XP CSS](https://botoxparty.github.io/XP.css)                      | CSS      | Framework  | Replicate Windows XP aesthetic                               |
 | :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
 | [Fyne](https://fyne.io)                                            | Go       | Desktop UI | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                         | Go       | Desktop UI | -                                                            |
@@ -198,6 +201,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Marko](https://markojs.com)                                       | CSS HTML | Components | Extends HTML for dynamic sites                               |
 | [Material UI (React)](https://mui.com/material-ui)                 | CSS HTML | Components | UI lib implementing Google's Material Design (OSS)           |
 | [Material Tailwind](https://www.material-tailwind.com)             | CSS HTML | Components | Tailwind CSS and 460+ React Components and 245+ Blocks       |
+| [Materlialize](https://materializeweb.com/)                        | CSS HTML | Components | -                                                            |
 | [Minimals](https://minimals.cc )                                   | CSS HTML | Components | -                                                            |
 | [Myna UI](https://mynaui.com)                                      | CSS HTML | Components | -                                                            |
 | [Naive (Vue)](https://www.naiveui.com/en-US/os-theme)              | CSS HTML | Components | A Vue JS component library                                   |
