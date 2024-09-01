@@ -205,6 +205,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Onsen UI](https://github.com/OnsenUI/OnsenUI)                     | CSS HTML | Components | Mobile oriented web app development library                  |
 | [Pagedone](https://pagedone.io)                                    | CSS HTML | Components | 1000+ UI components made with Tailwind CSS                   |
 | [Park UI (React, Vue, Solid)](https://park-ui.com)                 | CSS HTML | Components | Built from Ark UI, uses Panda CSS instead of Tailwind.       |
+| [Patternfly](https://www.patternfly.org)                           | CSS HTML | Components | - |
 | [Pines UI](https://devdojo.com/pines)                              | CSS HTML | Components | Alpine JS and Tailwind CSS components                        |
 | [Plain Admin](https://plainadmin.com)                              | CSS HTML | Components | Component library                                            |
 | [Postsrc](https://postsrc.com/components)                          | CSS HTML | Components | Tailwind CSS components                                      |
