@@ -209,6 +209,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Plain Admin](https://plainadmin.com)                              | CSS HTML | Components | Component library                                            |
 | [Postsrc](https://postsrc.com/components)                          | CSS HTML | Components | Tailwind CSS components                                      |
 | [Preline](https://preline.co)                                      | CSS HTML | Components | React, Vue, and HTML5 ready                                  |
+| [Primer](https://primer.style)                                     | CSS HTML | Components | By GitHub                                                    |
 | [Prime Faces](https://www.primefaces.org)                          | Java     | Components | JSF framework and components                                 |
 | [Prime React](https://primereact.org)                              | CSS HTML | Components | React based feature-rich UI components                       |
 | [Prime Vue](https://primevue.org)                                  | CSS HTML | Components | For Vue and Nuxt                                             |
