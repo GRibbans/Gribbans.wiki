@@ -88,12 +88,14 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 | SYSTEM NAME                                                        | LANGUAGE | GROUPING   | DESCRIPTION                                                  |
 |:-------------------------------------------------------------------|:-------- |:-----------|:------------------------------------------------------------ |
+| [98](https://jdan.github.io/98.css)                                | CSS      | Framework  | CSS library to replicate the look of Windows 98              |
 | [Atomizer](https://github.com/acss-io/atomizer)                    | CSS      | Framework  | Interesting tool for CSS styling and files builds            |
 | [Bootstrap](https://getbootstrap.com)                              | CSS      | Framework  | -                                                            |
 | [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)               | CSS      | Framework  | Utility complete framework < 45kb                            |
 | [Bulma](https://bulma.io)                                          | CSS      | Framework  | Useful for SvelteKit, until ecosystem matures                |
 | [Halfmoon](https://www.gethalfmoon.com)                            | CSS      | Framework  | -                                                            |
 | [Milligram](https://milligram.io)                                  | CSS      | Framework  | Minimalist CSS framework, only 2kb                           |
+| [NES](https://nostalgic-css.github.io/NES.css)                     | CSS      | Framework  | Library for the look of a NES console                        |
 | [PostCSS](https://postcss.org)                                     | CSS      | Framework  | CSS from JavaScript                                          |
 | [Pico CSS](https://github.com/picocss/pico)                        | CSS      | Framework  | Minimal CSS Framework for semantic HTML                      |
 | [Spruce](https://github.com/conedevelopment/sprucecss)             | CSS      | Framework  | CSS design system built on Sass                              |
