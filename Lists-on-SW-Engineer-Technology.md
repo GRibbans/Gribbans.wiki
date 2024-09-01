@@ -90,18 +90,19 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 |:-------------------------------------------------------------------|:-------- |:-----------|:------------------------------------------------------------ |
 | [98](https://jdan.github.io/98.css)                                | CSS      | Framework  | Replicate the look of Windows 98                             |
 | [Atomizer](https://github.com/acss-io/atomizer)                    | CSS      | Framework  | Interesting tool for CSS styling and files builds            |
+| [Beer CSS](https://www.beercss.com)                                | CSS      | Framework  | -                                                            |
 | [Bootstrap](https://getbootstrap.com)                              | CSS      | Framework  | -                                                            |
-| [BonsaiCSS](https://github.com/bonsaicss/bonsai.css)               | CSS      | Framework  | Utility complete framework < 45kb                            |
+| [Bonsai](https://github.com/bonsaicss/bonsai.css)                  | CSS      | Framework  | Utility complete framework < 45kb                            |
 | [Bulma](https://bulma.io)                                          | CSS      | Framework  | Useful for SvelteKit, until ecosystem matures                |
 | [Halfmoon](https://www.gethalfmoon.com)                            | CSS      | Framework  | -                                                            |
 | [Milligram](https://milligram.io)                                  | CSS      | Framework  | Minimalist CSS framework, only 2kb                           |
 | [NES](https://nostalgic-css.github.io/NES.css)                     | CSS      | Framework  | Library for the look of a NES console                        |
 | [PostCSS](https://postcss.org)                                     | CSS      | Framework  | CSS from JavaScript                                          |
-| [Pico CSS](https://github.com/picocss/pico)                        | CSS      | Framework  | Minimal CSS Framework for semantic HTML                      |
+| [Pico](https://github.com/picocss/pico)                            | CSS      | Framework  | Minimal CSS Framework for semantic HTML                      |
 | [Spruce](https://github.com/conedevelopment/sprucecss)             | CSS      | Framework  | CSS design system built on Sass                              |
 | [TailWind](https://tailwindcss.com)                                | CSS      | Framework  | The powerful web styling behemoth                            |
 | [TUI CSS](https://github.com/vinibiavatti1/TuiCss)                 | CSS      | Framework  | Replicate Windows DOS UI                                     |
-| [UnoCSS](https://unocss.dev)                                       | CSS      | Framework  | Consistent design with predefined styles                     |
+| [Uno CSS](https://unocss.dev)                                      | CSS      | Framework  | Consistent design with predefined styles                     |
 | [Windows 7](https://khang-nd.github.io/7.css)                      | CSS      | Framework  | Replicate Windows 7 aesthetic                                |
 | [XP CSS](https://botoxparty.github.io/XP.css)                      | CSS      | Framework  | Replicate Windows XP aesthetic                               |
 | :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
@@ -163,11 +164,13 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Radix Primitives](https://github.com/radix-ui/primitives)         | JS CSS   | Primitives | Primitive library pack                                       |
 | [Shoelace](https://shoelace.style)                                 | JS CSS   | Primitives | Forward-thinking library of web components and JS framework  |
 | :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| [Aceternity](https://www.aceternity.com)                           | CSS HTML | Components | React, Next, Tailwind and Framer Motion. Copy-pastable       |
 | [Animata](https://animata.design)                                  | CSS HTML | Components | -                                                            |
 | [Ant Design](https://ant.design)                                   | CSS HTML | Components | By Alibaba. A top three most popular UI kit                  | 
 | [Ant Design (Vue)](https://antdv.com)                              | CSS HTML | Components | Ant design library for Vue / Nuxt frameworks                 |
 | [Atlas Kit](https://atlassian.design/components)                   | CSS HTML | Components | By Atlassian. Set of components (and primitives)             |
 | [Base UI](https://mui.com/base-ui/getting-started/)                | CSS HTML | Components | Library of headless ("unstyled") React components            |
+| [Blaze UI](https://www.blazeui.com)                                | CSS HTML | Components | -                                                            |
 | [Blueprint UI](https://blueprintui.dev)                            | CSS HTML | Components | Flexible UI components                                       |
 | [Catalyst](https://tailwindui.com/templates/catalyst)              | CSS HTML | Components | Components library pack, from makers of Tailwind UI          |
 | [Chakra UI v2](https://v2.chakra-ui.com)                           | CSS HTML | Components | Modular, accessible library for React                        |
@@ -201,7 +204,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Marko](https://markojs.com)                                       | CSS HTML | Components | Extends HTML for dynamic sites                               |
 | [Material UI (React)](https://mui.com/material-ui)                 | CSS HTML | Components | UI lib implementing Google's Material Design (OSS)           |
 | [Material Tailwind](https://www.material-tailwind.com)             | CSS HTML | Components | Tailwind CSS and 460+ React Components and 245+ Blocks       |
-| [Materlialize](https://materializeweb.com/)                        | CSS HTML | Components | -                                                            |
+| [Materlialize](https://materializecss.com)                         | CSS HTML | Components | -                                                            |
 | [Minimals](https://minimals.cc )                                   | CSS HTML | Components | -                                                            |
 | [Myna UI](https://mynaui.com)                                      | CSS HTML | Components | -                                                            |
 | [Naive (Vue)](https://www.naiveui.com/en-US/os-theme)              | CSS HTML | Components | A Vue JS component library                                   |
