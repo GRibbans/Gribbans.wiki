@@ -186,9 +186,9 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Evergreen](https://evergreen.segment.com)                         | CSS HTML | Components | -                                                            |
 | [Fancyapps UI](https://fancyapps.com)                              | CSS HTML | Components | Library of JavaScript UI components                          |
 | [Foundation](https://get.foundation)                               | CSS HTML | Components | UI framework with copy and paste ready components            |
-| [Fomantic UI](https://fomantic-ui.com)                             | CSS HTML | Components | -                                                            |
+| [Fomantic UI](https://fomantic-ui.com)                             | CSS HTML | Components | Fork of Semantic UI                                          |
 | [Flowbite (React, Svelte)](https://flowbite.com/)                  | CSS HTML | Components | 600+ UI components                                           |
-| [Flowbite (Vue, Nuxt)](https://flowbite-vue.com)                   | CSS HTML | Components | 600+ UI components. Suitable for Vue and Nuxt                                    |
+| [Flowbite (Vue, Nuxt)](https://flowbite-vue.com)                   | CSS HTML | Components | 600+ UI components. Suitable for Vue and Nuxt                |
 | [Flowrift](https://flowrift.com/w/)                                | CSS HTML | Components | Tailwind UI Blocks                                           | 
 | [Fresh](https://fresh.deno.dev)                                    | CSS HTML | Components | -                                                            |
 | [Gestalt](https://gestalt.pinterest.systems/home)                  | CSS HTML | Components | -                                                            |
@@ -571,6 +571,16 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 ## Note Todo
 
+
+- [ ] [text](https://hakanalpay.com/bahunya/index.html)
+- [ ] [text](https://andybrewer.github.io/mvp/)
+- [ ] [text](https://purecss.io/)
+- [ ] [text](https://cirrus-ui.netlify.app/)
+- [ ] [text](https://watercss.kognise.dev/)
+- [ ] [text](https://github.com/yegor256/tacit)
+- [ ] [text](https://github.com/troxler/awesome-css-frameworks)
+- [ ] 
+- [ ] 
 - [ ] [Example: Next JS & AI Chatbot Integration](https://tailkits.com/templates/nextjs-ai-chatbot)
 - [ ] [Fastlite](https://answerdotai.github.io/fastlite/) - QoL improvements to _sqlite-utils_ 
 - [ ] [FastWSGI](https://github.com/jamesroberts/fastwsgi)

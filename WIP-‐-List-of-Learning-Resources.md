@@ -71,27 +71,28 @@ Grouped by `Providers`, then ordered alphabetically by `Title`.
 
 Grouped by `Subject`, then ordered alphabetically by `Title`.
 
-| TITLE (& URL)                                                                       | SUBJECT      | TYPE      | DESCRIPTION                                     |
-|:-------------------------------------------                                         |:-----------  |:--------  |:---------------------------------------------   |
-| [CSS Grid, Complete Guide](https://css-tricks.com/snippets/css/complete-guide-grid) | CSS          | Reading   | -                                               |
-| [Beginner Tailwind](https://www.youtube.com/watch?v=wEM5NdJ-8HY)                    | CSS          | Watching  | (9 hours)                                       |
-| [Express JS (Freecodecamp)](https://www.freecodecamp.org/news/the-express-handbook) | Node JS      | Reading   | Handbook on Express (Node) JS                   |
-| [Git & GitHub for Beginners](https://www.youtube.com/watch?v=iCKAWxfVWUY)           | Git          | Watching  | (45 minutes)                                    |
-| [Hypermedia Systems](https://hypermedia.systems/hypermedia-a-reintroduction)        | HTML         | Reading   | -                                               |
-| [Local Storage](https://www.freecodecamp.org/news/use-local-storage-in-modern-applications/) | JavaScript | Reading | How to use browser local storage           |
-| [JavaScript](https://javascript.info)                                               | JavaScript   | Reading   | -                                               |
-| [Modern ES6](https://exploringjs.com/es6.html)                                      | JavaScript   | Reading   | -                                               |
-| [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)     | JavaScript   | Reading   | Mozilla Developer Network                       |
-| [HTMX JS Learning path (Official Docs)](https://htmx.org/docs)                      | JS Framework | Reading   | -                                               |
-| [HTMX Learning path (ValleyofCode)](https://thevalleyofcode.com/htmx)               | JS Framework | Reading   | -                                               |
-| [Next JS learning path (Official Docs)](https://nextjs.org/learn)                   | JS Framework | Reading   | -                                               |
-| [React JS learning path (Official Docs)](https://react.dev/learn)                   | JS Framework | Reading   | -                                               |
-| [Svelte JS learning path (Official Docs)](https://learn.svelte.dev)                 | JS Framework | Reading   | -                                               |
-| [Svelte (Freecodecamp)](https://www.youtube.com/watch?v=UGBJHYpHPvA)                | JS Framework | Watching  | (24 hours) Presented by a core maintainer       |
-| [Alpine JS](https://www.youtube.com/watch?v=5ILDMMLgX0E)                            | JS Framework | Watching  | (4 hours)                                       |
-| [Building Python Web Apps ](https://python-web.teclado.com)                         | Python       | Reading   | Python with Flask and Mongo DB                  |
-| [Exploring FastHTML](https://www.youtube.com/watch?v=5Lda3E1pm0k)                   | Python       | Watching  | -                                               |
-| [E-commerce Site using Tailwind](https://www.youtube.com/watch?v=WOUmdpCo4nk)       | Tailwind     | Watching  | (3 hours)                                       |
+| TITLE (& URL)                                                                                | SUBJECT      | TYPE   | DESCRIPTION                               |
+|:-------------------------------------------                                                  |:-----------  |:-----  |:----------------------------------------  |
+| [CSS Grid, Complete Guide](https://css-tricks.com/snippets/css/complete-guide-grid)          | CSS          | Read   | -                                         |
+| [Beginner Tailwind](https://www.youtube.com/watch?v=wEM5NdJ-8HY)                             | CSS          | Watch  | (9 hours)                                 |
+| [Express JS (Freecodecamp)](https://www.freecodecamp.org/news/the-express-handbook)          | Node JS      | Read   | Handbook on Express (Node) JS             |
+| [Git & GitHub for Beginners](https://www.youtube.com/watch?v=iCKAWxfVWUY)                    | Git          | Watch  | (45 minutes)                              |
+| [Everything you need to know in Git](https://www.youtube.com/watch?v=K6Q31YkorUE)            | Git          | Watch  |-                                          |
+| [Hypermedia Systems](https://hypermedia.systems/hypermedia-a-reintroduction)                 | HTML         | Read   | -                                         |
+| [Local Storage](https://www.freecodecamp.org/news/use-local-storage-in-modern-applications/) | JS           | Read   | How to use browser local storage          |
+| [JavaScript](https://javascript.info)                                                        | JS           | Read   | -                                         |
+| [Modern ES6](https://exploringjs.com/es6.html)                                               | JS           | Read   | -                                         |
+| [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)              | JS           | Read   | Mozilla Developer Network                 |
+| [HTMX JS Learning path (Official Docs)](https://htmx.org/docs)                               | JS Framework | Read   | -                                         |
+| [HTMX Learning path (ValleyofCode)](https://thevalleyofcode.com/htmx)                        | JS Framework | Read   | -                                         |
+| [Next JS learning path (Official Docs)](https://nextjs.org/learn)                            | JS Framework | Read   | -                                         |
+| [React JS learning path (Official Docs)](https://react.dev/learn)                            | JS Framework | Read   | -                                         |
+| [Svelte JS learning path (Official Docs)](https://learn.svelte.dev)                          | JS Framework | Read   | -                                         |
+| [Svelte (Freecodecamp)](https://www.youtube.com/watch?v=UGBJHYpHPvA)                         | JS Framework | Watch  | (24 hours) Presented by a core maintainer |
+| [Alpine JS](https://www.youtube.com/watch?v=5ILDMMLgX0E)                                     | JS Framework | Watch  | (4 hours)                                 |
+| [Building Python Web Apps ](https://python-web.teclado.com)                                  | Python       | Read   | Python with Flask and Mongo DB            |
+| [Exploring FastHTML](https://www.youtube.com/watch?v=5Lda3E1pm0k)                            | Python       | Watch  | -                                         |
+| [E-commerce Site using Tailwind](https://www.youtube.com/watch?v=WOUmdpCo4nk)                | Tailwind     | Watch  | (3 hours)                                 |
 
 ## To Do
 
