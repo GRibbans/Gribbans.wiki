@@ -54,6 +54,7 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 | [Mistral 7B](https://ollama.com/library/mistral)                      | 7.3B      | 4.1GB     | 4k           | Sep-23       | General purpose AI                                                             |
 | [Mistral NeMo](https://ollama.com/library/mistral-nemo)               | 12B       | 7.1GB     | 128K         | Jul-24       | General purpose AI                                                             |
 | [Openhermes v2.5](https://ollama.com/library/openhermes)              | 7.24B     | 4.1GB     | 8.192K       | Feb-23       | Fine-tuned by Teknium on Mistral with fully open datasets                      |
+| [Phi 3.5](https://ollama.com/library/phi3.5)                          | 3.82B     | 2.2GB     | 128K         | Aug-24       | By Microsoft. Very safe. Lightweight, state-of-the-art open model              |
 | [Phi 3 Mini 4K](https://ollama.com/library/phi3)                      | 3.8B      | 2.3GB     | 4K           | -            | By Microsoft. Update to the Phi 3 model.                                       |
 | [Phi 3 Small](https://ollama.com/library/phi3)                        | 3.8B      | 2.3GB     | -            | -            | Microsofts new small, but powerful (equiv. GPT 3.5)                            |
 | [Qwen v2](https://github.com/QwenLM/Qwen2)                            | 7B / 1.5B | 4.4GB     | -            | -            | 1.5B model, good for IDE code completion                                       |
