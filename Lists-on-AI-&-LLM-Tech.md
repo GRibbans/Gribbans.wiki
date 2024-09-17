@@ -14,9 +14,9 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 - [AI Models](#ai-models)
 - [LLM Leader-boards](#llm-leader-boards)
   - [Table of LLM Models](#table-of-llm-models)
-- [End-User Systems with LLM Interaction](#end-user-systems-with-llm-interaction)
-  - [Local Install Software](#local-install-software)
-  - [Remote Accessed Software](#remote-accessed-software)
+- [End-User Applications (LLM Interaction)](#end-user-applications-llm-interaction)
+  - [Desktop](#desktop)
+  - [Web App](#web-app)
   - [Coding Assistants](#coding-assistants)
 - [Application Development Platforms with LLM](#application-development-platforms-with-llm)
   - [Locally Hosted](#locally-hosted)
@@ -37,8 +37,9 @@ Unless stated, all detailed are Open-source software (OSS/FOSS)
 
 ## LLM Leader-boards
 
-- [LMSYS Leader-board](https://chat.lmsys.org/?leaderboard) this rankings is based of blind side-bys-de human evaluation. So is a good ranking of purely human opinion, so covers intrinsically, many aspects which we value in an AI model.
 - [Aider Leader-board](https://aider.chat/docs/leaderboards) Aider is a well regarded code assistant; the ranking table is focused towards this use case.
+- [LMSYS Leader-board](https://chat.lmsys.org/?leaderboard) Ranking is based of blind side-bys-de human evaluation. So is a good ranking of purely human opinion, so covers intrinsically, many aspects which we value in an AI model.
+- [Bigcode Bench](https://bigcode-bench.github.io) Evaluates LLMs with practical and challenging programming tasks.
 
 ### Table of LLM Models
 
@@ -58,7 +59,7 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 | [Phi 3 Mini 4K](https://ollama.com/library/phi3)                      | 3.8B      | 2.3GB     | 4K           | -            | By Microsoft. Update to the Phi 3 model.                                       |
 | [Phi 3 Small](https://ollama.com/library/phi3)                        | 3.8B      | 2.3GB     | -            | -            | Microsofts new small, but powerful (equiv. GPT 3.5)                            |
 | [Qwen v2](https://github.com/QwenLM/Qwen2)                            | 7B / 1.5B | 4.4GB     | -            | -            | 1.5B model, good for IDE code completion                                       |
-| [Wizard LM2](https://ollama.com/library/wizardlm2)                    | 7B        | 4.1GB     | -            | May-24       | By Microsoft. Previous fFastest model (worst reasoning in WLM2 range)          |
+| [Wizard LM2](https://ollama.com/library/wizardlm2)                    | 7B        | 4.1GB     | -            | May-24       | By Microsoft. Previous fastest model (worst reasoning in WLM2 range)           |
 | [Yi Coder](https://ollama.com/library/yi-coder)                       | 8.83B     | 5.0GB     | 128K         | Sep-24       | Current no.1, state-of-the-art coding performance, fewer than 10 b parameters  |
 | [Yi v1.5](https://ollama.com/library/yi)                              | 6B        | 3.5GB     | -            | May-24       | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data                |
 | :-------------------------------------------------------------------- | --------- | --------- | ------------ | ------------ | :----------------------------------------------------------------------------- |
@@ -79,9 +80,9 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 
 _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching relevant passages: A man is eating a piece of bread'._
 
-## End-User Systems with LLM Interaction
+## End-User Applications (LLM Interaction)
 
-### Local Install Software
+### Desktop
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -94,7 +95,7 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 | [ShellGPT](https://github.com/TheR1D/shell_gpt) | Add LLM access and use within the terminal |
 | [Verba](https://github.com/weaviate/Verba) | Desktop UI with RAG capabilities to local LLM chat |
 
-### Remote Accessed Software
+### Web App
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
@@ -117,22 +118,25 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
-| [Aider](https://aider.chat) * | Terminal CLI, pair program with LLMs, builds a tree map of the repo to improve AI responses |
+| [Aider](https://aider.chat) | A Tier. Terminal CLI, pair program with LLMs, builds a tree map of the repo to improve AI responses |
 | [Amazon Q Developer](https://aws.amazon.com/q/developer) | Amazons developer assistant, use in VSCodium and derivatives |
 | [CodeGPT](https://codegpt.co) | Extension for VSCode allows code with AI |
 | [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme. Different companies, very similarly named |
 | [Codeium](https://codeium.com) | Spidermen 👆 pointing meme. Different companies, very similarly named |
-| [Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
+| [Git Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
+| Claude Dev | |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
-| [Continue](https://www.continue.dev) * | IDE code assistant, can use local LLM hosted models e.g. Ollama |
+| [Continue Dev](https://www.continue.dev) * | A Tier. IDE extension. Use local LLM e.g. Ollama, and remote LLMs |
 | [Cursor IDE](https://www.cursor.com) * | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 | [Google Code Transformer](https://labs.google.com/code/transformer) | Very competant model, free access level is generous |
+| Pear AI | |
 | [Sourcery ](https://sourcery.ai/)| Python, JS and TS AI code assistant, free for public open source |
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant (OSS) |
 | [Tabnine](https://www.tabnine.com) * | Independent company, one of the first. Free autocompletion functionality for public repos |
-| [Twinny](https://github.com/rjmacarthy/twinny) * | Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
+| [Twinny](https://github.com/rjmacarthy/twinny) * | A Tier. Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
 | [Vanna](https://vanna.ai/) | Python RAG (Retrieval-Augmented Generation) framework for SQL generation (OSS) |
+| Zed AI | |
 
 ## Application Development Platforms with LLM
 
