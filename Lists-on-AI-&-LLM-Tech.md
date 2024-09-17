@@ -49,6 +49,7 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 
 | LLM NAME                                                              | PARAMETER | FILE SIZE | CONTEXT SIZE | RELEASE DATE | DESCRIPTION                                                                    |
 | :-------------------------------------------------------------------- | --------- | --------- | ------------ | ------------ | :----------------------------------------------------------------------------- |
+| [Granite Code 3B](https://ollama.com/library/granite-code:3b)         | 3B        | 2.0GB     | 2K           | May-24       | By IBM. Best for code completion tasks                                         |
 | [Granite](https://github.com/ibm-granite/granite-code-models)         | 8B        | 4.6GB     | 8.192K       | May-24       | By IBM. For code generation, code explanation, code fixing etc.                | 
 | [Llama3.1](https://ollama.com/library/llama3.1)                       | 8B        | 4.7GB     | 128K         | Jul-24       | By Meta. 70B (40GB) and 405B (231GB) also available                            |
 | [Llama3 Instruct](https://ollama.com/library/llama3)                  | 8B        | 4.7GB     | -            | -            | By Meta. 8B is the budget mode from its latest release                         |
@@ -56,19 +57,22 @@ _Embedding models_ are specialist AI models dedicated to creating embeddings. Th
 | [Mistral NeMo](https://ollama.com/library/mistral-nemo)               | 12B       | 7.1GB     | 128K         | Jul-24       | General purpose AI                                                             |
 | [Openhermes v2.5](https://ollama.com/library/openhermes)              | 7.24B     | 4.1GB     | 8.192K       | Feb-23       | Fine-tuned by Teknium on Mistral with fully open datasets                      |
 | [Phi 3.5](https://ollama.com/library/phi3.5)                          | 3.82B     | 2.2GB     | 128K         | Aug-24       | By Microsoft. Very safe. Lightweight, state-of-the-art open model              |
-| [Phi 3 Mini 4K](https://ollama.com/library/phi3)                      | 3.8B      | 2.3GB     | 4K           | -            | By Microsoft. Update to the Phi 3 model.                                       |
-| [Phi 3 Small](https://ollama.com/library/phi3)                        | 3.8B      | 2.3GB     | -            | -            | Microsofts new small, but powerful (equiv. GPT 3.5)                            |
-| [Qwen v2](https://github.com/QwenLM/Qwen2)                            | 7B / 1.5B | 4.4GB     | -            | -            | 1.5B model, good for IDE code completion                                       |
+| [Phi 3.1 Mini 128K](https://huggingface.co/lmstudio-community/Phi-3.1-mini-128k-instruct-GGUF) | 3.8B | 1.8GB | 128K | July-24 | By Microsoft. Additional post-training data massive improvements across a range of benchmarks |
+| [~~Phi 3 Mini 4K~~](https://ollama.com/library/phi3)                  | 3.8B      | 2.3GB     | 4K           | -            | By Microsoft. Update to the Phi 3 model.                                       |
+| [~~Phi 3 Small~~](https://ollama.com/library/phi3)                    | 3.8B      | 2.3GB     | -            | -            | Microsofts new small, but powerful (equiv. GPT 3.5)                            |
+| [Qwen2](https://github.com/QwenLM/Qwen2)                              | 7B / 1.5B | 4.4GB     | -            | July-24      | Range of models. 1.5B model suitable for IDE code completion                   |
 | [Wizard LM2](https://ollama.com/library/wizardlm2)                    | 7B        | 4.1GB     | -            | May-24       | By Microsoft. Previous fastest model (worst reasoning in WLM2 range)           |
 | [Yi Coder](https://ollama.com/library/yi-coder)                       | 8.83B     | 5.0GB     | 128K         | Sep-24       | Current no.1, state-of-the-art coding performance, fewer than 10 b parameters  |
 | [Yi v1.5](https://ollama.com/library/yi)                              | 6B        | 3.5GB     | -            | May-24       | OSS LLM from 01.AI, it was trained on 3 trillion tokens of data                |
 | :-------------------------------------------------------------------- | --------- | --------- | ------------ | ------------ | :----------------------------------------------------------------------------- |
 | [Autocoder](https://ollama.com/rouge/autocoder-s-6.7b)                | 6.7B      | 7.2GB     | -            | -            | Its highest test score is for coding in: Python                                |
 | [CodeGeex4](https://huggingface.co/THUDM/codegeex4-all-9b)            | 9B        | 5.5GB     | 128k         | Jul-24       | Currently it is highest scoring sub 10B param model for coding                 | 
+| [CodeGemma 2B](https://ollama.com/library/codegemma:2b)               | 2B        | 1.6GB     | 8K           | May-24       | By Google. 2B model is ideal for IDE code auto-completion                      |
 | [Codegemma Instruct](https://ollama.com/library/codegemma)            | 7B        | 5.0GB     | -            | -            | -                                                                              | 
 | [CodeQwen 2.0](https://ollama.com/library/codeqwen)                   | 7B        | 4.4GB     | -            | -            | Its highest test score is for coding in: _JS_                                  |
-| [Codestral](https://mistral.ai/news/codestral/)                       | 22B       | 13GB      | -            | -            | Mistrals first model focused on code generation, req. large capacity GPU       |
-| [DeepSeek-Coder-V2.1(0724)]                                           | 16B       | 8.9GB     | 128k         | June-24      | Aider.chat ranks it second best model for coding related tasks. as at release  |
+| [Codestral](https://mistral.ai/news/codestral/)                       | 22B       | 13GB      | -            | -            | VG for Python. Mistrals first model focused on code gen. N.B. needs GPU        |
+| [Deepseek v2.5](https://huggingface.co/deepseek-ai/DeepSeek-V2.5)     | 236B      | N/A       | 128K         | Sept-24      | NOT LOCAL HOST. Best value, low cost and top tier for coding                   |
+| ~~DeepSeek-Coder-V2.1(0724)~~                                         | 16B       | 8.9GB     | 128k         | June-24      | Aider.chat ranks it second best model for coding related tasks. as at release  |
 | [~~Deepseek-coder v2~~](https://ollama.com/library/deepseek-coder-v2) | 16B       | 8.9GB     | -            | July-24      | Now former best coding model (July 2024), requires a large capacity GPU        |
 | [~~Deepseek-coder~~](https://ollama.com/library/deepseek-coder)       | 6.7B      | 3.8GB     | -            | -            | -                                                                              | 
 | :-------------------------------------------------------------------- | --------- | --------- | ------------ | ------------ | :----------------------------------------------------------------------------- |
