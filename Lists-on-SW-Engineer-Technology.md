@@ -105,10 +105,10 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Uno CSS](https://unocss.dev)                                      | CSS      | Framework  | Consistent design with predefined styles                     |
 | [Windows 7](https://khang-nd.github.io/7.css)                      | CSS      | Framework  | Replicate Windows 7 aesthetic                                |
 | [XP CSS](https://botoxparty.github.io/XP.css)                      | CSS      | Framework  | Replicate Windows XP aesthetic                               |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Fyne](https://fyne.io)                                            | Go       | Desktop UI | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                         | Go       | Desktop UI | -                                                            |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Adonis JS](https://adonisjs.com)                                  | TS       | Node       | Laravel but for JS not PHP. Makes web apps and API servers   |
 | [Elysia JS](https://elysiajs.com)                                  | TS       | Node       | TypeScript with End-to-End Type Safety, use with Bun         |
 | [Express JS](https://github.com/expressjs/express)                 | JS       | Node       | Minimalist framework for Node JS                             |
@@ -120,7 +120,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Nest JS](https://nestjs.com)                                      | JS       | Node       | Like Angular. For progressive enhanced, server-side apps     |
 | [Sails JS](https://sailsjs.com)                                    | JS       | Node       | Popular MVC framework. Data API and SOA                      |
 | [Socket.io](https://socket.io)                                     | JS       | Node       | Bidirectional low-latency communication                      |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Alpine JS](https://alpinejs.dev)                                  | JS       | Framework  | Lightweight, JavaScript framework                            |
 | [Angular JS](https://v17.angular.io)                               | JS       | Framework  | TypeScript-based, focused single-page web applications       |
 | [Astro JS](https://astro.build)                                    | JS       | Framework  | Focused on content-driven websites                           |
@@ -149,12 +149,12 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [SvelteKit](https://github.com/sveltejs/kit)                       | JS       | Framework  | Svelte JS refocused for the web                              |
 | [Van JS](https://vanjs.org)                                        | JS       | Framework  | A 1.0kB reactive UI framework without React/JSX              |
 | [Vue JS](https://vuejs.org)                                        | JS       | Framework  | A model–view–view model front end JS framework               |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Code Igniter](https://codeigniter.com)                            | PHP      | Framework  | -                                                            |
 | [Laravel](https://laravel.com)                                     | PHP      | Framework  | -                                                            |
 | [Sycamore](https://github.com/sycamore-rs/sycamore)                | Rust     | Framework  | Reactive library, create web apps in Rust and WebAssembly    |
 | [Yii 2](https://www.yiiframework.com)                              | PHP      | Framework  | -                                                            |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Bits UI](https://www.bits-ui.com)                                 | JS CSS   | Primitives | A collection of headless component primitives                |
 | [Headless UI](https://headlessui.com)                              | JS CSS   | Primitives | Suitable for Vue and Nuxt                                    |
 | + [Svelte version](https://github.com/rgossiaux/svelte-headlessui) | JS CSS   | Primitives | Svelte aligned                                               |
@@ -163,7 +163,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Porsche Design System](https://designsystem.porsche.com/v3)       | JS CSS   | Primitives | Complete JS framework and Component library                  |
 | [Radix Primitives](https://github.com/radix-ui/primitives)         | JS CSS   | Primitives | Primitive library pack                                       |
 | [Shoelace](https://shoelace.style)                                 | JS CSS   | Primitives | Forward-thinking library of web components and JS framework  |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Aceternity](https://www.aceternity.com)                           | CSS HTML | Components | React, Next, Tailwind and Framer Motion. Copy-pastable       |
 | [Animata](https://animata.design)                                  | CSS HTML | Components | -                                                            |
 | [Ant Design](https://ant.design)                                   | CSS HTML | Components | By Alibaba. A top three most popular UI kit                  | 
@@ -275,7 +275,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Wind Static](https://windstatic.com)                              | CSS HTML | Components | 197+ Alpine JS, Tailwind CSS elements, layouts, templates    |
 | [Wind UI](https://wind-ui.com)                                     | CSS HTML | Components | Copy paste accessible for React and HTML                     |
 | [Wired JS](https://wiredjs.com)                                    | CSS HTML | Components | Collection of custom elements that appear hand drawn         |
-| :----------                                             -----------|:-------- |:---------- |:---------------------------------------------------------    |
+| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [TailKits Components](https://tailkits.com/components)             | CSS HTML | Resource   | Collated lists of frontend UI elements, templates etc.       |
 | [Tail Dashboards](https://taildashboards.com)                      | CSS HTML | Resource   | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
 
@@ -572,7 +572,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 ***
 
 ## Note Todo
-
 
 - [ ] [text](https://hakanalpay.com/bahunya/index.html)
 - [ ] [text](https://andybrewer.github.io/mvp/)
