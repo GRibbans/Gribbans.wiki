@@ -34,12 +34,21 @@
 
 ### Improving LLM Response Quality / Ability aka Prompt Engineering
 
-Essentially you need to provide enough context for it to fully understand what it is that is being asked of it. While also matching the prompt to the style (structure) of the 
-data used to train the LLM. 
+How to optimally tap into the model capabilities during interaction via instructions (prompts). 
+Essentially you need to provide enough context for it to fully understand what it is that is being asked of it. While also matching the prompt to the style (structure) of the data used to train the LLM.  
 
 #### First-call Prompt Engineering
 
-- **Ask to 'Ruminate'** - Asking the LLM to ruminate on your prompt can improved output.
+There are some basic steps that can positively and negatively affect LLM responses.
+
+- Word Ordering
+- Spacing
+- Capitalisation
+- Self-reflection
+- Ask to 'Ruminate' - Asking the LLM to ruminate on your prompt can improved output.
+
+Further general advise to improve reasoning and output.
+
 - **Direct writing** - Be direct and to the point
 - **Inclusive prompts** - Include your audience in your prompt
 - **Structured format** - E.g. Format prompt: `### Instruction ###, followed by ### Question ###` etc.
@@ -54,10 +63,10 @@ data used to train the LLM.
 
 #### Next-Stage Prompt Engineering
 
-**Example driven prompts** - Use example-driven (few-shot) prompting:
+**Example Driven Prompts** - Use example-driven (few-shot) prompting:
 **CoT Chain of Thought Prompts** - Combine chain-of-thought (CoT) prompts with few-shot prompts:
 "_Let's think through this step by step. Solve each step and explain how you arrived at your answer._"
-**Delimited prompts** - Use delimiters to structure text:
+**Delimited Prompts** - Use delimiters to structure text:
 **ReAct Model** - _Reasoning and Acting_ paradigm that guides LLM to respond in a structured manager to complex queries.
 Results suggest that ReAct outperforms other leading methods in language and decision-making tasks, enhances human understanding and trust in large language models (LLMs). 
 It and best when combined with _Chain-of-Thought (CoT_) steps as individual tasks with results being used for the next step, utilizing both internal knowledge and external information during reasoning.
@@ -158,6 +167,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 | SYSTEM NAME    | DESCRIPTION      |
 | :------------- | :--------------- |
+| Think Before You Speak | [2310.02226](https://arxiv.org/abs/2310.02226) |
 | On the binding problem in Artificial Neural Networks | [2012.05208](https://arxiv.org/pdf/2012.05208) |
 | AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906) | 
 | Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271) | 
