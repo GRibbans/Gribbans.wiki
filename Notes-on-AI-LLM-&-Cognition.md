@@ -3,7 +3,7 @@
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Applied / Practical](#applied--practical)
+- [Applied \& Practical](#applied--practical)
   - [Improving LLM Response Quality / Ability aka Prompt Engineering](#improving-llm-response-quality--ability-aka-prompt-engineering)
     - [First-call Prompt Engineering](#first-call-prompt-engineering)
     - [Next-Stage Prompt Engineering](#next-stage-prompt-engineering)
@@ -30,9 +30,12 @@
 > [!Note] Work in Progress
 > This page is a first draft and potentially subject to extensive change.
 
-## Applied / Practical
+## Applied & Practical
 
 ### Improving LLM Response Quality / Ability aka Prompt Engineering
+
+Essentially you need to provide enough context for it to fully understand what it is that is being asked of it. While also matching the prompt to the style (structure) of the 
+data used to train the LLM. 
 
 #### First-call Prompt Engineering
 
