@@ -524,9 +524,11 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 ### AI & LLM Development Libraries
 
-| SYSTEM NAME                                            | DESCRIPTION                                                 |
-| ------------------------------------------------------ | ----------------------------------------------------------- |
-| [Faiss](https://github.com/facebookresearch/faiss)     | Efficient similarity search and clustering of dense vectors |
+| SYSTEM NAME                                                          | DESCRIPTION |
+| -------------------------------------------------------------------- | :---------- |
+| [Anthropic SDK)](https://github.com/anthropics/anthropic-sdk-python) | Python library for accessing Anthropic API |
+| [Claudette](https://claudette.answer.ai)                             | Wrapper for Anthropic SDK, by Answer.ai. Adds useful utilities |
+| [Faiss](https://github.com/facebookresearch/faiss)                   | Efficient similarity search and clustering of dense vectors |
 
 ### Standalone Technology
 
@@ -537,7 +539,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Bun](https://github.com/oven-sh/bun)                                                 | Fast JavaScript runtime, bundler, test runner, and package manager |
 | [CanvasUI](https://github.com/canvasui/CanvasUI)                                      | WebGL canvas for webpage UI |
 | [CSS Grid Garden](https://cssgridgarden.com)                                          | Gamified CSS Grid practice |
-| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)                            | Desktop app for SQLite3 databases access and management |
+| [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org)                             | Desktop app for SQLite3 databases access and management |
 | [Dendron](https://www.dendron.so)                                                     | Extension for note taking within VSCodium / VSCode |
 | [Deno](https://github.com/denoland/deno)                                              | Runtime for JS, TypeScript, and WebAssembly; based on the V8 JS engine |
 | [Dexie JS](https://dexie.org/)                                                        | A minimalistic wrapper for IndexedDB |
@@ -545,7 +547,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Firefox Developer Edition](https://www.mozilla.org/en-GB/firefox/developer)          | Specialist font panel, unique CSS handling, JS debugger | 
 | [Self-host Google Web Fonts Helper](https://gwfh.mranftl.com/fonts)                   | Creates `@font-face` to help self-host Google Fonts | 
 | [Gradient Picker](https://davidjohnstone.net/lch-lab-colour-gradient-picker)          | Selection covers new colour spaces LAB and LCH (plus std: RGB, HSL, HSV) | 
-| [Hypercolor](https://hypercolor.dev/)                                                 | Gradient collection |
+| [Hypercolor](https://hypercolor.dev)                                                  | Gradient collection |
 | [Jinja](https://jinja.palletsprojects.com/en/3.1.x/)                                  | Popular templating engine for Python |
 | [LocalForage](https://github.com/localForage/localForage)                             | Offline storage. Wraps IndexedDB, WebSQL, or localStorage using a simple API |
 | [Markdown Viewer](https://shd101wyy.github.io/markdown-preview-enhanced)              | A markdown visual design tool |

@@ -90,11 +90,13 @@ _N.B. mxbai needs a custom system prompt 'Represent this sentence for searching 
 
 | SYSTEM NAME | DESCRIPTION |
 | ----------- | ----------- |
+| [AI Chat](https://github.com/sigoden/aichat) | CLI tool featuring Chat-REPL, Shell Assistant, RAG, AI tools & agents |
 | [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) * | Desktop UI with RAG capabilities for local LLM |
 | [ChatGPTerminator](https://github.com/AineeJames/ChatGPTerminator) | - |
 | [Danswer AI](https://www.danswer.ai) | Self hostable AI assistant (OSS) |
 | [Fabric](https://github.com/danielmiessler/fabric) | AI assistant with crowd sourced prompt patterns |
-| [Kotaemon](https://github.com/Cinnamon/kotaemon) | RAG-based (load your own documents to embed ready for AI use) chat app. Supports local LLM. (O| [Msty](https://msty.app) * | Desktop app for LLM chat |
+| [Kotaemon](https://github.com/Cinnamon/kotaemon) | RAG-based (load your own documents to embed ready for AI use) chat app. Supports local LLM. |
+| [Msty](https://msty.app) | Top tier. Desktop app for LLM chat, add documents, transcribe audio to text.z |
 | [PromptMixer](https://www.promptmixer.dev) * | Desktop UI with decent prompt text management |
 | [ShellGPT](https://github.com/TheR1D/shell_gpt) | Add LLM access and use within the terminal |
 | [Verba](https://github.com/weaviate/Verba) | Desktop UI with RAG capabilities to local LLM chat |
@@ -128,19 +130,22 @@ _Standalone tools, and IDE extensions (code autocompletion) etc.._
 | [CodiumAI](https://www.codium.ai) | Spidermen 👇 pointing meme. Different companies, very similarly named |
 | [Codeium](https://codeium.com) | Spidermen 👆 pointing meme. Different companies, very similarly named |
 | [Git Co-Pilot](https://github.com/github-copilot) | by Git and Microsoft |
-| Claude Dev | |
+| Claude Dev | A Tier |
 | [Cody](https://sourcegraph.com/cody) | by Sourcegraph |
 | [Continue Dev](https://www.continue.dev) * | A Tier. IDE extension. Use local LLM e.g. Ollama, and remote LLMs |
 | [Cursor IDE](https://www.cursor.com) * | Inbuild AI for autocomplete, access external AI via API including Ollama local models |
+| Devika | |
 | [Gemini UI-to-Code](https://github.com/Doriandarko/gemini-ui-to-code) | Streamlit app to convert images of UI designs into code |
 | [Google Code Transformer](https://labs.google.com/code/transformer) | Very competant model, free access level is generous |
-| Pear AI | |
+| Omni Engineer | |
+| [Pear AI](https://trypear.ai) | IDE with built-in AI interaction |
+| RapidPages | - |
 | [Sourcery ](https://sourcery.ai/)| Python, JS and TS AI code assistant, free for public open source |
 | [Tabby](https://github.com/TabbyML/tabby) | Self-hosted AI coding assistant (OSS) |
 | [Tabnine](https://www.tabnine.com) * | Independent company, one of the first. Free autocompletion functionality for public repos |
 | [Twinny](https://github.com/rjmacarthy/twinny) * | A Tier. Private, code-completion plugin for VSCode, only uses local hosted LLMs (OSS)  |
-| [Vanna](https://vanna.ai/) | Python RAG (Retrieval-Augmented Generation) framework for SQL generation (OSS) |
-| Zed AI | |
+| [Vanna](https://vanna.ai) | Python RAG (Retrieval-Augmented Generation) framework for SQL generation (OSS) |
+| [Zed AI](https://zed.dev) |  |
 
 ## Application Development Platforms with LLM
 

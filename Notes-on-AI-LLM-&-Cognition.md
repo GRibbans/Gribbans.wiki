@@ -3,29 +3,145 @@
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Academic Articles](#academic-articles)
-  - [Research Papers Focused on AI \& LLM](#research-papers-focused-on-ai--llm)
-  - [Research Papers on Related Topics](#research-papers-on-related-topics)
-  - [Research Papers from the Association of Computational Linguistics (ACL Anthology)](#research-papers-from-the-association-of-computational-linguistics-acl-anthology)
-  - [Research Papers from Meta AI Research Lab](#research-papers-from-meta-ai-research-lab)
-- [Approaches \& Techniques for LLM Systems](#approaches--techniques-for-llm-systems)
-  - [Improving Risk Management and Security](#improving-risk-management-and-security)
-    - [CoLang Terminology](#colang-terminology)
-    - [Core Syntactic Elements within LLMs](#core-syntactic-elements-within-llms)
+- [Applied / Practical](#applied--practical)
   - [Improving LLM Response Quality / Ability aka Prompt Engineering](#improving-llm-response-quality--ability-aka-prompt-engineering)
     - [First-call Prompt Engineering](#first-call-prompt-engineering)
     - [Next-Stage Prompt Engineering](#next-stage-prompt-engineering)
     - [Retrieval Augmentation (RAG)](#retrieval-augmentation-rag)
     - [Function Calling](#function-calling)
-  - [Improving LLM Response Speed / Timing](#improving-llm-response-speed--timing)
+  - [Improving LLM Speed (Response Times)](#improving-llm-speed-response-times)
+    - [Inference](#inference)
     - [Routing](#routing)
     - [Context caching](#context-caching)
+  - [Approaches \& Techniques for LLM Systems](#approaches--techniques-for-llm-systems)
+  - [Improving Risk Management and Security](#improving-risk-management-and-security)
+    - [CoLang Terminology](#colang-terminology)
+    - [Core Syntactic Elements within LLMs](#core-syntactic-elements-within-llms)
+- [Academic / Theoretical](#academic--theoretical)
+  - [Research Papers Focused on AI \& LLM](#research-papers-focused-on-ai--llm)
+  - [Research Papers on Related Topics](#research-papers-on-related-topics)
+  - [Research Papers from the Association of Computational Linguistics (ACL Anthology)](#research-papers-from-the-association-of-computational-linguistics-acl-anthology)
+  - [Research Papers from Meta AI Research Lab](#research-papers-from-meta-ai-research-lab)
 - [Human Cognition (Thinking/Thought)](#human-cognition-thinkingthought)
 - [Todo](#todo)
 
 ***
 
-## Academic Articles 
+> [!Note] Work in Progress
+> This page is a first draft and potentially subject to extensive change.
+
+## Applied / Practical
+
+### Improving LLM Response Quality / Ability aka Prompt Engineering
+
+#### First-call Prompt Engineering
+
+- **Ask to 'Ruminate'** - Asking the LLM to ruminate on your prompt can improved output.
+- **Direct writing** - Be direct and to the point
+- **Inclusive prompts** - Include your audience in your prompt
+- **Structured format** - E.g. Format prompt: `### Instruction ###, followed by ### Question ###` etc.
+- **Task breakdown** - Break down complicated tasks into multiple prompts:
+- **Positive language** - Use directives like “do” instead of “don’t”
+- **Mandatory instructions** - Use phrases like You MUST e.g. "_You must provide a step-by-step guide to..._"
+- **Penalty warning** - Use phrases like "_You’ll be penalized_"
+- **Natural responses** - Request a simple response e.g. "_answering in a natural, human-like manner..._"
+- **Unbiased descriptions** - Request the LLm to make sure that your answer is unbiased and doesn’t rely on stereotypes
+- **Linguistic mimicry** - Use the same language as the following paragraph to explain the importance of exercise:
+- **Precise instructions** - Clearly state the requirements that the model must follow to produce content, in the form of keywords or instructions
+
+#### Next-Stage Prompt Engineering
+
+**Example driven prompts** - Use example-driven (few-shot) prompting:
+**CoT Chain of Thought Prompts** - Combine chain-of-thought (CoT) prompts with few-shot prompts:
+"_Let's think through this step by step. Solve each step and explain how you arrived at your answer._"
+**Delimited prompts** - Use delimiters to structure text:
+**ReAct Model** - _Reasoning and Acting_ paradigm that guides LLM to respond in a structured manager to complex queries.
+Results suggest that ReAct outperforms other leading methods in language and decision-making tasks, enhances human understanding and trust in large language models (LLMs). 
+It and best when combined with _Chain-of-Thought (CoT_) steps as individual tasks with results being used for the next step, utilizing both internal knowledge and external information during reasoning.
+**BoT Buffer of Thoughts** - TBC
+**CO-START Framework**
+- *Context* - provide the background
+- *Objective* (or Task) - define the task to be performed
+- *Style* - instruct a writing style. Kind of sentences; formal, informal, magazine style, colloquial, or allude to a know style.
+- *Audience* - who's it for?
+- *Response* - format, Text, Python, SQL, JSON, etc
+
+#### Retrieval Augmentation (RAG)
+
+__TBA__
+
+#### Function Calling
+
+Function calling enhances the capabilities of Large Language Models (LLMs) in two main ways:
+
+- Structured Responses: LLMs can generate structured responses, like JSON objects, that can be used as arguments in subsequent functions within LLM applications. 
+  This is a more secured way to ensure that your application is in control of executing a set of functions for which the LLM has generated function arguments.
+- Function Invocation: Optionally, LLMs can directly invoke functions using these structured JSON objects as arguments. 
+  This allows them to utilize external tools such as Python interpreters, search websites, or access external databases, offering vast potentite of possibilities.
+
+_Outline ideal use case - limitations as it it not training data but directly referencing information_
+
+### Improving LLM Speed (Response Times)
+
+#### Inference
+
+__TBA__
+
+#### Routing
+
+__TBA__
+_Add details on RouteLLM / vLLM / LiteLLM_
+
+#### Context caching
+
+See [Context Caching by Google AI](https://ai.google.dev/gemini-api/docs/caching?lang=python)
+
+Using _Context Caching_ feature, you can pass content to the model: _cache the input tokens and then refer to the cached tokens for subsequent requests_. 
+
+Context caching is particularly well suited to scenarios where a substantial initial context is referenced repeatedly by shorter requests. Consider using context caching for use cases such as:
+
+- Chat-bots with extensive system instructions
+- Repetitive analysis of lengthy video files
+- Recurring queries against large document sets
+- Frequent code repository analysis or bug fixing
+
+### Approaches & Techniques for LLM Systems
+
+> [!NOTE]Definition  
+> Approach aka theoretical Method, a set of procedures based on the theories.
+> Techniques aka strategy used for a specific goal, including overcoming expected obstacles. 
+
+> [GenAI Cookbook](https://github.com/dmatrix/genai-cookbook)
+
+### Improving Risk Management and Security
+
+[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - toolkit to design and develop LLM app/system guardrails.
+[Llama Guard](https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations/)(PDF available), an LLM-based input-output safeguard model geared towards Human-AI conversation use cases.
+[CoLang](https://github.com/NVIDIA/NeMo-Guardrails/blob/develop/docs/user_guides/colang-language-syntax-guide.md) -  modelling language for design of guardrails for conversational systems.
+
+#### CoLang Terminology
+
+**LLM-based Application**: a software application that uses an LLM to drive
+**Bot**: synonym for LLM-based application.
+**Utterance**: the raw text coming from the user or the bot.
+**Intent**: the canonical form (i.e. structured representation) of a user/bot utterance.
+**Event**: something that has happened and is relevant to the conversation e.g. user is silent, user clicked something, user made a gesture, etc.
+**Action**: a custom code that the bot can invoke; usually for connecting to third-party API.
+**Context**: any data relevant to the conversation (i.e. a key-value dictionary).
+**Flow**: a sequence of messages and events, potentially with additional branching logic.
+**Rails**: specific ways of controlling the behaviors of a conversational system (a.k.a. bot) e.g. not talk about politics, respond in a specific way to certain user requests, follow a predefined dialog path, use a specific language style, extract data etc.
+
+#### Core Syntactic Elements within LLMs
+
+**User Messages** - User message definition blocks define the canonical form message that should be associated with various user utterances e.g.:
+**Bot Messages** - Bot message definition blocks define the utterances that should be associated with various bot message canonical forms:
+**Flows** - Flows represent how you want the conversation to unfold. It includes sequences of user messages, bot messages and potentially other events.
+**Subflows** - Subflows are a particular type of flows. While flows are meant to be applied automatically to the current conversation (when there is a match), subflows are meant to be called explicitly by other flows/subflows. A
+**Actions** - Actions are custom functions available to be invoked from flows but are _*not*_ defined in Colang. They are made available to the guardrails configuration at runtime by the host application.
+
+***
+
+## Academic / Theoretical 
 
 ### Research Papers Focused on AI & LLM
 
@@ -82,118 +198,11 @@ A few from subject areas surrounding AI / LLM development, such as: Argumentatio
 ACL Anthology, looks into the study of computational linguistics and natural language processing.
 
 - [ACL Anthology - SemEval-2019 Task 6](https://aclanthology.org/S19-2010/) 
--- Identifying and Categorizing Offensive Language in Social Media (OffensEval) [10.18653/v1/S19-2010](https://aclanthology.org/S19-2010.pdf)
+- - Identifying and Categorizing Offensive Language in Social Media (OffensEval) [10.18653/v1/S19-2010](https://aclanthology.org/S19-2010.pdf)
 
 ### Research Papers from Meta AI Research Lab
 
 - [Meta - AI Research](https://ai.meta.com/research/nlp/)
-
-***
-
-## Approaches & Techniques for LLM Systems
-
-> [!NOTE]Definition  
-> Approach aka theoretical Method, a set of procedures based on the theories.
-> Techniques aka strategy used for a specific goal, including overcoming expected obstacles. 
-
-> [GenAI Cookbook](https://github.com/dmatrix/genai-cookbook)
-
-### Improving Risk Management and Security
-
-[NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - toolkit to design and develop LLM app/system guardrails.
-[Llama Guard](https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations/)(PDF available), an LLM-based input-output safeguard model geared towards Human-AI conversation use cases.
-[CoLang](https://github.com/NVIDIA/NeMo-Guardrails/blob/develop/docs/user_guides/colang-language-syntax-guide.md) -  modelling language for design of guardrails for conversational systems.
-
-#### CoLang Terminology
-
-**LLM-based Application**: a software application that uses an LLM to drive
-**Bot**: synonym for LLM-based application.
-**Utterance**: the raw text coming from the user or the bot.
-**Intent**: the canonical form (i.e. structured representation) of a user/bot utterance.
-**Event**: something that has happened and is relevant to the conversation e.g. user is silent, user clicked something, user made a gesture, etc.
-**Action**: a custom code that the bot can invoke; usually for connecting to third-party API.
-**Context**: any data relevant to the conversation (i.e. a key-value dictionary).
-**Flow**: a sequence of messages and events, potentially with additional branching logic.
-**Rails**: specific ways of controlling the behaviors of a conversational system (a.k.a. bot) e.g. not talk about politics, respond in a specific way to certain user requests, follow a predefined dialog path, use a specific language style, extract data etc.
-
-#### Core Syntactic Elements within LLMs
-
-**User Messages** - User message definition blocks define the canonical form message that should be associated with various user utterances e.g.:
-**Bot Messages** - Bot message definition blocks define the utterances that should be associated with various bot message canonical forms:
-**Flows** - Flows represent how you want the conversation to unfold. It includes sequences of user messages, bot messages and potentially other events.
-**Subflows** - Subflows are a particular type of flows. While flows are meant to be applied automatically to the current conversation (when there is a match), subflows are meant to be called explicitly by other flows/subflows. A
-**Actions** - Actions are custom functions available to be invoked from flows but are _*not*_ defined in Colang. They are made available to the guardrails configuration at runtime by the host application.
-
-### Improving LLM Response Quality / Ability aka Prompt Engineering
-
-#### First-call Prompt Engineering
-
-- **Direct writing** - Be direct and to the point
-- **Inclusive prompts** - Include your audience in your prompt
-- **Structured format** - E.g. Format prompt: `### Instruction ###, followed by ### Question ###` etc.
-- **Task breakdown** - Break down complicated tasks into multiple prompts:
-- **Positive language** - Use directives like “do” instead of “don’t”
-- **Mandatory instructions** - Use phrases like You MUST e.g. "_You must provide a step-by-step guide to..._"
-- **Penalty warning** - Use phrases like "_You’ll be penalized_"
-- **Natural responses** - Request a simple response e.g. "_answering in a natural, human-like manner..._"
-- **Unbiased descriptions** - Request the LLm to make sure that your answer is unbiased and doesn’t rely on stereotypes
-- Linguistic mimicry - Use the same language as the following paragraph to explain the importance of exercise:
-- Precise instructions - Clearly state the requirements that the model must follow to produce content, in the form of keywords or instructions
-
-#### Next-Stage Prompt Engineering
-
-**Example driven prompts** - Use example-driven (few-shot) prompting:
-**CoT Chain of Thought Prompts** - Combine chain-of-thought (CoT) prompts with few-shot prompts:
-"_Let's think through this step by step. Solve each step and explain how you arrived at your answer._"
-**Delimited prompts** - Use delimiters to structure text:
-**ReAct** - _Reasoning and Acting_ paradigm that guides LLM to respond in a structured manager to complex queries.
-Results suggest that ReAct outperforms other leading methods in language and decision-making tasks, enhances human understanding and trust in large language models (LLMs). 
-It and best when combined with _Chain-of-Thought (CoT_) steps as individual tasks with results being used for the next step, utilizing both internal knowledge and external information during reasoning.
-**BoT Buffer of Thoughts** - TBC
-**CO-START Framework Prompt Style**
-- *Context* - provide the background
-- *Objective* (or Task) - define the task to be performed
-- *Style* - instruct a writing style. Kind of sentences; formal, informal, magazine style, colloquial, or allude to a know style.
-- *Audience* - who's it for?
-- *Response* - format, Text, Python, SQL, JSON, etc
-
-#### Retrieval Augmentation (RAG)
-
-__TBA__
-
-#### Function Calling
-
-Function calling enhances the capabilities of Large Language Models (LLMs) in two main ways:
-
-- Structured Responses: LLMs can generate structured responses, like JSON objects, that can be used as arguments in subsequent functions within LLM applications. 
-  This is a more secured way to ensure that your application is in control of executing a set of functions for which the LLM has generated function arguments.
-- Function Invocation: Optionally, LLMs can directly invoke functions using these structured JSON objects as arguments. 
-  This allows them to utilize external tools such as Python interpreters, search websites, or access external databases, offering vast potentite of possibilities.
-
-_Outline ideal use case - limitations as it it not training data but directly referencing information_
-
-### Improving LLM Response Speed / Timing
-
-#### Routing
-
-__TBA__
-
-_Add details on RouteLLM / vLLM / LiteLLM_
-
-#### Context caching
-
-See [Context Caching by Google AI](https://ai.google.dev/gemini-api/docs/caching?lang=python)
-
-Using _Context Caching_ feature, you can pass content to the model: _cache the input tokens and then refer to the cached tokens for subsequent requests_. 
-
-Context caching is particularly well suited to scenarios where a substantial initial context is referenced repeatedly by shorter requests. Consider using context caching for use cases such as:
-
-- Chat-bots with extensive system instructions
-- Repetitive analysis of lengthy video files
-- Recurring queries against large document sets
-- Frequent code repository analysis or bug fixing
-
-***
 
 ## Human Cognition (Thinking/Thought)
 
@@ -210,9 +219,7 @@ Context caching is particularly well suited to scenarios where a substantial ini
 - [x] ~~Add research paper:	On the binding problem in Artificial Neural Networks [2012.05208](https://arxiv.org/pdf/2012.05208)~~
 - [ ] Papers by Jurgen Schimdhuber
 - [ ] RAG / RALM
-- [ ] Multi-modal
-- [ ] Agents / Agentic
-- [ ] Micro-Agents
-- [ ] Fine-Tuning
 - [ ] RAG + Fine-tuning
+- [ ] Multi-modal models
+- [ ] Agents / Agentic / Micro-Agents
 - [ ] Parallel running of models
