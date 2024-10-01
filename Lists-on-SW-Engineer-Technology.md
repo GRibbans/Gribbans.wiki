@@ -34,24 +34,25 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 
 | SYSTEM NAME                                                  | LANGUAGE | GROUPING      | DESCRIPTION |
 |:------------------------------------------------------------ |:-------- |:------------- |:----------- |
-| [Blessings](https://github.com/erikrose/blessings)           | Python   | CLI           | A Python wrapper lib for ncurses |
-| [Bubbletea](https://github.com/charmbracelet/bubbletea)      | Go       | CLI           | By CharmBracelet. Based on Elm, for functional and stateful TUI apps |
-| [Curses](https://docs.python.org/3/howto/curses.html)        | Python   | CLI           | Library for terminal app creation. |
-| [Notcurses](https://github.com/dankamongmen/notcurses)       | Python   | CLI           | Bold character graphics/TUI library for C and Python |
-| [Rich](https://github.com/Textualize/rich)                   | Python   | CLI           | Library for rich text formatting in the terminal |
-| [Textual](https://textual.textualize.io)                     | Python   | CLI           | AppDev framework to enable Terminal Python UIs |
-| [Typer](https://typer.tiangolo.com/)                         | Python   | CLI           | Terminal app creation, by the maker of FastAPI |
-| [Unicurses](https://github.com/unicurses/unicurses)          | Python   | CLI           | aimed at providing the Curses functionality on all operating systems |
+| [Blessings](https://github.com/erikrose/blessings)           | Python   | Terminal/CLI  | A Python wrapper lib for ncurses |
+| [Bubbletea](https://github.com/charmbracelet/bubbletea)      | Go       | Terminal/CLI  | By CharmBracelet. Based on Elm, for functional and stateful TUI apps |
+| [Curses](https://docs.python.org/3/howto/curses.html)        | Python   | Terminal/CLI  | Library for terminal app creation. |
+| [Notcurses](https://github.com/dankamongmen/notcurses)       | Python   | Terminal/CLI  | Bold character graphics/TUI library for C and Python |
+| [Rich](https://github.com/Textualize/rich)                   | Python   | Terminal/CLI  | Library for rich text formatting in the terminal |
+| [Textual](https://textual.textualize.io)                     | Python   | Terminal/CLI  | AppDev framework to enable Terminal Python UIs |
+| [Typer](https://typer.tiangolo.com/)                         | Python   | Terminal/CLI  | Terminal app creation, by the maker of FastAPI |
+| [Unicurses](https://github.com/unicurses/unicurses)          | Python   | Terminal/CLI  | aimed at providing the Curses functionality on all operating systems |
 |:------------                                                 |:-------- |:------------- |:----------- |
 | [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero, cross platform GUI library |
 | [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
 | [FlaskWebGUI](https://github.com/ClimenteA/flaskwebgui)      | Python   | Desktop       | (_despite the name_) Create desktop applications with Flask, FastAPI, or Django |
 | [PyGObject](https://gnome.pages.gitlab.gnome.org/pygobject)  | Python   | Desktop       | Python and Linux apps |
+| [PyWebView](https://github.com/r0x0r/pywebview)              | Python   | Desktop       | Build GUI for your Python program with JavaScript, HTML, and CSS |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
 |:------------                                                 |:-------- |:------------- |:----------- |
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
 | [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop & Web | Bitmap-styled, fully featured GUI framework |
-| [FastHTML](https://github.com/AnswerDotAI/fasthtml)          | Python   | Desktop & Web | By Answers.ai. Python only tool to enable quick web app development |
+| [Fast HTML](https://github.com/AnswerDotAI/fasthtml)         | Python   | Desktop & Web | By Answers.ai. Python only tool to enable quick web app development |
 | [Flet](https://flet.dev)                                     | Python   | Desktop & Web | Create web, mobile and desktop apps using Flutter |
 | [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
 | [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
@@ -61,8 +62,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Bottle](https://bottlepy.org/docs/dev)                      | Python   | Web           | Very lightweight web framework |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | WSGI API and microservices framework |
-| [FastAPI](https://fastapi.tiangolo.com)                      | Python   | Web           | Modern, high-performance, web framework for building APIs |
-| [FastUI](https://github.com/pydantic/FastUI)                 | Python   | Web           | Build React web app UI defined by declarative Python code  |
+| [Fast API](https://fastapi.tiangolo.com)                     | Python   | Web           | Modern, high-performance, web framework for building APIs |
+| [Fast UI](https://github.com/pydantic/FastUI)                | Python   | Web           | Build React web app UI defined by declarative Python code  |
 | [Flask](https://github.com/pallets/flask/)                   | Python   | Web           | The popular, lightweight, micro framework for web app API  |
 | [HyperDiv](https://hyperdiv.io)                              | Python   | Web           | Python tool for reactive browser UI apps |
 | [Lona Web](https://lona-web.org/)                            | Python   | Web           | Web app framework |
