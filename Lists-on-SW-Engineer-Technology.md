@@ -42,14 +42,12 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Textual](https://textual.textualize.io)                     | Python   | Terminal/CLI  | AppDev framework to enable Terminal Python UIs |
 | [Typer](https://typer.tiangolo.com/)                         | Python   | Terminal/CLI  | Terminal app creation, by the maker of FastAPI |
 | [Unicurses](https://github.com/unicurses/unicurses)          | Python   | Terminal/CLI  | aimed at providing the Curses functionality on all operating systems |
-|-------------                                                 |--------- |-------------- |------------ |
 | [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero, cross platform GUI library |
 | [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
 | [FlaskWebGUI](https://github.com/ClimenteA/flaskwebgui)      | Python   | Desktop       | (_despite the name_) Create desktop applications with Flask, FastAPI, or Django |
 | [PyGObject](https://gnome.pages.gitlab.gnome.org/pygobject)  | Python   | Desktop       | Python and Linux apps |
 | [PyWebView](https://github.com/r0x0r/pywebview)              | Python   | Desktop       | Build GUI for your Python program with JavaScript, HTML, and CSS |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
-|-------------                                                 |--------- |-------------- |------------ |
 | [Dash](https://dash.plotly.com/)                             | Python   | Desktop/Web   | Data Apps & Dashboards for Python. No JavaScript Required |
 | [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop/Web   | Bitmap-styled, fully featured GUI framework |
 | [Fast HTML](https://github.com/AnswerDotAI/fasthtml)         | Python   | Desktop/Web   | By Answers.ai. Python only tool to enable quick web app development |
@@ -58,7 +56,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Rio](https://rio.dev)                                       | Python   | Desktop/Web   | Full-Stack in pure Python. No HTML, CSS needed |
 | [Slint](https://slint.dev)                                   | Python?  | Desktop/Web   | - |
 | [Trame](https://github.com/kitware/trame)                    | Python   | Desktop/Web   | Targetted at complex web apps, especially visualisations / rendering models |
-|-------------                                                 |--------- |-------------- |------------ |
 | [Bottle](https://bottlepy.org/docs/dev)                      | Python   | Web           | Very lightweight web framework |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | WSGI API and microservices framework |
@@ -83,7 +80,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder, similar to Streamlit |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
 | [Wave](https://github.com/h2oai/wave)                        | Python   | Web           | Enables creating realtime analytic web apps / dashboards for Python |
-|-------------                                                 |--------- |-------------- |------------ |
 
 ### UI Frameworks & Component Libraries
 
@@ -106,10 +102,8 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Uno CSS](https://unocss.dev)                                      | CSS      | Framework  | Consistent design with predefined styles                     |
 | [Windows 7](https://khang-nd.github.io/7.css)                      | CSS      | Framework  | Replicate Windows 7 aesthetic                                |
 | [XP CSS](https://botoxparty.github.io/XP.css)                      | CSS      | Framework  | Replicate Windows XP aesthetic                               |
-| -----------------------                                            |--------- |----------- |-----------------------                                       |
 | [Fyne](https://fyne.io)                                            | Go       | Desktop UI | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                         | Go       | Desktop UI | -                                                            |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Adonis JS](https://adonisjs.com)                                  | TS       | Node       | Laravel but for JS not PHP. Makes web apps and API servers   |
 | [Elysia JS](https://elysiajs.com)                                  | TS       | Node       | TypeScript with End-to-End Type Safety, use with Bun         |
 | [Express JS](https://github.com/expressjs/express)                 | JS       | Node       | Minimalist framework for Node JS                             |
@@ -121,7 +115,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Nest JS](https://nestjs.com)                                      | JS       | Node       | Like Angular. For progressive enhanced, server-side apps     |
 | [Sails JS](https://sailsjs.com)                                    | JS       | Node       | Popular MVC framework. Data API and SOA                      |
 | [Socket.io](https://socket.io)                                     | JS       | Node       | Bidirectional low-latency communication                      |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Alpine JS](https://alpinejs.dev)                                  | JS       | Framework  | Lightweight, JavaScript framework                            |
 | [Angular JS](https://v17.angular.io)                               | JS       | Framework  | TypeScript-based, focused single-page web applications       |
 | [Astro JS](https://astro.build)                                    | JS       | Framework  | Focused on content-driven websites                           |
@@ -150,12 +143,10 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [SvelteKit](https://github.com/sveltejs/kit)                       | JS       | Framework  | Svelte JS refocused for the web                              |
 | [Van JS](https://vanjs.org)                                        | JS       | Framework  | A 1.0kB reactive UI framework without React/JSX              |
 | [Vue JS](https://vuejs.org)                                        | JS       | Framework  | A model–view–view model front end JS framework               |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Code Igniter](https://codeigniter.com)                            | PHP      | Framework  | -                                                            |
 | [Laravel](https://laravel.com)                                     | PHP      | Framework  | -                                                            |
 | [Sycamore](https://github.com/sycamore-rs/sycamore)                | Rust     | Framework  | Reactive library, create web apps in Rust and WebAssembly    |
 | [Yii 2](https://www.yiiframework.com)                              | PHP      | Framework  | -                                                            |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Bits UI](https://www.bits-ui.com)                                 | JS CSS   | Primitives | A collection of headless component primitives                |
 | [Headless UI](https://headlessui.com)                              | JS CSS   | Primitives | Suitable for Vue and Nuxt                                    |
 | + [Svelte version](https://github.com/rgossiaux/svelte-headlessui) | JS CSS   | Primitives | Svelte aligned                                               |
@@ -164,7 +155,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Porsche Design System](https://designsystem.porsche.com/v3)       | JS CSS   | Primitives | Complete JS framework and Component library                  |
 | [Radix Primitives](https://github.com/radix-ui/primitives)         | JS CSS   | Primitives | Primitive library pack                                       |
 | [Shoelace](https://shoelace.style)                                 | JS CSS   | Primitives | Forward-thinking library of web components and JS framework  |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [Aceternity](https://www.aceternity.com)                           | CSS HTML | Components | React, Next, Tailwind and Framer Motion. Copy-pastable       |
 | [Animata](https://animata.design)                                  | CSS HTML | Components | -                                                            |
 | [Ant Design](https://ant.design)                                   | CSS HTML | Components | By Alibaba. A top three most popular UI kit                  | 
@@ -276,7 +266,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Wind Static](https://windstatic.com)                              | CSS HTML | Components | 197+ Alpine JS, Tailwind CSS elements, layouts, templates    |
 | [Wind UI](https://wind-ui.com)                                     | CSS HTML | Components | Copy paste accessible for React and HTML                     |
 | [Wired JS](https://wiredjs.com)                                    | CSS HTML | Components | Collection of custom elements that appear hand drawn         |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
 | [TailKits Components](https://tailkits.com/components)             | CSS HTML | Resource   | Collated lists of frontend UI elements, templates etc.       |
 | [Tail Dashboards](https://taildashboards.com)                      | CSS HTML | Resource   | Fifteen free dashboards for Tailwind CSS and Alpine JS       |
 
@@ -287,7 +276,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [PY Window Styles](https://github.com/Akascape/py-window-styles)                             | Toolkit       | Standalone Windows theme selector element        |
 | [Toolkit](https://github.com/Akascape/tkinter-toolkit)                                       | Toolkit       | Standalone toolkit app                           |
 | [Theme Maker](https://github.com/Akascape/CTkThemeMaker)                                     | Toolkit       | Standalone CustomTKinter theme toolkit app       |
-| :----------------------                                                                      |:------------- |------------------------------------------------- |
 | [Animate](https://github.com/mrtnRitter/DearPyGui_Animate)                                   | DearPyGUI     | -                                                |
 | [Theme Plugin Editor](https://github.com/awcook97/DearPyGui_EditThemePlugin)                 | DearPyGUI     | -                                                |
 | [File Dialog](https://github.com/totallynotdrait/file_dialog)                                | DearPyGUI     | -                                                |
@@ -306,7 +294,6 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Draggable Node Editor](https://github.com/DataExplorerUser/drag_drop_node_editor)           | DearPyGUI     | drag and drop node                               |
 | [Resource (i): DearPyGUI Examples](https://github.com/my1e5/dpg-examples)                    | DearPyGUI     | Collection of element examples                   |
 | [Resource (ii): DearPyGUI Examples](https://github.com/yet-another-alex/dearpygui-examples)  | DearPyGUI     | Collection of element examples                   |
-| :----------------------                                                                      |:------------- |------------------------------------------------- |
 | [Colour picker](https://github.com/Akascape/CTkColorPicker)                                  | Customtkinter | Standard colour picker element                   |
 | [Custom tooltips](https://github.com/Akascape/CTkToolTip)                                    | Customtkinter | Custom pointer icon element                      |
 | [Dropdown menu](https://github.com/Akascape/CTkScrollableDropdown)                           | CustomTKinter | Drop down nav-style element                      |
@@ -319,13 +306,10 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Range selection](https://github.com/Akascape/CTkRangeSlider)                                | Customtkinter | Slider for ranges element                        |
 | [Table](https://github.com/Akascape/CTkTable)                                                | Customtkinter | Data table element                               |
 | [XY scrollable frame](https://github.com/Akascape/CTkXYFrame)                                | Customtkinter | Scrollable window frame                          |
-| :----------------------                                                                      |:------------- |------------------------------------------------- |
 | [Node system](https://github.com/Akascape/TkNodeSystem)                                      | TKinter       | <expand> element                                 |
 | [Video player](https://github.com/Akascape/tkVideoPlayer)                                    | TKinter       | Drop in video player element, style how you wish |
 | [Visualiser](https://github.com/Akascape/TkVisualizer)                                       | TKinter       | <expand> element                                 |
-| :----------------------                                                                      |:------------- |------------------------------------------------- |
 | [NodeGraphQt](https://github.com/jchanvfx/NodeGraphQt)                                       | QT            | -                                                |
-| :----------------------                                                                      |:------------- |------------------------------------------------- |
 
 ### UI Libraries & Tools
 
