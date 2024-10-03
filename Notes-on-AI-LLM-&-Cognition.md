@@ -167,6 +167,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 | SYSTEM NAME    | DESCRIPTION      |
 | :------------- | :--------------- |
+| Attention is all you need. _The legendary paper that introduced **Transformers**, and kick-started the LLM explosion_ | [1706.03762](https://arxiv.org/abs/1706.03762) |
 | HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation for Efficient Information Extraction | [2408.04948v1](https://arxiv.org/html/2408.04948v1) |
 | Future Lens: Anticipating Subsequent Tokens from a Single Hidden State | [2311.04897](https://arxiv.org/abs/2311.04897) |
 | Language Models (Mostly) Know What They Know | [2207.05221](https://arxiv.org/abs/2207.05221) |
