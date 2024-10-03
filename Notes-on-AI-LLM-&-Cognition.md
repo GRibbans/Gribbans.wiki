@@ -145,10 +145,10 @@ Context caching is particularly well suited to scenarios where a substantial ini
 
 #### Core Syntactic Elements within LLMs
 
-**User Messages** - User message definition blocks define the canonical form message that should be associated with various user utterances e.g.:
-**Bot Messages** - Bot message definition blocks define the utterances that should be associated with various bot message canonical forms:
+**User Messages** - User message definition blocks define the canonical form message that should be associated with various user utterances.
+**Bot Messages** - Bot message definition blocks define the utterances that should be associated with various bot message canonical forms.
 **Flows** - Flows represent how you want the conversation to unfold. It includes sequences of user messages, bot messages and potentially other events.
-**Subflows** - Subflows are a particular type of flows. While flows are meant to be applied automatically to the current conversation (when there is a match), subflows are meant to be called explicitly by other flows/subflows. A
+**Subflows** - Subflows are a particular type of flows. While flows are meant to be applied automatically to the current conversation (when there is a match), subflows are meant to be called explicitly by other flows/subflows. 
 **Actions** - Actions are custom functions available to be invoked from flows but are _*not*_ defined in Colang. They are made available to the guardrails configuration at runtime by the host application.
 
 ***
@@ -167,6 +167,10 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 
 | SYSTEM NAME    | DESCRIPTION      |
 | :------------- | :--------------- |
+| HybridRAG: Integrating Knowledge Graphs and Vector Retrieval Augmented Generation for Efficient Information Extraction | [2408.04948v1](https://arxiv.org/html/2408.04948v1) |
+| Future Lens: Anticipating Subsequent Tokens from a Single Hidden State | [2311.04897](https://arxiv.org/abs/2311.04897) |
+| Language Models (Mostly) Know What They Know | [2207.05221](https://arxiv.org/abs/2207.05221) |
+| Plan-and-solve prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models | [2305.04091](https://arxiv.org/abs/2305.04091) |
 | Think Before You Speak | [2310.02226](https://arxiv.org/abs/2310.02226) |
 | On the binding problem in Artificial Neural Networks | [2012.05208](https://arxiv.org/pdf/2012.05208) |
 | AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906) | 
