@@ -174,7 +174,7 @@ Collection of journal articles, mainly found across HuggingFace posts, and certa
 | Plan-and-solve prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models | [2305.04091](https://arxiv.org/abs/2305.04091) |
 | Think Before You Speak | [2310.02226](https://arxiv.org/abs/2310.02226) |
 | On the binding problem in Artificial Neural Networks | [2012.05208](https://arxiv.org/pdf/2012.05208) |
-| AutoCoder Enhancing Code Large Language Model with AIEV-I NSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906) | 
+| AutoCoder Enhancing Code Large Language Model with AIEV-INSTRUCT | [2405.14906](https://arxiv.org/pdf/2405.14906) | 
 | Buffer of Thoughts: Thought-Augmented Reasoning with Large Language Models | [arXiv.2406.04271](https://doi.org/10.48550/arXiv.2406.04271) | 
 | Chain-of-Note - Enhancing robustness in Retrieval Augmented Large Language Models | [arXiv.2311.09210](https://doi.org/10.48550/arXiv.2311.09210) | 
 | Demystifying Prompts in Language Models via Perplexity Estimation | [arXiv.2212.04037](https://doi.org/10.48550/arXiv.2212.04037)| 

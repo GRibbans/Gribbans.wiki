@@ -42,23 +42,23 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Textual](https://textual.textualize.io)                     | Python   | Terminal/CLI  | AppDev framework to enable Terminal Python UIs |
 | [Typer](https://typer.tiangolo.com/)                         | Python   | Terminal/CLI  | Terminal app creation, by the maker of FastAPI |
 | [Unicurses](https://github.com/unicurses/unicurses)          | Python   | Terminal/CLI  | aimed at providing the Curses functionality on all operating systems |
-|:------------                                                 |:-------- |:------------- |:----------- |
+|-------------                                                 |--------- |-------------- |------------ |
 | [DelphiFMX](https://github.com/Embarcadero/DelphiFMX4Python) | Python   | Desktop       | By Embarcadero, cross platform GUI library |
 | [Eel](https://github.com/python-eel/Eel)                     | Python   | Desktop       | Library for making simple Electron-like HTML/JS GUI app |
 | [FlaskWebGUI](https://github.com/ClimenteA/flaskwebgui)      | Python   | Desktop       | (_despite the name_) Create desktop applications with Flask, FastAPI, or Django |
 | [PyGObject](https://gnome.pages.gitlab.gnome.org/pygobject)  | Python   | Desktop       | Python and Linux apps |
 | [PyWebView](https://github.com/r0x0r/pywebview)              | Python   | Desktop       | Build GUI for your Python program with JavaScript, HTML, and CSS |
 | [Toga](https://github.com/beeware/toga)                      | Python   | Desktop       | Native UI framework |
-|:------------                                                 |:-------- |:------------- |:----------- |
-| [Dash](https://dash.plotly.com/)                             | Python   | Desktop & Web | Data Apps & Dashboards for Python. No JavaScript Required |
-| [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop & Web | Bitmap-styled, fully featured GUI framework |
-| [Fast HTML](https://github.com/AnswerDotAI/fasthtml)         | Python   | Desktop & Web | By Answers.ai. Python only tool to enable quick web app development |
-| [Flet](https://flet.dev)                                     | Python   | Desktop & Web | Create web, mobile and desktop apps using Flutter |
-| [NiceGUI](https://nicegui.io)                                | Python   | Desktop & Web | Fully featured desktop and web-based UI |
-| [Rio](https://rio.dev)                                       | Python   | Desktop & Web | Full-Stack in pure Python. No HTML, CSS needed |
-| [Slint](https://slint.dev)                                   | Python?  | Desktop & Web | - |
-| [Trame](https://github.com/kitware/trame)                    | Python   | Desktop & Web | Targetted at complex web apps, especially visualisations / rendering models |
-|:------------                                                 |:-------- |:------------- |:----------- |
+|-------------                                                 |--------- |-------------- |------------ |
+| [Dash](https://dash.plotly.com/)                             | Python   | Desktop/Web   | Data Apps & Dashboards for Python. No JavaScript Required |
+| [DearPyGUI](https://github.com/hoffstadt/DearPyGui)          | Python   | Desktop/Web   | Bitmap-styled, fully featured GUI framework |
+| [Fast HTML](https://github.com/AnswerDotAI/fasthtml)         | Python   | Desktop/Web   | By Answers.ai. Python only tool to enable quick web app development |
+| [Flet](https://flet.dev)                                     | Python   | Desktop/Web   | Create web, mobile and desktop apps using Flutter |
+| [NiceGUI](https://nicegui.io)                                | Python   | Desktop/Web   | Fully featured desktop and web-based UI |
+| [Rio](https://rio.dev)                                       | Python   | Desktop/Web   | Full-Stack in pure Python. No HTML, CSS needed |
+| [Slint](https://slint.dev)                                   | Python?  | Desktop/Web   | - |
+| [Trame](https://github.com/kitware/trame)                    | Python   | Desktop/Web   | Targetted at complex web apps, especially visualisations / rendering models |
+|-------------                                                 |--------- |-------------- |------------ |
 | [Bottle](https://bottlepy.org/docs/dev)                      | Python   | Web           | Very lightweight web framework |
 | [Brython](https://brython.info)                              | Python   | Web           | Replace JS as your web scripting language |
 | [Falcon](https://github.com/falconry/falcon)                 | Python   | Web           | WSGI API and microservices framework |
@@ -83,7 +83,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Taipy](https://taipy.io)                                    | Python   | Web           | Data & AI web application builder, similar to Streamlit |
 | [TinyPy](http://www.tinypy.org/)                             | Python   | Web           | Python in a 64Kb file!!! | 
 | [Wave](https://github.com/h2oai/wave)                        | Python   | Web           | Enables creating realtime analytic web apps / dashboards for Python |
-|:------------                                                 |:-------- |:------------- |:----------- |
+|-------------                                                 |--------- |-------------- |------------ |
 
 ### UI Frameworks & Component Libraries
 
@@ -106,7 +106,7 @@ A few lists collating interesting developer-oriented technologies, found tucked 
 | [Uno CSS](https://unocss.dev)                                      | CSS      | Framework  | Consistent design with predefined styles                     |
 | [Windows 7](https://khang-nd.github.io/7.css)                      | CSS      | Framework  | Replicate Windows 7 aesthetic                                |
 | [XP CSS](https://botoxparty.github.io/XP.css)                      | CSS      | Framework  | Replicate Windows XP aesthetic                               |
-| :----------------------                                            |:-------- |:---------- |:----------------------                                       |
+| -----------------------                                            |--------- |----------- |-----------------------                                       |
 | [Fyne](https://fyne.io)                                            | Go       | Desktop UI | -                                                            | 
 | [Wails](https://github.com/wailsapp/wails)                         | Go       | Desktop UI | -                                                            |
 | :----------------------                                            |:-------- |:---------- |:----------------------                                       |
