@@ -176,7 +176,7 @@ N.B. For derivatives of VS Code/Codium.
 - [AvsPmod](https://avspmod.github.io) - Enhancements for Avisynth-specific syntax highlighting and autocompletion.
 - [Avidemux](https://avidemux.sourceforge.net) - Non-linear video editing and transcoding multimedia files.
 - [Cathodemer](https://www.hypertonal.net/cathodemer/features.html) - Simulate analogue video effects.
-- [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor, colour, audio, rendering etc. Free version available.
+- [DaVinci Resolve](https://www.blackmagicdesign.com/uk/products/davinciresolve) - Top tier video editor. Free version available.
 - [FastFlix](https://github.com/cdgriffith/FastFlix) - GUI video encoder, includes AV1 codec if HFX card suitable.
 - [FFMPEG](https://ffmpeg.org) - Record, convert and stream audio and video (OSS).
 - [Handbrake](https://handbrake.fr) - Tool for rendering final video files (OSS).
@@ -185,7 +185,8 @@ N.B. For derivatives of VS Code/Codium.
 - [Natron Plugins](https://github.com/NatronGitHub/natron-plugins) - Collection of Natron community plugins.
 - [NestMap](https://nestimmersion.ca/nestmap.php) - 360 degree projection dome mapping made simple.
 - [OBS Studio](https://obsproject.com) - Video recording and live streaming (OSS).
-- OpenShot - Free video editor
+- [OpenShot](https://www.openshot.org) - Free video editor
+- [Shotcut](https://www.shotcut.org) - Free video editor
 - [ShutterEncoder](https://www.shutterencoder.com) - tool for rendering final video files (OSS).
 - [Spout](https://spout.zeal.co/) - realtime video piping via GPU.
 - [Staxrip](https://github.com/staxrip/staxrip) - Encoding GUI for CLI tools e.g. FFMPEG, AviSynth+, VapourSynth etc.

@@ -98,6 +98,7 @@ Grouped by `Subject`, then ordered alphabetically by `Title`.
 
 Useful resources to be added to main content area.
 
+- [ ] [Introduction to Programming (Python)](https://programming-24.mooc.fi)
 - [ ] [DSPY and LLM Frameworks](https://github.com/weaviate/recipes/tree/main/integrations/llm-frameworks/dspy)
 - [ ] [Dspy](https://github.com/stanfordnlp/dspy)
 - [ ] [LLM workflows (E2E)](https://www.anyscale.com/blog/end-to-end-llm-workflows-guide)
