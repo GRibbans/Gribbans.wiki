@@ -64,9 +64,9 @@ GLSL and ~~WebGL~~ now WebGL2, are the definitive standards for browser graphics
 
 ### Desktop Platforms
 
-- [Blender](https://www.blender.org/) - Full-size 3D creation suite: 3D modelling, animation, rendering to video editing +.
+- [Blender](https://www.blender.org) - Full-size 3D creation suite: 3D modelling, animation, rendering to video editing +.
 - [Processing.org](https://processing.org) Generative art application, with runner/viewer.
-- [Spline](https://spline.design) - 3D design tool, focus on web animation / interactivity.
+- [Spline](https://spline.design) - 3D editor. A design tool focused on web 3D, animation and interactivity.
 
 ### 3rd Party Platforms
 
@@ -141,15 +141,15 @@ N.B. For derivatives of VS Code/Codium.
 - [Affinity Photo 2 / Designer 2](https://affinity.serif.com/en-gb/) - Rivals Adobe Photoshop, Illustrator, at a far more reasonable price point.
 - [DrawIO](https://app.diagrams.net) - Diagramming tool.
 - [Figma](https://www.figma.com)  - Design and prototyping tool.
-- [Framer](https://www.framer.com/) - ???
+- [Framer](https://www.framer.com) - ???
 - [JustinMind](https://www.justinmind.com) - Design and prototyping tool for web and mobile app.
-- [Khroma](https://www.khroma.co/) - Colour palettes.
+- [Khroma](https://www.khroma.co) - Colour palettes.
 - [Krita](https://krita.org/en) - Cross-platform software for creating digital art (OSS).
 - [Penpot](https://penpot.app) - Design and prototyping tool, an open-source Figma, cloud and self-hosted option available (OSS).
-- [Presentor](https://presentator.io/) - Free and Open source design feedback and presentation platform.
-- [UXPin](https://www.uxpin.com/) - Design UI with code-backed components.
+- [Presentor](https://presentator.io) - Free and Open source design feedback and presentation platform.
+- [UXPin](https://www.uxpin.com) - Design UI with code-backed components.
 - [Web Studio](https://webstudio.is) - OSS alternative to Web Flow, Builder.io. More a visual IDE compared to Figma. 
-- [Origami](https://origami.design/) - By Facebook. Design, animate, and prototype. OSX only
+- [Origami](https://origami.design) - By Facebook. Design, animate, and prototype. OSX only
 
 ### AI Image & Video Generation
 

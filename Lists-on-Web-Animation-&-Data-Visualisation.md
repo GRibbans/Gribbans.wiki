@@ -18,10 +18,10 @@ Covering JavaScript and CSS3 tools.
 
 | SYSTEM NAME                                                     | DESCRIPTION                                                   |
 | :-------------------------------------------------------------- | :------------------------------------------------------------ |
-| [Animate.CSS](https://animate.style)                            | Cross-browser CSS3 animations.                                |
-| [Anime.js](https://animejs.com)                                 | Lightweight JavaScript animation library.                     |
+| [Animate CSS](https://animate.style)                            | Cross-browser CSS3 animations.                                |
+| [Anime JS](https://animejs.com)                                 | Lightweight JavaScript animation library.                     |
 | [Barba JS](https://barba.js.org/)                               | Animated transitions between pages                            |
-| [Bounce JS](http://bouncejs.com)                                |<mark> CSS3 web animations </mark>                             |
+| [Bounce JS](http://bouncejs.com)                                | <mark> CSS3 web animations </mark>                            |
 | [Create JS](https://createjs.com)                               | A suite of modular Javascript libraries and tools.            |
 | [Easel JS](https://createjs.com/easeljs)                        | JS library simplifying use of HTML5 Canvas elements.          |
 | [Easing JS](http://robertpenner.com/easing)                     | Easing function to play with feeling-of motion.               |
